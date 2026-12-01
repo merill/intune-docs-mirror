@@ -12,8 +12,8 @@ feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/ef1d6d
 feedback_system: Standard
 permissioned-type: public
 uhfHeaderId: MSDocsHeader-Windows
-description: Overview for Windows Autopilot for pre-provisioned deployment Microsoft Entra join in Intune.
-ms.date: 2024-09-13T00:00:00.0000000Z
+description: Set up Windows Autopilot for pre-provisioned deployment with Microsoft Entra join in Intune. In this tutorial, learn the technician and user flows.
+ms.date: 2026-11-17T00:00:00.0000000Z
 ms.topic: tutorial
 locale: en-us
 document_id: 23d19294-5d89-4ed9-8dfb-366638b2a48d
@@ -42,19 +42,19 @@ platformId: 96375545-3244-d567-928a-f1c3a69ee1b5
 
 # Overview for Windows Autopilot for pre-provisioned deployment Microsoft Entra join in Intune | Microsoft Learn
 
-This step by step tutorial guides through using Intune to perform a Windows Autopilot for pre-provisioned deployment scenario when the devices are strictly Microsoft Entra joined.
+This step-by-step tutorial guides you through using Intune to perform a Windows Autopilot for pre-provisioned deployment scenario when the devices are strictly Microsoft Entra joined.
 
-The purpose of this tutorial is a step by step guide for all the configuration steps required for a successful Windows Autopilot for pre-provisioned deployment Microsoft Entra join deployment using Intune. The tutorial is also designed as a walkthrough in a lab or testing scenario, but can be expanded for use in a production environment.
+This tutorial provides a step-by-step guide for all the configuration steps required for a successful Windows Autopilot for pre-provisioned deployment Microsoft Entra join deployment using Intune. The tutorial is also designed as a walkthrough in a lab or testing scenario, but you can expand it for use in a production environment.
 
-Before beginning, refer to the [How to: Plan your Microsoft Entra join implementation](/en-us/azure/active-directory/devices/azureadjoin-plan) to make sure all requirements are met for joining devices to Microsoft Entra ID.
+Before you begin, refer to the [How to: Plan your Microsoft Entra join implementation](/en-us/azure/active-directory/devices/azureadjoin-plan) to make sure you meet all requirements for joining devices to Microsoft Entra ID.
 
 Note
 
-Before attempting the Windows Autopilot pre-provisioned Microsoft Entra join scenario, Microsoft recommends that the [Windows Autopilot user-driven Microsoft Entra join](../user-driven/azure-ad-join-workflow) scenario is first configured, tested, and working. The Windows Autopilot for pre-provisioned deployment Microsoft Entra join builds on top of Windows Autopilot user-driven Microsoft Entra join scenario. If the Windows Autopilot user-driven Microsoft Entra join scenario isn't working, then most likely the Windows Autopilot pre-provisioned deployment Microsoft Entra join scenario won't work either.
+Before attempting the Windows Autopilot pre-provisioned Microsoft Entra join scenario, Microsoft recommends that you first configure, test, and get working the [Windows Autopilot user-driven Microsoft Entra join](../user-driven/azure-ad-join-workflow) scenario. The Windows Autopilot for pre-provisioned deployment Microsoft Entra join builds on top of Windows Autopilot user-driven Microsoft Entra join scenario. If the Windows Autopilot user-driven Microsoft Entra join scenario isn't working, then most likely the Windows Autopilot pre-provisioned deployment Microsoft Entra join scenario won't work either.
 
 ## Windows Autopilot for pre-provisioned deployment Microsoft Entra join overview
 
-Windows Autopilot for pre-provisioned deployment Microsoft Entra join is a Windows Autopilot solution that automates the configuration of Windows on a new device delivered directly from an IT department, OEM, or reseller. Windows Autopilot for pre-provisioned deployment uses the existing Windows installation installed by the OEM at the factory. The end-user only needs to perform a minimal number of actions during the deployment process such as:
+Windows Autopilot for pre-provisioned deployment Microsoft Entra join is a Windows Autopilot solution that automates the configuration of Windows on a new device delivered directly from an IT department, hardware manufacturer, or reseller. Windows Autopilot for pre-provisioned deployment uses the existing Windows installation installed by the manufacturer at the factory. The end-user only needs to perform a minimal number of actions during the deployment process such as:
 
 - Powering on the device.
 - In certain scenarios, selecting the language, locale, and keyboard layout.
@@ -75,7 +75,7 @@ Windows Autopilot for pre-provisioned deployment consists of two phases:
 - Device ESP phase: Windows is configured and applications and policies assigned to the device are applied.
 - User ESP phase: Applications and policies assigned to the user are applied.
 
-Once the Windows Autopilot for pre-provisioned deployment is complete, the device is ready for the end-user to use and they're immediately sent to the desktop.
+When the Windows Autopilot for pre-provisioned deployment is complete, the device is ready for the end-user to use and they're immediately sent to the desktop.
 
 ## Differences between Windows Autopilot user-driven deployment and Windows Autopilot for pre-provisioned deployment
 
@@ -84,16 +84,16 @@ The main difference between Windows Autopilot user-driven deployment and Windows
 - Windows Autopilot user-driven deployment: Both the Device ESP phase and the User ESP phase occur when the end-user goes through the Windows Autopilot deployment after turning on the device for the first time.
 - Windows Autopilot for pre-provisioned deployment: Device ESP phase and user ESP phase are split and occur at two different points in time.
 
-    - The IT department, OEM, or reseller handles the device ESP phase. This phase is known as the **Technician flow**. Once the Technician flow is complete, the device is powered down and delivered to the end-user.
+    - The IT department, hardware manufacturer, or reseller handles the device ESP phase. This phase is known as the **Technician flow**. After the Technician flow is complete, the device is powered down and delivered to the end-user.
     - When the end-user receives the device, they turn it on for the first time, and the device undergoes the user ESP phase. A portion of device ESP also reruns to ensure there are no new applications or policies assigned to the device since the Technician flow ran. This phase is known as the **User flow**.
 
-The deployment is split up between the Technician flow and User flow phases so that the deployment is faster when the end-user receives the device. The deployment is faster when the end-user receives the device because the IT department, OEM, or reseller completed the first portion of the deployment during the Technician flow.
+The deployment is split up between the Technician flow and User flow phases so that the deployment is faster when the end-user receives the device. The deployment is faster when the end-user receives the device because the IT department, hardware manufacturer, or reseller completed the first portion of the deployment during the Technician flow.
 
-Windows Autopilot for pre-provisioned deployment might have one disadvantage over Windows Autopilot user-driven deployment. If the OEM or reseller is unable to perform the Technician flow, then the device might need to first go to the organization's IT department to complete the Technician flow. The organization's IT department then needs to run the Technician flow once they receive the device followed by delivering the device to the end-user. This extra step prevents the device from being shipped and delivered to the end-user directly from the OEM or reseller. This extra step can lengthen the amount of time before the end-user receives the device.
+Windows Autopilot for pre-provisioned deployment might have one disadvantage over Windows Autopilot user-driven deployment. If the manufacturer or reseller is unable to perform the Technician flow, the device might need to first go to the organization's IT department to complete the Technician flow. The organization's IT department then needs to run the Technician flow after they receive the device followed by delivering the device to the end-user. This extra step prevents the device from being shipped and delivered to the end-user directly from the manufacturer or reseller. This extra step can lengthen the amount of time before the end-user receives the device.
 
 ## Workflow
 
-The following steps are needed to configure and then perform a Windows Autopilot for pre-provisioned deployment Microsoft Entra join in Intune:
+To configure and perform a Windows Autopilot for pre-provisioned deployment Microsoft Entra join in Intune, complete the following steps:
 
 - Step 1: [Set up Windows automatic Intune enrollment](azure-ad-join-automatic-enrollment)
 - Step 2: [Allow users to join devices to Microsoft Entra ID](azure-ad-join-allow-users-to-join)
@@ -107,6 +107,6 @@ The following steps are needed to configure and then perform a Windows Autopilot
 
 Note
 
-Although the workflow is designed for lab or testing scenarios, it can also be used in a production environment. Some of the steps in the workflow are interchangeable and interchanging some of the steps might make more sense in a production environment. For example, the **Create a device group** step followed by the **Register devices as Windows Autopilot devices** step might make more sense in a production environment.
+Although the workflow is designed for lab or testing scenarios, you can also use it in a production environment. Some of the steps in the workflow are interchangeable. Interchanging some of the steps might make more sense in a production environment. For example, the **Create a device group** step followed by the **Register devices as Windows Autopilot devices** step might make more sense in a production environment.
 
 ## Walkthrough

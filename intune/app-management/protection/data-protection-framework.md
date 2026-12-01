@@ -12,7 +12,7 @@ ms.collection:
 - M365-identity-device-management
 ms.subservice: apps
 description: Learn how app protection policies ensure an organization's data remains safe or contained in a managed app, regardless of whether the device is enrolled.
-ms.date: 2025-06-12T00:00:00.0000000Z
+ms.date: 2026-11-16T00:00:00.0000000Z
 ms.topic: concept-article
 ms.reviewer: beflamm
 ms.custom: 
@@ -48,19 +48,19 @@ platformId: 0ad3dabf-6402-1813-2939-00e10c35e853
 
 As more organizations implement mobile device strategies for accessing work or school data, protecting against data leakage becomes paramount. Intune's mobile application management solution for protecting against data leakage is app protection policies. These policies are rules that ensure an organization's data remains safe or contained in a managed app, regardless of whether the device is enrolled. For more information, see [App protection policies overview](overview).
 
-When you configure app protection policies, the number of various settings and options enable organizations to tailor the protection to their specific needs. Due to this flexibility, it may not be obvious which permutation of policy settings are required to implement a complete scenario. To help organizations prioritize client endpoint hardening endeavors, Microsoft has introduced a new taxonomy for [security configurations in Windows](https://aka.ms/secconframework), and Intune is leveraging a similar taxonomy for its app protection policies data protection framework for mobile app management.
+When you configure app protection policies, various settings and options enable organizations to tailor the protection to their specific needs. Due to this flexibility, it might not be obvious which permutation of policy settings are required to implement a complete scenario. To help organizations prioritize client endpoint hardening endeavors, Microsoft introduced a new taxonomy for [security configurations in Windows](https://aka.ms/secconframework). Intune uses a similar taxonomy for its app protection policies data protection framework for mobile app management.
 
-The app protection policies data protection configuration framework is organized into three distinct configuration scenarios:
+The app protection policies data protection configuration framework is organized into three configuration scenarios:
 
-- Level 1 enterprise basic data protection – Microsoft recommends this configuration as the minimum data protection configuration for an enterprise device.
-- Level 2 enterprise enhanced data protection – Microsoft recommends this configuration for devices where users access sensitive or confidential information. This configuration is applicable to most mobile users accessing work or school data. Some of the controls may impact user experience.
-- Level 3 enterprise high data protection – Microsoft recommends this configuration for devices run by an organization with a larger or more sophisticated security team, or for specific users or groups who are at uniquely high risk (users who handle highly sensitive data where unauthorized disclosure causes considerable material loss to the organization). An organization likely to be targeted by well-funded and sophisticated adversaries should aspire to this configuration.
+- Level 1 enterprise basic data protection. Microsoft recommends this configuration as the minimum data protection configuration for an enterprise device.
+- Level 2 enterprise enhanced data protection. Microsoft recommends this configuration for devices where users access sensitive or confidential information. This configuration applies to most mobile users accessing work or school data. Some of the controls can affect user experience.
+- Level 3 enterprise high data protection. Microsoft recommends this configuration for devices run by an organization with a larger or more sophisticated security team, or for specific users or groups who are at uniquely high risk, such as users who handle highly sensitive data where unauthorized disclosure causes considerable material loss to the organization. An organization likely to be targeted by well-funded and sophisticated adversaries should aspire to this configuration.
 
 ## App protection policies data protection framework deployment methodology
 
-As with any deployment of new software, features, or settings, Microsoft recommends investing in a ring methodology for testing validation prior to deploying the app protection policies data protection framework. Defining deployment rings is generally a one-time event (or at least infrequent), but IT should revisit these groups to ensure that the sequencing is still correct.
+As with any deployment of new software, features, or settings, we recommend that you invest in a ring methodology for testing validation prior to deploying the app protection policies data protection framework. Defining deployment rings is generally a one-time event (or at least infrequent), but IT should revisit these groups to ensure that the sequencing is still correct.
 
-Microsoft recommends the following deployment ring approach for the app protection policies data protection framework:
+We recommend the following deployment ring approach for the app protection policies data protection framework:
 
 | Deployment ring | Tenant | Assessment teams | Output | Timeline |
 | --- | --- | --- | --- | --- |
@@ -68,37 +68,39 @@ Microsoft recommends the following deployment ring approach for the app protecti
 | Preview | Production tenant | Mobile capability owners, UX | End-user scenario validation, user facing documentation | 7-14 days, post Quality Assurance |
 | Production | Production tenant | Mobile capability owners, IT help desk | N/A | 7 days to several weeks, post Preview |
 
-As the above table indicates, all changes to the app protection policies should be first performed in a preproduction environment to understand the policy setting implications. Once testing is complete, the changes can be moved into production and applied to a subset of production users, generally, the IT department and other applicable groups. And finally, the rollout can be completed to the rest of the mobile user community. Roll out to production may take a longer amount of time depending on the scale of impact regarding the change. If there's no user impact, the change should roll out quickly, whereas, if the change results in user impact, rollout may need to go slower due to the need to communicate changes to the user population.
+As the preceding table indicates, perform all changes to the app protection policies in a preproduction environment to understand the policy setting implications. After testing is complete, move the changes into production and apply them to a subset of production users, generally, the IT department and other applicable groups. Finally, complete the rollout to the rest of the mobile user community.
 
-When testing changes to an app protection policy, be aware of the [delivery timing](policy-delivery-timing). The status of app protection policy delivery for a given user can be monitored. For more information, see [How to monitor app protection policies](monitor-policies).
+Roll out to production might take a longer amount of time depending on the scale of impact regarding the change. If there's no user impact, the change should roll out quickly. If the change results in user impact, rollout might need to go slower due to the need to communicate changes to the user population.
 
-Individual app protection policy settings for each app can be validated on devices using Microsoft Edge and the URL *about:Intunehelp*. For more information, see [Review client app protection logs](troubleshoot-protection-logs) and [Use Microsoft Edge for iOS and Android to access managed app logs](../configuration/configure-edge-ios-android#use-microsoft-edge-for-ios-and-android-to-access-managed-app-logs).
+When you test changes to an app protection policy, be aware of the [delivery timing](policy-delivery-timing). You can monitor the status of app protection policy delivery for a given user. For more information, see [How to monitor app protection policies](monitor-policies).
+
+You can validate individual app protection policy settings for each app on devices by using Microsoft Edge and the URL *about:Intunehelp*. For more information, see [Review client app protection logs](troubleshoot-protection-logs) and [Use Microsoft Edge for iOS and Android to access managed app logs](../configuration/configure-edge-ios-android#use-microsoft-edge-for-ios-and-android-to-access-managed-app-logs).
 
 ## App protection policies data protection framework settings
 
-The following App Protection Policy settings should be enabled for the applicable apps and assigned to all mobile users. For more information on each policy setting, see [iOS app protection policy settings](ref-settings-ios) and [Android app protection policy settings](ref-settings-android).
+Enable the following app protection policy settings for the applicable apps and assign them to all mobile users. For more information, see [iOS app protection policy settings](ref-settings-ios) and [Android app protection policy settings](ref-settings-android).
 
-Microsoft recommends reviewing and categorizing usage scenarios, and then configuring users using the prescriptive guidance for that level. As with any framework, settings within a corresponding level may need to be adjusted based on the needs of the organization as data protection must evaluate the threat environment, risk appetite, and impact to usability.
+We recommend reviewing and categorizing usage scenarios, and then configuring users using the prescriptive guidance for that level. As with any framework, settings in a corresponding level might need to be adjusted based on the needs of the organization as data protection must evaluate the threat environment, risk appetite, and impact to usability.
 
-Administrators can incorporate the below configuration levels within their ring deployment methodology for testing and production use by importing the sample Intune App Protection Policy Configuration Framework JSON templates with [Intune's PowerShell scripts](https://github.com/microsoft/mggraph-intune-samples).
+Administrators can incorporate the following configuration levels in their ring deployment methodology for testing and production use by importing the sample Intune App Protection Policy Configuration Framework JSON templates with [Intune's PowerShell scripts](https://github.com/microsoft/mggraph-intune-samples).
 
 Note
 
 When using MAM for Windows, see [App protection policy settings for Windows](ref-settings-windows).
 
-### Conditional Access Policies
+### Conditional Access policies
 
-To ensure that only apps supporting app protection policies access work or school account data, Microsoft Entra Conditional Access policies are required. These policies are described in [Conditional Access: Require approved client apps or app protection policy](/en-us/azure/active-directory/conditional-access/howto-policy-approved-app-or-app-protection).
+To ensure that only apps that support app protection policies access work or school account data, require Microsoft Entra Conditional Access policies. See [Conditional Access: Require approved client apps or app protection policy](/en-us/azure/active-directory/conditional-access/howto-policy-approved-app-or-app-protection).
 
-See **Require approved client apps or app protection policy with mobile devices** in [Conditional Access: Require approved client apps or app protection policy](/en-us/azure/active-directory/conditional-access/howto-policy-approved-app-or-app-protection) for steps to implement the specific policies. Finally, implement the steps in [Block legacy authentication](/en-us/azure/active-directory/conditional-access/block-legacy-authentication) to block legacy authentication capable iOS and Android apps.
+For steps to implement the specific policies, see **Require approved client apps or app protection policy with mobile devices** in [Conditional Access: Require approved client apps or app protection policy](/en-us/azure/active-directory/conditional-access/howto-policy-approved-app-or-app-protection). Finally, implement the steps in [Block legacy authentication](/en-us/azure/active-directory/conditional-access/block-legacy-authentication) to block legacy authentication-capable iOS and Android apps.
 
 Note
 
-These policies leverage the grant controls [Require approved client app](/en-us/azure/active-directory/conditional-access/concept-conditional-access-grant#require-approved-client-app) and [Require app protection policy](/en-us/azure/active-directory/conditional-access/concept-conditional-access-grant#require-app-protection-policy).
+These policies use the grant controls [Require approved client app](/en-us/azure/active-directory/conditional-access/concept-conditional-access-grant#require-approved-client-app) and [Require app protection policy](/en-us/azure/active-directory/conditional-access/concept-conditional-access-grant#require-app-protection-policy).
 
 ### Apps to include in the app protection policies
 
-For each app protection policy, the Core Microsoft Apps group is targeted, which includes the following apps:
+For each app protection policy, target the Core Microsoft Apps group, which includes the following apps:
 
 - Microsoft Edge
 - Excel
@@ -112,11 +114,11 @@ For each app protection policy, the Core Microsoft Apps group is targeted, which
 - To Do
 - Word
 
-The policies should include other Microsoft apps based on business need, additional third-party public apps that have integrated the Intune SDK used within the organization, as well as line-of-business apps that have integrated the [Intune SDK](../../developer/app-sdk/) (or have been wrapped).
+Include other Microsoft apps in the policies based on business need. Also include partner public apps that integrate the Intune SDK and are used in your organization, and line-of-business apps that integrate the [Intune SDK](../../developer/app-sdk/) or are wrapped.
 
 ### Level 1 enterprise basic data protection
 
-Level 1 is the minimum data protection configuration for an enterprise mobile device. This configuration replaces the need for basic Exchange Online device access policies by requiring a PIN to access work or school data, encrypting the work or school account data, and providing the capability to selectively wipe the school or work data. However, unlike Exchange Online device access policies, the below App Protection Policy settings apply to all the apps selected in the policy, thereby ensuring data access is protected beyond mobile messaging scenarios.
+Level 1 is the minimum data protection configuration for an enterprise mobile device. This configuration replaces the need for basic Exchange Online device access policies by requiring a PIN to access work or school data, encrypting the work or school account data, and providing the capability to selectively wipe the school or work data. Unlike Exchange Online device access policies, the following App Protection Policy settings apply to all the apps selected in the policy, thereby ensuring data access is protected beyond mobile messaging scenarios.
 
 The policies in level 1 enforce a reasonable data access level while minimizing the impact to users and mirror the default data protection and access requirements settings when creating an App Protection Policy within Microsoft Intune.
 
@@ -183,7 +185,7 @@ Level 2 is the data protection configuration recommended as a standard for devic
 
 Important
 
-The policy settings enforced in level 2 include all the policy settings recommended for level 1. However, Level 2 only lists those settings that have been added or changed to implement more controls and a more sophisticated configuration than level 1. These settings might have a slightly higher effect on users or to applications. They enforce a level of data protection that matches closer to the risks facing users with access to sensitive information on mobile devices.
+The policy settings enforced in level 2 include all the policy settings recommended for level 1. Level 2 only lists those settings that have been added or changed to implement more controls and a more sophisticated configuration than level 1. These settings might have a slightly higher effect on users or to applications. They enforce a level of data protection that matches closer to the risks facing users with access to sensitive information on mobile devices.
 
 #### Data protection
 
@@ -223,7 +225,9 @@ Windows conditional launch settings are labeled as **Health Checks**.
 
 #### Level 3 enterprise high data protection
 
-Level 3 is the data protection configuration recommended as a standard for organizations with large and sophisticated security organizations, or for specific users and groups who will be uniquely targeted by adversaries. Such organizations are typically targeted by well-funded and sophisticated adversaries, and as such merit the additional constraints and controls described. This configuration expands upon the configuration in Level 2 by restricting additional data transfer scenarios, increasing the complexity of the PIN configuration, and adding mobile threat detection.
+Level 3 is the data protection configuration recommended as a standard for organizations with large and sophisticated security organizations, or for specific users and groups who can be uniquely targeted by adversaries. Such organizations are typically targeted by well-funded and sophisticated adversaries. As such, they merit the additional constraints and controls described.
+
+This configuration expands upon the configuration in Level 2 by restricting additional data transfer scenarios, increasing the complexity of the PIN configuration, and adding mobile threat detection.
 
 Important
 

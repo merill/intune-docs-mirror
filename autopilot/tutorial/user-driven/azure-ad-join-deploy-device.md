@@ -92,17 +92,17 @@ To start the Windows Autopilot deployment process on the device, acquire a devic
 
 ## Deployment tips
 
-- Before the Windows Autopilot deployment is started, Microsoft recommends having:
+- Before you start the Windows Autopilot deployment, we recommend that you have:
 
     - At least one type of policy and at least one application assigned to the devices.
     - At least one type of policy and at least one application assigned to the users.
 
-    These assignments ensure proper testing of the Windows Autopilot deployment during both the device ESP phase and user ESP phase of the ESP. It might also prevent possible issues when there are either no policies or no applications assigned to the devices or the users.
+    These assignments ensure proper testing of the Windows Autopilot deployment during both the device ESP phase and user ESP phase of the ESP. This configuration might also prevent possible issues when there are either no policies or no applications assigned to the devices or the users.
 
 - Depending on how the Windows Autopilot profile was configured at the **Create and assign Windows Autopilot profile**step, additional screens might appear during the Windows Autopilot deployment appear such as:
     - **Language**/**Country**/**Region** or **Keyboard** screens before the Microsoft Entra sign-in page.
     - **Privacy** screen when the user ESP/**Account setup** begins but before the user is automatically signed in.
 
 - To view and hide detailed progress information in the ESP during the provisioning process:
-    - **Windows 10**: To show details, next to the appropriate phase select **Show details**. To hide the details, next to the appropriate phase select **Hide details**.
-    - **Windows 11**: To show details, next to the appropriate phase select **∨**. To hide the details, next to the appropriate phase select **∧**.
+    - **Windows 10**: To show details, next to the appropriate phase, select **Show details**. To hide the details, next to the appropriate phase, select **Hide details**.
+    - **Windows 11**: To show details, next to the appropriate phase, select **∨**. To hide the details, next to the appropriate phase, select **∧**.

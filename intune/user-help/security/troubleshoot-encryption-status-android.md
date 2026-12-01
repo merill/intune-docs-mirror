@@ -10,8 +10,8 @@ feedback_system: Standard
 ms.service: microsoft-intune
 ms.subservice: end-user
 ms.topic: end-user-help
-description: Resolve encryption status in Company Portal and Microsoft Intune app
-ms.date: 2025-09-03T00:00:00.0000000Z
+description: Fix Android encryption status issues in Company Portal and Microsoft Intune. Set a startup PIN, encrypt the entire device, and get back to work.
+ms.date: 2026-11-18T00:00:00.0000000Z
 ms.reviewer: rishitasarin
 locale: en-us
 document_id: 17d61894-429b-8f01-e78a-5954c05298ac
@@ -43,11 +43,13 @@ If Company Portal or the Microsoft Intune app say that your Android device isn't
 
 ## Add a startup PIN
 
-Certain Android devices require you to create a startup PIN for security purposes. The location of this setting will be in your device's **Settings** app. The name and location of the setting could vary. For example, on the Samsung Galaxy S7, the setting is referred to as **Secure Startup**. To enable it and create a passcode, go to **Settings** &gt; **Lock Screen and Security** &gt; **Secure Startup**.
+Certain Android devices require you to create a startup PIN for security purposes. This setting is in your device's **Settings** app. The name and location of the setting could vary. For example, on the Samsung Galaxy S7, the setting is referred to as **Secure Startup**. To enable it and create a passcode, go to **Settings** &gt; **Lock Screen and Security** &gt; **Secure Startup**.
 
 ## Encrypt the entire device
 
-This section only applies to the Company Portal app. Some devices will give you a choice between encrypting the entire device or just the used space. Choose the option to encrypt the entire device. If you selected to encrypt only the used space:
+This section only applies to the Company Portal app.
+
+Some devices give you a choice between encrypting the entire device or just the used space. Choose the option to encrypt the entire device. If you selected to encrypt only the used space:
 
 1. [Remove this device from the Company Portal](../unenrollment/unenroll-android).
 2. Decrypt the used space.
@@ -56,18 +58,20 @@ This section only applies to the Company Portal app. Some devices will give you 
 
 ## Downgrade your version of Android
 
-This section only applies to the Company Portal app. If your device offers you the option to downgrade to Android 8.0 or later, then do so. There is a risk of data loss if you try to downgrade your device. Otherwise, we recommend that you contact your company support to resolve this issue. Get contact information for your company support on the [Company Portal website](https://go.microsoft.com/fwlink/?linkid=2010980).
+This section only applies to the Company Portal app.
+
+If your device offers you the option to downgrade to Android 8.0 or later, do so. There's a risk of data loss if you try to downgrade your device. Otherwise, we recommend that you contact your company support to resolve this issue. Get contact information for your company support on the [Company Portal website](https://go.microsoft.com/fwlink/?linkid=2010980).
 
 ## Specific manufacturer issues
 
-Some Android devices on version 7.0 and later encrypt data in ways that are inconsistent with certain Android platform standards. These encryption methods put device information at risk. As a result, these devices aren't supported.
+Some Android devices on version 7.0 and later encrypt data in ways that don't follow certain Android platform standards. These encryption methods put device information at risk. As a result, Intune doesn't support these devices.
 
-For a non-exhaustive list of supported Android devices, see the article [Supported operating systems and browsers in Intune](../../fundamentals/ref-supported-platforms#supported-samsung-knox-standard-devices). If your device isn't listed, refer to the device manufacturer or contact your support person.
+For a list of supported Android devices, see [Supported operating systems and browsers in Intune](../../fundamentals/ref-supported-platforms#supported-samsung-knox-standard-devices). If your device isn't listed, check with the device manufacturer or contact your support person.
 
 Note
 
-Microsoft works with manufacturers to address any issues we find while testing or that users report to us. We update this article whenever new information is available.
+Microsoft works with manufacturers to address any issues found during testing or reported by users. Microsoft updates this article when new information is available.
 
 ## Update devices
 
-If you haven't updated your device to the most recent version of Android, go to your device's **Settings** app and select **Update**.
+If you didn't update your device to the most recent version of Android, go to your device's **Settings** app and select **Update**.

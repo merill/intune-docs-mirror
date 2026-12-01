@@ -102,8 +102,8 @@ Once the technician flow step of the pre-provisioning process completes successf
     - **Privacy** screen when the user ESP/**Account setup** begins but before the user is automatically signed in.
 
 - To view and hide detailed progress information in the ESP during the provisioning process:
-    - **Windows 10**: To show details, next to the appropriate phase select **Show details**. To hide the details, next to the appropriate phase select **Hide details**.
-    - **Windows 11**: To show details, next to the appropriate phase select **∨**. To hide the details, next to the appropriate phase select **∧**.
+    - **Windows 10**: To show details, next to the appropriate phase, select **Show details**. To hide the details, next to the appropriate phase, select **Hide details**.
+    - **Windows 11**: To show details, next to the appropriate phase, select **∨**. To hide the details, next to the appropriate phase, select **∧**.
 
 - For tokens to refresh properly between the Technician flow and the User flow, wait at least 90 minutes after running the Technician flow before running the User flow. This scenario mainly affects lab and testing scenarios, such as this tutorial, when the User flow is run within 90 minutes after the Technician flow completes.
 - The User flow should be run within six months after the Technician flow finishes. Waiting more than six months can cause the certificates used by the Intune Management Engine (IME) to no longer be valid leading to errors such as:

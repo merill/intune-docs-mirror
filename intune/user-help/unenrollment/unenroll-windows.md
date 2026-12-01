@@ -10,8 +10,8 @@ feedback_system: Standard
 ms.service: microsoft-intune
 ms.subservice: end-user
 ms.topic: end-user-help
-description: Disconnect your work or school account from device running Windows.
-ms.date: 2024-04-30T00:00:00.0000000Z
+description: Remove your Windows device from Intune management when you no longer need work or school access. Learn what changes and follow the steps to disconnect your account.
+ms.date: 2026-11-18T00:00:00.0000000Z
 locale: en-us
 document_id: e8186a91-73b1-1276-9710-70ee92a491e5
 document_version_independent_id: b8210dcf-6694-e920-1ea7-9761ad02f810
@@ -46,33 +46,33 @@ platformId: 239b6f4e-b0f6-c18d-1616-48a0021a8f21
 
 - Windows
 
-Remove a registered, Windows device from management when you no longer want or need to:
+Remove a registered Windows device from management when you no longer want or need to:
 
 - Use your device for work or school.
 - Access work or school email, apps, or other resources.
 
 After you unregister the device, you lose device access to school or work resources.
 
-Make sure to read [What happens if you remove device from Intune](unenroll-windows#what-happens-if-you-remove-device-from-intune) before unenrolling your device.
+Before you unenroll a device, see [What happens if you remove device from Intune](unenroll-windows#what-happens-if-you-remove-device-from-intune).
 
 ## What happens if you remove device from Intune
 
-This section describes how your device and access to work or school will change after you remove your device from Intune.
+This section describes how your device and access to work or school change after you remove your device from Intune.
 
 After you unenroll a device running Windows:
 
 - Your device is removed from Company Portal.
 - You can't install apps from the Company Portal.
-- Intune client software (if installed) will be removed from your computer.
-- Intune Endpoint Protection software is removed from your computer. If your computer has other virus protection software installed that's disabled, be sure to re-enable it after Intune Endpoint Protection is removed. Otherwise, your computer is vulnerable to viruses and malware.
-- Changes to device settings (for example, disabling the camera or requiring a certain password length) are no longer required.
-- Your computer no longer receives automatic software updates or antivirus software updates from the Intune service. But, depending on how it is set up, your computer might still receive updates from the Windows Server Update Services, Windows Update, or Microsoft Update.
+- Intune client software, if installed, is removed from your computer.
+- Intune Endpoint Protection software is removed from your computer. If your computer has other virus protection software installed that's disabled, re-enable it after Intune Endpoint Protection is removed. Otherwise, your computer is vulnerable to viruses and malware.
+- Changes to device settings, such as disabling the camera or requiring a certain password length, are no longer required.
+- Your computer no longer receives automatic software updates or antivirus software updates from the Intune service. Depending on how it's set up, your computer might still receive updates from the Windows Server Update Services, Windows Update, or Microsoft Update.
 
 In addition, for Windows 8.1:
 
 - You lose access to work apps and data on your device.
 - Email apps, such as Windows Mail, can't open work email that's stored on your device.
-- You might not be able to connect to your org's network via Wi-Fi or virtual private network (VPN).
+- You might not be able to connect to your organization's network by using Wi-Fi or virtual private network (VPN).
 - You could lose access to internal file shares and websites from your device.
 
 After you unenroll a device running Windows 8.1 RT:
@@ -80,8 +80,8 @@ After you unenroll a device running Windows 8.1 RT:
 - The Company Portal app is uninstalled from your device. Your device is removed from Company Portal and the app is uninstalled from your device.
 - You can't install apps from Company Portal.
 - You lose access to work apps and data on your device.
-- Changes to device settings (for example, disabling the camera or requiring a certain password length) are no longer required.
-- You might not be able to connect to your org's network via Wi-Fi or virtual private network (VPN).
+- Changes to device settings, such as disabling the camera or requiring a certain password length, are no longer required.
+- You might not be able to connect to your organization's network by using Wi-Fi or virtual private network (VPN).
 - You could lose access to internal file shares and websites from your device.
 - Email apps, such as Windows Mail, can't open work email that's stored on your device.
 
@@ -93,7 +93,7 @@ This section describes how to remove a Windows device from Intune.
 
 1. Open the Settings app.
 2. Go to **Accounts** &gt; **Access work or school**.
-3. Select the connected account that you want to remove &gt; **Disconnect**.
+3. Select the connected account that you want to remove, and then select **Disconnect**.
 4. To confirm device removal, select **Yes**.
 
 ## Remove Windows 8.1 PC
@@ -103,16 +103,16 @@ Complete the following steps to remove a Windows 8.1 computer from Intune.
 1. Go to **PC Settings** &gt; **Network** &gt; **Workplace**.
 2. Under **Workplace Join**, select **Leave**.
 3. Under **Turn on device management,** select **Turn off**.
-4. On the popup window that opens, select **Turn off**.
+4. On the dialog box that opens, select **Turn off**.
 
 ## Removing your personal information after removing the Company Portal
 
-There are two kinds of data that the Company Portal stores on your Windows device:
+The Company Portal stores two kinds of data on your Windows device:
 
-- **Diagnostic logs**: Standard app activity data that Microsoft collects. This is automatically erased when you uninstall the Company Portal app. App activity data is, for example, data about how long the app was open or if the app crashed.
-- **Application cache**: Support files that are required for the app to work, such as icons and settings.
+- **Diagnostic logs**: Standard app activity data that Microsoft collects. The Company Portal app automatically erases this data when you uninstall it. App activity data includes information about how long the app was open or if the app crashed.
+- **Application cache**: Support files that the app needs to work, such as icons and settings.
 
 To delete the stored logs and cache, complete one of the following steps:
 
-- [Uninstall the Company Portal app](https://support.microsoft.com/help/4028003/windows-10-uninstall-apps-and-programs)
-- Reset the Company Portal app. Open the **Settings** app and select &gt; **Apps** &gt; **Installed apps** &gt; **Company Portal** &gt; **Advanced options** &gt; **Reset**.
+- [Uninstall the Company Portal app](https://support.microsoft.com/help/4028003/windows-10-uninstall-apps-and-programs).
+- Reset the Company Portal app. Open the **Settings** app and select **Apps** &gt; **Installed apps** &gt; **Company Portal** &gt; **Advanced options** &gt; **Reset**.

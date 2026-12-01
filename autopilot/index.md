@@ -1,6 +1,6 @@
 ---
 layout: Landing
-title: Windows Autopilot and Windows Autopilot device preparation documentation | Microsoft Learn
+title: Windows Autopilot and Windows Autopilot Device Preparation Documentation | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/autopilot/
 summary: Windows Autopilot and Windows Autopilot device preparation is a collection of technologies used to set up and pre-configure new devices, getting them ready for productive use.
 author: madakeva
@@ -17,7 +17,7 @@ description: Windows Autopilot and Windows Autopilot device preparation is a col
 ms.topic: landing-page
 ms.collection:
 - essentials-navigation
-ms.date: 2025-06-13T00:00:00.0000000Z
+ms.date: 2026-11-17T00:00:00.0000000Z
 locale: en-us
 document_id: 1da15d10-d677-06a8-8e92-4742b6feed5b
 document_version_independent_id: 1da15d10-d677-06a8-8e92-4742b6feed5b

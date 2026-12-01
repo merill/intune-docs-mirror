@@ -10,8 +10,8 @@ feedback_system: Standard
 ms.service: microsoft-intune
 ms.subservice: end-user
 ms.topic: end-user-help
-description: This article lists the Company Portal device password messages for devices running Windows, Android, macOS, and iOS/iPadOS, with information about how to resolve them.
-ms.date: 2024-10-08T00:00:00.0000000Z
+description: Learn about the Company Portal device password messages for devices running Windows, Android, macOS, and iOS/iPadOS, with information about how to resolve them.
+ms.date: 2026-11-18T00:00:00.0000000Z
 locale: en-us
 document_id: 1efcd21e-729a-26c5-5155-c68a3217f855
 document_version_independent_id: 1efcd21e-729a-26c5-5155-c68a3217f855
@@ -49,7 +49,9 @@ platformId: cefd71cd-b688-826b-13ea-9b70c49a8e37
 - iOS/iPadOS
 - macOS
 
-This article lists the password-related messages you could receive from Intune Company Portal. These messages appear on devices during and after device enrollment, and enforce your organization's device password requirements. If you receive one or more of these messages, you may be blocked from accessing your org's network until you change your password settings. This article gives a brief description on how to fix your settings to meet each requirement. For more specific information about your organization's policies, contact your IT support person. Sign in to the [Company Portal website](https://go.microsoft.com/fwlink/?linkid=2010980) or app to find your organization's helpdesk information.
+This article lists the password-related messages you might receive from Intune Company Portal. These messages appear on devices during and after device enrollment, and enforce your organization's device password requirements. If you receive one or more of these messages, you might be blocked from accessing your organization's network until you change your password settings.
+
+This article gives a brief description of how to fix your settings to meet each requirement. For information about your organization's policies, contact your IT support person. Sign in to the [Company Portal website](https://go.microsoft.com/fwlink/?linkid=2010980) or app to find your organization's helpdesk information.
 
 Messages in this article are organized by operating system.
 
@@ -70,7 +72,7 @@ These password-related messages are sent to devices running Windows.
 
 ## iOS passcode messages
 
-These password-related messages are sent to iOS/iPadOS devices.
+These password-related messages are sent to iOS and iPadOS devices.
 
 | Message | How to fix |
 | --- | --- |

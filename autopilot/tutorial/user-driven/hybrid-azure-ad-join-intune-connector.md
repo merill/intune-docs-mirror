@@ -1,6 +1,6 @@
 ---
 layout: Conceptual
-title: Windows Autopilot user-driven Microsoft Entra hybrid join - Step 2 of 10 - Install the Intune Connector for Active Directory | Microsoft Learn
+title: Windows Autopilot User-driven Microsoft Entra Hybrid Join - Step 2 of 10 - Install the Intune Connector for Active Directory | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/autopilot/tutorial/user-driven/hybrid-azure-ad-join-intune-connector
 author: madakeva
 ms.author: madakeva
@@ -12,8 +12,8 @@ feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/ef1d6d
 feedback_system: Standard
 permissioned-type: public
 uhfHeaderId: MSDocsHeader-Windows
-description: How to - Windows Autopilot user-driven Microsoft Entra hybrid join - Step 2 of 10 - Install the Intune Connector for Active Directory.
-ms.date: 2026-10-23T00:00:00.0000000Z
+description: 'In this tutorial series, learn how to implement Windows Autopilot user-driven Microsoft Entra hybrid join: Install the Intune Connector for Active Directory.'
+ms.date: 2026-11-17T00:00:00.0000000Z
 ms.topic: tutorial
 locale: en-us
 document_id: e96ba3fe-0f09-9cd5-77ff-d18daf124ce1
@@ -42,7 +42,7 @@ spProducts:
 platformId: c6c91827-d58d-9ba1-c38c-ed9be5952ea7
 ---
 
-# Windows Autopilot user-driven Microsoft Entra hybrid join - Step 2 of 10 - Install the Intune Connector for Active Directory | Microsoft Learn
+# Windows Autopilot User-driven Microsoft Entra Hybrid Join - Step 2 of 10 - Install the Intune Connector for Active Directory | Microsoft Learn
 
 Windows Autopilot user-driven Microsoft Entra hybrid join steps:
 
