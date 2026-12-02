@@ -10,7 +10,7 @@ feedback_system: Standard
 ms.service: microsoft-intune
 ms.update-cycle: 180-days
 description: Microsoft Security Copilot in Intune is an AI platform. It can help you create policies, get information about existing policies, and show more details on specific settings, including their impacts on users and devices. You can also use Copilot to troubleshoot device issues and query devices.
-ms.date: 2026-05-26T00:00:00.0000000Z
+ms.date: 2026-11-16T00:00:00.0000000Z
 ms.topic: get-started
 ms.collection:
 - M365-identity-device-management
@@ -130,9 +130,6 @@ Security Copilot agents in Intune are AI-powered assistants that help strengthen
 
 Intune includes specialized agents for the following scenarios:
 
-- **[Change Review Agent](agents/change-review-agent)** – Evaluates Multi Admin Approval requests and recommends actions.
-- **[Device Offboarding Agent](agents/device-offboarding-agent)** – Identifies stale or misaligned devices and provides insights before offboarding the devices.
-- **[Policy Configuration Agent](agents/policy-configuration-agent)** – Converts plain-language documents and common industry baselines into recommended settings and policies.
 - **[Vulnerability Remediation Agent](agents/vulnerability-remediation-agent)** – Uses Defender data to monitor vulnerabilities and prioritize remediation with AI-driven risk assessments.
 
 These agents can help IT teams quickly address vulnerabilities, policy gaps, and emerging threats.

@@ -13,7 +13,7 @@ ms.collection:
 - setup
 ms.subservice: fundamentals
 description: Configure Multi Admin Approval to protect your tenant against the use of compromised administrative accounts in Intune.
-ms.date: 2026-07-30T00:00:00.0000000Z
+ms.date: 2026-11-16T00:00:00.0000000Z
 ms.topic: how-to
 ai-usage: ai-assisted
 ms.reviewer: davidra
@@ -134,12 +134,6 @@ After a change is submitted, an *approver* can navigate to the **All requests** 
 - The approver selects the *Business justification* link for the request. This action opens the Access policy request pane where you can view more information about the change, including the full details provided in the Business justification field of the request.
 - On the Access policy request pane, the approver can enter notes in the **Approver notes** field, and then select an option to **Approve request** or **Reject request**. These notes are added to the request and are visible to the individual who requested the change when they review their requests on the **My requests** page. For example, if the request is rejected, the reason for the rejection can be passed back to the requestor through the Approver notes.
 - Individuals who submit a request and are also members of the approval group for that can see their own requests on the All requests page. However, they can't approve their own requests.
-
-### Change Review Agent suggestions in Multi Admin Approval
-
-When the [Change Review Agent](../../copilot/agents/change-review-agent) is set up and has completed a run, the **My requests** and **All requests** tabs display an **Agent Response** column for Windows PowerShell script requests. When a suggestion is available, you can select it to open and complete the Change Review Agent's approval workflow for that request without leaving the Multi Admin Approval node.
-
-Change Review Agent suggestions continue to be available in the [agent's primary experience](../../copilot/agents/manage-change-review-agent) as well. For more information about the agent, see [Change Review Agent overview](../../copilot/agents/change-review-agent).
 
 If a change is approved, Intune processes the requested change and updates the object. While Intune processes the request, its status can display as **Approved**. The original requestor needs to view the request, and choose **Complete** to initiate the change. After being successfully processed, the status updates to **Completed**.
 

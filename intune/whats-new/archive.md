@@ -278,11 +278,11 @@ For more information about protected apps, see [Microsoft Intune protected apps]
 
 #### Change Review Agent suggestions available inline in Multi Admin Approval (preview)
 
-The [Change Review Agent](../copilot/agents/change-review-agent) now provides risk-based recommendations directly in the Multi Admin Approval experience for Windows PowerShell scripts. On the *My requests* and *All requests* tabs, a new **Agent Response** column displays when a suggestion is available. You can then select the suggestion to open and complete the Change Review Agent's approval workflow for that request without leaving the Multi Admin Approval node.
+The Change Review Agent now provides risk-based recommendations directly in the Multi Admin Approval experience for Windows PowerShell scripts. On the *My requests* and *All requests* tabs, a new **Agent Response** column displays when a suggestion is available. You can then select the suggestion to open and complete the Change Review Agent's approval workflow for that request without leaving the Multi Admin Approval node.
 
 Change Review Agent suggestions continue to be available in the agent's primary experience as well.
 
-For more information, see [Change Review Agent suggestions in Multi Admin Approval](../fundamentals/role-based-access-control/multi-admin-approval#change-review-agent-suggestions-in-multi-admin-approval).
+For more information, see Change Review Agent suggestions in Multi Admin Approval.
 
 ## Week of April 20, 2026
 
