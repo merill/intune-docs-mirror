@@ -1,6 +1,6 @@
 ---
 layout: Conceptual
-title: Deployment guide to manage iOS/iPadOS devices in Microsoft Intune - Microsoft Intune | Microsoft Learn
+title: Deployment Guide to Manage iOS/iPadOS Devices in Microsoft Intune - Microsoft Intune | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/intune/fundamentals/platform-guide-ios-ipados
 author: beflamm
 ms.author: beflamm
@@ -11,8 +11,8 @@ ms.service: microsoft-intune
 ms.collection:
 - M365-identity-device-management
 ms.subservice: fundamentals
-description: A guide to managing iOS/iPadOS devices in Microsoft Intune.
-ms.date: 2024-07-22T00:00:00.0000000Z
+description: Manage iOS/iPadOS devices in Microsoft Intune with this deployment guide. Set up enrollment, compliance, security, and apps.
+ms.date: 2026-11-20T00:00:00.0000000Z
 ms.topic: install-set-up-deploy
 locale: en-us
 document_id: 9807f7d7-7514-50c5-895a-3152e8801d45
@@ -40,22 +40,22 @@ spProducts:
 platformId: 0d83543f-d6ce-13b3-7557-2d808d58c699
 ---
 
-# Deployment guide to manage iOS/iPadOS devices in Microsoft Intune - Microsoft Intune | Microsoft Learn
+# Deployment Guide to Manage iOS/iPadOS Devices in Microsoft Intune - Microsoft Intune | Microsoft Learn
 
 Intune supports mobile device management (MDM) of iPads and iPhones to give users secure access to work email, data, and apps. This guide provides iOS-specific guidance to help you set up enrollment and deploy apps and policies to users and devices.
 
 ## Prerequisites
 
-Before you begin, complete these prerequisites to enable iOS/iPadOS device management in Intune. For more detailed information about how to set up, onboard, or move to Intune, see the [Intune setup deployment guide](setup-migration).
+Before you begin, complete these prerequisites to enable iOS/iPadOS device management in Intune. For more information, see [Intune setup deployment guide](setup-migration).
 
 - [Add users](tenant-administration/add-users) and [groups](tenant-administration/add-groups)
 - [Assign licenses to users](assign-licenses)
 - [Set mobile device management authority](setup-mdm-authority)
 - [Set up Apple MDM push (APNs) certificate](../device-enrollment/apple/create-mdm-push-certificate)
 
-We recommend you use the least privileged role that's needed to complete tasks. For example, the least privileged role that can complete device enrollment tasks is the built-in **Policy and Profile Manager** Intune role.
+Use the least privileged role that's needed to complete tasks. For example, the least privileged role that can complete device enrollment tasks is the built-in **Policy and Profile Manager** Intune role.
 
-For more information on the built-in roles and what they can do, see [Role-based access control (RBAC) with Intune](role-based-access-control/overview) and [Built-in role permissions for Intune](role-based-access-control/ref-built-in-roles).
+For more information, see [Role-based access control (RBAC) with Intune](role-based-access-control/overview) and [Built-in role permissions for Intune](role-based-access-control/ref-built-in-roles).
 
 ## Plan for your deployment
 
@@ -63,14 +63,14 @@ The [Microsoft Intune planning guide](planning-guide) provides guidance and advi
 
 ## Create compliance rules
 
-Use compliance policies to define the rules and conditions that users and devices should meet to access your protected resources. If you use Conditional Access, your Conditional Access policies can use your device compliance results to block access to resources from noncompliant devices. For a detailed explanation about compliance policies and how to get started, see [Use compliance policies to set rules for devices you manage with Intune](../device-security/compliance/overview).
+Use compliance policies to define the rules and conditions that users and devices should meet to access your protected resources. If you use Conditional Access, your Conditional Access policies can use your device compliance results to block access to resources from noncompliant devices. For more information, see [Use compliance policies to set rules for devices you manage with Intune](../device-security/compliance/overview).
 
 | Task | Detail |
 | --- | --- |
 | [Create a compliance policy](../device-security/compliance/create-policy) | Get step-by-step guidance on how to create and assign a compliance policy to user and device groups. |
 | [Add actions for noncompliance](../device-security/compliance/configure-noncompliance-actions) | Choose what happens when devices no longer meet the conditions of your compliance policy. You can add actions for noncompliance when you configure a device compliance policy, or later by editing the policy. |
 | Create [a device-based](/en-us/entra/identity/conditional-access/policy-all-users-device-compliance) or [app-based](../device-security/conditional-access-integration/create-app-based-policy) Conditional Access policy | Specify the app or services you want to protect and define the conditions for access. |
-| [Block access to apps that don't use modern authentication](../device-security/conditional-access-integration/block-no-modern-auth) | Create an app-based Conditional Access policy to block apps that use authentication methods other than OAuth2; for example, those apps that use basic and form-based authentication. Before you block access, however, sign in to Microsoft Entra ID and review the [authentication methods activity report](/en-us/azure/active-directory/authentication/howto-authentication-methods-activity) to see if users are using basic authentication to access essential things you forgot about or are unaware of. For example, things like meeting room calendar kiosks use basic authentication. |
+| [Block access to apps that don't use modern authentication](../device-security/conditional-access-integration/block-no-modern-auth) | Create an app-based Conditional Access policy to block apps that use authentication methods other than OAuth2. For example, those apps that use basic and form-based authentication. Before you block access, sign in to Microsoft Entra ID and review the [authentication methods activity report](/en-us/azure/active-directory/authentication/howto-authentication-methods-activity) to see if users are using basic authentication to access essential things you forgot about or are unaware of. For example, things like meeting room calendar kiosks use basic authentication. |
 
 ## Configure endpoint security
 
@@ -102,7 +102,7 @@ Use Microsoft Intune to enable or disable settings and features on iOS/iPadOS de
 
 ## Set up secure authentication methods
 
-Set up authentication methods in Intune to ensure that only authorized people access your internal resources. Intune supports multi-factor authentication, certificates, and derived credentials. Certificates can also be used for signing and encryption of email using S/MIME.
+Set up authentication methods in Intune to ensure that only authorized people access your internal resources. Intune supports multifactor authentication, certificates, and derived credentials. Certificates can also be used for signing and encryption of email using S/MIME.
 
 | Task | Detail |
 | --- | --- |
@@ -115,7 +115,7 @@ Set up authentication methods in Intune to ensure that only authorized people ac
 
 ## Deploy apps
 
-As you set up apps and app policies, think about your organization's requirements, such as the platforms you'll support, the tasks people need to do, the type of apps they need to complete those tasks, and finally, the groups who need those apps. You can use Intune to manage the whole device (including apps) or use Intune to manage the apps only.
+As you set up apps and app policies, consider your organization's requirements, such as the platforms you support, the tasks people need to do, the type of apps they need to complete those tasks, and the groups that need those apps. You can use Intune to manage the whole device, including apps, or use Intune to manage the apps only.
 
 | Task | Detail |
 | --- | --- |
@@ -137,7 +137,7 @@ As you set up apps and app policies, think about your organization's requirement
 
 ## Enroll devices
 
-Enrolling devices allows them to receive the policies you create, so have your Microsoft Entra user groups and device groups ready.
+When you enroll devices, they can receive the policies you create. Have your Microsoft Entra user groups and device groups ready.
 
 For information about each enrollment method and how to choose one that's right for your organization, see the [iOS/iPadOS device enrollment guide for Microsoft Intune](../device-enrollment/apple/guide-ios-ipados).
 
@@ -145,17 +145,17 @@ For information about each enrollment method and how to choose one that's right 
 | --- | --- |
 | [Set up Apple Automated Device Enrollment (ADE) in Intune](../device-enrollment/apple/setup-automated-ios) | Set up an out-of-the-box enrollment experience for corporate-owned devices purchased through Apple School Manager or Apple Business. For a detailed walkthrough of this process, see [Tutorial: Use Apple's Corporate Device Enrollment features in Apple Business to enroll iOS/iPadOS devices](../device-enrollment/apple/tutorial-automated-ios) |
 | [Set up Apple School Manager in Intune](../device-enrollment/apple/school-manager) | Set up Intune to enroll devices you purchased through the Apple School Manager program. |
-| [Set up device enrollment with Apple Configurator](../device-enrollment/apple/setup-configurator-ios) | Create an Apple Configurator profile to enroll corporate-owned devices (with no user affinity) via direct enrollment; or to enroll wiped or new devices (with user affinity) via Setup Assistant. You'll need to export the Apple Configurator profile from Intune, which requires a USB connection to a Mac computer running Apple Configurator. |
-| [Identify devices as corporate-owned](../device-enrollment/add-corporate-identifiers) | Assign corporate-owned status to devices to enable more management and identification capabilities in Intune. Corporate-owned status cannot be assigned to devices enrolled through Apple Business. |
+| [Set up device enrollment with Apple Configurator](../device-enrollment/apple/setup-configurator-ios) | Create an Apple Configurator profile to enroll corporate-owned devices with no user affinity by using direct enrollment; or to enroll wiped or new devices with user affinity by using Setup Assistant. You need to export the Apple Configurator profile from Intune, which requires a USB connection to a Mac computer running Apple Configurator. |
+| [Identify devices as corporate-owned](../device-enrollment/add-corporate-identifiers) | Assign corporate-owned status to devices to enable more management and identification capabilities in Intune. You can't assign corporate-owned status to devices enrolled through Apple Business. |
 | [Set up Apple User Enrollment](../device-enrollment/apple/user-enrollment-methods-ios) | Create a user enrollment profile to deploy the Apple User Enrollment experience to devices using a managed Apple ID. |
 | [Set up shared iPad devices](../device-enrollment/apple/shared-ipad) | Configure devices so that they can be used by more than one person (the type of setup you'd see in a library or educational environment). |
 | [Backup and restore devices](../device-enrollment/apple/backup-restore-ios) | Back up and restore a device to prepare it for enrollment or migration in Intune, such as during Automated Device Enrollment setup. |
-| [Change device ownership](../device-enrollment/add-corporate-identifiers#change-device-ownership) | After a device has been enrolled, you can change its ownership label in Intune to corporate-owned or personal-owned. This adjustment changes the way you can manage the device. |
+| [Change device ownership](../device-enrollment/add-corporate-identifiers#change-device-ownership) | After a device is enrolled, you can change its ownership label in Intune to corporate-owned or personal-owned. This adjustment changes the way you can manage the device. |
 | [Troubleshoot enrollment problems](/en-us/troubleshoot/mem/intune/troubleshoot-ios-enrollment-errors) | Troubleshoot and find resolutions to problems that occur during enrollment. |
 
 ## Run remote actions
 
-After devices are set up, you can use remote actions in Intune to manage and troubleshoot devices from a distance. Availability varies by device platform. If an action is absent or disabled in the portal, then it isn't supported on the device.
+After you set up devices, use remote actions in Intune to manage and troubleshoot devices from a distance. Availability varies by device platform. If an action is absent or disabled in the portal, then it isn't supported on the device.
 
 | Task | Detail |
 | --- | --- |

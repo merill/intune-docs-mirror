@@ -1,6 +1,6 @@
 ---
 layout: Conceptual
-title: Configure applications with Microsoft Intune - Microsoft Intune | Microsoft Learn
+title: Configure Applications with Microsoft Intune - Microsoft Intune | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/intune/solutions/education/tutorial-school-deployment/configure-apps
 author: nicolezhao-msftdocs
 ms.author: nicolezhao
@@ -9,10 +9,10 @@ uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.subservice: education
-description: Learn how to configure applications with Microsoft Intune in preparation for device deployment.
+description: In this tutorial, learn how to configure applications with Microsoft Intune in preparation for device deployment.
 zone_pivot_groups: platforms-windows-ios
 ms.topic: tutorial
-ms.date: 2024-05-02T00:00:00.0000000Z
+ms.date: 2026-11-19T00:00:00.0000000Z
 locale: en-us
 document_id: a1877142-a30c-d75b-0274-dd3dce3018f9
 document_version_independent_id: a1877142-a30c-d75b-0274-dd3dce3018f9
@@ -37,14 +37,14 @@ spProducts:
 platformId: f4086185-92a4-5a45-9d9f-6aee31925c31
 ---
 
-# Configure applications with Microsoft Intune - Microsoft Intune | Microsoft Learn
+# Configure Applications with Microsoft Intune - Microsoft Intune | Microsoft Learn
 
-With Intune, school IT administrators have access to diverse applications to help students unlock their learning potential. This section discusses tools and resources for adding apps to Intune.
+By using Intune, school IT administrators can access a wide range of applications that help students unlock their learning potential. This section covers tools and resources for adding apps to Intune.
 
-Applications can be assigned to groups:
+You can assign applications to groups:
 
-- If you target apps to a **group of users**, the apps will be installed on any managed devices that the users sign in to.
-- If you target apps to a **group of devices**, the apps will be installed on those devices and available to any user who signs in.
+- If you target apps to a *group of users*, the apps are installed on any managed devices that the users sign in to.
+- If you target apps to a *group of devices*, the apps are installed on those devices and available to any user who signs in.
 
 ## Add apps
 
@@ -53,11 +53,11 @@ Applications can be assigned to groups:
 ::: zone pivot="windows"
 
 # [Intune](#tab/intune)
-Intune supports the deployment several application types including desktop apps (msi, exe), Microsoft Store apps, web apps, appxbundle and MSIX.
+Intune supports the deployment of several application types, including desktop apps (MSI, EXE), Microsoft Store apps, web apps, APPXBundle, and MSIX.
 
 #### Enterprise Application Management
 
-Enterprise App Management enables you to easily discover and deploy applications and keep them up to date from the Enterprise App Catalog. The Enterprise App Catalog is a collection of prepared Microsoft and non-Microsoft applications. These apps are Win32 apps that are [prepared as Win32 apps](../../../app-management/deployment/create-win32-package) and hosted by Microsoft.
+The Enterprise App Catalog is a collection of prepared Microsoft and non-Microsoft applications. By using Enterprise App Management, you can discover and deploy applications and keep them up to date from the Enterprise App Catalog. These apps are Win32 apps that are [prepared as Win32 apps](../../../app-management/deployment/create-win32-package) and hosted by Microsoft.
 
 Important
 
@@ -65,22 +65,24 @@ Enterprise App Management is part of Microsoft Intune Suite and available for tr
 
 For more information, see [Enterprise Application Management](../../../app-management/deployment/enterprise-app-management).
 
-#### Win32 apps (MSI, exe)
+#### Win32 apps (MSI, EXE)
 
-The addition of desktop applications to Intune should be carried out by repackaging the apps, and defining the commands to silently install them. The process is described in the article [Add, assign, and monitor a Win32 app in Microsoft Intune](../../../app-management/deployment/add-win32).
+Add desktop applications to Intune by repackaging the apps and defining the commands to silently install them. For more information, see [Add, assign, and monitor a Win32 app in Microsoft Intune](../../../app-management/deployment/add-win32).
 
 #### Microsoft Store app (new)
 
 To create Microsoft Store apps in Intune:
 
 1. In the [Microsoft Intune admin center](https://go.microsoft.com/fwlink/?linkid=2109431), select **Apps** &gt; **All Apps** &gt; **Create**.
-2. In **Select app type** pane, select **Microsoft Store app (new)** under the **Store app** section.
-3. Choose **Select**at the bottom of the page to begin creating an app from the Microsoft Store. The app creation experience has three steps:
+2. In **Select app type** pane, under the **Store app** section, select **Microsoft Store app (new)**.
+3. Choose **Select** at the bottom of the page to begin creating an app from the Microsoft Store. The app creation experience has three steps:
+
     - App information
     - Assignments
     - Review + create
 4. Select **Search the Microsoft Store app** to search for and select the app.
-5. Review and change settings as required. 
+5. Review and change settings as required.
+
     Note
 
     Most administrators choose to deploy store apps in the **system** context on education devices for the fastest installation to all users of a device.
@@ -95,7 +97,7 @@ To create web applications in Intune:
 1. Sign in to the [Microsoft Intune admin center](https://go.microsoft.com/fwlink/?linkid=2109431).
 2. Select **Apps** &gt; **All Apps** &gt; **Create**.
 3. In the **Select app type** pane, under the **Other** types, select **Windows web link**.
-4. Click **Select**. The **Add app** steps are displayed.
+4. Select **Select**. The **Add app** steps are displayed.
 5. Provide a URL for the web app, a name, and optionally an icon and description.
 6. Select **Save**
 
@@ -110,12 +112,12 @@ Intune for Education supports the deployment of two types of Windows application
 
 Intune for Education supports:
 
-- **Single file MSI** - Single file MSI files can be uploaded directly to Intune for Education. For more information, see [Add desktop apps in Intune for Education](/en-us/intune-education/add-desktop-apps-edu).
-- **Win32 apps** - The addition of desktop applications to Intune should be carried out by repackaging the apps, and defining the commands to silently install them. The process is described in the article [Add, assign, and monitor a Win32 app in Microsoft Intune](../../../app-management/deployment/add-win32).
+- **Single file MSI**. Upload single file MSI files directly to Intune for Education. For more information, see [Add desktop apps in Intune for Education](/en-us/intune-education/add-desktop-apps-edu).
+- **Win32 apps**. Add desktop applications to Intune by repackaging the apps and defining the commands to silently install them. For more information, see [Add, assign, and monitor a Win32 app in Microsoft Intune](../../../app-management/deployment/add-win32).
 
 Note
 
-For consistency, it is recommended that you choose to use only one of the desktop app installation methods. For example, if you have any applications that require the use of the Win32 app capability, then package and deploy all apps using the Win32 apps capability and don't use the single file MSI (LOB) option.
+For consistency, use only one of the desktop app installation methods. For example, if you have any applications that require the use of the Win32 app capability, package and deploy all apps by using the Win32 apps capability and don't use the single file MSI (LOB) option.
 
 #### Web apps
 
@@ -137,10 +139,11 @@ To create Microsoft Store apps in Intune for Education:
 2. Select **Apps**.
 3. Select **New app** &gt; **New Microsoft Store app (new)**.
 4. Search for and select the app.
-5. Review and change settings as required. 
+5. Review and change settings as required.
+
     Note
 
-    Most customers choose to deploy store apps in the **system** context on education devices for the fastest installation to all users of a device.
+    Most customers choose to deploy store apps in the *system* context on education devices for the fastest installation to all users of a device.
 6. Select **Save**.
 
 For more information, see [Add Microsoft Store apps](../../../app-management/deployment/add-microsoft-store).
@@ -153,7 +156,7 @@ For more information, see [Add Microsoft Store apps](../../../app-management/dep
 
 Tip
 
-The best user experience for receiving apps on a device is for apps to be assigned using Apple School Manager and the Volume Purchase Program (VPP) with device licensing. When device-licensed VPP apps are assigned to devices or users, the app can be installed without user interaction. For iOS apps without VPP, the user is prompted to sign in to the App Store with an Apple ID.
+The best user experience for receiving apps on a device is for apps to be assigned by using Apple School Manager and the Volume Purchase Program (VPP) with device licensing. When device-licensed VPP apps are assigned to devices or users, the app can be installed without user interaction. For iOS apps without VPP, the user is prompted to sign in to the App Store with an Apple ID.
 
 # [Intune](#tab/intune)
 #### Volume purchase program (VPP) apps
@@ -169,16 +172,16 @@ To add apps to iOS devices without using VPP in Intune for Education:
 1. Sign in to the [Microsoft Intune admin center](https://go.microsoft.com/fwlink/?linkid=2109431).
 2. Select **Apps** &gt; **All Apps** &gt; **Create**.
 3. In the **Select app type** pane, select **iOS store app**.
-4. Click **Select**. The **Add app** steps are displayed.
+4. Select **Select**. The **Add app** steps are displayed.
 5. Select **Search the App Store**.
 6. In the **Search the App Store** pane, select the App Store country/region locale.
-7. In the **Search** box, type the name (or part of the name) of the app. Intune searches the store and returns a list of relevant results.
+7. In the **Search** box, enter the name of the app. Intune searches the store and returns a list of relevant results.
 8. In the results list, select the app you want, and then select **Select**.
-9. Follow the steps remaining steps and select **Create**.
+9. Follow the remaining steps and select **Create**.
 
 Note
 
-Apps installed with this method will require the user of the device to sign in using an Apple ID to install the application. To avoid prompting the user for an Apple ID, use VPP apps.
+Apps installed by using this method require the user of the device to sign in by using an Apple ID to install the application. To avoid prompting the user for an Apple ID, use VPP apps.
 
 #### Web apps
 
@@ -187,8 +190,8 @@ To create web applications:
 1. Sign in to the [Microsoft Intune admin center](https://go.microsoft.com/fwlink/?linkid=2109431).
 2. Select **Apps** &gt; **All Apps** &gt; **Create**.
 3. In the **Select app type** pane, under the **Other** types, select **iOS/iPadOS web clip**.
-4. Click **Select**. The **Add app** steps are displayed.
-5. Follow the steps remaining steps and select **Create**.
+4. Select **Select**. The **Add app** steps are displayed.
+5. Follow the remaining steps and select **Create**.
 
 For more information, see [Add web apps](../../../app-management/deployment/add-web).
 
@@ -208,11 +211,11 @@ To add apps to iOS devices without using VPP in Intune:
 3. Select **New app** &gt; **New iOS app**.
 4. Search the app store by entering the app name and selecting the country.
 5. Select the app in the list.
-6. Click **Add to Intune**.
+6. Select **Add to Intune**.
 
 Note
 
-Apps installed with this method will require the user of the device to sign in using an Apple ID to install the application. To avoid prompting the user for an Apple ID, use VPP apps.
+When you install apps by using this method, the user of the device needs to sign in by using an Apple ID to install the app. To avoid prompting the user for an Apple ID, use VPP apps.
 
 #### Web apps
 
@@ -230,7 +233,7 @@ For more information, see [Add web apps](/en-us/intune-education/add-web-apps-ed
 
 ### Other apps
 
-Intune also supports deploying **[iOS/iPadOS LOB apps](../../../app-management/deployment/add-lob-ios)** from the Intune admin center. A line-of-business (LOB) app is an app that you add to Intune from an IPA app installation file.
+You can also use Intune to deploy [iOS/iPadOS LOB apps](../../../app-management/deployment/add-lob-ios) from the Intune admin center. A line-of-business (LOB) app is an app that you add to Intune from an IPA app installation file.
 
 ::: zone-end
 
@@ -248,17 +251,17 @@ To assign applications to a group of users or devices:
 3. In the **Apps** pane, select the app you want to assign.
 4. In the **Manage** section of the menu, select **Properties**.
 5. Next to assignments, select **Edit**.
-6. Select one or more groups to for the app assignment and select **Select**.
+6. Select one or more groups for the app assignment and select **Select**.
 7. Review your selections and select **Save**.
 
 # [Intune For Education](#tab/intune-for-education)
 To assign applications to a group of users or devices:
 
 1. Sign in to the [Intune for Education portal](https://intuneeducation.portal.azure.com).
-2. Select **Groups** &gt; Pick a group to manage.
+2. Select **Groups**, and then pick a group to manage.
 3. Select **Apps**.
 4. Select either **Web apps** or **Windows apps**.
-5. Select the apps you want to assign to the group &gt; **Save**.
+5. Select the apps you want to assign to the group, and then select **Save**.
 
 ---
 
@@ -269,12 +272,12 @@ To assign applications to a group of users or devices:
 # [Intune](#tab/intune)
 To assign applications to a group of users or devices:
 
-1. 1. Sign in to the [Microsoft Intune admin center](https://go.microsoft.com/fwlink/?linkid=2109431).
+1. Sign in to the [Microsoft Intune admin center](https://go.microsoft.com/fwlink/?linkid=2109431).
 2. Select **Apps** &gt; **All Apps**.
 3. In the **Apps** pane, select the app you want to assign.
 4. In the **Manage** section of the menu, select **Properties**.
 5. Next to assignments, select **Edit**.
-6. Select one or more groups to for the app assignment and select **Select**.
+6. Select one or more groups for the app assignment and select **Select**.
 7. Review your selections and select **Save**.
 
 # [Intune For Education](#tab/intune-for-education)

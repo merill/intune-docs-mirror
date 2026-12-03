@@ -13,7 +13,9 @@ feedback_system: Standard
 permissioned-type: public
 uhfHeaderId: MSDocsHeader-Windows
 description: Device association binds a Windows device to your organization before enrollment by stamping tenant affinity into the device's UEFI, enabling a streamlined OOBE, device naming, device-based policy targeting, and stronger onboarding security.
-ms.date: 2026-08-25T00:00:00.0000000Z
+ms.date: 2026-12-02T00:00:00.0000000Z
+ai-usage: ai-assisted
+ms.custom: msecd-doc-authoring-1032
 ms.topic: overview
 locale: en-us
 document_id: 8c11a0df-5d71-7894-fa2c-1dd83580c2d6
@@ -33,12 +35,12 @@ item_type: Content
 source_path: autopilot/device-preparation/device-association/overview.md
 cmProducts:
 - https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4b132a0c-342a-42eb-91ff-8159e1ed413d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
 - https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
+- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
 spProducts:
 - https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f2b71146-ce8e-46a8-9965-8aa8b3aa8235
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
 - https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
+- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
 platformId: 91789dfd-f8ed-44e7-40eb-9f73bf25bc56
 ---
 
@@ -51,7 +53,7 @@ Device association is a feature of Windows Autopilot device preparation that bin
 Device association provides the following benefits:
 
 - **Streamlined out-of-box experience (OOBE)** - Because the device is recognized as an organizational device before enrollment, OOBE can present a simpler, more consistent set of pages to the end user. You can preconfigure settings such as language, keyboard layout, and skipping the license and privacy pages.
-- **Device naming before enrollment** - Apply a device name using a template before the device enrolls, so the device carries the correct name from the start of its lifecycle.
+- **Device naming before enrollment** - Use a device name template or configure a unique name for an individual associated device.
 - **Device-based policy targeting** - Target device preparation policies directly to devices instead of relying solely on user group assignments, so the correct policy is applied regardless of which user signs in.
 - **Automatic corporate marking** - Associated devices are automatically marked as corporate-owned, so they aren't blocked by [personal device enrollment restrictions](/en-us/intune/device-enrollment/restrictions#personally-owned-devices)—no separate [corporate identifier](/en-us/intune/device-enrollment/add-corporate-identifiers#add-windows-corporate-identifiers) upload needed.
 - **Stronger onboarding security** - Device identity is verified before enrollment through hardware-based attestation and TPM-backed cryptographic validation, helping ensure that only trusted devices can access organizational resources.
@@ -99,6 +101,17 @@ Device association enables the following settings in the device preparation user
 Note
 
 On Windows Professional editions, the **Personal account / Work and school account** page is hidden by default for all associated devices.
+
+### Configure unique device names for associated devices
+
+You can configure a unique name for each associated device instead of relying on a device name template.
+
+To configure a custom name for an associated device, follow these steps:
+
+1. In the Microsoft Intune admin center, go to **Enrollment** &gt; **Device association** and select a device.
+2. For **Associated device name**, enter a custom name.
+
+The device receives the name during Windows Autopilot device preparation in OOBE.
 
 ### Device monitoring
 

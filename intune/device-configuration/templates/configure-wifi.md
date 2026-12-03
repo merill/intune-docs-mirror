@@ -1,6 +1,6 @@
 ---
 layout: Conceptual
-title: Create a Wi-Fi profile for devices in Microsoft Intune - Microsoft Intune | Microsoft Learn
+title: Create a Wi-Fi Profile for Devices in Microsoft Intune - Microsoft Intune | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/intune/device-configuration/templates/configure-wifi
 author: sdeines-msft
 ms.author: sdeines
@@ -11,8 +11,8 @@ ms.service: microsoft-intune
 ms.collection:
 - M365-identity-device-management
 ms.subservice: configuration
-description: See the steps to create a Wi-Fi device configuration profile in Microsoft Intune. Create profiles for Android device administrator, Android Enterprise, Android kiosk, iOS, iPadOS, macOS, Windows 10/11, and Windows Holographic for Business. Use these profiles to create a WiFi connection to use certificates, choose an EAP type, select an authentication method, enable a proxy, and more.
-ms.date: 2024-07-22T00:00:00.0000000Z
+description: See the steps to create a Wi-Fi device configuration profile in Microsoft Intune. Create profiles and use these profiles.
+ms.date: 2026-11-19T00:00:00.0000000Z
 ms.topic: how-to
 locale: en-us
 document_id: 61fbaf9a-2e42-75dd-f47e-b02d8de82e8e
@@ -40,7 +40,7 @@ spProducts:
 platformId: e88970a9-94c5-7e25-92bb-16a0464139bb
 ---
 
-# Create a Wi-Fi profile for devices in Microsoft Intune - Microsoft Intune | Microsoft Learn
+# Create a Wi-Fi Profile for Devices in Microsoft Intune - Microsoft Intune | Microsoft Learn
 
 Important
 
@@ -52,20 +52,20 @@ Android device administrator (DA) management is deprecated. It's no longer avail
 
 Support and help documentation remain available for some Android 15 and earlier devices without GMS. For more information, see [Ending support for Android device administrator on GMS devices](https://techcommunity.microsoft.com/t5/intune-customer-success/microsoft-intune-ending-support-for-android-device-administrator/ba-p/3915443).
 
-Wi-Fi is a wireless network that's used by many mobile devices to get network access. Microsoft Intune includes built-in Wi-Fi settings that can be deployed to users and devices in your organization. This group of settings is called a **profile**, and can be assigned to different users and groups. Once assigned, your users get access your organization's Wi-Fi network without configuring it themselves.
+Wi-Fi is a wireless network that many mobile devices use to access the network. Microsoft Intune includes built-in Wi-Fi settings that you can deploy to users and devices in your organization. This group of settings is called a *profile*. You can assign it to different users and groups. After you assign a profile, your users get access to your organization's Wi-Fi network without configuring it themselves.
 
 For example, you install a new Wi-Fi network named Contoso Wi-Fi. You then want to set up all iOS/iPadOS devices to connect to this network. Here's the process:
 
-1. You create a Wi-Fi profile that includes the settings that connect to the Contoso Wi-Fi wireless network.
-2. You assign the profile to a group that includes all users of iOS/iPadOS devices.
+1. Create a Wi-Fi profile that includes the settings that connect to the Contoso Wi-Fi wireless network.
+2. Assign the profile to a group that includes all users of iOS/iPadOS devices.
 3. Users find the new Contoso Wi-Fi network in the list of wireless networks on their devices. They can then connect to the network, using the authentication method of your choosing.
 
-This article lists the steps to create a Wi-Fi profile. It also includes links that describe the different settings for each platform.
+This article describes the steps to create a Wi-Fi profile. It also includes links that describe the different settings for each platform.
 
 ## Before you begin
 
-- To create a Wi-Fi profile, you need to know the settings for your Wi-Fi network, including the SSID (service set identifier), security type, and more.
-- To configure the Wi-Fi policy, at a minimum, sign in to the Intune admin center with the **Policy and Profile manager** role. For information on the built-in roles in Intune, and what they can do, go to [Role-based access control (RBAC) with Microsoft Intune](../../fundamentals/role-based-access-control/overview).
+- To create a Wi-Fi profile, you need to know the settings for your Wi-Fi network, including the service set identifier (SSID), security type, and more.
+- To configure the Wi-Fi policy, at a minimum, sign in to the Intune admin center with the **Policy and Profile manager** role. For information about the built-in roles in Intune, see [Role-based access control (RBAC) with Microsoft Intune](../../fundamentals/role-based-access-control/overview).
 - Wi-Fi profiles support the following device platforms:
 
     - Android device administrator
@@ -76,7 +76,7 @@ This article lists the steps to create a Wi-Fi profile. It also includes links t
     - Windows
     - Windows Holographic for Business
 
-    For specific versions, go to [Supported operating systems and browsers in Intune](../../fundamentals/ref-supported-platforms).
+    For specific versions, see [Supported operating systems and browsers in Intune](../../fundamentals/ref-supported-platforms).
 
 ## Create the profile
 
@@ -114,14 +114,12 @@ This article lists the steps to create a Wi-Fi profile. It also includes links t
     - [Windows 8.1 and newer](import-wifi-settings-windows), including Windows Holographic for Business
     - [Android device administrator](ref-wifi-settings-android)
 8. Select **Next**.
-9. In **Scope tags** (optional), assign a tag to filter the profile to specific IT groups, such as `US-NC IT Team` or `JohnGlenn_ITDepartment`. For more information about scope tags, go to [Use RBAC and scope tags for distributed IT](../../fundamentals/role-based-access-control/scope-tags).
-
-    Select **Next**.
-10. In **Assignments**, select the user or groups that will receive your profile. For more information on assigning profiles, go to [Assign user and device profiles](../assign-device-profile).
-
-    Select **Next**.
-11. In **Review + create**, review your settings. When you select **Create**, your changes are saved, and the profile is assigned. The policy is also shown in the profiles list.
+9. In **Scope tags** (optional), assign a tag to filter the profile to specific IT groups, such as `US-NC IT Team` or `JohnGlenn_ITDepartment`. For more information about scope tags, see [Use RBAC and scope tags for distributed IT](../../fundamentals/role-based-access-control/scope-tags).
+10. Select **Next**.
+11. In **Assignments**, select the user or groups that receive your profile. For more information, see [Assign user and device profiles](../assign-device-profile).
+12. Select **Next**.
+13. In **Review + create**, review your settings. When you select **Create**, your changes are saved, and the profile is assigned. The policy is also shown in the profiles list.
 
 Tip
 
-If you use certificate based authentication for your Wi-Fi profile, deploy the Wi-Fi profile, certificate profile, and trusted root profile to the same groups. This step makes sure that each device can recognize the legitimacy of your certificate authority. For more information, go to [How to configure certificates with Microsoft Intune](../../fundamentals/certificates/overview).
+If you use certificate based authentication for your Wi-Fi profile, deploy the Wi-Fi profile, certificate profile, and trusted root profile to the same groups. This step makes sure that each device can recognize the legitimacy of your certificate authority. For more information, see [How to configure certificates with Microsoft Intune](../../fundamentals/certificates/overview).
