@@ -13,7 +13,7 @@ ms.collection:
 - sub-secure-endpoints
 ms.subservice: protect
 description: Learn how to use the Security Technical Implementation Guide security baseline in Microsoft Intune to assess Windows device compliance against Security Technical Implementation Guide recommendations for Department of Defense organizations.
-ms.date: 2026-11-04T00:00:00.0000000Z
+ms.date: 2026-12-03T00:00:00.0000000Z
 ms.topic: how-to
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1032
@@ -200,18 +200,20 @@ The device list includes the following columns:
 
 ### Audit status values
 
-Each device is evaluated per setting and assigned one of the following status values:
+Each device is evaluated per setting. In the `IndustryBaselinePerSettingDeviceAuditList` report, `MaxSettingStatus` is an integer. It represents the audit result for a setting on a device.
 
-| Status | Description | XCCDF mapping |
-| --- | --- | --- |
-| **Unknown** | The device hasn't reported results for this setting yet. | unknown |
-| **Not applicable** | The setting doesn't apply to this device. | notapplicable |
-| **Pass** | The device passes this STIG check. | pass |
-| **Fail** | The device fails this STIG check. | fail |
-| **Error** | An error occurred while evaluating this setting on the device. | error |
-| **Conflict** | A conflicting policy was detected for this setting. | conflict |
+| Status | MaxSettingStatus | Description | XCCDF mapping |
+| --- | --- | --- | --- |
+| **Unknown** | No separate value | The device hasn't reported results for this setting yet. | unknown |
+| **Not applicable** | `1` | The setting doesn't apply to this device. | notapplicable |
+| **Pass** | `2` | The device passes this STIG check. | pass |
+| **Fail** | `4` | The device fails this STIG check. | fail |
+| **Error** | `5` | An error occurred while evaluating this setting on the device. | error |
+| **Conflict** | No separate value | A conflicting policy was detected for this setting. | No direct equivalent |
 
-The **XCCDF mapping** column shows how each Intune status maps to the NIST XCCDF result categories used in formal DISA reporting to auditors.
+The **XCCDF mapping** column shows equivalent XCCDF result categories. Conflict isn't an XCCDF result category.
+
+Don't interpret an unknown or missing result as Pass, or treat an error as a failed benchmark check.
 
 ### Export audit data
 
@@ -292,10 +294,10 @@ The bulk export uses the `exportJobs` endpoint and follows a create, poll, downl
 Start by retrieving metadata about the STIG baseline template. You need the template `id` from this response to look up the PolicyId in the next step.
 
 ```http
-GET /beta/deviceManagement/templates?$filter=templateFamily eq 'baseline'
+GET https://graph.microsoft.com/beta/deviceManagement/configurationPolicyTemplates?$filter=templateFamily eq 'baseline'
 ```
 
-The response includes the following fields for the STIG baseline template:
+The response lists baseline templates, not only STIG templates. Select the STIG template and version that your profile uses. Follow `@odata.nextLink` if the response contains another page. The selected template includes the following fields:
 
 | Field | Description |
 | --- | --- |
@@ -313,10 +315,12 @@ Before you can call the report APIs, you need the **PolicyId** (GUID) of your ST
 - **Graph API** — Use the template `id` from the previous section to list all policies created from that template:
 
     ```http
-    GET /beta/deviceManagement/configurationPolicies?$filter=templateReference/templateId eq '{templateId}'
+    GET https://graph.microsoft.com/beta/deviceManagement/configurationPolicies?$filter=templateReference/templateId eq '{templateId}'
     ```
 
     Where `{templateId}` is the template ID retrieved in the previous section (for example, `c64bf257-bce5-4c4d-8ad8-03222f13d84c_1`). The `id` field in each returned policy is the **PolicyId** to use in the report API calls.
+
+    Use the version-specific template `id`, not `baseId`. If the response contains `@odata.nextLink`, follow it to retrieve the remaining profiles.
 
 Note
 
@@ -435,7 +439,7 @@ The response columns include:
 | Column | Description |
 | --- | --- |
 | **DeviceName** | The display name of the device as registered in Intune. |
-| **MaxSettingStatus** | An integer that represents the audit status of the setting on the device. See Audit status values for the full mapping. |
+| **MaxSettingStatus** | An integer that represents the audit status of the setting on the device. See Audit status values for the numeric mapping. |
 | **PspdpuLastModifiedTimeUtc** | The last time the device checked in with the Intune service and reported status for this setting, in UTC format. Use this timestamp to identify stale data or to design incremental sync strategies. |
 
 ## Understand audit-only behavior
