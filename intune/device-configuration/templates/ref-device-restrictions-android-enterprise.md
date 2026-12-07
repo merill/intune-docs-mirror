@@ -315,6 +315,10 @@ Use these settings to configure a kiosk-style experience on your dedicated or fu
 - **Not configured**: Intune doesn't change or update this setting. By default, users might see the device's default home screen experience.
 - **Kiosk mode (dedicated and fully managed)**: Configure a kiosk-style experience on your dedicated and fully managed devices. You can configure devices to run one app, or run many apps. When a device is set with kiosk mode, only the apps you add are available. Before you configure these settings, be sure to [add](../../app-management/deployment/add-managed-google-play), and [assign](../../app-management/deployment/assign-groups) the apps you want on the devices.
 
+    Important
+
+    Intune doesn't support Android desktop mode in single-app or multi-app kiosk configurations, including desktop-mode experiences used while a device is docked or connected to an external display. This limitation applies regardless of the target kiosk app, including Managed Home Screen.
+
     When you use kiosk mode (single-app or multi-app), by default, the platform disables familiar user interfaces and workflows. Some of these features can be re-enabled on OS 9 and newer. For example, when a device is operating in a kiosk state, the system changes some behaviors, including:
 
     - The device's status bar is removed from view. System information and notifications are hidden from end users.

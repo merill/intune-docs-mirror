@@ -14,9 +14,10 @@ ms.collection:
 ms.reviewer: laarrizz
 ms.subservice: protect
 description: Learn how to use Intune policy to manage Microsoft Defender security settings on devices that aren't enrolled with Microsoft Intune.
-ms.date: 2026-07-17T00:00:00.0000000Z
+ms.date: 2026-12-03T00:00:00.0000000Z
 ms.topic: how-to
 ai-usage: ai-assisted
+ms.custom: msecd-doc-authoring-1033
 locale: en-us
 document_id: ec488a92-f2a1-6223-55e0-83d76e83666d
 document_version_independent_id: ec488a92-f2a1-6223-55e0-83d76e83666d
@@ -497,10 +498,9 @@ When you select a policy, you can view information about the device check-in sta
 - **View report** - View a list of devices that received the policy. You can select a device to drill in and see its per-setting status. You can then select a setting to view more information about it, including other policies that manage that same setting, which could be a source of conflict.
 - **Per setting status** - View the settings that are managed by the policy, and a count of success, errors, or conflicts for each setting.
 
-    [!IMPORTANT]
+    Important
 
-> 
-> Per-setting reporting is available for most Endpoint Security policies. For Firewall Rules and Attack Surface Reduction (ASR) Rules policies managed through MDM, reporting is limited to policy-level status and doesn't include per-setting reporting statuses. To view per-setting status for Firewall Rules and ASR Rules policies, devices must be enrolled with [Defender for Endpoint security settings management]. (/intune/device-security/microsoft-defender/security-settings-management).
+    Per-setting reporting is available for most Endpoint Security policies. For Firewall Rules and Attack Surface Reduction (ASR) Rules policies managed through MDM, reporting is limited to policy-level status and doesn't include per-setting reporting statuses. To view per-setting status for Firewall Rules and ASR Rules policies, devices must be enrolled with [Defender for Endpoint security settings management](/en-us/intune/device-security/microsoft-defender/security-settings-management).
 
 **Defender Portal:**
 
