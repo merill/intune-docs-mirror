@@ -113,6 +113,10 @@ After you create your device configuration policy, Intune provides reporting dat
     ![Screenshot that shows the per setting status report in Microsoft Intune and Intune admin center.](media/monitor-device-profile/per-setting-status.png)
 
     This report shows the individual settings in the policy, and their status.
+
+    Important
+
+    Per-setting reporting is available for most Endpoint Security policies. For Firewall Rules and Attack Surface Reduction (ASR) Rules policies managed through MDM, reporting is limited to policy-level status and doesn't include per-setting reporting statuses. To view per-setting status for Firewall Rules and ASR Rules policies, devices must be enrolled with [Defender for Endpoint security settings management](/en-us/intune/device-security/microsoft-defender/security-settings-management).
 5. Go back to **Device and user check-in status** and select **View report**:
 
     ![Screenshot that shows to select view report on a device configuration policy to get the device and user check-in status in Microsoft Intune and Intune admin center.](media/monitor-device-profile/device-user-check-in-status-view-report.png)

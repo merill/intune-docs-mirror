@@ -13,7 +13,7 @@ ms.collection:
 - sub-secure-endpoints
 ms.subservice: protect
 description: Create a CIS audit profile in Microsoft Intune, assign it to Windows devices, review per-setting results, and export audit findings.
-ms.date: 2026-11-12T00:00:00.0000000Z
+ms.date: 2026-12-03T00:00:00.0000000Z
 ms.topic: how-to
 ai-usage: ai-generated
 ms.custom: msecd-doc-authoring-1032
@@ -105,6 +105,21 @@ Results aren't real-time. Review the report's generated timestamp and device che
 
 The audit report shows the pass or fail result of each check but doesn't display the actual configuration value on the device.
 
+### Audit status values
+
+Each device is evaluated per setting. In the `IndustryBaselinePerSettingDeviceAuditList` report, `MaxSettingStatus` is an integer. It represents the audit result for a setting on a device.
+
+The table also shows equivalent Extensible Configuration Checklist Description Format (XCCDF) result categories. These categories don't describe a separate export format.
+
+| Status | MaxSettingStatus | Description | XCCDF mapping |
+| --- | --- | --- | --- |
+| **Unknown** | No separate value | The device hasn't reported results for this setting yet. | unknown |
+| **Not applicable** | `1` | The setting doesn't apply to this device. | notapplicable |
+| **Pass** | `2` | The device passes this CIS check. | pass |
+| **Fail** | `4` | The device fails this CIS check. | fail |
+| **Error** | `5` | An error occurred while evaluating this setting on the device. | error |
+| **Conflict** | No separate value | A conflicting policy was detected for this setting. | No direct equivalent |
+
 ## Export audit results
 
 Export results when you need to review findings outside the admin center.
@@ -112,4 +127,148 @@ Export results when you need to review findings outside the admin center.
 1. Open the profile's **Audit report**.
 2. Select **Export** and save the exported results.
 
-For general guidance on programmatic report exports, see [Export Intune reports using Microsoft Graph APIs](../../device-management/reports/export-graph-apis). That article describes the export mechanism, not a CIS-specific request or permission set.
+For programmatic access, use the CIS-specific examples in Use the Microsoft Graph API for CIS audit reports.
+
+## Use the Microsoft Graph API for CIS audit reports
+
+Use Microsoft Graph to discover your CIS audit profile, retrieve summary and device results, or export results for that profile. Create and assign the profile in the admin center before retrieving its audit results.
+
+The examples use the `/beta` endpoint and the shared `IndustryBaseline` report names. Filter requests by the **PolicyId** of your CIS profile. You don't need a Security Technical Implementation Guide (STIG) profile to retrieve CIS results.
+
+Authenticate to Microsoft Graph for the tenant that contains the profile. Include an `Authorization: Bearer {token}` header with each request and `Content-Type: application/json` for POST requests. For authentication and consent, see [Use the Microsoft Graph API](/en-us/graph/use-the-api). For template-read permissions, see [List configuration policy templates](/en-us/graph/api/intune-deviceconfigv2-devicemanagementconfigurationpolicytemplate-list?view=graph-rest-beta&amp;preserve-view=true).
+
+For configuration reporting, `DeviceManagementConfiguration.Read.All` permits reading cached report results. Creating cached report configurations or export jobs requires `DeviceManagementConfiguration.ReadWrite.All`. These permissions apply to delegated work or school accounts and applications. See [Create a cached report configuration](/en-us/graph/api/intune-reporting-devicemanagementcachedreportconfiguration-create?view=graph-rest-beta&amp;preserve-view=true) and [Get cached report results](/en-us/graph/api/intune-reporting-devicemanagementreports-getcachedreport?view=graph-rest-beta&amp;preserve-view=true). Use only the permissions needed for your workflow.
+
+### Retrieve baseline metadata
+
+List the baseline templates:
+
+```http
+GET https://graph.microsoft.com/beta/deviceManagement/configurationPolicyTemplates?$filter=templateFamily eq 'baseline'
+```
+
+The response lists baseline templates, not only CIS templates. Select **CIS Microsoft Intune for Windows 11 Benchmark (Audit Only)** and the version that your profile uses. If the response contains `@odata.nextLink`, follow it to retrieve the remaining templates.
+
+| Field | How to use it |
+| --- | --- |
+| **displayName** | Identify the CIS audit baseline. |
+| **displayVersion** | Identify the benchmark version. |
+| **settingTemplateCount** | Review the number of setting templates in the baseline. |
+| **baseId** | Identify the template family across versions. Don't use this value as the version-specific template ID. |
+| **id** | Use this version-specific value as `{templateId}` in the next request. |
+
+### Retrieve the PolicyId
+
+List the audit profiles created from the selected template:
+
+```http
+GET https://graph.microsoft.com/beta/deviceManagement/configurationPolicies?$filter=templateReference/templateId eq '{templateId}'
+```
+
+Replace `{templateId}` with the template's **id**, not its **baseId**. Select the CIS profile you want to report on. Use that profile's **id** as `{PolicyId}` in the following examples. Policy IDs are tenant-specific. If the response contains `@odata.nextLink`, follow it to retrieve the remaining profiles.
+
+### Retrieve the per-policy audit summary
+
+Use `IndustryBaselinePerSettingDeviceAuditSummary` to retrieve setting names, setting IDs, and summary counts for the CIS profile.
+
+1. Create a cached report configuration:
+
+    ```http
+    POST https://graph.microsoft.com/beta/deviceManagement/reports/cachedReportConfigurations
+    Content-Type: application/json
+    
+    {
+        "id": "IndustryBaselinePerSettingDeviceAuditSummary_{PolicyId}",
+        "filter": "(PolicyId eq '{PolicyId}')",
+        "orderBy": [],
+        "select": ["SettingName", "SettingId", "NumberOfCompliantDevices"]
+    }
+    ```
+2. Check the report status until it is complete. If report generation fails, resolve the reported error before retrieving results:
+
+    ```http
+    GET https://graph.microsoft.com/beta/deviceManagement/reports/cachedReportConfigurations('IndustryBaselinePerSettingDeviceAuditSummary_{PolicyId}')
+    ```
+3. Retrieve the results:
+
+    ```http
+    POST https://graph.microsoft.com/beta/deviceManagement/reports/getCachedReport
+    Content-Type: application/json
+    
+    {
+        "id": "IndustryBaselinePerSettingDeviceAuditSummary_{PolicyId}",
+        "filter": "(PolicyId eq '{PolicyId}')",
+        "orderBy": [],
+        "select": ["SettingName", "SettingId", "NumberOfCompliantDevices"],
+        "skip": 0,
+        "top": 50
+    }
+    ```
+
+    `SettingId` identifies the setting for the device-detail request. `NumberOfCompliantDevices` is the service-reported compliant-device count. Increase `skip` by `top` to retrieve subsequent pages until no rows remain. Read the returned `Schema` to identify the columns in `Values`.
+
+### Retrieve per-setting device details
+
+Use `IndustryBaselinePerSettingDeviceAuditList` to retrieve device results for a setting. Replace `{SettingId}` with a setting ID from the summary and `{PolicyId}` with the same CIS profile ID.
+
+1. Create the cached report configuration:
+
+    ```http
+    POST https://graph.microsoft.com/beta/deviceManagement/reports/cachedReportConfigurations
+    Content-Type: application/json
+    
+    {
+        "id": "IndustryBaselinePerSettingDeviceAuditList_{PolicyId}",
+        "filter": "(PolicyId eq '{PolicyId}') and (SettingId eq '{SettingId}')",
+        "orderBy": [],
+        "select": ["DeviceName", "MaxSettingStatus", "PspdpuLastModifiedTimeUtc"]
+    }
+    ```
+2. Check the report status until it is complete. If report generation fails, resolve the reported error before retrieving results:
+
+    ```http
+    GET https://graph.microsoft.com/beta/deviceManagement/reports/cachedReportConfigurations('IndustryBaselinePerSettingDeviceAuditList_{PolicyId}')
+    ```
+3. Retrieve the results:
+
+    ```http
+    POST https://graph.microsoft.com/beta/deviceManagement/reports/getCachedReport
+    Content-Type: application/json
+    
+    {
+        "id": "IndustryBaselinePerSettingDeviceAuditList_{PolicyId}",
+        "filter": "(PolicyId eq '{PolicyId}') and (SettingId eq '{SettingId}')",
+        "orderBy": [],
+        "select": ["DeviceName", "MaxSettingStatus", "PspdpuLastModifiedTimeUtc"],
+        "skip": 0,
+        "top": 50
+    }
+    ```
+
+    Read the returned `Schema` to identify the columns in `Values`. Increase `skip` by `top` to retrieve subsequent pages until no rows remain. Repeat the workflow for each setting you need, or use bulk export for all settings. For the numeric `MaxSettingStatus` mapping, see Audit status values.
+
+### Export CIS audit data in bulk
+
+Use `IndustryBaselinePerSettingDeviceAuditList` with `exportJobs` to export results across all settings for the selected CIS profile. Don't include a `SettingId` filter when you want all settings.
+
+1. Create the export job:
+
+    ```http
+    POST https://graph.microsoft.com/beta/deviceManagement/reports/exportJobs
+    Content-Type: application/json
+    
+    {
+        "reportName": "IndustryBaselinePerSettingDeviceAuditList",
+        "filter": "(PolicyId eq '{PolicyId}')",
+        "format": "csv",
+        "select": ["PolicyId", "SettingId", "DeviceId", "MaxSettingStatus", "DeviceName", "PspdpuLastModifiedTimeUtc"]
+    }
+    ```
+2. Use the returned job **id** as `{exportJobId}` and check its status:
+
+    ```http
+    GET https://graph.microsoft.com/beta/deviceManagement/reports/exportJobs('{exportJobId}')
+    ```
+3. When `status` is `completed`, download the file from the response's `url`. If the job fails, resolve the reported error before starting another export.
+
+For export permissions, request parameters, job status, and download handling, see [Create an export job](/en-us/graph/api/intune-reporting-devicemanagementexportjob-create?view=graph-rest-beta&amp;preserve-view=true) and [Export Intune reports using Microsoft Graph APIs](../../device-management/reports/export-graph-apis).
