@@ -25,6 +25,6 @@ jobs:
     timeout-minutes: 35
     steps:
       - uses: actions/checkout@v4
-      - uses: merill/learn-mirror@v1
+      - uses: merill/learn-mirror@c9e863025e643b5b177a3367a0695b39252b7c36 # v1 + Learn HTML metadata fix (learn-mirror#1); back to @v1 once the tag moves
         with:
           full: ${{ inputs.full || false }}
