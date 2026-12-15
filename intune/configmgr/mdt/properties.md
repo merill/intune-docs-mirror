@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Toolkit reference - Microsoft Deployment Toolkit (MDT) Properties - Configuration Manager | Microsoft Learn
+description: Reference details for Microsoft Deployment Toolkit (MDT) Properties
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/mdt/properties
+platformId: 13167933-c3bb-b495-9682-2a7e8e02af35
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -15,40 +18,28 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: Reference details for Microsoft Deployment Toolkit (MDT) Properties
-ms.date: 2016-09-09T00:00:00.0000000Z
+ms.date: 2016-09-09T00:00:00Z
 ms.subservice: mdt
 ms.topic: reference
 ms.collection: tier3
 ms.custom: sfi-ropc-nochange
-locale: en-us
 document_id: de99b371-78d2-a467-19b3-8a488b9b440e
 document_version_independent_id: de99b371-78d2-a467-19b3-8a488b9b440e
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/mdt/properties.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/mdt/properties
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/mdt/properties.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e3e53a21-5c86-4f87-b1fb-893b77a777ba
-- https://authoring-docs-microsoft.poolparty.biz/devrel/545d40c6-c50c-444b-b422-1c707eeab28e
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4c50f262-d533-4ba4-9d4a-08899ec3a3d1
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/383e0c27-53d0-4bef-b930-1e0b0ae37c07
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b908d601-32e8-445a-b044-a507b5d1689e
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a8c83be-f1de-4e90-bde0-bd097999a60c
-platformId: 13167933-c3bb-b495-9682-2a7e8e02af35
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/mdt/properties.md
 ---
 
-# Toolkit reference - Microsoft Deployment Toolkit (MDT) Properties - Configuration Manager | Microsoft Learn
+# Toolkit reference - Microsoft Deployment Toolkit (MDT) Properties - Configuration Manager
 
 The scripts used in Lite Touch Installation (LTI) and ZTI reference properties to determine the process steps and configuration settings used during the deployment process. The scripts create some of these properties automatically. Other properties must be configured in the CustomSettings.ini file. Some of these properties are:
 

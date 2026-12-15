@@ -1,46 +1,41 @@
 ---
-layout: Conceptual
 title: Add Apps to Microsoft Intune - Microsoft Intune | Microsoft Learn
+description: Learn how to add apps to Microsoft Intune so you can assign apps to users and devices. Intune supports a wide range of app types.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/app-management/deployment/
+platformId: d37ed843-5936-91a7-8254-9b0dc55131f7
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: nicolezhao-msftdocs
 ms.author: nicolezhao
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.collection:
 - M365-identity-device-management
 - FocusArea_Apps_Add
 ms.subservice: apps
-description: Learn how to add apps to Microsoft Intune so you can assign apps to users and devices. Intune supports a wide range of app types.
-ms.date: 2026-04-23T00:00:00.0000000Z
+ms.date: 2026-04-23T00:00:00Z
 ms.topic: overview
 ai-usage: ai-assisted
-locale: en-us
 document_id: 7383e344-7618-d308-bbcc-c51e43df190e
 document_version_independent_id: 7383e344-7618-d308-bbcc-c51e43df190e
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/app-management/deployment/index.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: app-management/deployment/index
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/app-management/deployment/index.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: d37ed843-5936-91a7-8254-9b0dc55131f7
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/app-management/deployment/index.md
 ---
 
-# Add Apps to Microsoft Intune - Microsoft Intune | Microsoft Learn
+# Add Apps to Microsoft Intune - Microsoft Intune
 
 Before you can configure, assign, protect, or monitor apps, you must add them to Microsoft Intune.
 

@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Disable a PXE Service Point Role - Configuration Manager | Microsoft Learn
+description: You disable the PXE Service Point role, in Configuration Manager, by getting an instance of a specific distribution point and setting the IsPXE value to 0.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/develop/osd/how-to-disable-a-pxe-service-point-role
+platformId: 4e8476ad-d265-6997-2fe7-ddf6183a5fd4
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -15,35 +18,27 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: You disable the PXE Service Point role, in Configuration Manager, by getting an instance of a specific distribution point and setting the IsPXE value to 0.
-ms.date: 2016-09-20T00:00:00.0000000Z
+ms.date: 2016-09-20T00:00:00Z
 ms.subservice: sdk
 ms.topic: how-to
 ms.collection: tier3
-locale: en-us
 document_id: 2937683c-647a-2d0f-c3c0-f75ef145afc9
 document_version_independent_id: 6a0cbc9f-5de6-453c-99b8-d148d7b53596
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/develop/osd/how-to-disable-a-pxe-service-point-role.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/develop/osd/how-to-disable-a-pxe-service-point-role
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/develop/osd/how-to-disable-a-pxe-service-point-role.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4c50f262-d533-4ba4-9d4a-08899ec3a3d1
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a8c83be-f1de-4e90-bde0-bd097999a60c
-platformId: 4e8476ad-d265-6997-2fe7-ddf6183a5fd4
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/develop/osd/how-to-disable-a-pxe-service-point-role.md
 ---
 
-# Disable a PXE Service Point Role - Configuration Manager | Microsoft Learn
+# Disable a PXE Service Point Role - Configuration Manager
 
 You disable the PXE Service Point role, in Configuration Manager, by getting an instance of a specific distribution point and setting the `IsPXE` value to `0`.
 

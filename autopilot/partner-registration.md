@@ -1,7 +1,11 @@
 ---
-layout: Conceptual
 title: Reseller, Distributor, or Partner Registration of Windows Autopilot Devices | Microsoft Learn
+description: Windows Autopilot device registration by CSP partners lets resellers and distributors add customer devices through Partner Center.
 canonicalUrl: https://learn.microsoft.com/en-us/autopilot/partner-registration
+platformId: b8f9b589-60ed-b59b-4dfd-6d3e063ccd46
+locale: en-us
+uhfHeaderId: MSDocsHeader-Windows
+page_type: conceptual
 author: madakeva
 ms.author: madakeva
 ms.service: windows-client
@@ -11,38 +15,29 @@ breadcrumb_path: /autopilot/breadcrumb/toc.json
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/ef1d6d38-fd1b-ec11-b6e7-0022481f8472
 feedback_system: Standard
 permissioned-type: public
-uhfHeaderId: MSDocsHeader-Windows
-description: Windows Autopilot device registration by CSP partners lets resellers and distributors add customer devices through Partner Center.
-ms.date: 2026-10-30T00:00:00.0000000Z
+ms.date: 2026-10-30T00:00:00Z
 ms.topic: how-to
 ms.collection:
 - M365-modern-desktop
 - m365initiative-coredeploy
 ms.custom: sfi-ga-nochange
-locale: en-us
 document_id: 3ce11420-cb07-005f-2f7a-61e9a1721a1c
 document_version_independent_id: 3ce11420-cb07-005f-2f7a-61e9a1721a1c
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/autopilot/partner-registration.md
 site_name: Docs
 depot_name: MSDN.autopilot
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.autopilot/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: partner-registration
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: autopilot/partner-registration.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4b132a0c-342a-42eb-91ff-8159e1ed413d
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f2b71146-ce8e-46a8-9965-8aa8b3aa8235
-platformId: b8f9b589-60ed-b59b-4dfd-6d3e063ccd46
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/autopilot/partner-registration.md
 ---
 
-# Reseller, Distributor, or Partner Registration of Windows Autopilot Devices | Microsoft Learn
+# Reseller, Distributor, or Partner Registration of Windows Autopilot Devices
 
 Customers can purchase devices from resellers, distributors, or other partners. If these resellers, distributors, and partners are part of the [Cloud Solution Partners (CSP) program](https://partner.microsoft.com/cloud-solution-provider), they can register devices for the customer.
 

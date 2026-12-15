@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Certificates overview - Configuration Manager | Microsoft Learn
+description: Learn about how Configuration Manager uses self-signed and PKI digital certificates.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/core/plan-design/security/certificates-overview
+platformId: d9a40ff1-bcbc-b262-cbbf-29be1bdbcd14
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: sdeines-msft
 ms.author: sdeines
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -15,35 +18,27 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: Learn about how Configuration Manager uses self-signed and PKI digital certificates.
-ms.date: 2021-08-02T00:00:00.0000000Z
+ms.date: 2021-08-02T00:00:00Z
 ms.subservice: core-infra
 ms.topic: overview
 ms.collection: tier3
-locale: en-us
 document_id: 883c2b38-e1c9-cd1d-a805-90fbfad3f3df
 document_version_independent_id: 7a387acc-4d7a-b45f-9926-9df63388358f
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/core/plan-design/security/certificates-overview.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/core/plan-design/security/certificates-overview
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/core/plan-design/security/certificates-overview.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4c50f262-d533-4ba4-9d4a-08899ec3a3d1
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a8c83be-f1de-4e90-bde0-bd097999a60c
-platformId: d9a40ff1-bcbc-b262-cbbf-29be1bdbcd14
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/core/plan-design/security/certificates-overview.md
 ---
 
-# Certificates overview - Configuration Manager | Microsoft Learn
+# Certificates overview - Configuration Manager
 
 *Applies to: Configuration Manager (current branch)*
 

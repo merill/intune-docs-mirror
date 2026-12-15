@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: SMS_OSDeploymentKitWinPEOptionalComponent Class - Configuration Manager | Microsoft Learn
+description: In Configuration Manager, the SMS_OSDeploymentKitWinPEOptionalComponent WMI class is an SMS Provider server class that Maps Assessment and Deployment Kit versions to supported optional components.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/develop/reference/osd/sms_osdeploymentkitwinpeoptionalcomponent-server-wmi-class
+platformId: 739db148-8e7d-a2d7-5d6b-00ac2a6e2942
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -15,37 +18,27 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: In Configuration Manager, the SMS_OSDeploymentKitWinPEOptionalComponent WMI class is an SMS Provider server class that Maps Assessment and Deployment Kit versions to supported optional components.
-ms.date: 2016-09-20T00:00:00.0000000Z
+ms.date: 2016-09-20T00:00:00Z
 ms.subservice: sdk
 ms.topic: reference
 ms.collection: tier3
-locale: en-us
 document_id: ec24ae97-d86d-e6d9-5d03-8b230bc67ccb
 document_version_independent_id: 4110df40-a49f-b2d1-0047-edda76f5f9ac
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/develop/reference/osd/sms_osdeploymentkitwinpeoptionalcomponent-server-wmi-class.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/develop/reference/osd/sms_osdeploymentkitwinpeoptionalcomponent-server-wmi-class
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/develop/reference/osd/sms_osdeploymentkitwinpeoptionalcomponent-server-wmi-class.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4c50f262-d533-4ba4-9d4a-08899ec3a3d1
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a8c83be-f1de-4e90-bde0-bd097999a60c
-platformId: 739db148-8e7d-a2d7-5d6b-00ac2a6e2942
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/develop/reference/osd/sms_osdeploymentkitwinpeoptionalcomponent-server-wmi-class.md
 ---
 
-# SMS_OSDeploymentKitWinPEOptionalComponent Class - Configuration Manager | Microsoft Learn
+# SMS_OSDeploymentKitWinPEOptionalComponent Class - Configuration Manager
 
 The `SMS_OSDeploymentKitWinPEOptionalComponent` Windows Management Instrumentation (WMI) class is an SMS Provider server class, in Configuration Manager, that Maps Assessment and Deployment Kit (ADK) versions to supported optional components.
 

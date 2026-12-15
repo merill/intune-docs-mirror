@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Diagnostic data for 1610 - Configuration Manager | Microsoft Learn
+description: Learn about the levels of diagnostics and usage data that Configuration Manager version 1610 collects.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/core/plan-design/diagnostics/levels-of-diagnostic-usage-data-collection-1610
+platformId: f99ce530-3bdd-628a-2826-e863e1f973cd
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -15,32 +18,28 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: Learn about the levels of diagnostics and usage data that Configuration Manager version 1610 collects.
-ms.date: 2016-12-29T00:00:00.0000000Z
+ms.date: 2016-12-29T00:00:00Z
 ms.subservice: core-infra
 ms.topic: reference
 ROBOTS: NOINDEX
 ms.collection: tier3
-locale: en-us
 document_id: 7a5dca51-a952-f386-df1c-45dc02fb91dc
 document_version_independent_id: 53f31c98-6dad-bc8c-ecf3-f08f5af57663
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/core/plan-design/diagnostics/levels-of-diagnostic-usage-data-collection-1610.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/core/plan-design/diagnostics/levels-of-diagnostic-usage-data-collection-1610
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/core/plan-design/diagnostics/levels-of-diagnostic-usage-data-collection-1610.md
-platformId: f99ce530-3bdd-628a-2826-e863e1f973cd
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/core/plan-design/diagnostics/levels-of-diagnostic-usage-data-collection-1610.md
 ---
 
-# Diagnostic data for 1610 - Configuration Manager | Microsoft Learn
+# Diagnostic data for 1610 - Configuration Manager
 
 *Applies to: Configuration Manager (current branch)*
 

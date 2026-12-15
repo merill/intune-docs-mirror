@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Tutorial - Enable co-management for internet devices - Configuration Manager | Microsoft Learn
+description: Learn how to configure co-management for new internet-based Windows devices by using Configuration Manager and Microsoft Intune.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/comanage/tutorial-co-manage-new-devices
+platformId: 817a51d4-6c49-53bd-221b-a56f4b47ad94
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -15,40 +18,28 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: Learn how to configure co-management for new internet-based Windows devices by using Configuration Manager and Microsoft Intune.
-ms.date: 2021-08-24T00:00:00.0000000Z
+ms.date: 2021-08-24T00:00:00Z
 ms.topic: tutorial
 ms.subservice: co-management
 ms.collection: tier3
 ms.custom: sfi-ga-nochange
-locale: en-us
 document_id: d01fcdfb-06ea-51c1-890c-5ccf63ae8f36
 document_version_independent_id: d7766b63-8462-c281-d74b-8e2c5fae6103
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/comanage/tutorial-co-manage-new-devices.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/comanage/tutorial-co-manage-new-devices
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/comanage/tutorial-co-manage-new-devices.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4c50f262-d533-4ba4-9d4a-08899ec3a3d1
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a8c83be-f1de-4e90-bde0-bd097999a60c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: 817a51d4-6c49-53bd-221b-a56f4b47ad94
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/comanage/tutorial-co-manage-new-devices.md
 ---
 
-# Tutorial - Enable co-management for internet devices - Configuration Manager | Microsoft Learn
+# Tutorial - Enable co-management for internet devices - Configuration Manager
 
 When you're investing in the cloud through the use of Intune for security and modern provisioning, you might not want to lose your well-established processes for using Configuration Manager to manage PCs in your organization. With co-management, you can keep that process in place.
 

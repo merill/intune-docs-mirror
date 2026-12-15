@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Create custom reports - Configuration Manager | Microsoft Learn
+description: Define report models to meet your business requirements, and then deploy the report models to Configuration Manager.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/core/servers/manage/creating-custom-report-models-in-sql-server-reporting-services
+platformId: 74d8233d-9df1-959b-8e58-9fcea999b3c5
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -15,39 +18,27 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: Define report models to meet your business requirements, and then deploy the report models to Configuration Manager.
-ms.date: 2016-10-06T00:00:00.0000000Z
+ms.date: 2016-10-06T00:00:00Z
 ms.subservice: core-infra
 ms.topic: how-to
 ms.collection: tier3
-locale: en-us
 document_id: c428a6db-9b3b-ca7e-8870-8a722164158a
 document_version_independent_id: d1067772-bcab-4794-8f56-d28797c90bf7
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/core/servers/manage/creating-custom-report-models-in-sql-server-reporting-services.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/core/servers/manage/creating-custom-report-models-in-sql-server-reporting-services
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/core/servers/manage/creating-custom-report-models-in-sql-server-reporting-services.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4c50f262-d533-4ba4-9d4a-08899ec3a3d1
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cbe4ca68-43ac-4375-aba5-5945a6394c20
-- https://authoring-docs-microsoft.poolparty.biz/devrel/64b65f6c-101f-411a-9b83-9f577fab52d0
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a8c83be-f1de-4e90-bde0-bd097999a60c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/ced846cc-6a3c-4c8f-9dfb-3de0e90e2742
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1a667fd1-8145-4b11-af0f-9f5de205a6e5
-platformId: 74d8233d-9df1-959b-8e58-9fcea999b3c5
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/core/servers/manage/creating-custom-report-models-in-sql-server-reporting-services.md
 ---
 
-# Create custom reports - Configuration Manager | Microsoft Learn
+# Create custom reports - Configuration Manager
 
 *Applies to: Configuration Manager (current branch)*
 

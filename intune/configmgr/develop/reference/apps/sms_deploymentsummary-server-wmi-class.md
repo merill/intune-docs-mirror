@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: SMS_DeploymentSummary Class - Configuration Manager | Microsoft Learn
+description: In Configuration Manager, the SMS_DeploymentSummary Windows Management Instrumentation class is an SMS Provider server class that represents an application, SUM or classic program deployment summary.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/develop/reference/apps/sms_deploymentsummary-server-wmi-class
+platformId: 580622d5-53eb-c02f-15e6-8f70deb4a6ca
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -15,37 +18,27 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: In Configuration Manager, the SMS_DeploymentSummary Windows Management Instrumentation class is an SMS Provider server class that represents an application, SUM or classic program deployment summary.
-ms.date: 2016-09-20T00:00:00.0000000Z
+ms.date: 2016-09-20T00:00:00Z
 ms.subservice: sdk
 ms.topic: reference
 ms.collection: tier3
-locale: en-us
 document_id: 4ecf07a4-294e-a82e-6412-75135212665b
 document_version_independent_id: d1d25be8-a82f-8d34-db89-34a0ca1a254b
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/develop/reference/apps/sms_deploymentsummary-server-wmi-class.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/develop/reference/apps/sms_deploymentsummary-server-wmi-class
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/develop/reference/apps/sms_deploymentsummary-server-wmi-class.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4c50f262-d533-4ba4-9d4a-08899ec3a3d1
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a8c83be-f1de-4e90-bde0-bd097999a60c
-platformId: 580622d5-53eb-c02f-15e6-8f70deb4a6ca
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/develop/reference/apps/sms_deploymentsummary-server-wmi-class.md
 ---
 
-# SMS_DeploymentSummary Class - Configuration Manager | Microsoft Learn
+# SMS_DeploymentSummary Class - Configuration Manager
 
 The `SMS_DeploymentSummary` Windows Management Instrumentation (WMI) class is an SMS Provider server class, in Configuration Manager, that represents an application, SUM or classic program deployment summary.
 

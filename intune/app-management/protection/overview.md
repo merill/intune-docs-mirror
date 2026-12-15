@@ -1,49 +1,41 @@
 ---
-layout: Conceptual
 title: App Protection Policies Overview - Microsoft Intune | Microsoft Learn
+description: Learn how Microsoft Intune app protection policies help protect your company data and prevent data loss.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/app-management/protection/overview
+platformId: 1222b13a-f4cc-8885-cf0f-4dd93de82371
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: c-demello
 ms.author: cdemello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
-ms.collection:
-- M365-identity-device-management
+ms.collection: M365-identity-device-management
 ms.subservice: apps
-description: Learn how Microsoft Intune app protection policies help protect your company data and prevent data loss.
-ms.date: 2026-03-04T00:00:00.0000000Z
+ms.date: 2026-03-04T00:00:00Z
 ms.topic: overview
 ms.reviewer: beflamm
 ms.custom: intune-azure, get-started
 ai-usage: ai-assisted
-locale: en-us
 document_id: 2cfaa172-e865-f706-d6c7-dd43c73027a0
 document_version_independent_id: 2cfaa172-e865-f706-d6c7-dd43c73027a0
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/app-management/protection/overview.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: app-management/protection/overview
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/app-management/protection/overview.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: 1222b13a-f4cc-8885-cf0f-4dd93de82371
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/app-management/protection/overview.md
 ---
 
-# App Protection Policies Overview - Microsoft Intune | Microsoft Learn
+# App Protection Policies Overview - Microsoft Intune
 
 Intune app protection policies ensure an organization's data remains safe or contained in a managed app. These policies allow you to control how data is accessed and shared by apps on mobile devices. A policy can enforce rules when the user attempts to access or move "corporate" data. It can also prohibit or monitor actions when the user is inside the app. A managed app in Intune is a [protected app](../ref-protected-apps) where Intune applies app protection policies and manages the app.
 

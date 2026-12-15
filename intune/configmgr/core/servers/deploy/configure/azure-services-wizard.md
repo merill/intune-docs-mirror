@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Configure Azure services - Configuration Manager | Microsoft Learn
+description: Connect your Configuration Manager environment with Azure services for cloud management, Microsoft Store for Business, and Log Analytics.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/core/servers/deploy/configure/azure-services-wizard
+platformId: 03d0c9b1-a45d-24b9-3c46-85815bc034fc
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -15,39 +18,27 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: Connect your Configuration Manager environment with Azure services for cloud management, Microsoft Store for Business, and Log Analytics.
-ms.date: 2021-08-24T00:00:00.0000000Z
+ms.date: 2021-08-24T00:00:00Z
 ms.subservice: core-infra
 ms.topic: how-to
 ms.collection: tier3
-locale: en-us
 document_id: 639e477d-6e9d-a7b1-7978-f7d0f0283fc6
 document_version_independent_id: 60b40c21-741b-42f8-a3e5-5f5a86811f59
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/core/servers/deploy/configure/azure-services-wizard.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/core/servers/deploy/configure/azure-services-wizard
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/core/servers/deploy/configure/azure-services-wizard.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4c50f262-d533-4ba4-9d4a-08899ec3a3d1
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a8c83be-f1de-4e90-bde0-bd097999a60c
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: 03d0c9b1-a45d-24b9-3c46-85815bc034fc
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/core/servers/deploy/configure/azure-services-wizard.md
 ---
 
-# Configure Azure services - Configuration Manager | Microsoft Learn
+# Configure Azure services - Configuration Manager
 
 *Applies to: Configuration Manager (current branch)*
 

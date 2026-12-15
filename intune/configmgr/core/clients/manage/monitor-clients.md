@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Monitor clients - Configuration Manager | Microsoft Learn
+description: Learn how to monitor the health and activity of clients in Configuration Manager.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/core/clients/manage/monitor-clients
+platformId: 3f16d65f-60f6-6b83-063e-05f9c4434df6
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -15,37 +18,27 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: Learn how to monitor the health and activity of clients in Configuration Manager.
-ms.date: 2021-11-15T00:00:00.0000000Z
+ms.date: 2021-11-15T00:00:00Z
 ms.subservice: core-infra
 ms.topic: how-to
 ms.collection: tier3
-locale: en-us
 document_id: 42c9ccff-7126-eab6-2d00-d8a8814c10b8
 document_version_independent_id: 12cd6269-5e3b-12a2-1616-d52c36d07d62
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/core/clients/manage/monitor-clients.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/core/clients/manage/monitor-clients
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/core/clients/manage/monitor-clients.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4c50f262-d533-4ba4-9d4a-08899ec3a3d1
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a8c83be-f1de-4e90-bde0-bd097999a60c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
-platformId: 3f16d65f-60f6-6b83-063e-05f9c4434df6
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/core/clients/manage/monitor-clients.md
 ---
 
-# Monitor clients - Configuration Manager | Microsoft Learn
+# Monitor clients - Configuration Manager
 
 *Applies to: Configuration Manager (current branch)*
 

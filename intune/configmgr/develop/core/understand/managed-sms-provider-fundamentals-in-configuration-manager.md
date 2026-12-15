@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Managed SMS Provider Fundamentals - Configuration Manager | Microsoft Learn
+description: The managed SMS Provider library is a .NET Framework library that wraps the System.Management classes, provides a Configuration Manager-centric object model, and provides a wrapper for accessing the Configuration Manager site control file.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/develop/core/understand/managed-sms-provider-fundamentals-in-configuration-manager
+platformId: b0d311b9-c0b6-c2e1-8681-a38d04ba515b
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -15,35 +18,27 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: The managed SMS Provider library is a .NET Framework library that wraps the System.Management classes, provides a Configuration Manager-centric object model, and provides a wrapper for accessing the Configuration Manager site control file.
-ms.date: 2016-09-20T00:00:00.0000000Z
+ms.date: 2016-09-20T00:00:00Z
 ms.subservice: sdk
 ms.topic: article
 ms.collection: tier3
-locale: en-us
 document_id: 6ccaba70-3529-2577-014d-7c0e5152da93
 document_version_independent_id: d7f60778-20ba-c484-b240-d894e7fb381b
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/develop/core/understand/managed-sms-provider-fundamentals-in-configuration-manager.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/develop/core/understand/managed-sms-provider-fundamentals-in-configuration-manager
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/develop/core/understand/managed-sms-provider-fundamentals-in-configuration-manager.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4c50f262-d533-4ba4-9d4a-08899ec3a3d1
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a8c83be-f1de-4e90-bde0-bd097999a60c
-platformId: b0d311b9-c0b6-c2e1-8681-a38d04ba515b
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/develop/core/understand/managed-sms-provider-fundamentals-in-configuration-manager.md
 ---
 
-# Managed SMS Provider Fundamentals - Configuration Manager | Microsoft Learn
+# Managed SMS Provider Fundamentals - Configuration Manager
 
 The managed SMS Provider library is a .NET Framework library that wraps the System.Management classes and provides a Configuration Manager-centric object model. It also provides a wrapper for accessing the Configuration Manager site control file.
 

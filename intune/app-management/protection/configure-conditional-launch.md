@@ -1,45 +1,39 @@
 ---
-layout: Conceptual
 title: Wipe Data Using App Protection Policy Conditional Launch Actions - Microsoft Intune | Microsoft Learn
+description: Learn how to selectively wipe data using app protection policy conditional launch actions in Microsoft Intune.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/app-management/protection/configure-conditional-launch
+platformId: c619dcb9-f164-da96-242f-b2d80742a1a3
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: c-demello
 ms.author: cdemello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
-ms.collection:
-- M365-identity-device-management
+ms.collection: M365-identity-device-management
 ms.subservice: apps
-description: Learn how to selectively wipe data using app protection policy conditional launch actions in Microsoft Intune.
-ms.date: 2025-01-16T00:00:00.0000000Z
+ms.date: 2025-01-16T00:00:00Z
 ms.topic: how-to
 ms.reviewer: aanavath
-locale: en-us
 document_id: 856c1b79-ce25-4e61-f906-9989477ddd7f
 document_version_independent_id: 856c1b79-ce25-4e61-f906-9989477ddd7f
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/app-management/protection/configure-conditional-launch.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: app-management/protection/configure-conditional-launch
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/app-management/protection/configure-conditional-launch.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: c619dcb9-f164-da96-242f-b2d80742a1a3
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/app-management/protection/configure-conditional-launch.md
 ---
 
-# Wipe Data Using App Protection Policy Conditional Launch Actions - Microsoft Intune | Microsoft Learn
+# Wipe Data Using App Protection Policy Conditional Launch Actions - Microsoft Intune
 
 Conditional launch actions within Intune app protection policies provide organizations the ability to block access or wipe org data when certain device or app conditions aren't met.
 

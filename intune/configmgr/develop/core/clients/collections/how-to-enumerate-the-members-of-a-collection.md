@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Enumerate the Members of a Collection - Configuration Manager | Microsoft Learn
+description: In Configuration Manager, the preferred method to enumerate through a collection is to use SMS_FullCollectionMembership Server WMI Class.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/develop/core/clients/collections/how-to-enumerate-the-members-of-a-collection
+platformId: c81d3dc5-86ab-73ee-eab8-030d71ee2f0f
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -15,37 +18,27 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: In Configuration Manager, the preferred method to enumerate through a collection is to use SMS_FullCollectionMembership Server WMI Class.
-ms.date: 2016-09-20T00:00:00.0000000Z
+ms.date: 2016-09-20T00:00:00Z
 ms.subservice: sdk
 ms.topic: how-to
 ms.collection: tier3
-locale: en-us
 document_id: e1a79631-4313-9fd5-9f9c-fd1af2e06322
 document_version_independent_id: f9bc810c-9537-f0b3-d840-4e1a1304b237
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/develop/core/clients/collections/how-to-enumerate-the-members-of-a-collection.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/develop/core/clients/collections/how-to-enumerate-the-members-of-a-collection
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/develop/core/clients/collections/how-to-enumerate-the-members-of-a-collection.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4c50f262-d533-4ba4-9d4a-08899ec3a3d1
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a8c83be-f1de-4e90-bde0-bd097999a60c
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: c81d3dc5-86ab-73ee-eab8-030d71ee2f0f
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/develop/core/clients/collections/how-to-enumerate-the-members-of-a-collection.md
 ---
 
-# Enumerate the Members of a Collection - Configuration Manager | Microsoft Learn
+# Enumerate the Members of a Collection - Configuration Manager
 
 In Configuration Manager, the preferred method to enumerate through a collection is to use `SMS_FullCollectionMembership Server WMI Class`.
 

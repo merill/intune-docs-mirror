@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: How to Create an Application with the Script Deployment Type - Configuration Manager | Microsoft Learn
+description: Use the SDK to create an app with the script deployment type.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/develop/apps/how-to-create-an-application-with-the-script-deployment-type
+platformId: c0c4ce25-0483-c695-6e97-06dd5c6a6416
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -15,35 +18,27 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: Use the SDK to create an app with the script deployment type.
-ms.date: 2016-09-20T00:00:00.0000000Z
+ms.date: 2016-09-20T00:00:00Z
 ms.subservice: sdk
 ms.topic: how-to
 ms.collection: tier3
-locale: en-us
 document_id: fac5c51f-a86a-bfdf-356b-bac379a9a025
 document_version_independent_id: 8ab1d160-12ba-4e38-b346-ca22fd089b64
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/develop/apps/how-to-create-an-application-with-the-script-deployment-type.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/develop/apps/how-to-create-an-application-with-the-script-deployment-type
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/develop/apps/how-to-create-an-application-with-the-script-deployment-type.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4c50f262-d533-4ba4-9d4a-08899ec3a3d1
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a8c83be-f1de-4e90-bde0-bd097999a60c
-platformId: c0c4ce25-0483-c695-6e97-06dd5c6a6416
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/develop/apps/how-to-create-an-application-with-the-script-deployment-type.md
 ---
 
-# How to Create an Application with the Script Deployment Type - Configuration Manager | Microsoft Learn
+# How to Create an Application with the Script Deployment Type - Configuration Manager
 
 Applications are new to Configuration Manager. Prior to Configuration Manager, a package was the basic object that was used to install software. Now, a more flexible and complete model exists for applications in Configuration Manager. Software based on this new model is referred to as an application. Packages still exist in Configuration Manager, but they are defined and behave in much the same manner as packages did in Configuration Manager.
 

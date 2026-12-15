@@ -1,7 +1,11 @@
 ---
-layout: Conceptual
 title: Overview for Windows Autopilot deployment for existing devices in Intune and Configuration Manager | Microsoft Learn
+description: Overview for Windows Autopilot deployment for existing devices in Intune and Configuration Manager.
 canonicalUrl: https://learn.microsoft.com/en-us/autopilot/tutorial/existing-devices/existing-devices-workflow
+platformId: 7d759848-6de2-9bc8-236a-e676ec8ab62c
+locale: en-us
+uhfHeaderId: MSDocsHeader-Windows
+page_type: conceptual
 author: madakeva
 ms.author: madakeva
 ms.service: windows-client
@@ -11,38 +15,25 @@ breadcrumb_path: /autopilot/breadcrumb/toc.json
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/ef1d6d38-fd1b-ec11-b6e7-0022481f8472
 feedback_system: Standard
 permissioned-type: public
-uhfHeaderId: MSDocsHeader-Windows
-description: Overview for Windows Autopilot deployment for existing devices in Intune and Configuration Manager.
-ms.date: 2025-05-23T00:00:00.0000000Z
+ms.date: 2025-05-23T00:00:00Z
 ms.topic: tutorial
-locale: en-us
 document_id: bf165d85-bd93-0983-a3bd-a943716579dc
 document_version_independent_id: bf165d85-bd93-0983-a3bd-a943716579dc
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/autopilot/tutorial/existing-devices/existing-devices-workflow.md
 site_name: Docs
 depot_name: MSDN.autopilot
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.autopilot/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: tutorial/existing-devices/existing-devices-workflow
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: autopilot/tutorial/existing-devices/existing-devices-workflow.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4b132a0c-342a-42eb-91ff-8159e1ed413d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4c50f262-d533-4ba4-9d4a-08899ec3a3d1
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f2b71146-ce8e-46a8-9965-8aa8b3aa8235
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a8c83be-f1de-4e90-bde0-bd097999a60c
-platformId: 7d759848-6de2-9bc8-236a-e676ec8ab62c
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/autopilot/tutorial/existing-devices/existing-devices-workflow.md
 ---
 
-# Overview for Windows Autopilot deployment for existing devices in Intune and Configuration Manager | Microsoft Learn
+# Overview for Windows Autopilot deployment for existing devices in Intune and Configuration Manager
 
 This step by step tutorial guides through using Intune and Microsoft Configuration Manager to perform a Windows Autopilot deployment for existing devices.
 

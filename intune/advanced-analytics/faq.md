@@ -1,97 +1,37 @@
 ---
-layout: FAQ
 title: Advanced Analytics FAQ - Microsoft Intune | Microsoft Learn
+description: This article provides answers to some frequently asked questions about Advanced Analytics.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/advanced-analytics/faq
-summary: >
-  <p>This article addresses frequently asked questions about Advanced Analytics in Microsoft Intune.</p>
-
-  <p><strong>Feature comparison and licensing</strong></p>
-
-  <ul>
-
-  <li><a href="#what-s-the-difference-between-endpoint-analytics-and-advanced-analytics">What's the difference between endpoint analytics and Advanced Analytics?</a></li>
-
-  <li><a href="#do-i-need-additional-licensing-for-advanced-analytics">Do I need additional licensing for Advanced Analytics?</a></li>
-
-  </ul>
-
-  <p><strong>Integration and compatibility</strong></p>
-
-  <ul>
-
-  <li><a href="#can-advanced-analytics-integrate-with-other-monitoring-tools">Can Advanced Analytics integrate with other monitoring tools?</a></li>
-
-  <li><a href="#are-there-limitations-with-device-types-or-os-versions">Are there limitations with device types or OS versions?</a></li>
-
-  </ul>
-
-  <p><strong>Data collection and refresh</strong></p>
-
-  <ul>
-
-  <li><a href="#how-often-is-analytics-data-refreshed">How often is analytics data refreshed?</a></li>
-
-  <li><a href="#why-is-the-analytics-data-not-getting-updated">Why is the analytics data not getting updated?</a></li>
-
-  <li><a href="#why-are-the-device-reports-incomplete">Why are the device reports incomplete?</a></li>
-
-  <li><a href="#what-should-i-do-if-a-device-is-not-reporting-data">What should I do if a device is not reporting data?</a></li>
-
-  </ul>
-
-  <p><strong>Dashboards and baselines</strong></p>
-
-  <ul>
-
-  <li><a href="#can-i-customize-analytics-dashboards">Can I customize analytics dashboards?</a></li>
-
-  <li><a href="#how-should-the-baselines-be-used">How should the baselines be used?</a></li>
-
-  </ul>
-
-  <p><strong>Anomaly detection</strong></p>
-
-  <ul>
-
-  <li><a href="#why-do-some-crashes-or-anomalies-sometimes-not-appear-in-the-anomalies-report--even-when-the-devices-are-correctly-licensed-and-enrolled">Why do some crashes or anomalies sometimes not appear in the anomalies report, even when the devices are correctly licensed and enrolled?</a></li>
-
-  </ul>
+platformId: f707a1db-3c7d-27c7-8d2c-2e28cadf3a93
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: faq
+summary: "<p>This article addresses frequently asked questions about Advanced Analytics in Microsoft Intune.</p>\n<p><strong>Feature comparison and licensing</strong></p>\n<ul>\n<li><a href=\"#what-s-the-difference-between-endpoint-analytics-and-advanced-analytics\">What's the difference between endpoint analytics and Advanced Analytics?</a></li>\n<li><a href=\"#do-i-need-additional-licensing-for-advanced-analytics\">Do I need additional licensing for Advanced Analytics?</a></li>\n</ul>\n<p><strong>Integration and compatibility</strong></p>\n<ul>\n<li><a href=\"#can-advanced-analytics-integrate-with-other-monitoring-tools\">Can Advanced Analytics integrate with other monitoring tools?</a></li>\n<li><a href=\"#are-there-limitations-with-device-types-or-os-versions\">Are there limitations with device types or OS versions?</a></li>\n</ul>\n<p><strong>Data collection and refresh</strong></p>\n<ul>\n<li><a href=\"#how-often-is-analytics-data-refreshed\">How often is analytics data refreshed?</a></li>\n<li><a href=\"#why-is-the-analytics-data-not-getting-updated\">Why is the analytics data not getting updated?</a></li>\n<li><a href=\"#why-are-the-device-reports-incomplete\">Why are the device reports incomplete?</a></li>\n<li><a href=\"#what-should-i-do-if-a-device-is-not-reporting-data\">What should I do if a device is not reporting data?</a></li>\n</ul>\n<p><strong>Dashboards and baselines</strong></p>\n<ul>\n<li><a href=\"#can-i-customize-analytics-dashboards\">Can I customize analytics dashboards?</a></li>\n<li><a href=\"#how-should-the-baselines-be-used\">How should the baselines be used?</a></li>\n</ul>\n<p><strong>Anomaly detection</strong></p>\n<ul>\n<li><a href=\"#why-do-some-crashes-or-anomalies-sometimes-not-appear-in-the-anomalies-report--even-when-the-devices-are-correctly-licensed-and-enrolled\">Why do some crashes or anomalies sometimes not appear in the anomalies report, even when the devices are correctly licensed and enrolled?</a></li>\n</ul>"
+schema: FAQ
 author: dagerrit
 ms.author: dagerrit
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.subservice: suite
-description: This article provides answers to some frequently asked questions about Advanced Analytics.
-ms.date: 2026-03-24T00:00:00.0000000Z
+ms.date: 2026-03-24T00:00:00Z
 ms.topic: faq
-locale: en-us
 document_id: 672bc311-4c3f-2676-8a0c-4ff9fa74e967
 document_version_independent_id: 672bc311-4c3f-2676-8a0c-4ff9fa74e967
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/advanced-analytics/faq.yml
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: faq
 toc_rel: ../toc.json
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: advanced-analytics/faq
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/advanced-analytics/faq.yml
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
-platformId: f707a1db-3c7d-27c7-8d2c-2e28cadf3a93
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/advanced-analytics/faq.yml
 ---
 
-# Advanced Analytics FAQ - Microsoft Intune | Microsoft Learn
+# Advanced Analytics FAQ - Microsoft Intune
 
 This article addresses frequently asked questions about Advanced Analytics in Microsoft Intune.
 

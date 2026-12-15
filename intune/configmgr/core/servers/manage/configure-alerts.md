@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Configure alerts - Configuration Manager | Microsoft Learn
+description: Configure alerts to understand the state of your Configuration Manager environment.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/core/servers/manage/configure-alerts
+platformId: 179438de-25b1-7bba-1924-4a323a0970ed
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -15,37 +18,27 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: Configure alerts to understand the state of your Configuration Manager environment.
-ms.date: 2021-08-02T00:00:00.0000000Z
+ms.date: 2021-08-02T00:00:00Z
 ms.subservice: core-infra
 ms.topic: how-to
 ms.collection: tier3
-locale: en-us
 document_id: 614c7602-ab03-d85b-430c-943770d355fd
 document_version_independent_id: 3ada300b-c133-6e15-a82d-760709313081
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/core/servers/manage/configure-alerts.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/core/servers/manage/configure-alerts
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/core/servers/manage/configure-alerts.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4c50f262-d533-4ba4-9d4a-08899ec3a3d1
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a8c83be-f1de-4e90-bde0-bd097999a60c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
-platformId: 179438de-25b1-7bba-1924-4a323a0970ed
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/core/servers/manage/configure-alerts.md
 ---
 
-# Configure alerts - Configuration Manager | Microsoft Learn
+# Configure alerts - Configuration Manager
 
 *Applies to: Configuration Manager (current branch)*
 

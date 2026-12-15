@@ -1,47 +1,39 @@
 ---
-layout: Conceptual
 title: How to Monitor App Protection Policies - Microsoft Intune | Microsoft Learn
+description: This article describes how to monitor app protection policies in Intune.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/app-management/protection/monitor-policies
+platformId: 9ea8d4d3-bbe6-beb7-42a0-bddfd7414666
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: c-demello
 ms.author: cdemello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
-ms.collection:
-- M365-identity-device-management
+ms.collection: M365-identity-device-management
 ms.subservice: apps
-description: This article describes how to monitor app protection policies in Intune.
-ms.date: 2024-06-16T00:00:00.0000000Z
+ms.date: 2024-06-16T00:00:00Z
 ms.topic: how-to
 ms.reviewer: ilwu
-locale: en-us
 document_id: a136c613-74b0-ff34-00a1-2fa5a7c76ed6
 document_version_independent_id: a136c613-74b0-ff34-00a1-2fa5a7c76ed6
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/app-management/protection/monitor-policies.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: app-management/protection/monitor-policies
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/app-management/protection/monitor-policies.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
-platformId: 9ea8d4d3-bbe6-beb7-42a0-bddfd7414666
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/app-management/protection/monitor-policies.md
 ---
 
-# How to Monitor App Protection Policies - Microsoft Intune | Microsoft Learn
+# How to Monitor App Protection Policies - Microsoft Intune
 
 You can monitor the status of the app protection policies that you applied to users from the Intune app protection pane in Intune. Additionally, you can find information about the users affected by app protection policies, policy compliance status, and any issues that your users might be experiencing.
 

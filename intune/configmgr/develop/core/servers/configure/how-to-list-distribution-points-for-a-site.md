@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: List Distribution Points for a Site - Configuration Manager | Microsoft Learn
+description: How to assign a distribution point to a package by using the SMS_DistributionPoint Server WMI Class and class properties in Configuration Manager.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/develop/core/servers/configure/how-to-list-distribution-points-for-a-site
+platformId: e21522be-71dd-7d09-6fb5-395ddf3a8466
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -15,35 +18,27 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: How to assign a distribution point to a package by using the SMS_DistributionPoint Server WMI Class and class properties in Configuration Manager.
-ms.date: 2016-09-20T00:00:00.0000000Z
+ms.date: 2016-09-20T00:00:00Z
 ms.subservice: sdk
 ms.topic: how-to
 ms.collection: tier3
-locale: en-us
 document_id: ba45d4ce-01f6-9f0d-6973-107e23e80ab9
 document_version_independent_id: 0056d79f-f4a4-f6cf-97dc-582ade757986
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/develop/core/servers/configure/how-to-list-distribution-points-for-a-site.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/develop/core/servers/configure/how-to-list-distribution-points-for-a-site
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/develop/core/servers/configure/how-to-list-distribution-points-for-a-site.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4c50f262-d533-4ba4-9d4a-08899ec3a3d1
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a8c83be-f1de-4e90-bde0-bd097999a60c
-platformId: e21522be-71dd-7d09-6fb5-395ddf3a8466
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/develop/core/servers/configure/how-to-list-distribution-points-for-a-site.md
 ---
 
-# List Distribution Points for a Site - Configuration Manager | Microsoft Learn
+# List Distribution Points for a Site - Configuration Manager
 
 The following example shows how to assign a distribution point to a package by using the [SMS_DistributionPoint Server WMI Class](../../../reference/core/servers/configure/sms_distributionpoint-server-wmi-class) class and class properties in Configuration Manager.
 

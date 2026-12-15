@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: About Creating a Data Discovery Record - Configuration Manager | Microsoft Learn
+description: Learn how to create data discovery records (DDRs), using the SMSRsGenCtl.dll and other functions.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/develop/core/servers/configure/about-creating-a-data-discovery-record
+platformId: 7cec6c31-0239-f74d-48e7-861d5e4a33b2
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -15,35 +18,27 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: Learn how to create data discovery records (DDRs), using the SMSRsGenCtl.dll and other functions.
-ms.date: 2016-09-20T00:00:00.0000000Z
+ms.date: 2016-09-20T00:00:00Z
 ms.subservice: sdk
 ms.topic: concept-article
 ms.collection: tier3
-locale: en-us
 document_id: b8a21190-c29d-ea46-ccef-8a24dda43b2e
 document_version_independent_id: 345ca2e0-0cf6-d7b5-ce49-1f2229311544
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/develop/core/servers/configure/about-creating-a-data-discovery-record.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/develop/core/servers/configure/about-creating-a-data-discovery-record
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/develop/core/servers/configure/about-creating-a-data-discovery-record.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/540ac133-a371-4dbb-8f94-28d6cc77a70b
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/60bfc045-f127-4841-9d00-ea35495a5800
-platformId: 7cec6c31-0239-f74d-48e7-861d5e4a33b2
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/develop/core/servers/configure/about-creating-a-data-discovery-record.md
 ---
 
-# About Creating a Data Discovery Record - Configuration Manager | Microsoft Learn
+# About Creating a Data Discovery Record - Configuration Manager
 
 To create data discovery records (DDRs), you must use the SMSRsGenCtl.dll and the functions that are described in the following table. These functions create a single DDR that can be process by Data Discovery Manager (DDM). The order in which you call the functions is important; you must call `DDRNew` before calling any of the functions that add properties. The order in which you add properties to your class is arbitrary. However, the last function you call must be `DDRWrite` to create the DDR. The DDR must then be manually copied to the SMS\Inboxes\Auth\Ddm.box directory.
 

@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Changes to CMPivot - Configuration Manager | Microsoft Learn
+description: Learn about changes made to CMPivot between Configuration Manager versions.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/core/servers/manage/cmpivot-changes
+platformId: ce271a05-823e-eaae-21d7-b8f2bbab214f
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -15,40 +18,28 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: Learn about changes made to CMPivot between Configuration Manager versions.
-ms.date: 2021-08-02T00:00:00.0000000Z
+ms.date: 2021-08-02T00:00:00Z
 ms.subservice: core-infra
 ms.topic: reference
 ms.collection: tier3
 ms.custom: sfi-image-nochange
-locale: en-us
 document_id: fd1d09be-29be-b73d-5876-b061356c0dfb
 document_version_independent_id: 5ecd1661-41bb-d33e-0ce1-544514447d83
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/core/servers/manage/cmpivot-changes.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/core/servers/manage/cmpivot-changes
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/core/servers/manage/cmpivot-changes.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4c50f262-d533-4ba4-9d4a-08899ec3a3d1
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1e69816a-aaaa-474e-a36f-3ec7790fadc3
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a8c83be-f1de-4e90-bde0-bd097999a60c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://authoring-docs-microsoft.poolparty.biz/devrel/ae012320-d2b3-47d8-abdc-898a64d069a9
-platformId: ce271a05-823e-eaae-21d7-b8f2bbab214f
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/core/servers/manage/cmpivot-changes.md
 ---
 
-# Changes to CMPivot - Configuration Manager | Microsoft Learn
+# Changes to CMPivot - Configuration Manager
 
 *Applies to: Configuration Manager (current branch)*
 

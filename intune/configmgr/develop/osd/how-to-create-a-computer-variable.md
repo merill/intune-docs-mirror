@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Create a Computer Variable - Configuration Manager | Microsoft Learn
+description: Create a computer variable for a computer that is running Configuration Manager by adding instances of SMS_MachineVariable to the SMS_MachineSettings class MachineVariables array property.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/develop/osd/how-to-create-a-computer-variable
+platformId: 2be5c3fb-c7e8-36d2-c4aa-7aface94c264
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -15,35 +18,27 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: Create a computer variable for a computer that is running Configuration Manager by adding instances of SMS_MachineVariable to the SMS_MachineSettings class MachineVariables array property.
-ms.date: 2016-09-20T00:00:00.0000000Z
+ms.date: 2016-09-20T00:00:00Z
 ms.subservice: sdk
 ms.topic: how-to
 ms.collection: tier3
-locale: en-us
 document_id: 295ee8fc-9a14-a3e7-b382-a2f35da2016f
 document_version_independent_id: 56f051ba-46dd-3e3d-cd82-a7a48e1f6f36
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/develop/osd/how-to-create-a-computer-variable.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/develop/osd/how-to-create-a-computer-variable
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/develop/osd/how-to-create-a-computer-variable.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4c50f262-d533-4ba4-9d4a-08899ec3a3d1
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a8c83be-f1de-4e90-bde0-bd097999a60c
-platformId: 2be5c3fb-c7e8-36d2-c4aa-7aface94c264
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/develop/osd/how-to-create-a-computer-variable.md
 ---
 
-# Create a Computer Variable - Configuration Manager | Microsoft Learn
+# Create a Computer Variable - Configuration Manager
 
 You create a computer variable for a computer that is running Configuration Manager by adding instances of [SMS_MachineVariable](../reference/osd/sms_machinevariable-server-wmi-class) to the [SMS_MachineSettings](../reference/osd/sms_machinesettings-server-wmi-class) class `MachineVariables` array property.
 

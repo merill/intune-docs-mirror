@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Operating system deployment views - Configuration Manager | Microsoft Learn
+description: Information about boot image packages, computer association state migrations, and operating system image packages.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/develop/core/understand/sqlviews/operating-system-deployment-views-configuration-manager
+platformId: 90fa9550-65d7-a29d-dba9-a8a0aac56365
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -15,35 +18,27 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: Information about boot image packages, computer association state migrations, and operating system image packages.
-ms.date: 2019-04-30T00:00:00.0000000Z
+ms.date: 2019-04-30T00:00:00Z
 ms.subservice: sdk
 ms.topic: reference
 ms.collection: tier3
-locale: en-us
 document_id: a0b71cd1-bf44-eb3c-4a5e-50ca1e64d208
 document_version_independent_id: fb9d58bf-87b7-0c52-8847-da354569f48f
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/develop/core/understand/sqlviews/operating-system-deployment-views-configuration-manager.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/develop/core/understand/sqlviews/operating-system-deployment-views-configuration-manager
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/develop/core/understand/sqlviews/operating-system-deployment-views-configuration-manager.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4c50f262-d533-4ba4-9d4a-08899ec3a3d1
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a8c83be-f1de-4e90-bde0-bd097999a60c
-platformId: 90fa9550-65d7-a29d-dba9-a8a0aac56365
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/develop/core/understand/sqlviews/operating-system-deployment-views-configuration-manager.md
 ---
 
-# Operating system deployment views - Configuration Manager | Microsoft Learn
+# Operating system deployment views - Configuration Manager
 
 The Configuration Manager operating system deployment views contain information about boot image packages, computer association state migrations, operating system image packages, task sequences, driver packages, and so on. There is also a status view that contains information about the status of task sequence steps.
 

@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Toolkit reference - Microsoft Deployment Toolkit (MDT) Support Files - Configuration Manager | Microsoft Learn
+description: Reference details for Microsoft Deployment Toolkit (MDT) Support Files
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/mdt/support-files
+platformId: 909cc671-13a1-9883-d22d-b5fed293a254
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -15,35 +18,27 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: Reference details for Microsoft Deployment Toolkit (MDT) Support Files
-ms.date: 2016-09-09T00:00:00.0000000Z
+ms.date: 2016-09-09T00:00:00Z
 ms.subservice: mdt
 ms.topic: reference
 ms.collection: tier3
-locale: en-us
 document_id: 1a50a42e-f00c-521a-7dbe-518df907c349
 document_version_independent_id: 1a50a42e-f00c-521a-7dbe-518df907c349
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/mdt/support-files.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/mdt/support-files
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/mdt/support-files.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e3e53a21-5c86-4f87-b1fb-893b77a777ba
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/383e0c27-53d0-4bef-b930-1e0b0ae37c07
-platformId: 909cc671-13a1-9883-d22d-b5fed293a254
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/mdt/support-files.md
 ---
 
-# Toolkit reference - Microsoft Deployment Toolkit (MDT) Support Files - Configuration Manager | Microsoft Learn
+# Toolkit reference - Microsoft Deployment Toolkit (MDT) Support Files - Configuration Manager
 
 The utilities and scripts used in LTI and ZTI deployments reference external configuration files to determine the process steps and configuration settings used during the deployment process.
 

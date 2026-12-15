@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Add a macOS DMG App to Microsoft Intune - Microsoft Intune | Microsoft Learn
+description: Add a macOS DMG app to Microsoft Intune.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/app-management/deployment/add-dmg-macos
+platformId: 56d23b7e-2458-0c9a-efc8-2ea3ec3904f5
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iye-ms
 ms.author: iye
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.collection:
@@ -14,35 +17,27 @@ ms.collection:
 - FocusArea_Apps_LOB
 - FocusArea_Apps_MacOS
 ms.subservice: apps
-description: Add a macOS DMG app to Microsoft Intune.
-ms.date: 2026-04-14T00:00:00.0000000Z
+ms.date: 2026-04-14T00:00:00Z
 ms.topic: how-to
 ai-usage: ai-assisted
-locale: en-us
 document_id: 160bcc67-5b7b-a4be-d600-1833d601b576
 document_version_independent_id: 160bcc67-5b7b-a4be-d600-1833d601b576
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/app-management/deployment/add-dmg-macos.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: app-management/deployment/add-dmg-macos
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/app-management/deployment/add-dmg-macos.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: 56d23b7e-2458-0c9a-efc8-2ea3ec3904f5
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/app-management/deployment/add-dmg-macos.md
 ---
 
-# Add a macOS DMG App to Microsoft Intune - Microsoft Intune | Microsoft Learn
+# Add a macOS DMG App to Microsoft Intune - Microsoft Intune
 
 Use the information in this article to help you add a macOS DMG app to Microsoft Intune. A DMG app is a disk image file that contains one or more applications within it. Many common applications for macOS are available in DMG format. For more information about how to create a disk image file, see [Apple's website](https://support.apple.com/guide/disk-utility/create-a-disk-image-dskutl11888/mac).
 

@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Antivirus exclusions - Configuration Manager | Microsoft Learn
+description: Learn about recommended antivirus exclusions for use when troubleshooting possible issues.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/core/plan-design/hierarchy/antivirus-exclusions
+platformId: 4e05c8e4-7992-5782-1a7b-edd5a45448c8
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -15,32 +18,28 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: Learn about recommended antivirus exclusions for use when troubleshooting possible issues.
-ms.date: 2019-10-31T00:00:00.0000000Z
+ms.date: 2019-10-31T00:00:00Z
 ms.subservice: core-infra
 ms.topic: article
 ROBOTS: NOINDEX
 ms.collection: tier3
-locale: en-us
 document_id: 5b3ecde4-8b90-2e50-0ab2-c06ee7be85af
 document_version_independent_id: cdaf2bd1-330c-db25-b702-a620397cdb2a
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/core/plan-design/hierarchy/antivirus-exclusions.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/core/plan-design/hierarchy/antivirus-exclusions
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/core/plan-design/hierarchy/antivirus-exclusions.md
-platformId: 4e05c8e4-7992-5782-1a7b-edd5a45448c8
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/core/plan-design/hierarchy/antivirus-exclusions.md
 ---
 
-# Antivirus exclusions - Configuration Manager | Microsoft Learn
+# Antivirus exclusions - Configuration Manager
 
 *Applies to: Configuration Manager (current branch)*
 

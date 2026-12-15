@@ -1,48 +1,41 @@
 ---
-layout: Conceptual
 title: Create and Deploy App Protection Policies - Microsoft Intune | Microsoft Learn
+description: Create and assign Microsoft Intune app protection policies for iOS/iPadOS and Android apps. Learn how to secure work data on managed and unmanaged devices.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/app-management/protection/create-policy
+platformId: 1d66f354-bbe1-d499-d4e4-1c0027a1b440
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: c-demello
 ms.author: cdemello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.collection:
 - M365-identity-device-management
 - FocusArea_Apps_Protect
 ms.subservice: apps
-description: Create and assign Microsoft Intune app protection policies for iOS/iPadOS and Android apps. Learn how to secure work data on managed and unmanaged devices.
-ms.date: 2026-11-16T00:00:00.0000000Z
+ms.date: 2026-11-16T00:00:00Z
 ms.topic: how-to
 ms.reviewer: beflamm
-locale: en-us
 document_id: 4c025bda-a818-b76a-412e-be1db74170fc
 document_version_independent_id: 4c025bda-a818-b76a-412e-be1db74170fc
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/app-management/protection/create-policy.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: app-management/protection/create-policy
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/app-management/protection/create-policy.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: 1d66f354-bbe1-d499-d4e4-1c0027a1b440
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/app-management/protection/create-policy.md
 ---
 
-# Create and Deploy App Protection Policies - Microsoft Intune | Microsoft Learn
+# Create and Deploy App Protection Policies - Microsoft Intune
 
 Learn how to create and assign Microsoft Intune app protection policies for users of your organization. This article also describes how to make changes to existing policies.
 

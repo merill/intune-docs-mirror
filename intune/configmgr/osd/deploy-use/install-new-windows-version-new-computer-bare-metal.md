@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Install Windows on a new computer - Configuration Manager | Microsoft Learn
+description: Use Configuration Manager to install an operating system on a new computer (bare metal) by using PXE, OEM, or stand-alone media.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/osd/deploy-use/install-new-windows-version-new-computer-bare-metal
+platformId: 4a3100e2-5765-afe7-9564-97e8ff76122f
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -15,37 +18,27 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: Use Configuration Manager to install an operating system on a new computer (bare metal) by using PXE, OEM, or stand-alone media.
-ms.date: 2017-01-23T00:00:00.0000000Z
+ms.date: 2017-01-23T00:00:00Z
 ms.subservice: osd
 ms.topic: how-to
 ms.collection: tier3
-locale: en-us
 document_id: 22e9101d-5f64-c1fd-cfa3-aa8e5b63c98f
 document_version_independent_id: 4a9ceff5-a7eb-c46c-7433-59ac51bfca60
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/osd/deploy-use/install-new-windows-version-new-computer-bare-metal.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/osd/deploy-use/install-new-windows-version-new-computer-bare-metal
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/osd/deploy-use/install-new-windows-version-new-computer-bare-metal.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4c50f262-d533-4ba4-9d4a-08899ec3a3d1
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a8c83be-f1de-4e90-bde0-bd097999a60c
-platformId: 4a3100e2-5765-afe7-9564-97e8ff76122f
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/osd/deploy-use/install-new-windows-version-new-computer-bare-metal.md
 ---
 
-# Install Windows on a new computer - Configuration Manager | Microsoft Learn
+# Install Windows on a new computer - Configuration Manager
 
 *Applies to: Configuration Manager (current branch)*
 

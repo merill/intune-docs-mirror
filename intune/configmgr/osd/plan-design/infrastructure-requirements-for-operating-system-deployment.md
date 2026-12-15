@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: OSD infrastructure requirements - Configuration Manager | Microsoft Learn
+description: Learn the external and product dependencies and requirements for OS deployment in Configuration Manager
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/osd/plan-design/infrastructure-requirements-for-operating-system-deployment
+platformId: 391c2756-d5f1-a4b9-07c8-a07356fa1fc8
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -15,37 +18,27 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: Learn the external and product dependencies and requirements for OS deployment in Configuration Manager
-ms.date: 2021-09-08T00:00:00.0000000Z
+ms.date: 2021-09-08T00:00:00Z
 ms.subservice: osd
 ms.topic: install-set-up-deploy
 ms.collection: tier3
-locale: en-us
 document_id: 6dfe68a2-a99f-0b41-bd9a-9cc916e02076
 document_version_independent_id: b862a3e8-7605-23d6-60b8-5360bd5ba9cf
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/osd/plan-design/infrastructure-requirements-for-operating-system-deployment.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/osd/plan-design/infrastructure-requirements-for-operating-system-deployment
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/osd/plan-design/infrastructure-requirements-for-operating-system-deployment.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4c50f262-d533-4ba4-9d4a-08899ec3a3d1
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a8c83be-f1de-4e90-bde0-bd097999a60c
-platformId: 391c2756-d5f1-a4b9-07c8-a07356fa1fc8
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/osd/plan-design/infrastructure-requirements-for-operating-system-deployment.md
 ---
 
-# OSD infrastructure requirements - Configuration Manager | Microsoft Learn
+# OSD infrastructure requirements - Configuration Manager
 
 *Applies to: Configuration Manager (current branch)*
 

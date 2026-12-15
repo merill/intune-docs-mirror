@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: SMS_ConfigurationPlatform Class - Configuration Manager | Microsoft Learn
+description: The `SMS_ConfigurationPlatform` Windows Management Instrumentation (WMI) class is an SMS Provider server class, in Configuration Manager, that represents supported operating system platforms as configuration items and is referenced by other configuration items to define operating system applicability conditions.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/develop/reference/compliance/sms_configurationplatform-server-wmi-class
+platformId: fd861506-738f-9790-e820-6e084139c6d0
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -15,35 +18,27 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: The `SMS_ConfigurationPlatform` Windows Management Instrumentation (WMI) class is an SMS Provider server class, in Configuration Manager, that represents supported operating system platforms as configuration items and is referenced by other configuration items to define operating system applicability conditions.
-ms.date: 2016-09-20T00:00:00.0000000Z
+ms.date: 2016-09-20T00:00:00Z
 ms.subservice: sdk
 ms.topic: reference
 ms.collection: tier3
-locale: en-us
 document_id: 05a78afb-3712-49e0-fc44-34b9e036d9af
 document_version_independent_id: 41e2beb2-48aa-aa51-6189-ee3f46330b71
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/develop/reference/compliance/sms_configurationplatform-server-wmi-class.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/develop/reference/compliance/sms_configurationplatform-server-wmi-class
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/develop/reference/compliance/sms_configurationplatform-server-wmi-class.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: fd861506-738f-9790-e820-6e084139c6d0
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/develop/reference/compliance/sms_configurationplatform-server-wmi-class.md
 ---
 
-# SMS_ConfigurationPlatform Class - Configuration Manager | Microsoft Learn
+# SMS_ConfigurationPlatform Class - Configuration Manager
 
 The `SMS_ConfigurationPlatform` Windows Management Instrumentation (WMI) class is an SMS Provider server class, in Configuration Manager, that represents supported operating system platforms as configuration items and is referenced by other configuration items to define operating system applicability conditions.
 

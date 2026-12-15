@@ -1,49 +1,39 @@
 ---
-layout: Conceptual
 title: App Protection Policies for Extensions - Microsoft Intune | Microsoft Learn
+description: This topic describes the app protection policy (APP) for extensions.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/app-management/protection/policy-extensions
+platformId: 8c495372-2635-b583-5b0f-810bc80e5413
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: c-demello
 ms.author: cdemello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
-ms.collection:
-- M365-identity-device-management
+ms.collection: M365-identity-device-management
 ms.subservice: apps
-description: This topic describes the app protection policy (APP) for extensions.
-ms.date: 2025-01-06T00:00:00.0000000Z
+ms.date: 2025-01-06T00:00:00Z
 ms.topic: article
 ms.reviewer: demerson
-locale: en-us
 document_id: db194e9e-9ba8-ac76-ac34-0db6456b206e
 document_version_independent_id: db194e9e-9ba8-ac76-ac34-0db6456b206e
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/app-management/protection/policy-extensions.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: app-management/protection/policy-extensions
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/app-management/protection/policy-extensions.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/3e34b70d-bca0-4369-a01b-71d1edfd427b
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/aec7dc3e-0dad-4b82-accf-63218d8767d5
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8ca32b3f-fa14-46df-b09a-9c4a591d6396
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f260444a-7ec6-4768-8e41-ad2438092724
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: 8c495372-2635-b583-5b0f-810bc80e5413
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/app-management/protection/policy-extensions.md
 ---
 
-# App Protection Policies for Extensions - Microsoft Intune | Microsoft Learn
+# App Protection Policies for Extensions - Microsoft Intune
 
 This article describes app protection policies for extensions in Microsoft Intune.
 

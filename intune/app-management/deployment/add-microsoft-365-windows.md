@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Add Microsoft 365 Apps to Windows Devices Using Microsoft Intune - Microsoft Intune | Microsoft Learn
+description: Learn how you can use Microsoft Intune to install Microsoft 365 apps on Windows devices.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/app-management/deployment/add-microsoft-365-windows
+platformId: 14ad6ae2-7da8-09e6-f7ae-c7400d55393f
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: hafarz
 ms.author: hafarz
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.collection:
@@ -13,38 +16,26 @@ ms.collection:
 - Windows
 - FocusArea_Apps_Add
 ms.subservice: apps
-description: Learn how you can use Microsoft Intune to install Microsoft 365 apps on Windows devices.
-ms.date: 2026-04-23T00:00:00.0000000Z
+ms.date: 2026-04-23T00:00:00Z
 ms.topic: how-to
-locale: en-us
 document_id: a345060c-a686-3c85-cb6b-e97d01e1992d
 document_version_independent_id: a345060c-a686-3c85-cb6b-e97d01e1992d
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/app-management/deployment/add-microsoft-365-windows.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: app-management/deployment/add-microsoft-365-windows
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/app-management/deployment/add-microsoft-365-windows.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e2c9f30c-00ec-44c0-846c-b20dbfb3283f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/e93f3d5f-c77d-4365-a7fb-c9f2234416c7
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/702271fe-87d7-4493-828b-2d6fde3de8ab
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://authoring-docs-microsoft.poolparty.biz/devrel/62e8d07a-cc62-4934-b30b-e168a571e51d
-platformId: 14ad6ae2-7da8-09e6-f7ae-c7400d55393f
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/app-management/deployment/add-microsoft-365-windows.md
 ---
 
-# Add Microsoft 365 Apps to Windows Devices Using Microsoft Intune - Microsoft Intune | Microsoft Learn
+# Add Microsoft 365 Apps to Windows Devices Using Microsoft Intune - Microsoft Intune
 
 Before you can assign, monitor, configure, or protect apps, you must add them to Intune. One of the available [app types](./#app-types-in-microsoft-intune) is Microsoft 365 apps for Windows devices. By selecting this app type in Intune, you can assign and install Microsoft 365 apps to devices you manage that run Windows. You can also assign and install apps for the Microsoft Project Online desktop client and Microsoft Visio Online Plan 2, if you own licenses for them. The available Microsoft 365 apps are displayed as a single entry in the list of apps in the [Microsoft Intune admin center](https://go.microsoft.com/fwlink/?linkid=2109431).
 

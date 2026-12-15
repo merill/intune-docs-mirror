@@ -1,42 +1,37 @@
 ---
-layout: Conceptual
 title: Device Timeline Report - Microsoft Intune | Microsoft Learn
+description: Use the device timeline report in Intune to review device event history, identify issues faster, and correlate incidents to start troubleshooting now.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/advanced-analytics/device-timeline
+platformId: 1b7ade21-9e0e-1c62-bc63-2ca8b1cc9b0d
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: dagerrit
 ms.author: dagerrit
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.subservice: suite
-description: Use the device timeline report in Intune to review device event history, identify issues faster, and correlate incidents to start troubleshooting now.
-ms.date: 2026-03-24T00:00:00.0000000Z
+ms.date: 2026-03-24T00:00:00Z
 ms.topic: concept-article
-locale: en-us
 document_id: 3beecbfb-dd35-ea18-631f-899524e51112
 document_version_independent_id: 3beecbfb-dd35-ea18-631f-899524e51112
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/advanced-analytics/device-timeline.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: advanced-analytics/device-timeline
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/advanced-analytics/device-timeline.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: 1b7ade21-9e0e-1c62-bc63-2ca8b1cc9b0d
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/advanced-analytics/device-timeline.md
 ---
 
-# Device Timeline Report - Microsoft Intune | Microsoft Learn
+# Device Timeline Report - Microsoft Intune
 
 The device timeline allows you to see a history of events that have occurred on a specific device.
 

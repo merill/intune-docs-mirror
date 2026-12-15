@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Customize the self-service portal - Configuration Manager | Microsoft Learn
+description: Add custom organization-specific information to the BitLocker management self-service portal
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/protect/deploy-use/bitlocker/customize-self-service-portal
+platformId: 75f43f42-0c08-d52b-41a8-54e69e2a2ce9
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: aanavath
 ms.author: aanavath
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -15,39 +18,27 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: Add custom organization-specific information to the BitLocker management self-service portal
-ms.date: 2019-11-29T00:00:00.0000000Z
+ms.date: 2019-11-29T00:00:00Z
 ms.subservice: protect
 ms.topic: how-to
 ms.collection: tier3
-locale: en-us
 document_id: d550baa2-b078-a632-1765-852aeaab3a1e
 document_version_independent_id: e4f78533-cc66-34fb-5267-dff4d3887f45
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/protect/deploy-use/bitlocker/customize-self-service-portal.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/protect/deploy-use/bitlocker/customize-self-service-portal
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/protect/deploy-use/bitlocker/customize-self-service-portal.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c6f99e62-1cf6-4b71-af9b-649b05f80cce
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4c50f262-d533-4ba4-9d4a-08899ec3a3d1
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/43ab1a66-ffe1-45dd-a4cb-6580218ef802
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3f56b378-07a9-4fa1-afe8-9889fdc77628
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a8c83be-f1de-4e90-bde0-bd097999a60c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bbc4fbf6-70c4-4d12-b47f-9360080c4977
-platformId: 75f43f42-0c08-d52b-41a8-54e69e2a2ce9
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/protect/deploy-use/bitlocker/customize-self-service-portal.md
 ---
 
-# Customize the self-service portal - Configuration Manager | Microsoft Learn
+# Customize the self-service portal - Configuration Manager
 
 *Applies to: Configuration Manager (current branch)*
 

@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Configure certificate infrastructure - Configuration Manager | Microsoft Learn
+description: Learn how to configure certificate enrollment in Configuration Manager.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/protect/deploy-use/certificate-infrastructure
+platformId: 4743ea51-9e5f-b86f-6221-ff7e4a647059
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -15,35 +18,27 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: Learn how to configure certificate enrollment in Configuration Manager.
-ms.date: 2022-03-29T00:00:00.0000000Z
+ms.date: 2022-03-29T00:00:00Z
 ms.subservice: protect
 ms.topic: how-to
 ms.collection: tier3
-locale: en-us
 document_id: 5aae6da4-399c-188f-535f-5209036bfd5f
 document_version_independent_id: ace2e858-ccc3-466a-8732-248debfd4859
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/protect/deploy-use/certificate-infrastructure.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/protect/deploy-use/certificate-infrastructure
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/protect/deploy-use/certificate-infrastructure.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4c50f262-d533-4ba4-9d4a-08899ec3a3d1
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a8c83be-f1de-4e90-bde0-bd097999a60c
-platformId: 4743ea51-9e5f-b86f-6221-ff7e4a647059
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/protect/deploy-use/certificate-infrastructure.md
 ---
 
-# Configure certificate infrastructure - Configuration Manager | Microsoft Learn
+# Configure certificate infrastructure - Configuration Manager
 
 *Applies to: Configuration Manager (current branch)*
 

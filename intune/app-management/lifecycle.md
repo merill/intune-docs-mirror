@@ -1,46 +1,40 @@
 ---
-layout: Conceptual
 title: Overview of the App Lifecycle for Microsoft Intune - Microsoft Intune | Microsoft Learn
+description: Learn about the managed apps lifecycle in Microsoft Intune. The app lifecycle involves adding, deploying, configuring, protecting, and retiring apps.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/app-management/lifecycle
+platformId: f78e4569-16c1-c507-0097-955fd630b7d6
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
-ms.collection:
-- M365-identity-device-management
+ms.collection: M365-identity-device-management
 ms.subservice: apps
-description: Learn about the managed apps lifecycle in Microsoft Intune. The app lifecycle involves adding, deploying, configuring, protecting, and retiring apps.
-ms.date: 2025-11-18T00:00:00.0000000Z
+ms.date: 2025-11-18T00:00:00Z
 ms.topic: concept-article
 ms.reviewer: bryanke
 ms.custom: apps; get-started
-locale: en-us
 document_id: c9568e4b-98a9-a0c2-65d7-cf0f1bade27a
 document_version_independent_id: c9568e4b-98a9-a0c2-65d7-cf0f1bade27a
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/app-management/lifecycle.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: app-management/lifecycle
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/app-management/lifecycle.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: f78e4569-16c1-c507-0097-955fd630b7d6
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/app-management/lifecycle.md
 ---
 
-# Overview of the App Lifecycle for Microsoft Intune - Microsoft Intune | Microsoft Learn
+# Overview of the App Lifecycle for Microsoft Intune - Microsoft Intune
 
 The Microsoft Intune app lifecycle begins when an app is added and progresses through additional phases until you remove the app. By understanding these phases, you'll have the details you need to get started with app management in Intune.
 

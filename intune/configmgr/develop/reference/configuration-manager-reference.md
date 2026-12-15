@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Configuration Manager API reference - Configuration Manager | Microsoft Learn
+description: This reference contains detailed information about the Configuration Manager class schema, the Extended WMI Query Language (WQL), Named values and qualifiers, the Configuration Manager console libraries, and the managed SMS Provider library.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/develop/reference/configuration-manager-reference
+platformId: 3a3ebdc6-3bf2-8357-892a-5993960fba06
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -15,35 +18,27 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: This reference contains detailed information about the Configuration Manager class schema, the Extended WMI Query Language (WQL), Named values and qualifiers, the Configuration Manager console libraries, and the managed SMS Provider library.
-ms.date: 2019-08-02T00:00:00.0000000Z
+ms.date: 2019-08-02T00:00:00Z
 ms.subservice: sdk
 ms.topic: reference
 ms.collection: tier3
-locale: en-us
 document_id: 319cbaad-15d8-7bf5-0fd3-9ce3c89f645e
 document_version_independent_id: 657f049f-77be-0764-015a-3c0963b33c16
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/develop/reference/configuration-manager-reference.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/develop/reference/configuration-manager-reference
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/develop/reference/configuration-manager-reference.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4c50f262-d533-4ba4-9d4a-08899ec3a3d1
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a8c83be-f1de-4e90-bde0-bd097999a60c
-platformId: 3a3ebdc6-3bf2-8357-892a-5993960fba06
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/develop/reference/configuration-manager-reference.md
 ---
 
-# Configuration Manager API reference - Configuration Manager | Microsoft Learn
+# Configuration Manager API reference - Configuration Manager
 
 This reference contains detailed information about the following APIs:
 

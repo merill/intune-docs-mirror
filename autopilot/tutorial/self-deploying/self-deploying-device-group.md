@@ -1,7 +1,11 @@
 ---
-layout: Conceptual
 title: Windows Autopilot self-deploying mode - Step 4 of 6 - Create a device group | Microsoft Learn
+description: How to - Windows Autopilot self-deploying mode - Step 4 of 6 - Create a device group.
 canonicalUrl: https://learn.microsoft.com/en-us/autopilot/tutorial/self-deploying/self-deploying-device-group
+platformId: 64947180-ea47-b216-e9ab-df040ad1bcd3
+locale: en-us
+uhfHeaderId: MSDocsHeader-Windows
+page_type: conceptual
 author: madakeva
 ms.author: madakeva
 ms.service: windows-client
@@ -11,36 +15,25 @@ breadcrumb_path: /autopilot/breadcrumb/toc.json
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/ef1d6d38-fd1b-ec11-b6e7-0022481f8472
 feedback_system: Standard
 permissioned-type: public
-uhfHeaderId: MSDocsHeader-Windows
-description: How to - Windows Autopilot self-deploying mode - Step 4 of 6 - Create a device group.
-ms.date: 2025-06-13T00:00:00.0000000Z
+ms.date: 2025-06-13T00:00:00Z
 ms.topic: tutorial
-locale: en-us
 document_id: cba0cef2-edd9-bb9d-d759-e0eaf0979bd7
 document_version_independent_id: cba0cef2-edd9-bb9d-d759-e0eaf0979bd7
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/autopilot/tutorial/self-deploying/self-deploying-device-group.md
 site_name: Docs
 depot_name: MSDN.autopilot
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.autopilot/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: tutorial/self-deploying/self-deploying-device-group
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: autopilot/tutorial/self-deploying/self-deploying-device-group.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4b132a0c-342a-42eb-91ff-8159e1ed413d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68cb9039-df60-49b0-8ef8-89ad96497f63
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f2b71146-ce8e-46a8-9965-8aa8b3aa8235
-- https://authoring-docs-microsoft.poolparty.biz/devrel/725b6df3-93e8-472d-834e-e7e0d2953d35
-platformId: 64947180-ea47-b216-e9ab-df040ad1bcd3
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/autopilot/tutorial/self-deploying/self-deploying-device-group.md
 ---
 
-# Windows Autopilot self-deploying mode - Step 4 of 6 - Create a device group | Microsoft Learn
+# Windows Autopilot self-deploying mode - Step 4 of 6 - Create a device group
 
 Windows Autopilot self-deploying mode steps:
 

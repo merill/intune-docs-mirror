@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Bind Configuration Manager Data to a Form - Configuration Manager | Microsoft Learn
+description: In Configuration Manager, to bind console data to a property sheet, you use the DataBindings property of the property sheet's control class.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/develop/core/servers/console/how-to-bind-configuration-manager-data-to-a-form
+platformId: 35d1e414-7954-20d7-859c-ab07d300d2b3
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -15,37 +18,27 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-ms.date: 2016-09-20T00:00:00.0000000Z
-description: In Configuration Manager, to bind console data to a property sheet, you use the DataBindings property of the property sheet's control class.
+ms.date: 2016-09-20T00:00:00Z
 ms.subservice: sdk
 ms.topic: how-to
 ms.collection: tier3
-locale: en-us
 document_id: 3a1c2623-0367-493f-344e-9011d6bf292b
 document_version_independent_id: c43dcf5d-34e9-d7fb-a97c-a9edb0cd3bc5
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/develop/core/servers/console/how-to-bind-configuration-manager-data-to-a-form.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/develop/core/servers/console/how-to-bind-configuration-manager-data-to-a-form
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/develop/core/servers/console/how-to-bind-configuration-manager-data-to-a-form.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4c50f262-d533-4ba4-9d4a-08899ec3a3d1
-- https://authoring-docs-microsoft.poolparty.biz/devrel/97159432-14a9-4307-a469-d2f2c75f0e33
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a8c83be-f1de-4e90-bde0-bd097999a60c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/50565c62-5f6b-4687-be38-323113c72c2e
-platformId: 35d1e414-7954-20d7-859c-ab07d300d2b3
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/develop/core/servers/console/how-to-bind-configuration-manager-data-to-a-form.md
 ---
 
-# Bind Configuration Manager Data to a Form - Configuration Manager | Microsoft Learn
+# Bind Configuration Manager Data to a Form - Configuration Manager
 
 In Configuration Manager, to bind Configuration Manager console data to a property sheet, you use the `DataBindings` property of the property sheet's control class.
 

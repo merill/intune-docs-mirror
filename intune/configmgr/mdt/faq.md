@@ -1,13 +1,16 @@
 ---
-layout: FAQ
 title: MDT FAQ - Configuration Manager | Microsoft Learn
+description: Frequently asked questions (FAQ) about the Microsoft Deployment Toolkit (MDT).
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/mdt/faq
-summary: >
-  <p>This article provides frequently asked questions (FAQ) about the Microsoft Deployment Toolkit (MDT). It assumes familiarity with MDT version concepts, features, and capabilities.</p>
+platformId: 1da9d72c-a3a7-7ac9-26e3-877f18a4fbcd
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: faq
+summary: <p>This article provides frequently asked questions (FAQ) about the Microsoft Deployment Toolkit (MDT). It assumes familiarity with MDT version concepts, features, and capabilities.</p>
+schema: FAQ
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -17,34 +20,25 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: Frequently asked questions (FAQ) about the Microsoft Deployment Toolkit (MDT).
-ms.date: 2021-10-05T00:00:00.0000000Z
+ms.date: 2021-10-05T00:00:00Z
 ms.subservice: mdt
 ms.topic: faq
 ms.collection: openauth
-locale: en-us
 document_id: 3462dde8-6aa3-93ec-a514-66a8b418eebb
 document_version_independent_id: 88f9929a-4ea6-cff8-884e-68ba72278333
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/mdt/faq.yml
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: faq
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/mdt/faq
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/mdt/faq.yml
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e3e53a21-5c86-4f87-b1fb-893b77a777ba
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/383e0c27-53d0-4bef-b930-1e0b0ae37c07
-platformId: 1da9d72c-a3a7-7ac9-26e3-877f18a4fbcd
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/mdt/faq.yml
 ---
 
-# MDT FAQ - Configuration Manager | Microsoft Learn
+# MDT FAQ - Configuration Manager
 
 This article provides frequently asked questions (FAQ) about the Microsoft Deployment Toolkit (MDT). It assumes familiarity with MDT version concepts, features, and capabilities.
 

@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Configure clients to use DNS publishing - Configuration Manager | Microsoft Learn
+description: Configure Configuration Manager client computers to find management points by using DNS publishing.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/core/clients/deploy/configure-client-computers-to-find-management-points-by-using-dns-publishing
+platformId: 6481ef00-e351-9b6b-21cf-d0e4291a1991
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -15,35 +18,27 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: Configure Configuration Manager client computers to find management points by using DNS publishing.
-ms.date: 2017-04-23T00:00:00.0000000Z
+ms.date: 2017-04-23T00:00:00Z
 ms.subservice: core-infra
 ms.topic: how-to
 ms.collection: tier3
-locale: en-us
 document_id: 66c55d8d-6ec7-5353-2be8-800a07e2e852
 document_version_independent_id: 748be005-0abe-eeb6-c7c6-fad151b4f78f
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/core/clients/deploy/configure-client-computers-to-find-management-points-by-using-dns-publishing.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/core/clients/deploy/configure-client-computers-to-find-management-points-by-using-dns-publishing
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/core/clients/deploy/configure-client-computers-to-find-management-points-by-using-dns-publishing.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4c50f262-d533-4ba4-9d4a-08899ec3a3d1
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a8c83be-f1de-4e90-bde0-bd097999a60c
-platformId: 6481ef00-e351-9b6b-21cf-d0e4291a1991
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/core/clients/deploy/configure-client-computers-to-find-management-points-by-using-dns-publishing.md
 ---
 
-# Configure clients to use DNS publishing - Configuration Manager | Microsoft Learn
+# Configure clients to use DNS publishing - Configuration Manager
 
 *Applies to: Configuration Manager (current branch)*
 

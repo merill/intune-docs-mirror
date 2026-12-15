@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Custom Actions - Configuration Manager | Microsoft Learn
+description: You can create custom actions that can be used with existing Configuration Manager actions.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/develop/osd/about-configuration-manager-custom-actions
+platformId: eac847d8-779c-3554-679a-f5f0f10ba83e
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -15,35 +18,27 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: You can create custom actions that can be used with existing Configuration Manager actions.
-ms.date: 2016-09-20T00:00:00.0000000Z
+ms.date: 2016-09-20T00:00:00Z
 ms.subservice: sdk
 ms.topic: concept-article
 ms.collection: tier3
-locale: en-us
 document_id: 561537da-7e09-328d-7c85-8a69a8cb1a9e
 document_version_independent_id: fb96a83a-4cf4-f607-62a7-4dbf7843b0c7
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/develop/osd/about-configuration-manager-custom-actions.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/develop/osd/about-configuration-manager-custom-actions
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/develop/osd/about-configuration-manager-custom-actions.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4c50f262-d533-4ba4-9d4a-08899ec3a3d1
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a8c83be-f1de-4e90-bde0-bd097999a60c
-platformId: eac847d8-779c-3554-679a-f5f0f10ba83e
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/develop/osd/about-configuration-manager-custom-actions.md
 ---
 
-# Custom Actions - Configuration Manager | Microsoft Learn
+# Custom Actions - Configuration Manager
 
 You can create custom actions that can be used with existing Configuration Manager actions.
 

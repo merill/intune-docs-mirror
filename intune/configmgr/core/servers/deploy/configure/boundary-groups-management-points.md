@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Boundary groups and management points - Configuration Manager | Microsoft Learn
+description: Understand how clients and management points behave with boundary groups.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/core/servers/deploy/configure/boundary-groups-management-points
+platformId: 0830ef00-590b-9281-0378-ba64b071cfd8
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -15,37 +18,27 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: Understand how clients and management points behave with boundary groups.
-ms.date: 2022-02-16T00:00:00.0000000Z
+ms.date: 2022-02-16T00:00:00Z
 ms.subservice: core-infra
 ms.topic: article
 ms.collection: tier3
-locale: en-us
 document_id: bc8d5fef-875f-a9cc-d11f-1a14c0659540
 document_version_independent_id: 421d7d3f-26f4-1552-4000-95d8ead24480
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/core/servers/deploy/configure/boundary-groups-management-points.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/core/servers/deploy/configure/boundary-groups-management-points
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/core/servers/deploy/configure/boundary-groups-management-points.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4c50f262-d533-4ba4-9d4a-08899ec3a3d1
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a8c83be-f1de-4e90-bde0-bd097999a60c
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: 0830ef00-590b-9281-0378-ba64b071cfd8
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/core/servers/deploy/configure/boundary-groups-management-points.md
 ---
 
-# Boundary groups and management points - Configuration Manager | Microsoft Learn
+# Boundary groups and management points - Configuration Manager
 
 *Applies to: Configuration Manager (current branch)*
 

@@ -1,7 +1,11 @@
 ---
-layout: Conceptual
 title: Enrollment for Microsoft Entra hybrid joined devices - Windows Autopilot | Microsoft Learn
+description: Use Windows Autopilot to enroll Microsoft Entra hybrid joined devices in Microsoft Intune.
 canonicalUrl: https://learn.microsoft.com/en-us/autopilot/windows-autopilot-hybrid
+platformId: f9597af6-b6ea-8a1d-5c5f-5d2a4054c906
+locale: en-us
+uhfHeaderId: MSDocsHeader-Windows
+page_type: conceptual
 author: madakeva
 ms.author: madakeva
 ms.service: windows-client
@@ -11,40 +15,26 @@ breadcrumb_path: /autopilot/breadcrumb/toc.json
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/ef1d6d38-fd1b-ec11-b6e7-0022481f8472
 feedback_system: Standard
 permissioned-type: public
-uhfHeaderId: MSDocsHeader-Windows
-description: Use Windows Autopilot to enroll Microsoft Entra hybrid joined devices in Microsoft Intune.
-ms.date: 2026-10-20T00:00:00.0000000Z
+ms.date: 2026-10-20T00:00:00Z
 ms.topic: how-to
-ms.collection:
-- M365-identity-device-management
-locale: en-us
+ms.collection: M365-identity-device-management
 document_id: 9a62cb17-4d43-66ac-229c-a663937c1953
 document_version_independent_id: 9a62cb17-4d43-66ac-229c-a663937c1953
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/autopilot/windows-autopilot-hybrid.md
 site_name: Docs
 depot_name: MSDN.autopilot
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.autopilot/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: windows-autopilot-hybrid
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: autopilot/windows-autopilot-hybrid.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/37da4cc9-0cfc-42a9-ba5e-805706b01ef8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3661fb96-d414-4a4e-b7ad-9370637790dd
-platformId: f9597af6-b6ea-8a1d-5c5f-5d2a4054c906
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/autopilot/windows-autopilot-hybrid.md
 ---
 
-# Enrollment for Microsoft Entra hybrid joined devices - Windows Autopilot | Microsoft Learn
+# Enrollment for Microsoft Entra hybrid joined devices - Windows Autopilot
 
 Important
 

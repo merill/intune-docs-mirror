@@ -1,51 +1,41 @@
 ---
-layout: Conceptual
 title: App Protection Policy Settings for Windows - Microsoft Intune | Microsoft Learn
+description: This article describes the app protection policy (APP) settings for MAM on Windows.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/app-management/protection/ref-settings-windows
+platformId: 8afd8e7e-1534-dabb-8886-3b2d43982c0a
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: c-demello
 ms.author: cdemello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
-ms.collection:
-- M365-identity-device-management
+ms.collection: M365-identity-device-management
 ms.subservice: apps
-description: This article describes the app protection policy (APP) settings for MAM on Windows.
-ms.date: 2026-11-13T00:00:00.0000000Z
+ms.date: 2026-11-13T00:00:00Z
 ms.topic: article
 ms.reviewer: demerson
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1032
-locale: en-us
 document_id: 152f3641-dbec-e656-a1bc-5691173483e0
 document_version_independent_id: 152f3641-dbec-e656-a1bc-5691173483e0
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/app-management/protection/ref-settings-windows.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: app-management/protection/ref-settings-windows
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/app-management/protection/ref-settings-windows.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: 8afd8e7e-1534-dabb-8886-3b2d43982c0a
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/app-management/protection/ref-settings-windows.md
 ---
 
-# App Protection Policy Settings for Windows - Microsoft Intune | Microsoft Learn
+# App Protection Policy Settings for Windows - Microsoft Intune
 
 This article describes app protection policy (APP) settings for Windows. The policy settings that are described can be [configured](create-policy) for an app protection policy on the **Settings** pane in the Intune admin center when you create a new policy.
 

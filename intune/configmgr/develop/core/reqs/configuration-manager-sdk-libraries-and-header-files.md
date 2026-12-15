@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: SDK libraries - Configuration Manager | Microsoft Learn
+description: Use Configuration Manager libraries when you write unmanaged applications.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/develop/core/reqs/configuration-manager-sdk-libraries-and-header-files
+platformId: 985ad24a-3111-b3e3-b88d-b3115f9021eb
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -15,35 +18,27 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: Use Configuration Manager libraries when you write unmanaged applications.
-ms.date: 2021-11-18T00:00:00.0000000Z
+ms.date: 2021-11-18T00:00:00Z
 ms.subservice: sdk
 ms.topic: article
 ms.collection: tier3
-locale: en-us
 document_id: 3a147d45-1e29-7fb2-031e-31d05b76b83f
 document_version_independent_id: 5a202ff3-0c8b-877f-7968-321cd196f1c4
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/develop/core/reqs/configuration-manager-sdk-libraries-and-header-files.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/develop/core/reqs/configuration-manager-sdk-libraries-and-header-files
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/develop/core/reqs/configuration-manager-sdk-libraries-and-header-files.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4c50f262-d533-4ba4-9d4a-08899ec3a3d1
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a8c83be-f1de-4e90-bde0-bd097999a60c
-platformId: 985ad24a-3111-b3e3-b88d-b3115f9021eb
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/develop/core/reqs/configuration-manager-sdk-libraries-and-header-files.md
 ---
 
-# SDK libraries - Configuration Manager | Microsoft Learn
+# SDK libraries - Configuration Manager
 
 In Configuration Manager, when you write unmanaged applications, you might have to include one or more of the following libraries. Use COM Interoperability to access COM objects from .NET Framework applications.
 

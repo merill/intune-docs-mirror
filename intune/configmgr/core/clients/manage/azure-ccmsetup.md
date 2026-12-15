@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Microsoft Entra authentication workflow - Configuration Manager | Microsoft Learn
+description: Details of the Configuration Manager client installation process on a Windows device with Microsoft Entra authentication.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/core/clients/manage/azure-ccmsetup
+platformId: 67daf155-62e3-a0f9-51d5-046fa0f2e513
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -15,37 +18,27 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: Details of the Configuration Manager client installation process on a Windows device with Microsoft Entra authentication.
-ms.date: 2022-02-16T00:00:00.0000000Z
+ms.date: 2022-02-16T00:00:00Z
 ms.subservice: core-infra
 ms.topic: reference
 ms.collection: tier3
-locale: en-us
 document_id: 1c3725e1-17a8-3e43-8912-cdfa8322b532
 document_version_independent_id: 3f777863-e1c9-c0c7-3762-0bbae61b86ab
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/core/clients/manage/azure-ccmsetup.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/core/clients/manage/azure-ccmsetup
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/core/clients/manage/azure-ccmsetup.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4c50f262-d533-4ba4-9d4a-08899ec3a3d1
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a8c83be-f1de-4e90-bde0-bd097999a60c
-platformId: 67daf155-62e3-a0f9-51d5-046fa0f2e513
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/core/clients/manage/azure-ccmsetup.md
 ---
 
-# Microsoft Entra authentication workflow - Configuration Manager | Microsoft Learn
+# Microsoft Entra authentication workflow - Configuration Manager
 
 *Applies to: Configuration Manager (current branch)*
 

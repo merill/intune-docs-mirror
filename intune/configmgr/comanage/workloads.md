@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Co-management Workloads - Configuration Manager | Microsoft Learn
+description: Co-management workloads let you shift compliance, Windows Update, and app management from Configuration Manager to Intune. Learn which workloads you can switch.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/comanage/workloads
+platformId: 497a8032-df41-2040-0b78-2632c034493a
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -15,39 +18,27 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: Co-management workloads let you shift compliance, Windows Update, and app management from Configuration Manager to Intune. Learn which workloads you can switch.
-ms.date: 2026-10-29T00:00:00.0000000Z
+ms.date: 2026-10-29T00:00:00Z
 ms.topic: article
 ms.subservice: co-management
 ms.collection: tier3
-locale: en-us
 document_id: 03000b95-a54a-d55c-6ea6-9202de578371
 document_version_independent_id: 3982a621-fd4b-d20a-6e2a-d600597f0cf8
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/comanage/workloads.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/comanage/workloads
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/comanage/workloads.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4c50f262-d533-4ba4-9d4a-08899ec3a3d1
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a8c83be-f1de-4e90-bde0-bd097999a60c
-platformId: 497a8032-df41-2040-0b78-2632c034493a
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/comanage/workloads.md
 ---
 
-# Co-management Workloads - Configuration Manager | Microsoft Learn
+# Co-management Workloads - Configuration Manager
 
 You don't have to switch any of the workloads. When you're ready, you can switch them individually, several at once, or all at the same time. Until you switch the workloads over to Intune, Configuration Manager continues to manage the workloads that you don't switch to Intune, along with all other features of Configuration Manager that co-management doesn't support.
 

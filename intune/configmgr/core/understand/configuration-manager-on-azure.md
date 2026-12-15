@@ -1,15 +1,16 @@
 ---
-layout: FAQ
 title: Configuration Manager on Azure FAQ - Configuration Manager | Microsoft Learn
+description: Frequently asked questions about using Configuration Manager on an Azure environment.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/core/understand/configuration-manager-on-azure
-summary: >
-  <p><em>Applies to: Configuration Manager (current branch)</em></p>
-
-  <p>These frequently asked questions (FAQ) about Configuration Manager on Microsoft Azure can help you understand when to use it and how to configure it.</p>
+platformId: 01d056a4-d2df-18de-ed96-403cbd174618
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: faq
+summary: "<p><em>Applies to: Configuration Manager (current branch)</em></p>\n<p>These frequently asked questions (FAQ) about Configuration Manager on Microsoft Azure can help you understand when to use it and how to configure it.</p>"
+schema: FAQ
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -19,35 +20,24 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: Frequently asked questions about using Configuration Manager on an Azure environment.
-ms.date: 2021-07-23T00:00:00.0000000Z
+ms.date: 2021-07-23T00:00:00Z
 ms.subservice: core-infra
 ms.topic: faq
-locale: en-us
 document_id: c839c644-12fe-b28c-f269-d833f1d8532b
 document_version_independent_id: 2c974db5-592d-0736-e211-dcb762f3527c
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/core/understand/configuration-manager-on-azure.yml
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: faq
 toc_rel: ../toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/core/understand/configuration-manager-on-azure
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/core/understand/configuration-manager-on-azure.yml
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4c50f262-d533-4ba4-9d4a-08899ec3a3d1
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a8c83be-f1de-4e90-bde0-bd097999a60c
-platformId: 01d056a4-d2df-18de-ed96-403cbd174618
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/core/understand/configuration-manager-on-azure.yml
 ---
 
-# Configuration Manager on Azure FAQ - Configuration Manager | Microsoft Learn
+# Configuration Manager on Azure FAQ - Configuration Manager
 
 *Applies to: Configuration Manager (current branch)*
 

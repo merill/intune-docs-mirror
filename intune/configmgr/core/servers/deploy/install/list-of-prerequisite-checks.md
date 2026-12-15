@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Prerequisite checks - Configuration Manager | Microsoft Learn
+description: Reference of the specific prerequisite checks for Configuration Manager updates.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/core/servers/deploy/install/list-of-prerequisite-checks
+platformId: b7396281-b470-5007-939a-4914fa57142d
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -15,39 +18,27 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: Reference of the specific prerequisite checks for Configuration Manager updates.
-ms.date: 2026-09-14T00:00:00.0000000Z
+ms.date: 2026-09-14T00:00:00Z
 ms.subservice: core-infra
 ms.topic: reference
 ms.collection: tier3
-locale: en-us
 document_id: cc1a8434-edaa-fb23-492a-62e7b1c04f08
 document_version_independent_id: db6b1c4d-064b-982d-bcaf-8749104713e0
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/core/servers/deploy/install/list-of-prerequisite-checks.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/core/servers/deploy/install/list-of-prerequisite-checks
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/core/servers/deploy/install/list-of-prerequisite-checks.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cbe4ca68-43ac-4375-aba5-5945a6394c20
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4c50f262-d533-4ba4-9d4a-08899ec3a3d1
-- https://authoring-docs-microsoft.poolparty.biz/devrel/7696cda6-0510-47f6-8302-71bb5d2e28cf
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/ced846cc-6a3c-4c8f-9dfb-3de0e90e2742
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a8c83be-f1de-4e90-bde0-bd097999a60c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/69c76c32-967e-4c65-b89a-74cc527db725
-platformId: b7396281-b470-5007-939a-4914fa57142d
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/core/servers/deploy/install/list-of-prerequisite-checks.md
 ---
 
-# Prerequisite checks - Configuration Manager | Microsoft Learn
+# Prerequisite checks - Configuration Manager
 
 *Applies to: Configuration Manager (current branch)*
 

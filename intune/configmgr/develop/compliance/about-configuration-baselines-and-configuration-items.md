@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: About Configuration Baselines and Items - Configuration Manager | Microsoft Learn
+description: In Configuration Manager, baselines are used to define the configuration of a product or system that is established at a specific point in time.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/develop/compliance/about-configuration-baselines-and-configuration-items
+platformId: 40a8d45e-c704-cede-b19a-8d71fd6c2d84
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -15,35 +18,27 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: In Configuration Manager, baselines are used to define the configuration of a product or system that is established at a specific point in time.
-ms.date: 2016-09-20T00:00:00.0000000Z
+ms.date: 2016-09-20T00:00:00Z
 ms.subservice: sdk
 ms.topic: article
 ms.collection: tier3
-locale: en-us
 document_id: 5e3a0293-bcd4-05db-78c0-ecd653d593bf
 document_version_independent_id: b386cc29-a376-ea5c-13d9-35afc22f01a8
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/develop/compliance/about-configuration-baselines-and-configuration-items.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/develop/compliance/about-configuration-baselines-and-configuration-items
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/develop/compliance/about-configuration-baselines-and-configuration-items.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4c50f262-d533-4ba4-9d4a-08899ec3a3d1
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a8c83be-f1de-4e90-bde0-bd097999a60c
-platformId: 40a8d45e-c704-cede-b19a-8d71fd6c2d84
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/develop/compliance/about-configuration-baselines-and-configuration-items.md
 ---
 
-# About Configuration Baselines and Items - Configuration Manager | Microsoft Learn
+# About Configuration Baselines and Items - Configuration Manager
 
 In Configuration Manager, baselines are used to define the configuration of a product or system that is established at a specific point in time. Configuration baselines in Configuration Manager contain a defined set of desired configurations that are evaluated for compliance as a group.
 

@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Client deployment planning - Configuration Manager | Microsoft Learn
+description: Plan to deploy clients and prepare the infrastructure in Configuration Manager.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/core/clients/deploy/plan/planning-considerations-for-deploying-clients
+platformId: a277af10-2dc2-6cd5-e5ba-5f530c9bda68
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -15,35 +18,27 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: Plan to deploy clients and prepare the infrastructure in Configuration Manager.
-ms.date: 2017-04-23T00:00:00.0000000Z
+ms.date: 2017-04-23T00:00:00Z
 ms.subservice: core-infra
 ms.topic: install-set-up-deploy
 ms.collection: tier3
-locale: en-us
 document_id: 743fd883-0a7a-5ba9-421b-1f92c8fb7119
 document_version_independent_id: 258377c3-24fd-18bf-a48b-3d2443471138
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/core/clients/deploy/plan/planning-considerations-for-deploying-clients.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/core/clients/deploy/plan/planning-considerations-for-deploying-clients
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/core/clients/deploy/plan/planning-considerations-for-deploying-clients.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4c50f262-d533-4ba4-9d4a-08899ec3a3d1
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a8c83be-f1de-4e90-bde0-bd097999a60c
-platformId: a277af10-2dc2-6cd5-e5ba-5f530c9bda68
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/core/clients/deploy/plan/planning-considerations-for-deploying-clients.md
 ---
 
-# Client deployment planning - Configuration Manager | Microsoft Learn
+# Client deployment planning - Configuration Manager
 
 *Applies to: Configuration Manager (current branch)*
 

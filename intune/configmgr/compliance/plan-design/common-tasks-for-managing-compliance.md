@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Common tasks for managing compliance - Configuration Manager | Microsoft Learn
+description: Learn how to use compliance settings in Configuration Manager.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/compliance/plan-design/common-tasks-for-managing-compliance
+platformId: b9242062-deb4-f277-6ac3-360d1dba7547
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -15,35 +18,27 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: Learn how to use compliance settings in Configuration Manager.
-ms.date: 2016-10-06T00:00:00.0000000Z
+ms.date: 2016-10-06T00:00:00Z
 ms.subservice: compliance
 ms.topic: article
 ms.collection: tier3
-locale: en-us
 document_id: 12f1aba9-1f73-9ee1-a5db-08740ddf943c
 document_version_independent_id: a75cba8e-28a8-dcaa-8a4b-c648f415a69c
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/compliance/plan-design/common-tasks-for-managing-compliance.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/compliance/plan-design/common-tasks-for-managing-compliance
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/compliance/plan-design/common-tasks-for-managing-compliance.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4c50f262-d533-4ba4-9d4a-08899ec3a3d1
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a8c83be-f1de-4e90-bde0-bd097999a60c
-platformId: b9242062-deb4-f277-6ac3-360d1dba7547
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/compliance/plan-design/common-tasks-for-managing-compliance.md
 ---
 
-# Common tasks for managing compliance - Configuration Manager | Microsoft Learn
+# Common tasks for managing compliance - Configuration Manager
 
 *Applies to: Configuration Manager (current branch)*
 

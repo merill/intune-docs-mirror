@@ -1,45 +1,40 @@
 ---
-layout: Conceptual
 title: Manage Volume-Purchased iOS/iPadOS eBooks - Microsoft Intune | Microsoft Learn
+description: Learn how to sync books you purchased in volume from the iOS store with Intune. You can then manage and track usage.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/app-management/deployment/manage-ebooks-ios
+platformId: bcb09849-5c42-aa51-533f-5cbc63c99bda
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: beflamm
 ms.author: beflamm
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.collection:
 - M365-identity-device-management
 - iOS/iPadOS
 ms.subservice: apps
-description: Learn how to sync books you purchased in volume from the iOS store with Intune. You can then manage and track usage.
-ms.date: 2025-07-31T00:00:00.0000000Z
+ms.date: 2025-07-31T00:00:00Z
 ms.topic: how-to
-locale: en-us
 document_id: 5f3506c6-802a-b655-ae3d-a08ba56b161b
 document_version_independent_id: 5f3506c6-802a-b655-ae3d-a08ba56b161b
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/app-management/deployment/manage-ebooks-ios.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: app-management/deployment/manage-ebooks-ios
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/app-management/deployment/manage-ebooks-ios.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: bcb09849-5c42-aa51-533f-5cbc63c99bda
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/app-management/deployment/manage-ebooks-ios.md
 ---
 
-# Manage Volume-Purchased iOS/iPadOS eBooks - Microsoft Intune | Microsoft Learn
+# Manage Volume-Purchased iOS/iPadOS eBooks - Microsoft Intune
 
 The Apple Volume Purchase Program (VPP) lets you purchase multiple licenses for a book that you want to distribute to users in your company. You can distribute books from the Business, or Education stores.
 

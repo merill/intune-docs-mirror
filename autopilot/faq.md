@@ -1,19 +1,13 @@
 ---
-layout: FAQ
 title: Windows Autopilot FAQ | Microsoft Learn
+description: This article provides OEMs, partners, administrators, and end users with answers to some frequently asked questions about deploying Windows with Windows Autopilot.
 canonicalUrl: https://learn.microsoft.com/en-us/autopilot/faq
-summary: >
-  <p><strong>Applies to:</strong></p>
-
-  <ul>
-
-  <li><a href="/windows/release-health/supported-versions-windows-client#windows-11-supported-versions">Windows 11</a>.</li>
-
-  <li><a href="/windows/release-health/supported-versions-windows-client#windows-10-supported-versions">Windows 10</a>.</li>
-
-  </ul>
-
-  <p>This article provides OEMs, partners, administrators, and end users with answers to some frequently asked questions about deploying Windows with Windows Autopilot.</p>
+platformId: c8a408f5-215f-9fb0-9004-0105233491fa
+locale: en-us
+uhfHeaderId: MSDocsHeader-Windows
+page_type: faq
+summary: "<p><strong>Applies to:</strong></p>\n<ul>\n<li><a href=\"/windows/release-health/supported-versions-windows-client#windows-11-supported-versions\">Windows 11</a>.</li>\n<li><a href=\"/windows/release-health/supported-versions-windows-client#windows-10-supported-versions\">Windows 10</a>.</li>\n</ul>\n<p>This article provides OEMs, partners, administrators, and end users with answers to some frequently asked questions about deploying Windows with Windows Autopilot.</p>"
+schema: FAQ
 author: madakeva
 ms.author: madakeva
 ms.service: windows-client
@@ -23,35 +17,24 @@ breadcrumb_path: /autopilot/breadcrumb/toc.json
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/ef1d6d38-fd1b-ec11-b6e7-0022481f8472
 feedback_system: Standard
 permissioned-type: public
-uhfHeaderId: MSDocsHeader-Windows
-description: This article provides OEMs, partners, administrators, and end users with answers to some frequently asked questions about deploying Windows with Windows Autopilot.
-ms.date: 2025-03-28T00:00:00.0000000Z
-ms.collection:
-- M365-modern-desktop
+ms.date: 2025-03-28T00:00:00Z
+ms.collection: M365-modern-desktop
 ms.topic: faq
-locale: en-us
 document_id: 18f7b14f-7aeb-a850-717a-c5e13ffa4b2e
 document_version_independent_id: 18f7b14f-7aeb-a850-717a-c5e13ffa4b2e
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/autopilot/faq.yml
 site_name: Docs
 depot_name: MSDN.autopilot
-page_type: faq
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: faq
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: autopilot/faq.yml
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4b132a0c-342a-42eb-91ff-8159e1ed413d
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f2b71146-ce8e-46a8-9965-8aa8b3aa8235
-platformId: c8a408f5-215f-9fb0-9004-0105233491fa
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/autopilot/faq.yml
 ---
 
-# Windows Autopilot FAQ | Microsoft Learn
+# Windows Autopilot FAQ
 
 **Applies to:**
 

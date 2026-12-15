@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: How to enroll with Windows Autopilot - Configuration Manager | Microsoft Learn
+description: Enable clients to enroll with co-management when they provision with Windows Autopilot.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/comanage/autopilot-enrollment
+platformId: e797507a-594d-d40b-794d-57d4ff2e26dc
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -15,39 +18,27 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: Enable clients to enroll with co-management when they provision with Windows Autopilot.
-ms.date: 2022-05-18T00:00:00.0000000Z
+ms.date: 2022-05-18T00:00:00Z
 ms.subservice: co-management
 ms.topic: how-to
 ms.collection: tier3
-locale: en-us
 document_id: d357b7c2-6e7c-eb8b-2912-703829a70581
 document_version_independent_id: d357b7c2-6e7c-eb8b-2912-703829a70581
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/comanage/autopilot-enrollment.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/comanage/autopilot-enrollment
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/comanage/autopilot-enrollment.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4b132a0c-342a-42eb-91ff-8159e1ed413d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4c50f262-d533-4ba4-9d4a-08899ec3a3d1
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f2b71146-ce8e-46a8-9965-8aa8b3aa8235
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a8c83be-f1de-4e90-bde0-bd097999a60c
-platformId: e797507a-594d-d40b-794d-57d4ff2e26dc
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/comanage/autopilot-enrollment.md
 ---
 
-# How to enroll with Windows Autopilot - Configuration Manager | Microsoft Learn
+# How to enroll with Windows Autopilot - Configuration Manager
 
 When you use [Windows Autopilot](/en-us/autopilot/overview) to provision a device, it first joins Microsoft Entra and enrolls in Microsoft Intune. Previously, if the intended end-state of the device was co-management, the experience was difficult because the installation of the Configuration Manager client as a Win32 app introduces component timing and policy delays.
 

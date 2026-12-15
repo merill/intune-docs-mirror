@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Paths to co-management - Configuration Manager | Microsoft Learn
+description: Understand the prerequisites for the two primary ways for you to setup co-management.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/comanage/quickstart-paths
+platformId: 06c2327b-6e16-87eb-667d-2c9d7a0a02ea
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -15,39 +18,27 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: Understand the prerequisites for the two primary ways for you to setup co-management.
-ms.date: 2021-10-05T00:00:00.0000000Z
+ms.date: 2021-10-05T00:00:00Z
 ms.subservice: co-management
 ms.topic: article
 ms.collection: tier3
-locale: en-us
 document_id: e238f564-289b-1df1-70a9-b0a9e482e0bf
 document_version_independent_id: 917de60a-292a-6a3b-a6da-8875dae3f100
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/comanage/quickstart-paths.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/comanage/quickstart-paths
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/comanage/quickstart-paths.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4c50f262-d533-4ba4-9d4a-08899ec3a3d1
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a8c83be-f1de-4e90-bde0-bd097999a60c
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-platformId: 06c2327b-6e16-87eb-667d-2c9d7a0a02ea
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/comanage/quickstart-paths.md
 ---
 
-# Paths to co-management - Configuration Manager | Microsoft Learn
+# Paths to co-management - Configuration Manager
 
 There are two primary ways for you to set up co-management. It's important to understand the prerequisites for each path. They each require some combination of Microsoft Entra ID, Configuration Manager, Microsoft Intune, and Windows 10 or later.
 

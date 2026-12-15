@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Supported Configurations for the LTSB - Configuration Manager | Microsoft Learn
+description: Understand what operating systems and dependent products work with the Long-Term Servicing Branch of System Center Configuration Manager.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/core/understand/supported-configurations-for-ltsb
+platformId: fcacae83-165a-0378-824a-1fac40442478
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -15,39 +18,27 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: Understand what operating systems and dependent products work with the Long-Term Servicing Branch of System Center Configuration Manager.
-ms.date: 2021-10-11T00:00:00.0000000Z
+ms.date: 2021-10-11T00:00:00Z
 ms.subservice: core-infra
 ms.topic: reference
 ms.collection: tier3
-locale: en-us
 document_id: 01867a90-1489-b690-d67d-4d2699ed3422
 document_version_independent_id: 09ca1a19-d65a-8a8a-a154-abca17dcb25c
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/core/understand/supported-configurations-for-ltsb.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/core/understand/supported-configurations-for-ltsb
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/core/understand/supported-configurations-for-ltsb.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4c50f262-d533-4ba4-9d4a-08899ec3a3d1
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a8c83be-f1de-4e90-bde0-bd097999a60c
-platformId: fcacae83-165a-0378-824a-1fac40442478
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/core/understand/supported-configurations-for-ltsb.md
 ---
 
-# Supported Configurations for the LTSB - Configuration Manager | Microsoft Learn
+# Supported Configurations for the LTSB - Configuration Manager
 
 *Applies to: System Center Configuration Manager (Long-Term Servicing Branch)*
 

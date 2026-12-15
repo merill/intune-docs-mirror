@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Prepare Windows PE peer cache to reduce WAN traffic - Configuration Manager | Microsoft Learn
+description: The Windows PE Peer Cache works in the Windows PE to get content from a local peer and minimize WAN traffic when there's no local distribution point.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/osd/get-started/prepare-windows-pe-peer-cache-to-reduce-wan-traffic
+platformId: 63179371-fdd2-fe79-8624-63a3c8602066
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -15,35 +18,27 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: The Windows PE Peer Cache works in the Windows PE to get content from a local peer and minimize WAN traffic when there's no local distribution point.
-ms.date: 2019-06-18T00:00:00.0000000Z
+ms.date: 2019-06-18T00:00:00Z
 ms.subservice: osd
 ms.topic: how-to
 ms.collection: tier3
-locale: en-us
 document_id: b7693e14-f7f1-22ca-da38-0b75ff20d065
 document_version_independent_id: 4ef4abef-a7f3-768d-890a-ab9b78a2d1a1
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/osd/get-started/prepare-windows-pe-peer-cache-to-reduce-wan-traffic.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/osd/get-started/prepare-windows-pe-peer-cache-to-reduce-wan-traffic
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/osd/get-started/prepare-windows-pe-peer-cache-to-reduce-wan-traffic.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: 63179371-fdd2-fe79-8624-63a3c8602066
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/osd/get-started/prepare-windows-pe-peer-cache-to-reduce-wan-traffic.md
 ---
 
-# Prepare Windows PE peer cache to reduce WAN traffic - Configuration Manager | Microsoft Learn
+# Prepare Windows PE peer cache to reduce WAN traffic - Configuration Manager
 
 *Applies to: Configuration Manager (current branch)*
 

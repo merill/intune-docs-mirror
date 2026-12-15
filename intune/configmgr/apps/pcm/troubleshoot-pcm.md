@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Troubleshoot Package Conversion Manager - Configuration Manager | Microsoft Learn
+description: Learn how to troubleshoot problems with the Package Conversion Manager in Configuration Manager.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/apps/pcm/troubleshoot-pcm
+platformId: a7be345d-809a-1103-b899-d931fcc5d62a
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: nicolezhao-msftdocs
 ms.author: nicolezhao
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -15,37 +18,27 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: Learn how to troubleshoot problems with the Package Conversion Manager in Configuration Manager.
-ms.date: 2018-08-24T00:00:00.0000000Z
+ms.date: 2018-08-24T00:00:00Z
 ms.subservice: core-infra
 ms.topic: troubleshooting
 ms.collection: tier3
-locale: en-us
 document_id: 729c558a-b206-60b6-1e0d-9834506ba1fe
 document_version_independent_id: 1ffd10fe-cc24-5339-ddc5-2ffe0e9d035e
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/apps/pcm/troubleshoot-pcm.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/apps/pcm/troubleshoot-pcm
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/apps/pcm/troubleshoot-pcm.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4c50f262-d533-4ba4-9d4a-08899ec3a3d1
-- https://authoring-docs-microsoft.poolparty.biz/devrel/540ac133-a371-4dbb-8f94-28d6cc77a70b
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a8c83be-f1de-4e90-bde0-bd097999a60c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/60bfc045-f127-4841-9d00-ea35495a5800
-platformId: a7be345d-809a-1103-b899-d931fcc5d62a
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/apps/pcm/troubleshoot-pcm.md
 ---
 
-# Troubleshoot Package Conversion Manager - Configuration Manager | Microsoft Learn
+# Troubleshoot Package Conversion Manager - Configuration Manager
 
 *Applies to: Configuration Manager (current branch)*
 

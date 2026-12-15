@@ -1,44 +1,38 @@
 ---
-layout: Conceptual
 title: Include and Exclude App Assignments in Microsoft Intune - Microsoft Intune | Microsoft Learn
+description: Learn how you can use Microsoft Intune to include and exclude app assignments.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/app-management/deployment/configure-assignment-scope
+platformId: d1477b93-3246-555c-c88e-7a764ebaba2f
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: wicale
 ms.author: wicale
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
-ms.collection:
-- M365-identity-device-management
+ms.collection: M365-identity-device-management
 ms.subservice: apps
-description: Learn how you can use Microsoft Intune to include and exclude app assignments.
-ms.date: 2025-10-29T00:00:00.0000000Z
+ms.date: 2025-10-29T00:00:00Z
 ms.topic: how-to
-locale: en-us
 document_id: 2efa8131-e6e6-199c-daff-6417253d0420
 document_version_independent_id: 2efa8131-e6e6-199c-daff-6417253d0420
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/app-management/deployment/configure-assignment-scope.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: app-management/deployment/configure-assignment-scope
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/app-management/deployment/configure-assignment-scope.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: d1477b93-3246-555c-c88e-7a764ebaba2f
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/app-management/deployment/configure-assignment-scope.md
 ---
 
-# Include and Exclude App Assignments in Microsoft Intune - Microsoft Intune | Microsoft Learn
+# Include and Exclude App Assignments in Microsoft Intune - Microsoft Intune
 
 In Intune, you can determine who has access to an app by assigning groups of users to include and exclude. Before you assign groups to the app, you must set the assignment type for an app. The assignment type makes the app available, required, or uninstalls the app.
 

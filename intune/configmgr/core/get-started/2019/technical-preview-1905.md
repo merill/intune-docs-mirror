@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Technical preview 1905 - Configuration Manager | Microsoft Learn
+description: Learn about new features available in the Configuration Manager technical preview branch version 1905.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/core/get-started/2019/technical-preview-1905
+platformId: ddb21815-eaa3-d0a6-5f11-b76324203a6c
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -15,32 +18,28 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: Learn about new features available in the Configuration Manager technical preview branch version 1905.
-ms.date: 2019-05-21T00:00:00.0000000Z
+ms.date: 2019-05-21T00:00:00Z
 ms.subservice: core-infra
 ms.topic: whats-new
 ROBOTS: NOINDEX
 ms.collection: tier3
-locale: en-us
 document_id: 7f5b68e9-e18a-6e10-676c-db584b1038c6
 document_version_independent_id: 6f2910c3-1384-1573-94aa-780372881a87
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/core/get-started/2019/technical-preview-1905.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/core/get-started/2019/technical-preview-1905
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/core/get-started/2019/technical-preview-1905.md
-platformId: ddb21815-eaa3-d0a6-5f11-b76324203a6c
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/core/get-started/2019/technical-preview-1905.md
 ---
 
-# Technical preview 1905 - Configuration Manager | Microsoft Learn
+# Technical preview 1905 - Configuration Manager
 
 *Applies to: Configuration Manager (technical preview branch)*
 

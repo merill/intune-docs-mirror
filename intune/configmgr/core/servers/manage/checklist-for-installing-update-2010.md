@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Checklist for 2010 - Configuration Manager | Microsoft Learn
+description: Learn about actions to take before updating to Configuration Manager version 2010.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/core/servers/manage/checklist-for-installing-update-2010
+platformId: 3083a196-c224-b04c-1db6-0b394879d26b
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -15,34 +18,28 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: Learn about actions to take before updating to Configuration Manager version 2010.
-ms.date: 2020-12-11T00:00:00.0000000Z
+ms.date: 2020-12-11T00:00:00Z
 ms.subservice: core-infra
 ms.topic: checklist
 ROBOTS: NOINDEX
 ms.collection: tier3
-locale: en-us
 document_id: 9caf860b-7b5b-02ee-cab2-b546a07fa045
 document_version_independent_id: efed80a5-2a15-e877-3383-45e90581b162
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/core/servers/manage/checklist-for-installing-update-2010.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/core/servers/manage/checklist-for-installing-update-2010
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/core/servers/manage/checklist-for-installing-update-2010.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f1499c3b-793f-48c3-a9ce-20285bcc6541
-platformId: 3083a196-c224-b04c-1db6-0b394879d26b
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/core/servers/manage/checklist-for-installing-update-2010.md
 ---
 
-# Checklist for 2010 - Configuration Manager | Microsoft Learn
+# Checklist for 2010 - Configuration Manager
 
 *Applies to: Configuration Manager (current branch)*
 

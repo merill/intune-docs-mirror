@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Client installation properties in Active Directory - Configuration Manager | Microsoft Learn
+description: Publish Configuration Manager client installation properties to Active Directory Domain Services.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/core/clients/deploy/about-client-installation-properties-published-to-active-directory-domain-services
+platformId: ddc28ac6-633c-b3df-102a-36efbcf6b60a
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -15,39 +18,27 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: Publish Configuration Manager client installation properties to Active Directory Domain Services.
-ms.date: 2016-10-06T00:00:00.0000000Z
+ms.date: 2016-10-06T00:00:00Z
 ms.subservice: core-infra
 ms.topic: concept-article
 ms.collection: tier3
-locale: en-us
 document_id: d90c1a45-2a29-c928-dd5c-81b8863b5f38
 document_version_independent_id: 5bdb13ec-fe78-b3c7-8de4-46e0338de6a4
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/core/clients/deploy/about-client-installation-properties-published-to-active-directory-domain-services.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/core/clients/deploy/about-client-installation-properties-published-to-active-directory-domain-services
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/core/clients/deploy/about-client-installation-properties-published-to-active-directory-domain-services.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/37da4cc9-0cfc-42a9-ba5e-805706b01ef8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4c50f262-d533-4ba4-9d4a-08899ec3a3d1
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3661fb96-d414-4a4e-b7ad-9370637790dd
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a8c83be-f1de-4e90-bde0-bd097999a60c
-platformId: ddc28ac6-633c-b3df-102a-36efbcf6b60a
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/core/clients/deploy/about-client-installation-properties-published-to-active-directory-domain-services.md
 ---
 
-# Client installation properties in Active Directory - Configuration Manager | Microsoft Learn
+# Client installation properties in Active Directory - Configuration Manager
 
 *Applies to: Configuration Manager (current branch)*
 

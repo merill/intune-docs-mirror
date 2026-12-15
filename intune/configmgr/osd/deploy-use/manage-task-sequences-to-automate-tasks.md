@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Manage task sequences - Configuration Manager | Microsoft Learn
+description: Configure the settings of task sequences.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/osd/deploy-use/manage-task-sequences-to-automate-tasks
+platformId: 9778b955-f678-5c6d-0bb0-9e640a0b8020
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -15,37 +18,27 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: Configure the settings of task sequences.
-ms.date: 2022-04-08T00:00:00.0000000Z
+ms.date: 2022-04-08T00:00:00Z
 ms.subservice: osd
 ms.topic: overview
 ms.collection: tier3
-locale: en-us
 document_id: c22e3a22-310a-c33f-69a9-90c04e29a7f9
 document_version_independent_id: 57821b74-d098-ccf5-65d0-131db824f50d
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/osd/deploy-use/manage-task-sequences-to-automate-tasks.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/osd/deploy-use/manage-task-sequences-to-automate-tasks
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/osd/deploy-use/manage-task-sequences-to-automate-tasks.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4c50f262-d533-4ba4-9d4a-08899ec3a3d1
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a8c83be-f1de-4e90-bde0-bd097999a60c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: 9778b955-f678-5c6d-0bb0-9e640a0b8020
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/osd/deploy-use/manage-task-sequences-to-automate-tasks.md
 ---
 
-# Manage task sequences - Configuration Manager | Microsoft Learn
+# Manage task sequences - Configuration Manager
 
 *Applies to: Configuration Manager (current branch)*
 

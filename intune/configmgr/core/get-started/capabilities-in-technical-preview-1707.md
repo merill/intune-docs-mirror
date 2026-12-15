@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Technical Preview 1707 - Configuration Manager | Microsoft Learn
+description: Learn about features available in the Technical Preview version 1707 for Configuration Manager.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/core/get-started/capabilities-in-technical-preview-1707
+platformId: 26086505-5b8f-52e9-7b58-caefd69ba361
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -15,32 +18,28 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: Learn about features available in the Technical Preview version 1707 for Configuration Manager.
-ms.date: 2017-08-14T00:00:00.0000000Z
+ms.date: 2017-08-14T00:00:00Z
 ms.subservice: core-infra
 ms.topic: whats-new
 ROBOTS: NOINDEX
 ms.collection: tier3
-locale: en-us
 document_id: 2989f358-5b90-9755-957c-e3a2a4ef6a60
 document_version_independent_id: 1e6d2d1f-de47-dc25-17ab-8c8c8f088dc7
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/core/get-started/capabilities-in-technical-preview-1707.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/core/get-started/capabilities-in-technical-preview-1707
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/core/get-started/capabilities-in-technical-preview-1707.md
-platformId: 26086505-5b8f-52e9-7b58-caefd69ba361
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/core/get-started/capabilities-in-technical-preview-1707.md
 ---
 
-# Technical Preview 1707 - Configuration Manager | Microsoft Learn
+# Technical Preview 1707 - Configuration Manager
 
 *Applies to: Configuration Manager (technical preview branch)*
 

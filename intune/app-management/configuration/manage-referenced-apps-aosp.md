@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Manage AOSP Referenced Apps in Microsoft Intune - Microsoft Intune | Microsoft Learn
+description: Add AOSP referenced apps by package name in Microsoft Intune. Assign Required or Uninstall intent to unhide or hide device-resident apps.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/app-management/configuration/manage-referenced-apps-aosp
+platformId: 8acfdbc9-4ac4-1ae5-b6e8-9d940fed12e2
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: abigail-stein2
 ms.author: abigailstein
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.collection:
@@ -13,36 +16,28 @@ ms.collection:
 - Android
 - FocusArea_Apps_Add
 ms.subservice: apps
-description: Add AOSP referenced apps by package name in Microsoft Intune. Assign Required or Uninstall intent to unhide or hide device-resident apps.
 ms.topic: how-to
-ms.date: 2026-10-21T00:00:00.0000000Z
+ms.date: 2026-10-21T00:00:00Z
 ms.custom: msecd-doc-authoring-1030
 ai-usage: ai-generated
-locale: en-us
 document_id: fcb224d1-6103-7da5-a8e7-371be3a7b0e3
 document_version_independent_id: fcb224d1-6103-7da5-a8e7-371be3a7b0e3
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/app-management/configuration/manage-referenced-apps-aosp.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: app-management/configuration/manage-referenced-apps-aosp
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/app-management/configuration/manage-referenced-apps-aosp.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: 8acfdbc9-4ac4-1ae5-b6e8-9d940fed12e2
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/app-management/configuration/manage-referenced-apps-aosp.md
 ---
 
-# Manage AOSP Referenced Apps in Microsoft Intune - Microsoft Intune | Microsoft Learn
+# Manage AOSP Referenced Apps in Microsoft Intune - Microsoft Intune
 
 AOSP referenced apps identify apps by package name instead of an uploaded APK. You can use Microsoft Intune to manage OEM, preloaded, or externally deployed apps on Android Open Source Project (AOSP) devices. The app must already be on the device or be deployed outside Intune.
 

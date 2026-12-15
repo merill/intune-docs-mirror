@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Token-based authentication for CMG - Configuration Manager | Microsoft Learn
+description: Register a client on the internal network for a unique token or create a bulk registration token for internet-based devices.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/core/clients/deploy/deploy-clients-cmg-token
+platformId: a4f0f1c8-f139-07f5-2ab4-e6977c782371
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -15,39 +18,27 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: Register a client on the internal network for a unique token or create a bulk registration token for internet-based devices.
-ms.date: 2025-12-08T00:00:00.0000000Z
+ms.date: 2025-12-08T00:00:00Z
 ms.subservice: core-infra
 ms.topic: article
 ms.collection: tier3
-locale: en-us
 document_id: 60a7510b-10d9-e7e2-f848-d57d69d7fe10
 document_version_independent_id: d4e9a557-ca23-3727-52b8-b81c6f767757
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/core/clients/deploy/deploy-clients-cmg-token.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/core/clients/deploy/deploy-clients-cmg-token
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/core/clients/deploy/deploy-clients-cmg-token.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4c50f262-d533-4ba4-9d4a-08899ec3a3d1
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a8c83be-f1de-4e90-bde0-bd097999a60c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-platformId: a4f0f1c8-f139-07f5-2ab4-e6977c782371
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/core/clients/deploy/deploy-clients-cmg-token.md
 ---
 
-# Token-based authentication for CMG - Configuration Manager | Microsoft Learn
+# Token-based authentication for CMG - Configuration Manager
 
 *Applies to: Configuration Manager (current branch)*
 

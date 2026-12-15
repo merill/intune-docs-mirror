@@ -1,48 +1,41 @@
 ---
-layout: Conceptual
 title: Add an Enterprise App Catalog App to Microsoft Intune - Microsoft Intune | Microsoft Learn
+description: Learn how to add an Enterprise App Catalog app to Microsoft Intune.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/app-management/deployment/add-enterprise-catalog-app
+platformId: 52c7e569-5ec2-7700-062c-6a9bd77398a8
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: nicolezhao-msftdocs
 ms.author: nicolezhao
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.collection:
 - M365-identity-device-management
 - FocusArea_Apps_EAC
 ms.subservice: suite
-description: Learn how to add an Enterprise App Catalog app to Microsoft Intune.
-ms.date: 2026-06-03T00:00:00.0000000Z
+ms.date: 2026-06-03T00:00:00Z
 ms.topic: how-to
 ai-usage: ai-assisted
-locale: en-us
 document_id: 470c56b1-1e64-7cc6-c6b4-320144067c77
 document_version_independent_id: 470c56b1-1e64-7cc6-c6b4-320144067c77
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/app-management/deployment/add-enterprise-catalog-app.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: app-management/deployment/add-enterprise-catalog-app
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/app-management/deployment/add-enterprise-catalog-app.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/5cf46315-b33f-4e99-8224-a1592697eff9
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/715d24c3-3683-4219-82c5-1e3c813fb7fc
-platformId: 52c7e569-5ec2-7700-062c-6a9bd77398a8
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/app-management/deployment/add-enterprise-catalog-app.md
 ---
 
-# Add an Enterprise App Catalog App to Microsoft Intune - Microsoft Intune | Microsoft Learn
+# Add an Enterprise App Catalog App to Microsoft Intune - Microsoft Intune
 
 The Enterprise App Catalog is a collection of prepackaged [Win32 apps](win32) that are designed and prepared by Microsoft to support Intune. The catalog contains both Microsoft apps and non-Microsoft apps. An Enterprise App Catalog app is a Windows app that you can add via the Enterprise App Catalog in Intune. This app type uses the Win32 platform and has support for customizable capabilities, including PowerShell script installers for enhanced deployment flexibility.
 

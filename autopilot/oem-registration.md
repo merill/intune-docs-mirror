@@ -1,7 +1,11 @@
 ---
-layout: Conceptual
 title: Windows Autopilot OEM Registration Process | Microsoft Learn
+description: Windows Autopilot OEM registration lets manufacturers register devices on your behalf. Learn how the process works in your tenant.
 canonicalUrl: https://learn.microsoft.com/en-us/autopilot/oem-registration
+platformId: 969968b6-9bef-5401-c980-6da760206ad0
+locale: en-us
+uhfHeaderId: MSDocsHeader-Windows
+page_type: conceptual
 author: madakeva
 ms.author: madakeva
 ms.service: windows-client
@@ -11,38 +15,29 @@ breadcrumb_path: /autopilot/breadcrumb/toc.json
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/ef1d6d38-fd1b-ec11-b6e7-0022481f8472
 feedback_system: Standard
 permissioned-type: public
-uhfHeaderId: MSDocsHeader-Windows
-description: Windows Autopilot OEM registration lets manufacturers register devices on your behalf. Learn how the process works in your tenant.
-ms.date: 2026-10-30T00:00:00.0000000Z
+ms.date: 2026-10-30T00:00:00Z
 ms.topic: how-to
 ms.collection:
 - M365-modern-desktop
 - m365initiative-coredeploy
 ms.custom: sfi-ga-nochange
-locale: en-us
 document_id: d912a1d2-3c4d-b170-7b59-7e395289abb9
 document_version_independent_id: d912a1d2-3c4d-b170-7b59-7e395289abb9
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/autopilot/oem-registration.md
 site_name: Docs
 depot_name: MSDN.autopilot
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.autopilot/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: oem-registration
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: autopilot/oem-registration.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4b132a0c-342a-42eb-91ff-8159e1ed413d
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f2b71146-ce8e-46a8-9965-8aa8b3aa8235
-platformId: 969968b6-9bef-5401-c980-6da760206ad0
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/autopilot/oem-registration.md
 ---
 
-# Windows Autopilot OEM Registration Process | Microsoft Learn
+# Windows Autopilot OEM Registration Process
 
 Windows Autopilot OEM registration lets manufacturers register devices on your behalf.
 

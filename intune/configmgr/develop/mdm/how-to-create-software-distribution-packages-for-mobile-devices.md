@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Create Software Distribution Packages for Mobile Devices - Configuration Manager | Microsoft Learn
+description: How to Create Software Distribution Packages, Programs, and Advertisements for Mobile Devices
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/develop/mdm/how-to-create-software-distribution-packages-for-mobile-devices
+platformId: 48bd68a9-dab3-1cc9-68ec-bb90eb878542
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -15,35 +18,27 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: How to Create Software Distribution Packages, Programs, and Advertisements for Mobile Devices
-ms.date: 2016-09-20T00:00:00.0000000Z
+ms.date: 2016-09-20T00:00:00Z
 ms.subservice: sdk
 ms.topic: how-to
 ms.collection: tier3
-locale: en-us
 document_id: 12053ede-95bc-9e8c-f997-febd63cc650c
 document_version_independent_id: 3d0ff183-93ac-9ff8-c4ee-85d6adce2d4f
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/develop/mdm/how-to-create-software-distribution-packages-for-mobile-devices.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/develop/mdm/how-to-create-software-distribution-packages-for-mobile-devices
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/develop/mdm/how-to-create-software-distribution-packages-for-mobile-devices.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4c50f262-d533-4ba4-9d4a-08899ec3a3d1
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a8c83be-f1de-4e90-bde0-bd097999a60c
-platformId: 48bd68a9-dab3-1cc9-68ec-bb90eb878542
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/develop/mdm/how-to-create-software-distribution-packages-for-mobile-devices.md
 ---
 
-# Create Software Distribution Packages for Mobile Devices - Configuration Manager | Microsoft Learn
+# Create Software Distribution Packages for Mobile Devices - Configuration Manager
 
 Configuration Manager device management enables mobile device software distribution to mobile devices. Packages, programs, and advertisements for mobile devices are much the same as those for computer clients. For detailed information about creating packages, programs and advertisements, see the following topics:
 

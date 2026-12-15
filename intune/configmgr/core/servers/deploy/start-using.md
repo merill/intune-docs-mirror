@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Deploy servers and roles - Configuration Manager | Microsoft Learn
+description: Links to articles to install Configuration Manager site servers and roles.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/core/servers/deploy/start-using
+platformId: 06d40300-0f8a-7131-5cfb-833b9db93c66
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -15,37 +18,29 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-ms.date: 2016-10-06T00:00:00.0000000Z
+ms.date: 2016-10-06T00:00:00Z
 ms.subservice: core-infra
 ms.topic: install-set-up-deploy
-description: Links to articles to install Configuration Manager site servers and roles.
 ms.collection:
 - tier3
 - essentials-get-started
-locale: en-us
 document_id: eff62911-383b-2698-824d-7893ba51a123
 document_version_independent_id: f3893d48-e2cb-5d9b-015a-b773994f1dc4
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/core/servers/deploy/start-using.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/core/servers/deploy/start-using
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/core/servers/deploy/start-using.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4c50f262-d533-4ba4-9d4a-08899ec3a3d1
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a8c83be-f1de-4e90-bde0-bd097999a60c
-platformId: 06d40300-0f8a-7131-5cfb-833b9db93c66
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/core/servers/deploy/start-using.md
 ---
 
-# Deploy servers and roles - Configuration Manager | Microsoft Learn
+# Deploy servers and roles - Configuration Manager
 
 *Applies to: Configuration Manager (current branch)*
 

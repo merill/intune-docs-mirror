@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Remove CAS - Configuration Manager | Microsoft Learn
+description: Remove the central administration site (CAS) to simplify your Configuration Manager infrastructure to a single, standalone primary site.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/core/servers/deploy/install/remove-central-administration-site
+platformId: 07da2aca-c2dc-e8c0-0aec-c2a643158678
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -15,37 +18,27 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: Remove the central administration site (CAS) to simplify your Configuration Manager infrastructure to a single, standalone primary site.
-ms.date: 2022-04-08T00:00:00.0000000Z
+ms.date: 2022-04-08T00:00:00Z
 ms.subservice: core-infra
 ms.topic: how-to
 ms.collection: tier3
-locale: en-us
 document_id: 7afe8fcc-7879-de1a-31ee-9686db58d0a9
 document_version_independent_id: 6791e866-a02f-bd12-3d5f-90ee1a18cde4
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/core/servers/deploy/install/remove-central-administration-site.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/core/servers/deploy/install/remove-central-administration-site
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/core/servers/deploy/install/remove-central-administration-site.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1e69816a-aaaa-474e-a36f-3ec7790fadc3
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4c50f262-d533-4ba4-9d4a-08899ec3a3d1
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/ae012320-d2b3-47d8-abdc-898a64d069a9
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a8c83be-f1de-4e90-bde0-bd097999a60c
-platformId: 07da2aca-c2dc-e8c0-0aec-c2a643158678
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/core/servers/deploy/install/remove-central-administration-site.md
 ---
 
-# Remove CAS - Configuration Manager | Microsoft Learn
+# Remove CAS - Configuration Manager
 
 *Applies to: Configuration Manager (current branch)*
 

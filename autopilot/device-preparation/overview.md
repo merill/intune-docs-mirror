@@ -1,7 +1,11 @@
 ---
-layout: Conceptual
 title: Overview of Windows Autopilot Device Preparation | Microsoft Learn
+description: Learn how Windows Autopilot device preparation sets up and configures new devices, getting them ready for productive use.
 canonicalUrl: https://learn.microsoft.com/en-us/autopilot/device-preparation/overview
+platformId: 6b5742eb-415e-cbb7-acca-d4d97f0afad6
+locale: en-us
+uhfHeaderId: MSDocsHeader-Windows
+page_type: conceptual
 author: madakeva
 ms.author: madakeva
 ms.service: windows-client
@@ -11,38 +15,29 @@ breadcrumb_path: /autopilot/breadcrumb/toc.json
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/ef1d6d38-fd1b-ec11-b6e7-0022481f8472
 feedback_system: Standard
 permissioned-type: public
-uhfHeaderId: MSDocsHeader-Windows
-description: Learn how Windows Autopilot device preparation sets up and configures new devices, getting them ready for productive use.
-ms.date: 2026-10-21T00:00:00.0000000Z
+ms.date: 2026-10-21T00:00:00Z
 ms.topic: overview
 ms.collection:
 - M365-modern-desktop
 - m365initiative-coredeploy
 - essentials-overview
-locale: en-us
 document_id: b049bc1a-0823-53b2-8f37-93c0cc733639
 document_version_independent_id: b049bc1a-0823-53b2-8f37-93c0cc733639
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/autopilot/device-preparation/overview.md
 site_name: Docs
 depot_name: MSDN.autopilot
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.autopilot/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: device-preparation/overview
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: autopilot/device-preparation/overview.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4b132a0c-342a-42eb-91ff-8159e1ed413d
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f2b71146-ce8e-46a8-9965-8aa8b3aa8235
-platformId: 6b5742eb-415e-cbb7-acca-d4d97f0afad6
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/autopilot/device-preparation/overview.md
 ---
 
-# Overview of Windows Autopilot Device Preparation | Microsoft Learn
+# Overview of Windows Autopilot Device Preparation
 
 Use Windows Autopilot device preparation to set up and configure new devices, getting them ready for productive use. Windows Autopilot device preparation aims to simplify device deployment by delivering consistent configurations, enhancing the overall setup speed, and improving troubleshooting capabilities.
 
@@ -79,6 +74,7 @@ When new Windows devices are initially deployed, Windows Autopilot device prepar
 
 - Deliver Windows Autopilot device preparation configuration during device provisioning.
 - Automatically add devices to the device security group and receive selected applications and PowerShell scripts assigned to the group.
+- **Show remaining setup progress after desktop access** - Use the desktop onboarding experience in Company Portal to show required app installation progress and device compliance status.
 
 ## Windows Autopilot device preparation improvements
 
@@ -119,6 +115,7 @@ Windows Autopilot device preparation capabilities include:
 - Select application and PowerShell script to deliver during device setup.
 - Simplified and clear OOBE user experience with percentage progress indicator for user-driven flows.
 - Deployment report for better troubleshooting.
+- Enable the desktop onboarding experience in Company Portal for user-driven and automatic deployments. For more information, see Continue setup after desktop access.
 
 ## Improved experiences
 
@@ -136,6 +133,18 @@ Windows Autopilot device preparation also improves the user experience in the fo
 - The user is informed when the OOBE setup is complete.
 - When issues arise, you can export logs with ease.
 - The end user gets to the desktop faster.
+
+### Continue setup with the desktop onboarding experience in Company Portal
+
+The desktop onboarding experience in Company Portal extends device preparation beyond OOBE for both [user-driven](tutorial/user-driven/entra-join-workflow) and [automatic](tutorial/automatic/automatic-workflow) policies. Keep Company Portal and other essential apps selected in the device preparation policy so that they install before the user reaches the desktop. Additional required apps can install afterward.
+
+When the desktop onboarding experience in Company Portal is enabled, the app automatically opens after the user's initial sign-in to show required app installation progress and device compliance status. The experience is non-blocking, so users can begin working while the remaining setup continues.
+
+The experience indicates that provisioning is complete when the device is compliant and all tracked required apps have reached a final installation state of **Installed** or **Failed**.
+
+To enable the experience, set **Automatically launch the Company Portal app and display status for remaining configuration** to **Yes** in the device preparation policy's **Desktop onboarding settings**. Company Portal must be assigned as **Required** to the policy's device group, configured to install in the **System** context, and selected in the policy's **Apps** section.
+
+For requirements, setup steps, completion behavior, and limitations, see [the desktop onboarding experience in Company Portal](desktop-onboarding).
 
 ### Troubleshooting and reporting
 
@@ -193,4 +202,4 @@ Device association is optional. For the full capabilities and lifecycle, see [Ov
 
 ## Tutorial
 
-For tutorials with detailed instructions on configuring Windows Autopilot device preparation, see [Windows Autopilot device preparation scenarios](tutorial/scenarios).
+To compare user-driven and automatic deployment modes and choose a walkthrough, see [Windows Autopilot device preparation scenarios](tutorial/scenarios).

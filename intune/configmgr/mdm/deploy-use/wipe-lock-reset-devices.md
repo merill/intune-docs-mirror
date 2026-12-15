@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Manage devices with on-premises MDM - Configuration Manager | Microsoft Learn
+description: Protect device data with full wipe, selective wipe, remote lock, or passcode reset by using Configuration Manager on-premises mobile device management (MDM).
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/mdm/deploy-use/wipe-lock-reset-devices
+platformId: 14051dd4-4bff-1c78-6ef5-64da8bf725c5
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -15,39 +18,27 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: Protect device data with full wipe, selective wipe, remote lock, or passcode reset by using Configuration Manager on-premises mobile device management (MDM).
-ms.date: 2018-08-14T00:00:00.0000000Z
+ms.date: 2018-08-14T00:00:00Z
 ms.subservice: mdm
 ms.topic: how-to
 ms.collection: tier3
-locale: en-us
 document_id: 27b8f349-8eaf-1d98-7962-6b6cc88c80e0
 document_version_independent_id: a86da78e-d8c7-9986-b4e9-e4b3cbb891c9
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/mdm/deploy-use/wipe-lock-reset-devices.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/mdm/deploy-use/wipe-lock-reset-devices
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/mdm/deploy-use/wipe-lock-reset-devices.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4c50f262-d533-4ba4-9d4a-08899ec3a3d1
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/e0ffb20c-01c6-407b-a9bd-29111652a1dc
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a8c83be-f1de-4e90-bde0-bd097999a60c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/3904bce4-d817-48cf-85fd-b6146fca83b7
-platformId: 14051dd4-4bff-1c78-6ef5-64da8bf725c5
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/mdm/deploy-use/wipe-lock-reset-devices.md
 ---
 
-# Manage devices with on-premises MDM - Configuration Manager | Microsoft Learn
+# Manage devices with on-premises MDM - Configuration Manager
 
 *Applies to: Configuration Manager (current branch)*
 

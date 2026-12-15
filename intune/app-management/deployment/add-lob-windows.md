@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Add a Windows Line-of-Business App to Microsoft Intune - Microsoft Intune | Microsoft Learn
+description: Learn how to add a Windows line-of-business (LOB) app using Microsoft Intune.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/app-management/deployment/add-lob-windows
+platformId: 55f9b8da-8742-1297-c767-24cf1b7af7e0
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: nicolezhao-msftdocs
 ms.author: nicolezhao
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.collection:
@@ -14,39 +17,27 @@ ms.collection:
 - FocusArea_Apps_Win32
 - FocusArea_Apps_LOB
 ms.subservice: apps
-description: Learn how to add a Windows line-of-business (LOB) app using Microsoft Intune.
-ms.date: 2026-04-14T00:00:00.0000000Z
+ms.date: 2026-04-14T00:00:00Z
 ms.topic: how-to
 ai-usage: ai-assisted
-locale: en-us
 document_id: b900569b-cea3-69c3-0cc0-e1bef427d6a7
 document_version_independent_id: b900569b-cea3-69c3-0cc0-e1bef427d6a7
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/app-management/deployment/add-lob-windows.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: app-management/deployment/add-lob-windows
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/app-management/deployment/add-lob-windows.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/caec7b7f-4941-4578-b79f-c63b1c1f5af4
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/754dea88-f800-4835-b6b5-280cb5d81e88
-platformId: 55f9b8da-8742-1297-c767-24cf1b7af7e0
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/app-management/deployment/add-lob-windows.md
 ---
 
-# Add a Windows Line-of-Business App to Microsoft Intune - Microsoft Intune | Microsoft Learn
+# Add a Windows Line-of-Business App to Microsoft Intune - Microsoft Intune
 
 A line-of-business (LOB) app is one that you add from an app installation file. This kind of app is typically written in-house. The following steps provide guidance to help you add a Windows LOB app to Microsoft Intune.
 

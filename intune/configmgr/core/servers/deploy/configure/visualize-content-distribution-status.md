@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Visualize content distribution status - Configuration Manager | Microsoft Learn
+description: Monitor content distribution path and status in a graphical format, to help you more easily understand the status of your content package distribution.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/core/servers/deploy/configure/visualize-content-distribution-status
+platformId: 6c8144a4-d434-98b0-680b-763f13b9e6d8
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -15,37 +18,27 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: Monitor content distribution path and status in a graphical format, to help you more easily understand the status of your content package distribution.
-ms.date: 2022-04-08T00:00:00.0000000Z
+ms.date: 2022-04-08T00:00:00Z
 ms.subservice: core-infra
 ms.topic: how-to
 ms.collection: tier3
-locale: en-us
 document_id: f1cfbe2f-ba7a-ba50-bbbe-55d7dc310072
 document_version_independent_id: f1cfbe2f-ba7a-ba50-bbbe-55d7dc310072
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/core/servers/deploy/configure/visualize-content-distribution-status.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/core/servers/deploy/configure/visualize-content-distribution-status
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/core/servers/deploy/configure/visualize-content-distribution-status.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4c50f262-d533-4ba4-9d4a-08899ec3a3d1
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a8c83be-f1de-4e90-bde0-bd097999a60c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
-platformId: 6c8144a4-d434-98b0-680b-763f13b9e6d8
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/core/servers/deploy/configure/visualize-content-distribution-status.md
 ---
 
-# Visualize content distribution status - Configuration Manager | Microsoft Learn
+# Visualize content distribution status - Configuration Manager
 
 *Applies to: Configuration Manager (current branch)*
 

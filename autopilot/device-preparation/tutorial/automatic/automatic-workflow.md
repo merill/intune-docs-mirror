@@ -1,7 +1,11 @@
 ---
-layout: Conceptual
 title: Overview for Windows Autopilot device preparation in automatic mode for Windows 365 in Intune | Microsoft Learn
+description: Overview for Windows Autopilot device preparation in automatic mode for Windows 365 in Intune.
 canonicalUrl: https://learn.microsoft.com/en-us/autopilot/device-preparation/tutorial/automatic/automatic-workflow
+platformId: 3d897970-31d7-2ff5-2294-5595d84c8a46
+locale: en-us
+uhfHeaderId: MSDocsHeader-Windows
+page_type: conceptual
 author: madakeva
 ms.author: madakeva
 ms.service: windows-client
@@ -11,38 +15,25 @@ breadcrumb_path: /autopilot/breadcrumb/toc.json
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/ef1d6d38-fd1b-ec11-b6e7-0022481f8472
 feedback_system: Standard
 permissioned-type: public
-uhfHeaderId: MSDocsHeader-Windows
-description: Overview for Windows Autopilot device preparation in automatic mode for Windows 365 in Intune.
-ms.date: 2025-11-21T00:00:00.0000000Z
+ms.date: 2025-11-21T00:00:00Z
 ms.topic: tutorial
-locale: en-us
 document_id: 059fbdfb-eb55-28b6-814d-ec190155fe31
 document_version_independent_id: 059fbdfb-eb55-28b6-814d-ec190155fe31
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/autopilot/device-preparation/tutorial/automatic/automatic-workflow.md
 site_name: Docs
 depot_name: MSDN.autopilot
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.autopilot/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: device-preparation/tutorial/automatic/automatic-workflow
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: autopilot/device-preparation/tutorial/automatic/automatic-workflow.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/72cb4d1c-66f7-4281-99d5-e04a64d084fc
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4b132a0c-342a-42eb-91ff-8159e1ed413d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/d9ebaec0-4879-449e-9781-0afdce99fe0a
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f2b71146-ce8e-46a8-9965-8aa8b3aa8235
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: 3d897970-31d7-2ff5-2294-5595d84c8a46
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/autopilot/device-preparation/tutorial/automatic/automatic-workflow.md
 ---
 
-# Overview for Windows Autopilot device preparation in automatic mode for Windows 365 in Intune | Microsoft Learn
+# Overview for Windows Autopilot device preparation in automatic mode for Windows 365 in Intune
 
 This step by step tutorial guides through using Intune to perform a Windows Autopilot device preparation in automatic mode for Windows 365. You can use Windows Autopilot device preparation policies in automatic mode to provision these supported SKUs:
 

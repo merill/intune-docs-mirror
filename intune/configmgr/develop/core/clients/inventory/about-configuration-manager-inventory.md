@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: About Configuration Manager Inventory - Configuration Manager | Microsoft Learn
+description: You can use Configuration Manager to collect hardware and software inventory from Configuration Manager clients by enabling the client agents on a site-by-site basis.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/develop/core/clients/inventory/about-configuration-manager-inventory
+platformId: bebeecd4-43b9-9d43-d3ea-f64c94af551a
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -15,35 +18,27 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-ms.date: 2016-09-20T00:00:00.0000000Z
-description: You can use Configuration Manager to collect hardware and software inventory from Configuration Manager clients by enabling the client agents on a site-by-site basis.
+ms.date: 2016-09-20T00:00:00Z
 ms.subservice: sdk
 ms.topic: concept-article
 ms.collection: tier3
-locale: en-us
 document_id: bf23ccf3-9e0d-dd90-16d3-cca8dbc8362e
 document_version_independent_id: 9b94df52-b39e-123e-255c-4ba5bb394b1d
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/develop/core/clients/inventory/about-configuration-manager-inventory.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/develop/core/clients/inventory/about-configuration-manager-inventory
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/develop/core/clients/inventory/about-configuration-manager-inventory.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4c50f262-d533-4ba4-9d4a-08899ec3a3d1
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a8c83be-f1de-4e90-bde0-bd097999a60c
-platformId: bebeecd4-43b9-9d43-d3ea-f64c94af551a
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/develop/core/clients/inventory/about-configuration-manager-inventory.md
 ---
 
-# About Configuration Manager Inventory - Configuration Manager | Microsoft Learn
+# About Configuration Manager Inventory - Configuration Manager
 
 You can use Configuration Manager to collect hardware and software inventory from Configuration Manager clients by enabling the client agents on a site-by-site basis.
 

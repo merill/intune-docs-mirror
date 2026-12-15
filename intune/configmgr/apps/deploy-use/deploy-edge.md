@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Deploy and update Microsoft Edge, version 77 and later - Configuration Manager | Microsoft Learn
+description: How to deploy and update Microsoft Edge, version 77 and later with Configuration Manager
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/apps/deploy-use/deploy-edge
+platformId: 9155c6fd-340c-0d65-5027-70c5198301f0
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: nicolezhao-msftdocs
 ms.author: nicolezhao
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -15,36 +18,28 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: How to deploy and update Microsoft Edge, version 77 and later with Configuration Manager
-ms.date: 2022-05-31T00:00:00.0000000Z
+ms.date: 2022-05-31T00:00:00Z
 ms.subservice: core-infra
 ms.topic: install-set-up-deploy
 ms.collection: tier3
 ms.custom: sfi-image-nochange
-locale: en-us
 document_id: d1b08c59-efa1-088a-b7d1-0e67e1f19281
 document_version_independent_id: 60612563-0056-bdad-b145-c5c934c0cc1c
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/apps/deploy-use/deploy-edge.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/apps/deploy-use/deploy-edge
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/apps/deploy-use/deploy-edge.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5287f575-02f0-405f-92b7-800456526b0c
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/06e86142-34c2-4b94-ab9c-9477c21f7152
-platformId: 9155c6fd-340c-0d65-5027-70c5198301f0
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/apps/deploy-use/deploy-edge.md
 ---
 
-# Deploy and update Microsoft Edge, version 77 and later - Configuration Manager | Microsoft Learn
+# Deploy and update Microsoft Edge, version 77 and later - Configuration Manager
 
 *Applies to: Configuration Manager (Current Branch)*
 

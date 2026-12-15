@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Add an iOS/iPadOS Line-of-Business App to Microsoft Intune - Microsoft Intune | Microsoft Learn
+description: Learn about how to add an iOS/iPadOS line-of-business (LOB) app to Microsoft Intune.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/app-management/deployment/add-lob-ios
+platformId: b1ba85bc-7e98-e36e-e7d3-8ddd7126117b
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: beflamm
 ms.author: beflamm
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.collection:
@@ -13,35 +16,27 @@ ms.collection:
 - iOS/iPadOS
 - FocusArea_Apps_LOB
 ms.subservice: apps
-description: Learn about how to add an iOS/iPadOS line-of-business (LOB) app to Microsoft Intune.
-ms.date: 2026-04-14T00:00:00.0000000Z
+ms.date: 2026-04-14T00:00:00Z
 ms.topic: how-to
 ai-usage: ai-assisted
-locale: en-us
 document_id: b6bd9aef-ddd8-5a50-5bbd-5a6508ad9aee
 document_version_independent_id: b6bd9aef-ddd8-5a50-5bbd-5a6508ad9aee
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/app-management/deployment/add-lob-ios.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: app-management/deployment/add-lob-ios
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/app-management/deployment/add-lob-ios.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: b1ba85bc-7e98-e36e-e7d3-8ddd7126117b
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/app-management/deployment/add-lob-ios.md
 ---
 
-# Add an iOS/iPadOS Line-of-Business App to Microsoft Intune - Microsoft Intune | Microsoft Learn
+# Add an iOS/iPadOS Line-of-Business App to Microsoft Intune - Microsoft Intune
 
 Use the information in this article to help you add an iOS/iPadOS line-of-business (LOB) app to Microsoft Intune. A line-of-business app is an app that you add to Intune from an iOS App Store Package (IPA) app installation file. This kind of app is typically written in-house. First, join the iOS Developer Enterprise Program.
 

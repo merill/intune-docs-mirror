@@ -1,47 +1,39 @@
 ---
-layout: Conceptual
 title: iOS/iPadOS App Protection Policy Settings - Microsoft Intune | Microsoft Learn
+description: This article describes the iOS/iPadOS app protection policy (APP) settings for iOS/iPadOS devices.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/app-management/protection/ref-settings-ios
+platformId: dc5de921-91fb-5138-ee98-f51297d3166c
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: c-demello
 ms.author: cdemello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
-ms.collection:
-- M365-identity-device-management
+ms.collection: M365-identity-device-management
 ms.subservice: apps
-description: This article describes the iOS/iPadOS app protection policy (APP) settings for iOS/iPadOS devices.
-ms.date: 2025-11-18T00:00:00.0000000Z
+ms.date: 2025-11-18T00:00:00Z
 ms.topic: article
 ms.reviewer: demerson
-locale: en-us
 document_id: 1c5b28f3-d6f0-9f58-7ecb-a4d9e7bb8eea
 document_version_independent_id: 1c5b28f3-d6f0-9f58-7ecb-a4d9e7bb8eea
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/app-management/protection/ref-settings-ios.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: app-management/protection/ref-settings-ios
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/app-management/protection/ref-settings-ios.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: dc5de921-91fb-5138-ee98-f51297d3166c
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/app-management/protection/ref-settings-ios.md
 ---
 
-# iOS/iPadOS App Protection Policy Settings - Microsoft Intune | Microsoft Learn
+# iOS/iPadOS App Protection Policy Settings - Microsoft Intune
 
 This article describes the app protection policy settings for iOS/iPadOS devices. The policy settings that are described can be [configured](create-policy) for an app protection policy on the **Settings** pane in the portal when you make a new policy.
 
@@ -89,7 +81,7 @@ An app protection policy is required with IntuneMAMUPN for managed devices. This
 | **Printing Org data** | Select **Block** to prevent the app from printing work or school data. If you leave this setting to **Allow**, the default value, users are able to export and print all Org data. | **Allow** |
 | **Restrict web content transfer with other apps** | Specify how web content (http/https links) is opened from policy-managed applications. Choose from: <br>- **Any app**: Allow web links in any app.<br>- **Microsoft Edge**: Allow web content to open only in the Microsoft Edge. This browser is a policy-managed browser.<br>- **Unmanaged browser**: Allow web content to open only in the unmanaged browser defined by **Unmanaged browser protocol** setting. The web content is unmanaged in the target browser.**Note**: Requires app to have Intune SDK version 11.0.9 or later.<br><br> If you're using Intune to manage your devices, see [Manage Internet access using managed browser policies with Microsoft Intune](../configuration/configure-edge-ios-android).If a policy-managed browser is required but isn't installed, a prompt appears for users to install Microsoft Edge.<br>If a policy-managed browser is required, iOS/iPadOS Universal Links are managed by the **Send Org data to other apps** policy setting. <br><br>**Intune device enrollment**If you're using Intune to manage your devices, see Manage Internet access using managed browser policies with Microsoft Intune. <br><br>**Policy-managed Microsoft Edge**The Microsoft Edge browser for mobile devices (iOS/iPadOS and Android) supports Intune app protection policies. Users who sign in with their corporate Microsoft Entra accounts in the Microsoft Edge browser application is protected by Intune. The Microsoft Edge browser integrates the Intune SDK and supports all of its data protection policies, except for preventing:<br><br>- **Save-as**: The Microsoft Edge browser doesn't allow a user to add direct, in-app connections to cloud storage providers (such as OneDrive).<br>- **Contact sync**: The Microsoft Edge browser doesn't save to native contact lists.<br><br>**Note**: *The Intune SDK can't determine if a target app is a browser. On iOS/iPadOS devices, no other managed browser apps are allowed.* | **Not configured** |
 | **Unmanaged Browser Protocol** | Enter the protocol for a *single* unmanaged browser. Web content (http/https links) from policy managed applications open in any app that supports this protocol. The web content is unmanaged in the target browser. Use this feature only when you need to share protected content with a specific browser that Intune app protection policies don't enable. You must contact your browser vendor to determine the protocol supported by your desired browser.**Note**: *Include only the protocol prefix. If your browser requires links of the form `mybrowser://www.microsoft.com`, enter `mybrowser`.*Links are translated as:<br>- `http://www.microsoft.com` &gt; `mybrowser://www.microsoft.com`<br>- `https://www.microsoft.com` &gt; `mybrowsers://www.microsoft.com` | **Blank** |
-| **Org data notifications** | Specify how Org data is shared via OS notifications for Org accounts. This policy setting impacts the local device and any connected devices such as wearables and smart speakers. Apps might provide more controls to customize notification behavior or could choose to not honor all values. Select from: <br>- **Blocked**: Don't share notifications.<br>    - If not supported by the application, notifications are allowed.<br>- **Block org Data**: Don't share Org data in notifications, for example.<br>    - "You have new mail"; "You have a meeting."<br>    - If not supported by the application, notifications are allowed.<br>- **Allow**: Shares Org data in the notifications.<br><br><br>**Note**:*This setting requires the following app support: - Outlook for iOS 4.34.0 or later - Teams for iOS 2.0.22 or later - Microsoft 365 (Office) for iOS 2.72 or later * | **Allow** |
+| **Org data notifications** | Specify how Org data is shared via OS notifications for Org accounts. This policy setting impacts the local device and any connected devices such as wearables and smart speakers. Apps might provide more controls to customize notification behavior or could choose to not honor all values. Select from: <br>- **Blocked**: Don't share notifications.<br>    - If not supported by the application, notifications are allowed.<br>- **Block org Data**: Don't share Org data in notifications, for example.<br>    - "You have new mail"; "You have a meeting."<br>    - If not supported by the application, notifications are allowed.<br>- **Allow**: Shares Org data in the notifications.<br><br><br>**Note**:*This setting requires the following app support: - Outlook for iOS 4.34.0 or later - Teams for iOS 2.0.22 or later - Microsoft 365 (Office) for iOS 2.72 or later* | **Allow** |
 | **Genmoji** | Choose **Block** to prevent use of Genmoji for work or school data. If you leave this setting as **Allow**, the default value, users are able to share org data to the Genmoji generator.<br>**Note:** This setting requires v19.7.12 or later for Xcode 15 and v20.4.0 or later for Xcode 16 of the SDK. | **Allow** |
 | **Screen capture** | Choose **Block** to prevent screen capture of work or school data. If you leave this setting as **Allow**, the default value, users are able to screen capture all org data and share without restrictions. Screen capture block is applied for the following scenarios: <br>- Screenshots<br>- On-device screen recording<br>- Screen sharing via on-device apps like Teams and Zoom mobile<br>- Screen mirroring to another device via AirPlay<br>- Screen mirroring or recording via QuickTime on a connected Mac<br>- Siri onscreen awareness<br><br><br>**Note:** This setting requires v19.7.12 or later for Xcode 15 and v20.4.0 or later for Xcode 16 of the SDK. | **Allow** |
 | **Writing Tools** | Choose **Block** to prevent use of Writing Tools for work or school data. If you leave this setting as **Allow**, the default value, users are able to share org data to Writing Tools. <br>**Note:** This setting requires v19.7.12 or later for Xcode 15 and v20.4.0 or later for Xcode 16 of the SDK. | **Allow** |

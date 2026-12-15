@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: New version 1702 - Configuration Manager | Microsoft Learn
+description: Get details about changes and new capabilities introduced in version 1702 of Configuration Manager.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/core/plan-design/changes/whats-new-in-version-1702
+platformId: f4d22e9c-0f82-f7b6-9e33-4f86a242617d
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -15,32 +18,28 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: Get details about changes and new capabilities introduced in version 1702 of Configuration Manager.
-ms.date: 2017-05-02T00:00:00.0000000Z
+ms.date: 2017-05-02T00:00:00Z
 ms.subservice: core-infra
 ms.topic: whats-new
 ROBOTS: NOINDEX
 ms.collection: tier3
-locale: en-us
 document_id: ccd931e1-7d7b-c105-58e6-e23b81f401dc
 document_version_independent_id: 0e6f6679-96c9-a7f7-f280-e5c81e630974
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/core/plan-design/changes/whats-new-in-version-1702.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/core/plan-design/changes/whats-new-in-version-1702
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/core/plan-design/changes/whats-new-in-version-1702.md
-platformId: f4d22e9c-0f82-f7b6-9e33-4f86a242617d
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/core/plan-design/changes/whats-new-in-version-1702.md
 ---
 
-# New version 1702 - Configuration Manager | Microsoft Learn
+# New version 1702 - Configuration Manager
 
 *Applies to: Configuration Manager (current branch)*
 

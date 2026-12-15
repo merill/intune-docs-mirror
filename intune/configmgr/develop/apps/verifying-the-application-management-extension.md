@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Verifying the Application Management Extension - Configuration Manager | Microsoft Learn
+description: Verifying the Application Management Extension. Verify the new Deployment Type is available in the console.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/develop/apps/verifying-the-application-management-extension
+platformId: e3c13dc8-0fd8-2b6d-8717-94a1572290cb
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -15,35 +18,27 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: Verifying the Application Management Extension. Verify the new Deployment Type is available in the console.
-ms.date: 2016-09-20T00:00:00.0000000Z
+ms.date: 2016-09-20T00:00:00Z
 ms.subservice: sdk
 ms.topic: article
 ms.collection: tier3
-locale: en-us
 document_id: e36aa219-98f9-1efe-2bbd-992082bb98ba
 document_version_independent_id: 69451482-fa7d-dbcc-42e3-a939488cf60d
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/develop/apps/verifying-the-application-management-extension.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/develop/apps/verifying-the-application-management-extension
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/develop/apps/verifying-the-application-management-extension.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4c50f262-d533-4ba4-9d4a-08899ec3a3d1
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a8c83be-f1de-4e90-bde0-bd097999a60c
-platformId: e3c13dc8-0fd8-2b6d-8717-94a1572290cb
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/develop/apps/verifying-the-application-management-extension.md
 ---
 
-# Verifying the Application Management Extension - Configuration Manager | Microsoft Learn
+# Verifying the Application Management Extension - Configuration Manager
 
 ## Server
 

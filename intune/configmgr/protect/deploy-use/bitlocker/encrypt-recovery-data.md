@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Encrypt recovery data in the database - Configuration Manager | Microsoft Learn
+description: Encrypt BitLocker recovery keys, recovery packages, and TPM password hashes in the Configuration Manager database.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/protect/deploy-use/bitlocker/encrypt-recovery-data
+platformId: 14187fa2-2140-44c5-4fd1-5681e226a5d8
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: aanavath
 ms.author: aanavath
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -15,37 +18,27 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: Encrypt BitLocker recovery keys, recovery packages, and TPM password hashes in the Configuration Manager database.
-ms.date: 2025-06-12T00:00:00.0000000Z
+ms.date: 2025-06-12T00:00:00Z
 ms.subservice: protect
 ms.topic: how-to
 ms.collection: tier3
-locale: en-us
 document_id: 15f70f31-c5d5-562a-d3af-8c52bc20c89a
 document_version_independent_id: cf459805-6802-eb92-fc89-14c487c9915a
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/protect/deploy-use/bitlocker/encrypt-recovery-data.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/protect/deploy-use/bitlocker/encrypt-recovery-data
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/protect/deploy-use/bitlocker/encrypt-recovery-data.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cbe4ca68-43ac-4375-aba5-5945a6394c20
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4c50f262-d533-4ba4-9d4a-08899ec3a3d1
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/ced846cc-6a3c-4c8f-9dfb-3de0e90e2742
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a8c83be-f1de-4e90-bde0-bd097999a60c
-platformId: 14187fa2-2140-44c5-4fd1-5681e226a5d8
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/protect/deploy-use/bitlocker/encrypt-recovery-data.md
 ---
 
-# Encrypt recovery data in the database - Configuration Manager | Microsoft Learn
+# Encrypt recovery data in the database - Configuration Manager
 
 *Applies to: Configuration Manager (current branch)*
 

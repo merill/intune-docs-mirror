@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Introduction to queries - Configuration Manager | Microsoft Learn
+description: Create and run queries to locate objects in a Configuration Manager hierarchy that match your query criteria.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/core/servers/manage/introduction-to-queries
+platformId: 50a2de6a-44d6-a5c5-496a-d8779ee36562
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -15,37 +18,27 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: Create and run queries to locate objects in a Configuration Manager hierarchy that match your query criteria.
-ms.date: 2019-05-08T00:00:00.0000000Z
+ms.date: 2019-05-08T00:00:00Z
 ms.subservice: core-infra
 ms.topic: article
 ms.collection: tier3
-locale: en-us
 document_id: a5d8bf2d-c452-a136-8107-6150a4f0044e
 document_version_independent_id: 20b1c0b0-3229-1218-11a1-ff2b4de874fc
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/core/servers/manage/introduction-to-queries.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/core/servers/manage/introduction-to-queries
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/core/servers/manage/introduction-to-queries.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4c50f262-d533-4ba4-9d4a-08899ec3a3d1
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/12ed19f9-ebdf-4c8a-8bcd-7a681836774d
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a8c83be-f1de-4e90-bde0-bd097999a60c
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3a764584-4f97-452b-8f1d-36f19b12f6ae
-platformId: 50a2de6a-44d6-a5c5-496a-d8779ee36562
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/core/servers/manage/introduction-to-queries.md
 ---
 
-# Introduction to queries - Configuration Manager | Microsoft Learn
+# Introduction to queries - Configuration Manager
 
 *Applies to: Configuration Manager (current branch)*
 

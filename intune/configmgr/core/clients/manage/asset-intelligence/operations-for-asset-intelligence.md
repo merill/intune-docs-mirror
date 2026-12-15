@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Use Asset Intelligence - Configuration Manager | Microsoft Learn
+description: Do common Asset Intelligence tasks in Configuration Manager.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/core/clients/manage/asset-intelligence/operations-for-asset-intelligence
+platformId: b2dfc2b2-2949-fde7-11b2-7ff7e34e6211
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -15,37 +18,27 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: Do common Asset Intelligence tasks in Configuration Manager.
-ms.date: 2017-08-30T00:00:00.0000000Z
+ms.date: 2017-08-30T00:00:00Z
 ms.subservice: core-infra
 ms.topic: how-to
 ms.collection: tier3
-locale: en-us
 document_id: 62b99d21-276e-1000-9ab8-c0a32cc0e345
 document_version_independent_id: f9485c1d-4027-bc29-25f9-eca3b391a360
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/core/clients/manage/asset-intelligence/operations-for-asset-intelligence.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/core/clients/manage/asset-intelligence/operations-for-asset-intelligence
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/core/clients/manage/asset-intelligence/operations-for-asset-intelligence.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4c50f262-d533-4ba4-9d4a-08899ec3a3d1
-- https://authoring-docs-microsoft.poolparty.biz/devrel/aa9d0281-4c35-44bb-8c75-a0920bde2014
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a8c83be-f1de-4e90-bde0-bd097999a60c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/c7449412-70b0-48ea-831f-3b132eafb97e
-platformId: b2dfc2b2-2949-fde7-11b2-7ff7e34e6211
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/core/clients/manage/asset-intelligence/operations-for-asset-intelligence.md
 ---
 
-# Use Asset Intelligence - Configuration Manager | Microsoft Learn
+# Use Asset Intelligence - Configuration Manager
 
 *Applies to: Configuration Manager (current branch)*
 

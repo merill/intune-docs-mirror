@@ -1,7 +1,11 @@
 ---
-layout: Conceptual
 title: Windows Autopilot registration overview | Microsoft Learn
+description: Before you deploy a device using Windows Autopilot, learn about the requirements to register it with the service.
 canonicalUrl: https://learn.microsoft.com/en-us/autopilot/registration-overview
+platformId: 63e18905-6c75-fbf4-d4ff-bc9cff9bde9e
+locale: en-us
+uhfHeaderId: MSDocsHeader-Windows
+page_type: conceptual
 author: madakeva
 ms.author: madakeva
 ms.service: windows-client
@@ -11,39 +15,28 @@ breadcrumb_path: /autopilot/breadcrumb/toc.json
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/ef1d6d38-fd1b-ec11-b6e7-0022481f8472
 feedback_system: Standard
 permissioned-type: public
-uhfHeaderId: MSDocsHeader-Windows
-description: Before you deploy a device using Windows Autopilot, learn about the requirements to register it with the service.
-ms.date: 2026-10-23T00:00:00.0000000Z
+ms.date: 2026-10-23T00:00:00Z
 ms.topic: how-to
 ms.collection:
 - M365-modern-desktop
 - m365initiative-coredeploy
-locale: en-us
 document_id: 1111a24a-9142-fd58-ddaa-cc541d966a3f
 document_version_independent_id: 1111a24a-9142-fd58-ddaa-cc541d966a3f
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/autopilot/registration-overview.md
 site_name: Docs
 depot_name: MSDN.autopilot
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.autopilot/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: registration-overview
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: autopilot/registration-overview.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4b132a0c-342a-42eb-91ff-8159e1ed413d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f2b71146-ce8e-46a8-9965-8aa8b3aa8235
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: 63e18905-6c75-fbf4-d4ff-bc9cff9bde9e
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/autopilot/registration-overview.md
 ---
 
-# Windows Autopilot registration overview | Microsoft Learn
+# Windows Autopilot registration overview
 
 Before you deploy a device by using Windows Autopilot, register the device with the Windows Autopilot deployment service.
 

@@ -1,41 +1,39 @@
 ---
-layout: Conceptual
 title: What's new in previous months in the Microsoft Intune - Microsoft Intune | Microsoft Learn
+description: Review older announcements from the Intune what's new page
 canonicalUrl: https://learn.microsoft.com/en-us/intune/whats-new/archive
+platformId: 4a3dfd35-700c-4478-8762-2ca32a49fee1
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
-description: Review older announcements from the Intune what's new page
-ms.date: 2026-11-15T00:00:00.0000000Z
+ms.date: 2026-11-15T00:00:00Z
 ms.topic: whats-new
 ai-usage: ai-assisted
 ROBOTS: NOINDEX,NOFOLLOW
-ms.collection:
-- M365-identity-device-management
-locale: en-us
+ms.collection: M365-identity-device-management
 document_id: 91bf7f47-108c-1edd-3fe6-efabe12b2548
 document_version_independent_id: 91bf7f47-108c-1edd-3fe6-efabe12b2548
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/whats-new/archive.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: whats-new/archive
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/whats-new/archive.md
-platformId: 4a3dfd35-700c-4478-8762-2ca32a49fee1
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/whats-new/archive.md
 ---
 
-# What's new in previous months in the Microsoft Intune - Microsoft Intune | Microsoft Learn
+# What's new in previous months in the Microsoft Intune - Microsoft Intune
 
 ## Week of May 11, 2026
 

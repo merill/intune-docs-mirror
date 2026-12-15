@@ -1,46 +1,40 @@
 ---
-layout: Conceptual
 title: Discovered Apps - Microsoft Intune | Microsoft Learn
+description: Understand details about the detected apps that Intune found on a device.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/app-management/discovered-apps
+platformId: d0e177d1-0d83-1866-de27-2f55c51e441d
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
-ms.collection:
-- M365-identity-device-management
+ms.collection: M365-identity-device-management
 ms.subservice: apps
-description: Understand details about the detected apps that Intune found on a device.
-ms.date: 2025-12-03T00:00:00.0000000Z
+ms.date: 2025-12-03T00:00:00Z
 ms.topic: how-to
 ms.reviewer: arnab
-ms.custom: 
-locale: en-us
+ms.custom: ''
 document_id: 510b2aa0-2681-516a-7f73-675077f46f13
 document_version_independent_id: 510b2aa0-2681-516a-7f73-675077f46f13
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/app-management/discovered-apps.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: app-management/discovered-apps
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/app-management/discovered-apps.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: d0e177d1-0d83-1866-de27-2f55c51e441d
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/app-management/discovered-apps.md
 ---
 
-# Discovered Apps - Microsoft Intune | Microsoft Learn
+# Discovered Apps - Microsoft Intune
 
 Tip
 

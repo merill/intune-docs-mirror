@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Software metering views - Configuration Manager | Microsoft Learn
+description: Information such as the software metering rules that are created in the Configuration Manager hierarchy.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/develop/core/understand/sqlviews/software-metering-views-configuration-manager
+platformId: 6040205c-2489-b7d9-e208-e336a6a865d2
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -15,35 +18,27 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: Information such as the software metering rules that are created in the Configuration Manager hierarchy.
-ms.date: 2019-04-30T00:00:00.0000000Z
+ms.date: 2019-04-30T00:00:00Z
 ms.subservice: sdk
 ms.topic: reference
 ms.collection: tier3
-locale: en-us
 document_id: 18e46b61-a4a4-02e5-90e0-792fbc7d2559
 document_version_independent_id: 61892fd7-8b94-ce80-be71-edaa0cac3ba4
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/develop/core/understand/sqlviews/software-metering-views-configuration-manager.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/develop/core/understand/sqlviews/software-metering-views-configuration-manager
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/develop/core/understand/sqlviews/software-metering-views-configuration-manager.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4c50f262-d533-4ba4-9d4a-08899ec3a3d1
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a8c83be-f1de-4e90-bde0-bd097999a60c
-platformId: 6040205c-2489-b7d9-e208-e336a6a865d2
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/develop/core/understand/sqlviews/software-metering-views-configuration-manager.md
 ---
 
-# Software metering views - Configuration Manager | Microsoft Learn
+# Software metering views - Configuration Manager
 
 The software metering views contain information such as the software metering rules that are created in the Configuration Manager hierarchy, which files to meter, the products in which the files belong, the users that have used the metered files, and more. Several of the status and status summarizer views also provide information about file usage. Most often, the software metering views can be joined to other views by using the **FileID** and **ResourceID** columns.
 

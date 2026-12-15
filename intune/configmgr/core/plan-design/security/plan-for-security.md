@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Plan for security - Configuration Manager | Microsoft Learn
+description: Get best practices and other information about security in Configuration Manager.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/core/plan-design/security/plan-for-security
+platformId: 48a3ac84-8f32-7dd7-ab54-fa72eededac2
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -15,39 +18,29 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: Get best practices and other information about security in Configuration Manager.
-ms.date: 2021-08-02T00:00:00.0000000Z
+ms.date: 2021-08-02T00:00:00Z
 ms.subservice: core-infra
 ms.topic: article
 ms.collection:
 - tier3
 - essentials-security
-locale: en-us
 document_id: db3c5515-4047-886b-5fe2-e0717f73028d
 document_version_independent_id: 692eff5e-879c-aa4f-d346-cb0d1758573e
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/core/plan-design/security/plan-for-security.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/core/plan-design/security/plan-for-security
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/core/plan-design/security/plan-for-security.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4c50f262-d533-4ba4-9d4a-08899ec3a3d1
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a8c83be-f1de-4e90-bde0-bd097999a60c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-platformId: 48a3ac84-8f32-7dd7-ab54-fa72eededac2
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/core/plan-design/security/plan-for-security.md
 ---
 
-# Plan for security - Configuration Manager | Microsoft Learn
+# Plan for security - Configuration Manager
 
 *Applies to: Configuration Manager (current branch)*
 

@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: BitLocker administration and monitoring website - Configuration Manager | Microsoft Learn
+description: How to use the BitLocker administration and monitoring website (helpdesk portal) in Configuration Manager
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/protect/deploy-use/bitlocker/helpdesk-portal
+platformId: 0fe036f4-33a7-4314-1c71-395a34f5d66e
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: aanavath
 ms.author: aanavath
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -15,39 +18,27 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: How to use the BitLocker administration and monitoring website (helpdesk portal) in Configuration Manager
-ms.date: 2021-09-21T00:00:00.0000000Z
+ms.date: 2021-09-21T00:00:00Z
 ms.subservice: protect
 ms.topic: how-to
 ms.collection: tier3
-locale: en-us
 document_id: af571171-2e7d-2370-0dab-20a9f8650660
 document_version_independent_id: 660d7d1d-0ce7-8f05-c607-47f532d38de3
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/protect/deploy-use/bitlocker/helpdesk-portal.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/protect/deploy-use/bitlocker/helpdesk-portal
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/protect/deploy-use/bitlocker/helpdesk-portal.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4c50f262-d533-4ba4-9d4a-08899ec3a3d1
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a8c83be-f1de-4e90-bde0-bd097999a60c
-platformId: 0fe036f4-33a7-4314-1c71-395a34f5d66e
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/protect/deploy-use/bitlocker/helpdesk-portal.md
 ---
 
-# BitLocker administration and monitoring website - Configuration Manager | Microsoft Learn
+# BitLocker administration and monitoring website - Configuration Manager
 
 *Applies to: Configuration Manager (current branch)*
 

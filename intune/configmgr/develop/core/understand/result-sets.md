@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Configuration Manager Result Sets - Configuration Manager | Microsoft Learn
+description: Result sets of a query contain one or more instances that match the specified criteria of the SELECT statement in Configuration Manager. The result instances are either Generic class instances or instances of the class specified in the FROM clause.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/develop/core/understand/result-sets
+platformId: 2ce8e0ef-c873-281f-980a-95a12a9692ee
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -15,35 +18,27 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: Result sets of a query contain one or more instances that match the specified criteria of the SELECT statement in Configuration Manager. The result instances are either Generic class instances or instances of the class specified in the FROM clause.
-ms.date: 2016-09-20T00:00:00.0000000Z
+ms.date: 2016-09-20T00:00:00Z
 ms.subservice: sdk
 ms.topic: article
 ms.collection: tier3
-locale: en-us
 document_id: b160ef20-2743-dea1-b308-72949b2dd38f
 document_version_independent_id: 9d743340-3573-d155-558c-a68c56bc28cd
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/develop/core/understand/result-sets.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/develop/core/understand/result-sets
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/develop/core/understand/result-sets.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4c50f262-d533-4ba4-9d4a-08899ec3a3d1
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a8c83be-f1de-4e90-bde0-bd097999a60c
-platformId: 2ce8e0ef-c873-281f-980a-95a12a9692ee
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/develop/core/understand/result-sets.md
 ---
 
-# Configuration Manager Result Sets - Configuration Manager | Microsoft Learn
+# Configuration Manager Result Sets - Configuration Manager
 
 In Configuration Manager, the result set of a query contains one or more instances that match the specified criteria of the`SELECT` statement. The result instances are either `Generic` class instances or instances of the class that is specified in the FROM clause.
 

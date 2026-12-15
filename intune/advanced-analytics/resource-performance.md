@@ -1,46 +1,37 @@
 ---
-layout: Conceptual
 title: Resource Performance Report - Microsoft Intune | Microsoft Learn
+description: Use the resource performance report in Intune to analyze CPU and RAM trends, identify at-risk devices, and act on recommendations to improve user experience.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/advanced-analytics/resource-performance
+platformId: eee24177-87c5-cf4a-3a85-3852ba7e10f8
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: dagerrit
 ms.author: dagerrit
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.subservice: suite
-description: Use the resource performance report in Intune to analyze CPU and RAM trends, identify at-risk devices, and act on recommendations to improve user experience.
-ms.date: 2026-03-24T00:00:00.0000000Z
+ms.date: 2026-03-24T00:00:00Z
 ms.topic: concept-article
-locale: en-us
 document_id: ccca926f-f713-3c04-6bd4-5d3e741462ee
 document_version_independent_id: ccca926f-f713-3c04-6bd4-5d3e741462ee
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/advanced-analytics/resource-performance.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: advanced-analytics/resource-performance
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/advanced-analytics/resource-performance.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/72cb4d1c-66f7-4281-99d5-e04a64d084fc
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/d9ebaec0-4879-449e-9781-0afdce99fe0a
-platformId: eee24177-87c5-cf4a-3a85-3852ba7e10f8
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/advanced-analytics/resource-performance.md
 ---
 
-# Resource Performance Report - Microsoft Intune | Microsoft Learn
+# Resource Performance Report - Microsoft Intune
 
 The resource performance report gives you a clear view of processor and memory performance on Windows devices and how these factors affect user experience. By tracking the performance score, you can spot emerging hardware issues that may reduce productivity and take proactive steps before support tickets occur.
 

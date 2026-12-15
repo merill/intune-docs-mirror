@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: In-console documentation - Configuration Manager | Microsoft Learn
+description: This article only displays in the Configuration Manager console.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/core/misc/in-console-documentation
+platformId: ff56949b-b3a2-2b63-cf0a-fb3001a38c03
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: None
 ms.service: configuration-manager
 feedback_product_url: ''
@@ -15,32 +18,28 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: This article only displays in the Configuration Manager console.
-ms.date: 2023-10-11T00:00:00.0000000Z
+ms.date: 2023-10-11T00:00:00Z
 ms.topic: article
 ms.subservice: other
 ROBOTS: NOINDEX
 ms.collection: tier3
-locale: en-us
 document_id: 0baed4c9-87a0-4ee9-af48-947294d715bd
 document_version_independent_id: 61ab9de6-e811-d768-a1fa-0ace1c3728c2
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/core/misc/in-console-documentation.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/core/misc/in-console-documentation
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/core/misc/in-console-documentation.md
-platformId: ff56949b-b3a2-2b63-cf0a-fb3001a38c03
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/core/misc/in-console-documentation.md
 ---
 
-# In-console documentation - Configuration Manager | Microsoft Learn
+# In-console documentation - Configuration Manager
 
 *This page only displays in English in the Configuration Manager console.*
 

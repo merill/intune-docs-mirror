@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Product feedback - Configuration Manager | Microsoft Learn
+description: Share feedback with the Configuration Manager product team.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/core/understand/product-feedback
+platformId: 7b1d85d2-966c-3ef0-7e97-3b57aa560379
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -15,35 +18,27 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: Share feedback with the Configuration Manager product team.
-ms.date: 2022-04-08T00:00:00.0000000Z
+ms.date: 2022-04-08T00:00:00Z
 ms.subservice: core-infra
 ms.topic: how-to
 ms.collection: tier3
-locale: en-us
 document_id: dbb04136-cd29-0194-9f10-bd3994f6daea
 document_version_independent_id: 24f105a5-c70a-584d-c82e-9c24f9c5db21
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/core/understand/product-feedback.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/core/understand/product-feedback
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/core/understand/product-feedback.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4c50f262-d533-4ba4-9d4a-08899ec3a3d1
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a8c83be-f1de-4e90-bde0-bd097999a60c
-platformId: 7b1d85d2-966c-3ef0-7e97-3b57aa560379
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/core/understand/product-feedback.md
 ---
 
-# Product feedback - Configuration Manager | Microsoft Learn
+# Product feedback - Configuration Manager
 
 *Applies to: Configuration Manager (current branch)*
 
@@ -113,7 +108,7 @@ To send feedback on something that you like about Configuration Manager:
 3. Select **Next** to send the feedback. You may see a progress bar as it packages the content to send.
 4. When the progress is complete, select **Details** to see the transaction ID or any errors that occurred.
 
-    [![Screenshot of Provide feedback wizard completion page.](media/provide feedback-complete.png)](media/provide%20feedback-complete.png#lightbox)
+    [![Screenshot of Provide feedback wizard completion page.](media/provide%20feedback-complete.png)](media/provide%20feedback-complete.png#lightbox)
 
 ## Send a frown
 

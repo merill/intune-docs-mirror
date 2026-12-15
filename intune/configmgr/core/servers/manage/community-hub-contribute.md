@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Contribute to the Community hub - Configuration Manager | Microsoft Learn
+description: Contribute to the Configuration Manager Community hub
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/core/servers/manage/community-hub-contribute
+platformId: 357acd88-f887-d9b8-46c3-fd14b666b0d5
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -15,39 +18,27 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: Contribute to the Configuration Manager Community hub
-ms.date: 2022-10-31T00:00:00.0000000Z
+ms.date: 2022-10-31T00:00:00Z
 ms.subservice: other
 ms.topic: how-to
 ms.collection: tier3
-locale: en-us
 document_id: 1f500a77-3602-2a7a-1f0b-913f110211d8
 document_version_independent_id: 5c36b2e4-59f6-9ee9-72d4-476b6d94daee
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/core/servers/manage/community-hub-contribute.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/core/servers/manage/community-hub-contribute
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/core/servers/manage/community-hub-contribute.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9bdc1705-9b40-49d6-8377-caa0b71fda66
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4c50f262-d533-4ba4-9d4a-08899ec3a3d1
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d3197845-b4ce-44c6-a237-cd4be160e76c
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/686ed158-d915-41e9-9760-efa46ba88f6d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a8c83be-f1de-4e90-bde0-bd097999a60c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/aea905fb-0a9d-4d46-b30f-e9cbaf772d1b
-platformId: 357acd88-f887-d9b8-46c3-fd14b666b0d5
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/core/servers/manage/community-hub-contribute.md
 ---
 
-# Contribute to the Community hub - Configuration Manager | Microsoft Learn
+# Contribute to the Community hub - Configuration Manager
 
 *Applies to: Configuration Manager (current branch)*
 

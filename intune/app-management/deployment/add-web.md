@@ -1,47 +1,40 @@
 ---
-layout: Conceptual
 title: Add Web Apps to Microsoft Intune - Microsoft Intune | Microsoft Learn
+description: Learn about adding web apps (client-server applications) to Microsoft Intune.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/app-management/deployment/add-web
+platformId: 7f1129fd-ee67-3105-e36e-38ff12d2e57e
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: nicolezhao-msftdocs
 ms.author: nicolezhao
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.collection:
 - M365-identity-device-management
 - FocusArea_Apps_Web
 ms.subservice: apps
-description: Learn about adding web apps (client-server applications) to Microsoft Intune.
-ms.date: 2025-11-18T00:00:00.0000000Z
+ms.date: 2025-11-18T00:00:00Z
 ms.topic: how-to
-locale: en-us
 document_id: b638c963-2702-5b2f-0da7-1b419051ffc9
 document_version_independent_id: b638c963-2702-5b2f-0da7-1b419051ffc9
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/app-management/deployment/add-web.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: app-management/deployment/add-web
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/app-management/deployment/add-web.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/7ebba99b-05c3-4387-8883-f7bbf6632cb8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/006ab567-b18c-4cf1-9a25-c24daa46ede1
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: 7f1129fd-ee67-3105-e36e-38ff12d2e57e
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/app-management/deployment/add-web.md
 ---
 
-# Add Web Apps to Microsoft Intune - Microsoft Intune | Microsoft Learn
+# Add Web Apps to Microsoft Intune - Microsoft Intune
 
 Intune supports a variety of app types, including web apps. A web app is a client-server application. The server provides the web app, which includes the UI, content, and functionality. Additionally, modern web-hosting platforms commonly offer security, load balancing, and other benefits. A web app is separately maintained on the web. You use Microsoft Intune to point to this app type. You also assign the groups of users that can access this app.
 

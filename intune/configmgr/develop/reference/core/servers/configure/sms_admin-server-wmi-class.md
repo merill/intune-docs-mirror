@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: SMS_Admin server WMI class - Configuration Manager | Microsoft Learn
+description: Details of the SMS_Admin server WMI class
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/develop/reference/core/servers/configure/sms_admin-server-wmi-class
+platformId: d479ff3f-41d7-9300-3932-d10d30fc7629
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -15,35 +18,27 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: Details of the SMS_Admin server WMI class
-ms.date: 2020-09-11T00:00:00.0000000Z
+ms.date: 2020-09-11T00:00:00Z
 ms.subservice: sdk
 ms.topic: reference
 ms.collection: tier3
-locale: en-us
 document_id: c5eb6f85-f198-9376-41f0-659fdedb744e
 document_version_independent_id: 4ac9de95-cf78-41e6-4d8e-3ed22e2f798a
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/develop/reference/core/servers/configure/sms_admin-server-wmi-class.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/develop/reference/core/servers/configure/sms_admin-server-wmi-class
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/develop/reference/core/servers/configure/sms_admin-server-wmi-class.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: d479ff3f-41d7-9300-3932-d10d30fc7629
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/develop/reference/core/servers/configure/sms_admin-server-wmi-class.md
 ---
 
-# SMS_Admin server WMI class - Configuration Manager | Microsoft Learn
+# SMS_Admin server WMI class - Configuration Manager
 
 The `SMS_Admin` WMI class is an SMS provider server class in Configuration Manager that represents the role-based administration (RBA) user.
 

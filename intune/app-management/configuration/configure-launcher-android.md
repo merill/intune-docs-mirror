@@ -1,47 +1,40 @@
 ---
-layout: Conceptual
 title: Configure Microsoft Launcher for Android Enterprise With Intune - Microsoft Intune | Microsoft Learn
+description: Use Intune configuration policies with Microsoft Launcher.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/app-management/configuration/configure-launcher-android
+platformId: c0f0fd32-c134-be2a-b9a1-36e572c367c0
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: abigail-stein2
 ms.author: abigailstein
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.collection:
 - M365-identity-device-management
 - Android
 ms.subservice: apps
-description: Use Intune configuration policies with Microsoft Launcher.
-ms.date: 2025-02-24T00:00:00.0000000Z
+ms.date: 2025-02-24T00:00:00Z
 ms.topic: how-to
-locale: en-us
 document_id: 929f84b0-49a9-05b3-d311-2cb700664cbb
 document_version_independent_id: 929f84b0-49a9-05b3-d311-2cb700664cbb
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/app-management/configuration/configure-launcher-android.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: app-management/configuration/configure-launcher-android
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/app-management/configuration/configure-launcher-android.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/12ed19f9-ebdf-4c8a-8bcd-7a681836774d
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3a764584-4f97-452b-8f1d-36f19b12f6ae
-platformId: c0f0fd32-c134-be2a-b9a1-36e572c367c0
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/app-management/configuration/configure-launcher-android.md
 ---
 
-# Configure Microsoft Launcher for Android Enterprise With Intune - Microsoft Intune | Microsoft Learn
+# Configure Microsoft Launcher for Android Enterprise With Intune - Microsoft Intune
 
 Microsoft Launcher is an Android application that lets users personalize their phone, stay organized on the go, and transfer from working from their phone to their PC.
 

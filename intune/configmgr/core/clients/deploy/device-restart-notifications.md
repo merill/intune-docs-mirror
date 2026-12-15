@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Device restart notifications - Configuration Manager | Microsoft Learn
+description: Restart notification behavior for various client settings in Configuration Manager.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/core/clients/deploy/device-restart-notifications
+platformId: ba76ebc8-c607-6391-348a-528e5e7dcedf
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -15,38 +18,28 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: Restart notification behavior for various client settings in Configuration Manager.
-ms.date: 2023-09-18T00:00:00.0000000Z
+ms.date: 2023-09-18T00:00:00Z
 ms.subservice: core-infra
 ms.topic: article
 ms.collection: tier3
 ms.custom: sfi-image-nochange
-locale: en-us
 document_id: 8cdffa2e-043f-10f1-104f-7f0a76d6d6b2
 document_version_independent_id: 90732577-ae31-2396-066d-8645a949fac0
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/core/clients/deploy/device-restart-notifications.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/core/clients/deploy/device-restart-notifications
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/core/clients/deploy/device-restart-notifications.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4c50f262-d533-4ba4-9d4a-08899ec3a3d1
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a8c83be-f1de-4e90-bde0-bd097999a60c
-platformId: ba76ebc8-c607-6391-348a-528e5e7dcedf
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/core/clients/deploy/device-restart-notifications.md
 ---
 
-# Device restart notifications - Configuration Manager | Microsoft Learn
+# Device restart notifications - Configuration Manager
 
 *Applies to: Configuration Manager (current branch)*
 

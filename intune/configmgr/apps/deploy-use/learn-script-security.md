@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Learn more about PowerShell script security - Configuration Manager | Microsoft Learn
+description: Resources to help learn about PowerShell script security.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/apps/deploy-use/learn-script-security
+platformId: 47541277-c1cd-b153-2397-52f086e37a5c
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -15,35 +18,27 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: Resources to help learn about PowerShell script security.
-ms.date: 2021-10-01T00:00:00.0000000Z
+ms.date: 2021-10-01T00:00:00Z
 ms.subservice: core-infra
 ms.topic: article
 ms.collection: tier3
-locale: en-us
 document_id: 261ce7d3-a41a-a20d-578a-b810908ee3c4
 document_version_independent_id: d32ed22e-cb48-01be-778a-5e95aed47f82
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/apps/deploy-use/learn-script-security.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/apps/deploy-use/learn-script-security
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/apps/deploy-use/learn-script-security.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/5cf46315-b33f-4e99-8224-a1592697eff9
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/715d24c3-3683-4219-82c5-1e3c813fb7fc
-platformId: 47541277-c1cd-b153-2397-52f086e37a5c
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/apps/deploy-use/learn-script-security.md
 ---
 
-# Learn more about PowerShell script security - Configuration Manager | Microsoft Learn
+# Learn more about PowerShell script security - Configuration Manager
 
 *Applies to: Configuration Manager (current branch)*
 

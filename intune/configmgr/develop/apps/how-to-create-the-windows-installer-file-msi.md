@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: How to Create the Windows Installer File - Configuration Manager | Microsoft Learn
+description: After the Deployment Type Extension file (*.cmdtx) is created, you're expected to generate a Windows Installer file (\*.msi) which contains the \*.cmdtx file and the UX files.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/develop/apps/how-to-create-the-windows-installer-file-msi
+platformId: 8e61674d-f160-a388-8433-92603d751e3e
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -15,35 +18,27 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: After the Deployment Type Extension file (*.cmdtx) is created, you're expected to generate a Windows Installer file (\*.msi) which contains the \*.cmdtx file and the UX files.
-ms.date: 2016-09-20T00:00:00.0000000Z
+ms.date: 2016-09-20T00:00:00Z
 ms.subservice: sdk
 ms.topic: how-to
 ms.collection: tier3
-locale: en-us
 document_id: f82aec4a-7ad3-df83-d687-e6c0743a9959
 document_version_independent_id: dc07c1a8-e399-7fe3-ea44-0aefc922d8cb
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/develop/apps/how-to-create-the-windows-installer-file-msi.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/develop/apps/how-to-create-the-windows-installer-file-msi
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/develop/apps/how-to-create-the-windows-installer-file-msi.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: 8e61674d-f160-a388-8433-92603d751e3e
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/develop/apps/how-to-create-the-windows-installer-file-msi.md
 ---
 
-# How to Create the Windows Installer File - Configuration Manager | Microsoft Learn
+# How to Create the Windows Installer File - Configuration Manager
 
 After the Deployment Type Extension file (\*.cmdtx) is created, you're expected to generate a Windows Installer file (\*.msi) which contains the \*.cmdtx file and the UX files. The Windows Installer needs to copy the files into the correct locations and register the custom extension with the site server.
 

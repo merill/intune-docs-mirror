@@ -1,49 +1,39 @@
 ---
-layout: Conceptual
 title: App inventory for Windows devices - Microsoft Intune | Microsoft Learn
+description: Use app inventory in Microsoft Intune to collect detailed application data from Windows devices with faster refresh cycles and richer metadata than Discovered apps.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/app-management/deployment/enhanced-app-inventory
+platformId: 45669341-f5ec-a002-a675-9fe09099d2e0
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
-ms.collection:
-- M365-identity-device-management
+ms.collection: M365-identity-device-management
 ms.subservice: apps
-description: Use app inventory in Microsoft Intune to collect detailed application data from Windows devices with faster refresh cycles and richer metadata than Discovered apps.
-ms.date: 2026-04-15T00:00:00.0000000Z
+ms.date: 2026-04-15T00:00:00Z
 ms.topic: how-to
 ai-usage: ai-generated
-locale: en-us
 document_id: dea90b50-2519-bd9a-d9d3-138ee7032ba8
 document_version_independent_id: dea90b50-2519-bd9a-d9d3-138ee7032ba8
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/app-management/deployment/enhanced-app-inventory.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: app-management/deployment/enhanced-app-inventory
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/app-management/deployment/enhanced-app-inventory.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/caec7b7f-4941-4578-b79f-c63b1c1f5af4
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/754dea88-f800-4835-b6b5-280cb5d81e88
-platformId: 45669341-f5ec-a002-a675-9fe09099d2e0
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/app-management/deployment/enhanced-app-inventory.md
 ---
 
-# App inventory for Windows devices - Microsoft Intune | Microsoft Learn
+# App inventory for Windows devices - Microsoft Intune
 
 App inventory provides faster, more detailed visibility into the applications installed on your Intune-managed Windows devices. It collects richer app metadata than [Discovered apps](../discovered-apps), including install paths, uninstall commands, and app sizes. App inventory is the intended long-term replacement for Discovered apps, but both features currently operate in parallel. More guidance on the transition will be provided as details become available.
 

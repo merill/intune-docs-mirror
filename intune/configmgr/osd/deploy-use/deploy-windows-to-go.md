@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Deploy Windows To Go - Configuration Manager | Microsoft Learn
+description: Learn how to provision Windows To Go in Configuration Manager to create a Windows To Go workspace that boots from an external drive.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/osd/deploy-use/deploy-windows-to-go
+platformId: 440e265f-af87-9219-3076-4b3847b9c798
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -15,35 +18,27 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: Learn how to provision Windows To Go in Configuration Manager to create a Windows To Go workspace that boots from an external drive.
-ms.date: 2016-10-06T00:00:00.0000000Z
+ms.date: 2016-10-06T00:00:00Z
 ms.subservice: osd
 ms.topic: how-to
 ms.collection: tier3
-locale: en-us
 document_id: 2df89e6b-968f-7e5e-87d7-fcaec379eecf
 document_version_independent_id: f346c408-6b50-13a4-5a29-3bab6e36db7d
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/osd/deploy-use/deploy-windows-to-go.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/osd/deploy-use/deploy-windows-to-go
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/osd/deploy-use/deploy-windows-to-go.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: 440e265f-af87-9219-3076-4b3847b9c798
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/osd/deploy-use/deploy-windows-to-go.md
 ---
 
-# Deploy Windows To Go - Configuration Manager | Microsoft Learn
+# Deploy Windows To Go - Configuration Manager
 
 *Applies to: Configuration Manager (current branch)*
 

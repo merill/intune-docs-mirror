@@ -1,15 +1,16 @@
 ---
-layout: FAQ
 title: Diagnostic and usage data FAQ - Configuration Manager | Microsoft Learn
+description: Frequently asked questions about diagnostic and usage data for Configuration Manager
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/core/plan-design/diagnostics/frequently-asked-questions
-summary: >
-  <p><em>Applies to: Configuration Manager (current branch)</em></p>
-
-  <p>This article provides answers to frequently asked questions about diagnostic and usage data in Configuration Manager.</p>
+platformId: a364d30a-6f56-3b9a-049e-be7c90c8ddb3
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: faq
+summary: "<p><em>Applies to: Configuration Manager (current branch)</em></p>\n<p>This article provides answers to frequently asked questions about diagnostic and usage data in Configuration Manager.</p>"
+schema: FAQ
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -19,33 +20,24 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: Frequently asked questions about diagnostic and usage data for Configuration Manager
-ms.date: 2021-12-01T00:00:00.0000000Z
+ms.date: 2021-12-01T00:00:00Z
 ms.subservice: core-infra
 ms.topic: faq
-locale: en-us
 document_id: 67741c7d-3871-af6a-f304-2138e1f27977
 document_version_independent_id: 0b5352f4-840d-618f-f4c2-37d6ab33509b
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/core/plan-design/diagnostics/frequently-asked-questions.yml
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: faq
 toc_rel: ../../toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/core/plan-design/diagnostics/frequently-asked-questions
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/core/plan-design/diagnostics/frequently-asked-questions.yml
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4c50f262-d533-4ba4-9d4a-08899ec3a3d1
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a8c83be-f1de-4e90-bde0-bd097999a60c
-platformId: a364d30a-6f56-3b9a-049e-be7c90c8ddb3
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/core/plan-design/diagnostics/frequently-asked-questions.yml
 ---
 
-# Diagnostic and usage data FAQ - Configuration Manager | Microsoft Learn
+# Diagnostic and usage data FAQ - Configuration Manager
 
 *Applies to: Configuration Manager (current branch)*
 

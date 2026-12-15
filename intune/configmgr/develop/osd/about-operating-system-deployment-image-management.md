@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: OS Deployment Image Management - Configuration Manager | Microsoft Learn
+description: There are several package types that Configuration Manager uses to manage reference computer operating system images.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/develop/osd/about-operating-system-deployment-image-management
+platformId: b6038dd0-1822-ce4e-9728-e8706aebdf8a
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -15,37 +18,27 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: There are several package types that Configuration Manager uses to manage reference computer operating system images.
-ms.date: 2016-09-20T00:00:00.0000000Z
+ms.date: 2016-09-20T00:00:00Z
 ms.subservice: sdk
 ms.topic: concept-article
 ms.collection: tier3
-locale: en-us
 document_id: 7229b8ce-fc8a-48e1-7184-99b108f4c7cb
 document_version_independent_id: 4b15c428-a3ea-4bd2-8266-f9e6ba8d8e60
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/develop/osd/about-operating-system-deployment-image-management.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/develop/osd/about-operating-system-deployment-image-management
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/develop/osd/about-operating-system-deployment-image-management.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4c50f262-d533-4ba4-9d4a-08899ec3a3d1
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a8c83be-f1de-4e90-bde0-bd097999a60c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: b6038dd0-1822-ce4e-9728-e8706aebdf8a
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/develop/osd/about-operating-system-deployment-image-management.md
 ---
 
-# OS Deployment Image Management - Configuration Manager | Microsoft Learn
+# OS Deployment Image Management - Configuration Manager
 
 There are several package types that Configuration Manager uses to manage reference computer operating system images.
 

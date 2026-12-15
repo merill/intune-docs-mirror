@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Software Updates Deployments - Configuration Manager | Microsoft Learn
+description: Learn about how to create software update deployments using the Configuration Manager SDK interfaces to deliver updates to client computers.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/develop/sum/about-software-updates-deployments
+platformId: edf4c196-01d3-43b8-b5f1-347f6d19feb5
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -15,35 +18,27 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-ms.date: 2016-12-30T00:00:00.0000000Z
+ms.date: 2016-12-30T00:00:00Z
 ms.subservice: sdk
 ms.topic: concept-article
 ms.collection: tier3
-description: Learn about how to create software update deployments using the Configuration Manager SDK interfaces to deliver updates to client computers.
-locale: en-us
 document_id: f6a6183c-e5f1-e0a5-e675-4301b813025a
 document_version_independent_id: 300939de-0c78-a94e-8130-ec84644f3f34
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/develop/sum/about-software-updates-deployments.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/develop/sum/about-software-updates-deployments
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/develop/sum/about-software-updates-deployments.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4c50f262-d533-4ba4-9d4a-08899ec3a3d1
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a8c83be-f1de-4e90-bde0-bd097999a60c
-platformId: edf4c196-01d3-43b8-b5f1-347f6d19feb5
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/develop/sum/about-software-updates-deployments.md
 ---
 
-# Software Updates Deployments - Configuration Manager | Microsoft Learn
+# Software Updates Deployments - Configuration Manager
 
 Software updates are delivered to client computers in Configuration Manager by creating software update deployments. It is a multistep process to create software update deployments by using the Configuration Manager SDK interfaces. A basic approach to deploying software updates, by using the Configuration Manager SDK interfaces, is outlined below.
 

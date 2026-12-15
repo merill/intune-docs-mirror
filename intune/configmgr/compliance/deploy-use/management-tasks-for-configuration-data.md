@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Manage configuration data - Configuration Manager | Microsoft Learn
+description: After you create configuration items and baselines in Configuration Manager, you can use other commands to perform various actions.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/compliance/deploy-use/management-tasks-for-configuration-data
+platformId: 53aa18c4-2023-dbd1-86f7-f43d8e118de9
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -15,35 +18,27 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: After you create configuration items and baselines in Configuration Manager, you can use other commands to perform various actions.
-ms.date: 2016-10-06T00:00:00.0000000Z
+ms.date: 2016-10-06T00:00:00Z
 ms.subservice: compliance
 ms.topic: article
 ms.collection: tier3
-locale: en-us
 document_id: 503b3153-1c74-3d63-40dc-c450c49affcd
 document_version_independent_id: ba40aecd-ac1e-8917-2321-eb5f4b147a7d
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/compliance/deploy-use/management-tasks-for-configuration-data.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/compliance/deploy-use/management-tasks-for-configuration-data
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/compliance/deploy-use/management-tasks-for-configuration-data.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4c50f262-d533-4ba4-9d4a-08899ec3a3d1
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a8c83be-f1de-4e90-bde0-bd097999a60c
-platformId: 53aa18c4-2023-dbd1-86f7-f43d8e118de9
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/compliance/deploy-use/management-tasks-for-configuration-data.md
 ---
 
-# Manage configuration data - Configuration Manager | Microsoft Learn
+# Manage configuration data - Configuration Manager
 
 *Applies to: Configuration Manager (current branch)*
 

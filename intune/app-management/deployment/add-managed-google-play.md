@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Add and Assign Managed Google Play Apps to Android Enterprise Devices - Microsoft Intune | Microsoft Learn
+description: Understand how to synchronize and assign apps to Android Enterprise devices from the Managed Google Play store.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/app-management/deployment/add-managed-google-play
+platformId: 1675cb4d-4b85-9baa-fe1d-16e7c6aed8fc
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: abigail-stein2
 ms.author: abigailstein
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.collection:
@@ -13,36 +16,28 @@ ms.collection:
 - Android
 - FocusArea_Apps_Add
 ms.subservice: apps
-description: Understand how to synchronize and assign apps to Android Enterprise devices from the Managed Google Play store.
-ms.date: 2026-04-23T00:00:00.0000000Z
+ms.date: 2026-04-23T00:00:00Z
 ms.topic: how-to
 ai-usage: ai-assisted
 ms.custom: intune-classic
-locale: en-us
 document_id: 19c3dabc-1b64-7e8d-9d2c-c5f456083ce6
 document_version_independent_id: 19c3dabc-1b64-7e8d-9d2c-c5f456083ce6
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/app-management/deployment/add-managed-google-play.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: app-management/deployment/add-managed-google-play
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/app-management/deployment/add-managed-google-play.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: 1675cb4d-4b85-9baa-fe1d-16e7c6aed8fc
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/app-management/deployment/add-managed-google-play.md
 ---
 
-# Add and Assign Managed Google Play Apps to Android Enterprise Devices - Microsoft Intune | Microsoft Learn
+# Add and Assign Managed Google Play Apps to Android Enterprise Devices - Microsoft Intune
 
 Managed Google Play is Google's enterprise app store for Android Enterprise. You can use Intune to orchestrate deployment of public store apps, private apps, and web apps through Managed Google Play for Android Enterprise management scenarios.
 

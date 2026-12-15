@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Support Center quickstart - Configuration Manager | Microsoft Learn
+description: Quickly capture the state of a Configuration Manager client for troubleshooting.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/core/support/support-center-quickstart
+platformId: 4b786149-5c7b-8672-2de7-de31bb96d124
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -15,35 +18,27 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: Quickly capture the state of a Configuration Manager client for troubleshooting.
-ms.date: 2021-04-05T00:00:00.0000000Z
+ms.date: 2021-04-05T00:00:00Z
 ms.subservice: core-infra
 ms.topic: quickstart
 ms.collection: tier3
-locale: en-us
 document_id: 31c3a60a-6d15-184f-da3d-d796ec8b4760
 document_version_independent_id: 05f6e0fb-4366-0734-9959-50473af28b9a
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/core/support/support-center-quickstart.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/core/support/support-center-quickstart
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/core/support/support-center-quickstart.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4c50f262-d533-4ba4-9d4a-08899ec3a3d1
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a8c83be-f1de-4e90-bde0-bd097999a60c
-platformId: 4b786149-5c7b-8672-2de7-de31bb96d124
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/core/support/support-center-quickstart.md
 ---
 
-# Support Center quickstart - Configuration Manager | Microsoft Learn
+# Support Center quickstart - Configuration Manager
 
 *Applies to: Configuration Manager (current branch)*
 

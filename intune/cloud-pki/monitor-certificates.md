@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Monitor issued PKI certificates with Microsoft Intune - Microsoft Intune | Microsoft Learn
+description: Monitor reports for certificates issued via Microsoft Intune cloud PKI.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/cloud-pki/monitor-certificates
+platformId: 9ae511b8-80b4-f388-5f2a-d8fa10ba430c
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: sdeines-msft
 ms.author: sdeines
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.collection:
@@ -13,36 +16,26 @@ ms.collection:
 - certificates
 ms.reviewer: wicale
 ms.subservice: suite
-description: Monitor reports for certificates issued via Microsoft Intune cloud PKI.
-ms.date: 2024-12-06T00:00:00.0000000Z
+ms.date: 2024-12-06T00:00:00Z
 ms.topic: how-to
-locale: en-us
 document_id: c2ced377-aa8e-cf87-84b5-8be72858eb1a
 document_version_independent_id: c2ced377-aa8e-cf87-84b5-8be72858eb1a
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/cloud-pki/monitor-certificates.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: cloud-pki/monitor-certificates
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/cloud-pki/monitor-certificates.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: 9ae511b8-80b4-f388-5f2a-d8fa10ba430c
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/cloud-pki/monitor-certificates.md
 ---
 
-# Monitor issued PKI certificates with Microsoft Intune - Microsoft Intune | Microsoft Learn
+# Monitor issued PKI certificates with Microsoft Intune - Microsoft Intune
 
 Monitor the certificates deployed to Intune-managed devices by the Microsoft Cloud PKI service. Every Microsoft Cloud PKI issuing CA has a dashboard that shows the number of deployed certificates, including:
 

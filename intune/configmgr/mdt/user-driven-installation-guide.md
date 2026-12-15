@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Quickstart - UDI - Configuration Manager | Microsoft Learn
+description: A quickstart guide for using Microsoft Deployment Toolkit (MDT) for user-driven installations (UDI)
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/mdt/user-driven-installation-guide
+platformId: 3af18155-7f3e-0b0e-f0b2-3ac57ee92366
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -15,40 +18,28 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: A quickstart guide for using Microsoft Deployment Toolkit (MDT) for user-driven installations (UDI)
-ms.date: 2016-09-09T00:00:00.0000000Z
+ms.date: 2016-09-09T00:00:00Z
 ms.subservice: mdt
 ms.topic: quickstart
 ms.collection: tier3
 ms.custom: sfi-ropc-nochange
-locale: en-us
 document_id: 7aa0224a-5fd2-c6bd-9c92-0dfe03968f18
 document_version_independent_id: 60d26755-2aed-cccf-a25d-f0c78abb8ae6
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/mdt/user-driven-installation-guide.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/mdt/user-driven-installation-guide
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/mdt/user-driven-installation-guide.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4c50f262-d533-4ba4-9d4a-08899ec3a3d1
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e3e53a21-5c86-4f87-b1fb-893b77a777ba
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cbe4ca68-43ac-4375-aba5-5945a6394c20
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a8c83be-f1de-4e90-bde0-bd097999a60c
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/383e0c27-53d0-4bef-b930-1e0b0ae37c07
-- https://authoring-docs-microsoft.poolparty.biz/devrel/ced846cc-6a3c-4c8f-9dfb-3de0e90e2742
-platformId: 3af18155-7f3e-0b0e-f0b2-3ac57ee92366
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/mdt/user-driven-installation-guide.md
 ---
 
-# Quickstart - UDI - Configuration Manager | Microsoft Learn
+# Quickstart - UDI - Configuration Manager
 
 Microsoft Deployment Toolkit (MDT) 2013 provides technology for deploying Windows operating systems, and Microsoft Office. This quick start guide helps you quickly evaluate MDT 2013 by providing condensed, step-by-step instructions for using it to install the Windows 8.1 operating system and Microsoft Office Professional Plus 2010 with User-Driven Installation (UDI) and Microsoft System Center 2012 R2 Configuration Manager. This quick start guide demonstrates how to perform the MDT New Computer deployment scenario, which covers the deployment of Windows 8.1 to a new computer. This scenario assumes that there is no user data or profile to preserve.
 

@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Features and capabilities - Configuration Manager | Microsoft Learn
+description: Learn about the primary management capabilities of Configuration Manager.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/core/plan-design/changes/features-and-capabilities
+platformId: f57035c9-b65f-02b5-c460-d4841f597a54
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -15,37 +18,27 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: Learn about the primary management capabilities of Configuration Manager.
-ms.date: 2021-07-15T00:00:00.0000000Z
+ms.date: 2021-07-15T00:00:00Z
 ms.subservice: core-infra
 ms.topic: overview
 ms.collection: tier3
-locale: en-us
 document_id: 3995a74e-5f4c-d5a6-a3b8-90dbae72bb3d
 document_version_independent_id: 3a340659-fe40-56f7-8873-b176a6b2aca7
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/core/plan-design/changes/features-and-capabilities.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/core/plan-design/changes/features-and-capabilities
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/core/plan-design/changes/features-and-capabilities.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4c50f262-d533-4ba4-9d4a-08899ec3a3d1
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a8c83be-f1de-4e90-bde0-bd097999a60c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: f57035c9-b65f-02b5-c460-d4841f597a54
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/core/plan-design/changes/features-and-capabilities.md
 ---
 
-# Features and capabilities - Configuration Manager | Microsoft Learn
+# Features and capabilities - Configuration Manager
 
 *Applies to: Configuration Manager (current branch)*
 

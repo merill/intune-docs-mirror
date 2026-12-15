@@ -1,45 +1,38 @@
 ---
-layout: FAQ
 title: Frequently Asked Questions about MAM and App Protection - Microsoft Intune | Microsoft Learn
+description: This article provides answers to some frequently asked questions on Intune mobile application management (MAM) and Intune app protection.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/app-management/protection/mam-faq
-summary: >
-  <p>This article provides answers to some frequently asked questions on Intune mobile application management (MAM) and Intune app protection.</p>
+platformId: 6027ca34-391a-922c-549c-3e55271ab4a9
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: faq
+summary: <p>This article provides answers to some frequently asked questions on Intune mobile application management (MAM) and Intune app protection.</p>
+schema: FAQ
 author: c-demello
 ms.author: cdemello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.subservice: apps
-description: This article provides answers to some frequently asked questions on Intune mobile application management (MAM) and Intune app protection.
-ms.date: 2026-11-02T00:00:00.0000000Z
+ms.date: 2026-11-02T00:00:00Z
 ms.topic: faq
-ms.collection:
-- M365-identity-device-management
-locale: en-us
+ms.collection: M365-identity-device-management
 document_id: 9bb15dc9-7a15-5ae6-296b-2de864e4fdee
 document_version_independent_id: 9bb15dc9-7a15-5ae6-296b-2de864e4fdee
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/app-management/protection/mam-faq.yml
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: faq
 toc_rel: ../../toc.json
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: app-management/protection/mam-faq
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/app-management/protection/mam-faq.yml
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: 6027ca34-391a-922c-549c-3e55271ab4a9
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/app-management/protection/mam-faq.yml
 ---
 
-# Frequently Asked Questions about MAM and App Protection - Microsoft Intune | Microsoft Learn
+# Frequently Asked Questions about MAM and App Protection - Microsoft Intune
 
 This article provides answers to some frequently asked questions on Intune mobile application management (MAM) and Intune app protection.
 

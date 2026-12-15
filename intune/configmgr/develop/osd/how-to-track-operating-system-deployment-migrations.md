@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Track OS Deployment Migrations - Configuration Manager | Microsoft Learn
+description: The StoreCreationDate, StoreDeletionDate, and StoreReleaseDate properties can be used to identify the current state of the migration.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/develop/osd/how-to-track-operating-system-deployment-migrations
+platformId: f5efb667-4ba6-af3e-9b9a-e0985ba9e896
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -15,37 +18,27 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: The StoreCreationDate, StoreDeletionDate, and StoreReleaseDate properties can be used to identify the current state of the migration.
-ms.date: 2016-09-20T00:00:00.0000000Z
+ms.date: 2016-09-20T00:00:00Z
 ms.subservice: sdk
 ms.topic: how-to
 ms.collection: tier3
-locale: en-us
 document_id: 6634bc43-716b-ab97-bc9f-39ce55086e79
 document_version_independent_id: 0d4af33b-0582-3b16-44b6-925ece0dc0c1
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/develop/osd/how-to-track-operating-system-deployment-migrations.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/develop/osd/how-to-track-operating-system-deployment-migrations
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/develop/osd/how-to-track-operating-system-deployment-migrations.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4c50f262-d533-4ba4-9d4a-08899ec3a3d1
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a8c83be-f1de-4e90-bde0-bd097999a60c
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: f5efb667-4ba6-af3e-9b9a-e0985ba9e896
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/develop/osd/how-to-track-operating-system-deployment-migrations.md
 ---
 
-# Track OS Deployment Migrations - Configuration Manager | Microsoft Learn
+# Track OS Deployment Migrations - Configuration Manager
 
 You track Configuration Manager operating system migrations by inspecting the [SMS_StateMigration](../reference/osd/sms_statemigration-server-wmi-class) class.
 

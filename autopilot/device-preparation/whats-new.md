@@ -1,7 +1,11 @@
 ---
-layout: Conceptual
 title: What's new in Windows Autopilot device preparation | Microsoft Learn
+description: News and resources about the latest updates of Windows Autopilot device preparation.
 canonicalUrl: https://learn.microsoft.com/en-us/autopilot/device-preparation/whats-new
+platformId: c16b0f6b-13b8-70a0-0b3b-3f1fdf0ef059
+locale: en-us
+uhfHeaderId: MSDocsHeader-Windows
+page_type: conceptual
 author: madakeva
 ms.author: madakeva
 ms.service: windows-client
@@ -11,42 +15,28 @@ breadcrumb_path: /autopilot/breadcrumb/toc.json
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/ef1d6d38-fd1b-ec11-b6e7-0022481f8472
 feedback_system: Standard
 permissioned-type: public
-uhfHeaderId: MSDocsHeader-Windows
-description: News and resources about the latest updates of Windows Autopilot device preparation.
-ms.date: 2026-12-02T00:00:00.0000000Z
+ms.date: 2026-12-08T00:00:00Z
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1032
-ms.collection:
-- M365-modern-desktop
+ms.collection: M365-modern-desktop
 ms.topic: whats-new
-locale: en-us
 document_id: a225158e-ab11-11a9-3949-4c7cd4127d2c
 document_version_independent_id: a225158e-ab11-11a9-3949-4c7cd4127d2c
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/autopilot/device-preparation/whats-new.md
 site_name: Docs
 depot_name: MSDN.autopilot
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.autopilot/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: device-preparation/whats-new
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: autopilot/device-preparation/whats-new.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4b132a0c-342a-42eb-91ff-8159e1ed413d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/72cb4d1c-66f7-4281-99d5-e04a64d084fc
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f2b71146-ce8e-46a8-9965-8aa8b3aa8235
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/d9ebaec0-4879-449e-9781-0afdce99fe0a
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: c16b0f6b-13b8-70a0-0b3b-3f1fdf0ef059
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/autopilot/device-preparation/whats-new.md
 ---
 
-# What's new in Windows Autopilot device preparation | Microsoft Learn
+# What's new in Windows Autopilot device preparation
 
 Find recent feature updates for Windows Autopilot device preparation and links to guidance for planning and configuring device deployments.
 
@@ -61,6 +51,22 @@ https://learn.microsoft.com/api/search/rss?search=%22News+and+resources+about+th
 This example includes the `&locale=en-us` variable. The `locale` variable is required, but it can be changed to another supported locale. For example, `&locale=es-es`.
 
 For more information on using RSS for notifications, see [How to use the docs](/en-us/intune/use-docs#notifications) in the Intune documentation.
+
+## Desktop onboarding in Company Portal for Windows Autopilot device preparation
+
+Date added: *December 8, 2026*
+
+Windows Autopilot device preparation supports a desktop onboarding experience in Company Portal that lets users start working while remaining setup continues. Admins can keep only essential apps and scripts in the out-of-box experience (OOBE) and let other required apps install after users reach the desktop.
+
+When enabled, Company Portal opens automatically after the initial sign-in to show required app installation progress and device compliance status. Users can follow setup progress while they work.
+
+The experience supports both user-driven and automatic device preparation policies.
+
+For more information, see [Configure the desktop onboarding experience in Company Portal](/en-us/autopilot/device-preparation/desktop-onboarding).
+
+Applies to:
+
+- Windows 11
 
 ## Configure unique device names for associated devices
 

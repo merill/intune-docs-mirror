@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Content Library Explorer - Configuration Manager | Microsoft Learn
+description: Use the Content Library Explorer to view and troubleshoot the content library on a Configuration Manager distribution point.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/core/support/content-library-explorer
+platformId: 1ce44fd0-608d-5ada-dc51-c773050f2c45
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -15,35 +18,27 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: Use the Content Library Explorer to view and troubleshoot the content library on a Configuration Manager distribution point.
-ms.date: 2018-07-30T00:00:00.0000000Z
+ms.date: 2018-07-30T00:00:00Z
 ms.subservice: core-infra
 ms.topic: article
 ms.collection: tier3
-locale: en-us
 document_id: 439a2814-c45a-c2f0-9a82-3f22769c8574
 document_version_independent_id: 3273ab82-e467-216f-372a-c4f57ec831b4
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/core/support/content-library-explorer.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/core/support/content-library-explorer
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/core/support/content-library-explorer.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4c50f262-d533-4ba4-9d4a-08899ec3a3d1
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a8c83be-f1de-4e90-bde0-bd097999a60c
-platformId: 1ce44fd0-608d-5ada-dc51-c773050f2c45
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/core/support/content-library-explorer.md
 ---
 
-# Content Library Explorer - Configuration Manager | Microsoft Learn
+# Content Library Explorer - Configuration Manager
 
 *Applies to: Configuration Manager (current branch)*
 

@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Manage Android Enterprise System Apps in Microsoft Intune - Microsoft Intune | Microsoft Learn
+description: Learn how to manage Android Enterprise system apps in Microsoft Intune.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/app-management/configuration/manage-system-apps-android
+platformId: 0a80f67f-9ea9-1742-0e12-3f63c96ffe12
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.collection:
@@ -13,35 +16,27 @@ ms.collection:
 - Android
 - FocusArea_Apps_Add
 ms.subservice: apps
-description: Learn how to manage Android Enterprise system apps in Microsoft Intune.
-ms.date: 2025-08-18T00:00:00.0000000Z
+ms.date: 2025-08-18T00:00:00Z
 ms.topic: how-to
 ms.reviewer: priyar
-locale: en-us
 document_id: b70e3b83-4b03-5f12-16c5-da8f1c11180e
 document_version_independent_id: b70e3b83-4b03-5f12-16c5-da8f1c11180e
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/app-management/configuration/manage-system-apps-android.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: app-management/configuration/manage-system-apps-android
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/app-management/configuration/manage-system-apps-android.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: 0a80f67f-9ea9-1742-0e12-3f63c96ffe12
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/app-management/configuration/manage-system-apps-android.md
 ---
 
-# Manage Android Enterprise System Apps in Microsoft Intune - Microsoft Intune | Microsoft Learn
+# Manage Android Enterprise System Apps in Microsoft Intune - Microsoft Intune
 
 Before you assign an Android Enterprise system app to a device, you must first enable the app in Microsoft Intune. System apps are supported on Android Enterprise devices. You can enable a system app for [Android Enterprise dedicated devices](../../device-enrollment/android/setup-dedicated), [fully managed devices](../../device-enrollment/android/setup-fully-managed), [Android Enterprise corporate-owned with work profile](../../device-enrollment/android/setup-corporate-work-profile), or [Android Enterprise personally owned work profiles](../protection/mam-vs-work-profiles-android). When you no longer need the system app, you can disable it. Android Enterprise system apps will enable or disable apps that are already part of the platform. To enable an app, assign the system app as **Required**. To disable an app, assign the system app as **Uninstall**. System apps can't be assigned as available for a user.
 

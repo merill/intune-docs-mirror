@@ -1,7 +1,11 @@
 ---
-layout: Conceptual
 title: Automatic Registration of Existing Devices with Windows Autopilot | Microsoft Learn
+description: Automatically register existing devices with Windows Autopilot through Intune or another MDM service. Learn the requirements and how to convert targeted devices.
 canonicalUrl: https://learn.microsoft.com/en-us/autopilot/automatic-registration
+platformId: 7f28d1aa-c61e-c7e2-ac73-0de1aaaa386e
+locale: en-us
+uhfHeaderId: MSDocsHeader-Windows
+page_type: conceptual
 author: madakeva
 ms.author: madakeva
 ms.service: windows-client
@@ -11,39 +15,28 @@ breadcrumb_path: /autopilot/breadcrumb/toc.json
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/ef1d6d38-fd1b-ec11-b6e7-0022481f8472
 feedback_system: Standard
 permissioned-type: public
-uhfHeaderId: MSDocsHeader-Windows
-description: Automatically register existing devices with Windows Autopilot through Intune or another MDM service. Learn the requirements and how to convert targeted devices.
-ms.date: 2026-10-30T00:00:00.0000000Z
+ms.date: 2026-10-30T00:00:00Z
 ms.topic: how-to
 ms.collection:
 - M365-modern-desktop
 - m365initiative-coredeploy
-locale: en-us
 document_id: 0f313c76-083f-0431-a800-5ed3c5713b69
 document_version_independent_id: 0f313c76-083f-0431-a800-5ed3c5713b69
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/autopilot/automatic-registration.md
 site_name: Docs
 depot_name: MSDN.autopilot
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.autopilot/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: automatic-registration
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: autopilot/automatic-registration.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4b132a0c-342a-42eb-91ff-8159e1ed413d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f2b71146-ce8e-46a8-9965-8aa8b3aa8235
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: 7f28d1aa-c61e-c7e2-ac73-0de1aaaa386e
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/autopilot/automatic-registration.md
 ---
 
-# Automatic Registration of Existing Devices with Windows Autopilot | Microsoft Learn
+# Automatic Registration of Existing Devices with Windows Autopilot
 
 You can automatically register existing devices with Windows Autopilot through Intune or another MDM service.
 

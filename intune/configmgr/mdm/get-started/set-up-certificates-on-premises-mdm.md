@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Certificates for on-premises MDM - Configuration Manager | Microsoft Learn
+description: Set up certificates for trusted communications with on-premises mobile device management (MDM) in Configuration Manager.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/mdm/get-started/set-up-certificates-on-premises-mdm
+platformId: fdbed782-5746-7263-a256-10413e222ef3
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: sdeines-msft
 ms.author: sdeines
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -15,39 +18,27 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: Set up certificates for trusted communications with on-premises mobile device management (MDM) in Configuration Manager.
-ms.date: 2020-01-09T00:00:00.0000000Z
+ms.date: 2020-01-09T00:00:00Z
 ms.subservice: mdm
 ms.topic: install-set-up-deploy
 ms.collection: tier3
-locale: en-us
 document_id: c5960ec0-7d42-23f7-fbde-d8f79da342cb
 document_version_independent_id: 0f6a909d-4efc-7eb7-694c-b64649c4d128
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/mdm/get-started/set-up-certificates-on-premises-mdm.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/mdm/get-started/set-up-certificates-on-premises-mdm
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/mdm/get-started/set-up-certificates-on-premises-mdm.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4c50f262-d533-4ba4-9d4a-08899ec3a3d1
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a8c83be-f1de-4e90-bde0-bd097999a60c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-platformId: fdbed782-5746-7263-a256-10413e222ef3
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/mdm/get-started/set-up-certificates-on-premises-mdm.md
 ---
 
-# Certificates for on-premises MDM - Configuration Manager | Microsoft Learn
+# Certificates for on-premises MDM - Configuration Manager
 
 *Applies to: Configuration Manager (current branch)*
 

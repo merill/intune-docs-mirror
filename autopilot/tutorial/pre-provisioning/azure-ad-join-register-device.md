@@ -1,7 +1,11 @@
 ---
-layout: Conceptual
 title: Windows Autopilot for pre-provisioned deployment Microsoft Entra join - Step 3 of 9 - Register devices as Windows Autopilot devices | Microsoft Learn
+description: How to - Windows Autopilot for pre-provisioned deployment Microsoft Entra join - Step 3 of 9 - Register devices as Windows Autopilot devices.
 canonicalUrl: https://learn.microsoft.com/en-us/autopilot/tutorial/pre-provisioning/azure-ad-join-register-device
+platformId: 0e2a4e5a-81e8-e3dd-0293-0e1a90a3d607
+locale: en-us
+uhfHeaderId: MSDocsHeader-Windows
+page_type: conceptual
 author: madakeva
 ms.author: madakeva
 ms.service: windows-client
@@ -11,34 +15,25 @@ breadcrumb_path: /autopilot/breadcrumb/toc.json
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/ef1d6d38-fd1b-ec11-b6e7-0022481f8472
 feedback_system: Standard
 permissioned-type: public
-uhfHeaderId: MSDocsHeader-Windows
-description: How to - Windows Autopilot for pre-provisioned deployment Microsoft Entra join - Step 3 of 9 - Register devices as Windows Autopilot devices.
-ms.date: 2025-03-25T00:00:00.0000000Z
+ms.date: 2025-03-25T00:00:00Z
 ms.topic: tutorial
-locale: en-us
 document_id: 1b9fa70c-50f8-69f8-a72e-9332cb2e62b3
 document_version_independent_id: 1b9fa70c-50f8-69f8-a72e-9332cb2e62b3
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/autopilot/tutorial/pre-provisioning/azure-ad-join-register-device.md
 site_name: Docs
 depot_name: MSDN.autopilot
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.autopilot/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: tutorial/pre-provisioning/azure-ad-join-register-device
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: autopilot/tutorial/pre-provisioning/azure-ad-join-register-device.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4b132a0c-342a-42eb-91ff-8159e1ed413d
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f2b71146-ce8e-46a8-9965-8aa8b3aa8235
-platformId: 0e2a4e5a-81e8-e3dd-0293-0e1a90a3d607
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/autopilot/tutorial/pre-provisioning/azure-ad-join-register-device.md
 ---
 
-# Windows Autopilot for pre-provisioned deployment Microsoft Entra join - Step 3 of 9 - Register devices as Windows Autopilot devices | Microsoft Learn
+# Windows Autopilot for pre-provisioned deployment Microsoft Entra join - Step 3 of 9 - Register devices as Windows Autopilot devices
 
 Windows Autopilot for pre-provisioned deployment Microsoft Entra join steps:
 

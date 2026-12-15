@@ -1,7 +1,11 @@
 ---
-layout: Conceptual
 title: Windows Autopilot device preparation reporting and monitoring | Microsoft Learn
+description: Reporting and monitoring in Windows Autopilot device preparation.
 canonicalUrl: https://learn.microsoft.com/en-us/autopilot/device-preparation/reporting-monitoring
+platformId: 64e98d66-3615-fd98-9f05-a4aa8ff5b766
+locale: en-us
+uhfHeaderId: MSDocsHeader-Windows
+page_type: conceptual
 author: madakeva
 ms.author: madakeva
 ms.service: windows-client
@@ -11,39 +15,28 @@ breadcrumb_path: /autopilot/breadcrumb/toc.json
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/ef1d6d38-fd1b-ec11-b6e7-0022481f8472
 feedback_system: Standard
 permissioned-type: public
-uhfHeaderId: MSDocsHeader-Windows
-description: Reporting and monitoring in Windows Autopilot device preparation.
-ms.date: 2026-05-11T00:00:00.0000000Z
+ms.date: 2026-05-11T00:00:00Z
 ms.topic: how-to
 ms.collection:
 - M365-modern-desktop
 - m365initiative-coredeploy
-locale: en-us
 document_id: b55fa262-9195-0999-768a-ee4ddf54ae2f
 document_version_independent_id: b55fa262-9195-0999-768a-ee4ddf54ae2f
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/autopilot/device-preparation/reporting-monitoring.md
 site_name: Docs
 depot_name: MSDN.autopilot
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.autopilot/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: device-preparation/reporting-monitoring
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: autopilot/device-preparation/reporting-monitoring.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4b132a0c-342a-42eb-91ff-8159e1ed413d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f2b71146-ce8e-46a8-9965-8aa8b3aa8235
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
-platformId: 64e98d66-3615-fd98-9f05-a4aa8ff5b766
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/autopilot/device-preparation/reporting-monitoring.md
 ---
 
-# Windows Autopilot device preparation reporting and monitoring | Microsoft Learn
+# Windows Autopilot device preparation reporting and monitoring
 
 This feature provides built-in reporting and monitoring with near real-time status of deployments, including applications and PowerShell script details, and deployment time. It provides improved troubleshooting.
 
@@ -73,6 +66,7 @@ To access Windows Autopilot device preparation reports and monitor deployments i
 
         - **Device name** - The name given to the device during the deployment. Selecting this item goes to the device details in Intune.
         - **Deployment status** - Displays the current status of the deployment on the device. During deployment, the status shows **In progress**. Once deployment is complete, it shows the final outcome of the deployment as either **Success** or **Failed**.
+        - **Status details** - Provides more information about the deployment status, including whether the Desktop onboarding page was displayed in Company Portal.
         - **Device ID** - The device ID of the device in Intune.
         - **Microsoft Entra device ID** - The device ID of the device in Microsoft Entra ID.
         - **Serial number** - The hardware serial number of the device.

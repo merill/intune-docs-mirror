@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: CMPivot for real-time data - Configuration Manager | Microsoft Learn
+description: Learn how to use CMPivot in Configuration Manager to query clients in real time.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/core/servers/manage/cmpivot
+platformId: 9737938a-4384-d8c3-e0c1-e85b491a6d11
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -15,37 +18,27 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: Learn how to use CMPivot in Configuration Manager to query clients in real time.
-ms.date: 2021-08-27T00:00:00.0000000Z
+ms.date: 2021-08-27T00:00:00Z
 ms.subservice: core-infra
 ms.topic: article
 ms.collection: tier3
-locale: en-us
 document_id: be82f67a-08d4-cb7c-4e62-b4d1881bbaad
 document_version_independent_id: f468d2c6-9a75-d782-1c84-43a5294dfd24
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/core/servers/manage/cmpivot.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/core/servers/manage/cmpivot
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/core/servers/manage/cmpivot.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4c50f262-d533-4ba4-9d4a-08899ec3a3d1
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/5cf46315-b33f-4e99-8224-a1592697eff9
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a8c83be-f1de-4e90-bde0-bd097999a60c
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/715d24c3-3683-4219-82c5-1e3c813fb7fc
-platformId: 9737938a-4384-d8c3-e0c1-e85b491a6d11
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/core/servers/manage/cmpivot.md
 ---
 
-# CMPivot for real-time data - Configuration Manager | Microsoft Learn
+# CMPivot for real-time data - Configuration Manager
 
 *Applies to: Configuration Manager (current branch)*
 

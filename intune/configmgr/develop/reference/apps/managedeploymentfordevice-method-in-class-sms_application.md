@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: ManageDeploymentForDevice Method - Configuration Manager | Microsoft Learn
+description: The following syntax is simplified from Managed Object Format (MOF) code and defines the method.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/develop/reference/apps/managedeploymentfordevice-method-in-class-sms_application
+platformId: bb0f7f55-3e08-8741-fdf3-e733696059c6
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -15,37 +18,27 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: The following syntax is simplified from Managed Object Format (MOF) code and defines the method.
-ms.date: 2016-09-20T00:00:00.0000000Z
+ms.date: 2016-09-20T00:00:00Z
 ms.subservice: sdk
 ms.topic: reference
 ms.collection: tier3
-locale: en-us
 document_id: 7e42996e-21ec-6aa1-b466-185fa8b9598f
 document_version_independent_id: 79f4ab19-a1f4-3c46-6c12-a26f000fa5dc
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/develop/reference/apps/managedeploymentfordevice-method-in-class-sms_application.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/develop/reference/apps/managedeploymentfordevice-method-in-class-sms_application
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/develop/reference/apps/managedeploymentfordevice-method-in-class-sms_application.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4c50f262-d533-4ba4-9d4a-08899ec3a3d1
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a8c83be-f1de-4e90-bde0-bd097999a60c
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: bb0f7f55-3e08-8741-fdf3-e733696059c6
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/develop/reference/apps/managedeploymentfordevice-method-in-class-sms_application.md
 ---
 
-# ManageDeploymentForDevice Method - Configuration Manager | Microsoft Learn
+# ManageDeploymentForDevice Method - Configuration Manager
 
 Warning
 

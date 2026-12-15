@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Manage high-risk deployments - Configuration Manager | Microsoft Learn
+description: Configure deployment verification site settings in Configuration Manager to warn admins if they create a high-risk deployment.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/core/servers/manage/settings-to-manage-high-risk-deployments
+platformId: 6bbdfdae-81c4-e15e-0132-4fb46e7c85d8
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -15,35 +18,27 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: Configure deployment verification site settings in Configuration Manager to warn admins if they create a high-risk deployment.
-ms.date: 2022-03-10T00:00:00.0000000Z
+ms.date: 2022-03-10T00:00:00Z
 ms.subservice: core-infra
 ms.topic: install-set-up-deploy
 ms.collection: tier3
-locale: en-us
 document_id: 833fb8c4-39db-2a92-f0cc-d8d6d498e24e
 document_version_independent_id: 6dbb74b2-fec2-8fa6-2763-25cf98a6f325
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/core/servers/manage/settings-to-manage-high-risk-deployments.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/core/servers/manage/settings-to-manage-high-risk-deployments
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/core/servers/manage/settings-to-manage-high-risk-deployments.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4c50f262-d533-4ba4-9d4a-08899ec3a3d1
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a8c83be-f1de-4e90-bde0-bd097999a60c
-platformId: 6bbdfdae-81c4-e15e-0132-4fb46e7c85d8
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/core/servers/manage/settings-to-manage-high-risk-deployments.md
 ---
 
-# Manage high-risk deployments - Configuration Manager | Microsoft Learn
+# Manage high-risk deployments - Configuration Manager
 
 *Applies to: Configuration Manager (current branch)*
 

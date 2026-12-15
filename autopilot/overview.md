@@ -1,7 +1,11 @@
 ---
-layout: Conceptual
 title: Overview of Windows Autopilot | Microsoft Learn
+description: Windows Autopilot is a collection of technologies used to set up and pre-configure new devices, getting them ready for productive use.
 canonicalUrl: https://learn.microsoft.com/en-us/autopilot/overview
+platformId: 94722b14-4f9f-9df0-679e-19cea978ce3e
+locale: en-us
+uhfHeaderId: MSDocsHeader-Windows
+page_type: conceptual
 author: madakeva
 ms.author: madakeva
 ms.service: windows-client
@@ -11,39 +15,28 @@ breadcrumb_path: /autopilot/breadcrumb/toc.json
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/ef1d6d38-fd1b-ec11-b6e7-0022481f8472
 feedback_system: Standard
 permissioned-type: public
-uhfHeaderId: MSDocsHeader-Windows
-description: Windows Autopilot is a collection of technologies used to set up and pre-configure new devices, getting them ready for productive use.
-ms.date: 2026-10-20T00:00:00.0000000Z
+ms.date: 2026-10-20T00:00:00Z
 ms.topic: overview
 ms.collection:
 - M365-modern-desktop
 - m365initiative-coredeploy
-locale: en-us
 document_id: 20b3bc80-6f76-d211-ed90-8934ff1e36a9
 document_version_independent_id: 20b3bc80-6f76-d211-ed90-8934ff1e36a9
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/autopilot/overview.md
 site_name: Docs
 depot_name: MSDN.autopilot
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.autopilot/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: overview
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: autopilot/overview.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4b132a0c-342a-42eb-91ff-8159e1ed413d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f2b71146-ce8e-46a8-9965-8aa8b3aa8235
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: 94722b14-4f9f-9df0-679e-19cea978ce3e
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/autopilot/overview.md
 ---
 
-# Overview of Windows Autopilot | Microsoft Learn
+# Overview of Windows Autopilot
 
 Windows Autopilot is a collection of technologies used to set up and pre-configure new devices, getting them ready for productive use. You can use Windows Autopilot to deploy Windows PCs or HoloLens 2 devices. For more information, see [Windows Autopilot for HoloLens 2](/en-us/hololens/hololens2-autopilot).
 

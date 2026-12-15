@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Deprecated for clients - Configuration Manager | Microsoft Learn
+description: Learn about the client operating systems that Configuration Manager no longer supports.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/core/plan-design/changes/deprecated/removed-and-deprecated-client
+platformId: 88cc97c7-50d9-2f6b-dccb-794e7530fcca
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -15,35 +18,27 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: Learn about the client operating systems that Configuration Manager no longer supports.
-ms.date: 2022-01-10T00:00:00.0000000Z
+ms.date: 2022-01-10T00:00:00Z
 ms.subservice: core-infra
 ms.topic: article
 ms.collection: tier3
-locale: en-us
 document_id: d6ebfcfb-989d-f2e0-06e6-1120dc37f386
 document_version_independent_id: ca853d32-c2af-959d-1edb-42de563dd42e
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/core/plan-design/changes/deprecated/removed-and-deprecated-client.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/core/plan-design/changes/deprecated/removed-and-deprecated-client
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/core/plan-design/changes/deprecated/removed-and-deprecated-client.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4c50f262-d533-4ba4-9d4a-08899ec3a3d1
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a8c83be-f1de-4e90-bde0-bd097999a60c
-platformId: 88cc97c7-50d9-2f6b-dccb-794e7530fcca
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/core/plan-design/changes/deprecated/removed-and-deprecated-client.md
 ---
 
-# Deprecated for clients - Configuration Manager | Microsoft Learn
+# Deprecated for clients - Configuration Manager
 
 *Applies to: Configuration Manager (current branch)*
 

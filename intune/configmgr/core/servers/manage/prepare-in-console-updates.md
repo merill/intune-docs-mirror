@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Prepare for in-console updates - Configuration Manager | Microsoft Learn
+description: Prepare to install updates to Configuration Manager from the Microsoft cloud
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/core/servers/manage/prepare-in-console-updates
+platformId: 229b871e-0cb5-c8c4-9a8a-4e2721c87ea0
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -15,37 +18,27 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: Prepare to install updates to Configuration Manager from the Microsoft cloud
-ms.date: 2024-12-04T00:00:00.0000000Z
+ms.date: 2024-12-04T00:00:00Z
 ms.subservice: core-infra
 ms.topic: how-to
 ms.collection: tier3
-locale: en-us
 document_id: 0b7a7e93-80ef-ff04-6edc-92390f594eb6
 document_version_independent_id: 9f1561ec-6800-a7d7-1cd5-e25fe2c4de75
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/core/servers/manage/prepare-in-console-updates.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/core/servers/manage/prepare-in-console-updates
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/core/servers/manage/prepare-in-console-updates.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4c50f262-d533-4ba4-9d4a-08899ec3a3d1
-- https://authoring-docs-microsoft.poolparty.biz/devrel/486161dc-fa28-4625-9b1c-1a21d690bc8d
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a8c83be-f1de-4e90-bde0-bd097999a60c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5dd28c86-729c-4723-ab5a-57e26fcec2a8
-platformId: 229b871e-0cb5-c8c4-9a8a-4e2721c87ea0
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/core/servers/manage/prepare-in-console-updates.md
 ---
 
-# Prepare for in-console updates - Configuration Manager | Microsoft Learn
+# Prepare for in-console updates - Configuration Manager
 
 *Applies to: Configuration Manager (current branch)*
 

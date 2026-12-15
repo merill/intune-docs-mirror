@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Resource Explorer default inventory classes - Configuration Manager | Microsoft Learn
+description: Shows the classes that appear in Resource Explorer.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/core/clients/manage/inventory/resource-explorer-classes
+platformId: ebcb09f3-e6fe-ed4c-ed14-f14a67f6fe9f
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -15,39 +18,27 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: Shows the classes that appear in Resource Explorer.
-ms.date: 2021-08-02T00:00:00.0000000Z
+ms.date: 2021-08-02T00:00:00Z
 ms.subservice: core-infra
 ms.topic: reference
 ms.collection: tier3
-locale: en-us
 document_id: 4ec13dee-680d-8451-5ed1-33bdbd87af7d
 document_version_independent_id: add291fe-2b97-a569-727e-5213e5d1f582
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/core/clients/manage/inventory/resource-explorer-classes.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/core/clients/manage/inventory/resource-explorer-classes
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/core/clients/manage/inventory/resource-explorer-classes.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d56bfe0c-ecd5-4d90-854f-35482bbb1314
-- https://authoring-docs-microsoft.poolparty.biz/devrel/e93f3d5f-c77d-4365-a7fb-c9f2234416c7
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c6f99e62-1cf6-4b71-af9b-649b05f80cce
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/02e99b71-5808-477b-9387-4c6efa24e46b
-- https://authoring-docs-microsoft.poolparty.biz/devrel/62e8d07a-cc62-4934-b30b-e168a571e51d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3f56b378-07a9-4fa1-afe8-9889fdc77628
-platformId: ebcb09f3-e6fe-ed4c-ed14-f14a67f6fe9f
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/core/clients/manage/inventory/resource-explorer-classes.md
 ---
 
-# Resource Explorer default inventory classes - Configuration Manager | Microsoft Learn
+# Resource Explorer default inventory classes - Configuration Manager
 
 *Applies to: Configuration Manager (current branch)*
 

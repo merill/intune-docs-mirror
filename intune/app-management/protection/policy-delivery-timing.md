@@ -1,46 +1,40 @@
 ---
-layout: Conceptual
 title: Understand App Protection Policy Delivery and Timing - Microsoft Intune | Microsoft Learn
+description: Learn the different deployment windows for app protection policies to understand when changes should appear on your end user devices.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/app-management/protection/policy-delivery-timing
+platformId: 4da5c433-896e-9d70-e315-058e0a736e65
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: c-demello
 ms.author: cdemello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
-ms.collection:
-- M365-identity-device-management
+ms.collection: M365-identity-device-management
 ms.subservice: apps
-description: Learn the different deployment windows for app protection policies to understand when changes should appear on your end user devices.
-ms.date: 2024-05-20T00:00:00.0000000Z
+ms.date: 2024-05-20T00:00:00Z
 ms.topic: concept-article
 ms.reviewer: beflamm
-ms.custom: 
-locale: en-us
+ms.custom: ''
 document_id: 57cbb7a6-5327-e313-8331-ad61d59e3ac9
 document_version_independent_id: 57cbb7a6-5327-e313-8331-ad61d59e3ac9
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/app-management/protection/policy-delivery-timing.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: app-management/protection/policy-delivery-timing
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/app-management/protection/policy-delivery-timing.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: 4da5c433-896e-9d70-e315-058e0a736e65
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/app-management/protection/policy-delivery-timing.md
 ---
 
-# Understand App Protection Policy Delivery and Timing - Microsoft Intune | Microsoft Learn
+# Understand App Protection Policy Delivery and Timing - Microsoft Intune
 
 Learn about the different delivery timing for app protection policies to understand when changes should appear on your end-user devices.
 

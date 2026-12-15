@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Client Spy - Configuration Manager | Microsoft Learn
+description: Use Client Spy to troubleshoot software distribution, inventory, and software metering on Configuration Manager clients.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/core/support/clispy
+platformId: c82343a6-19d6-c36b-e899-11875ac005d7
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -15,35 +18,27 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: Use Client Spy to troubleshoot software distribution, inventory, and software metering on Configuration Manager clients.
-ms.date: 2018-07-30T00:00:00.0000000Z
+ms.date: 2018-07-30T00:00:00Z
 ms.subservice: core-infra
 ms.topic: article
 ms.collection: tier3
-locale: en-us
 document_id: 74b98b09-96b0-1dbe-c356-73fd8ef453a3
 document_version_independent_id: 505aa23b-02db-7f45-76ea-277e0ebd520e
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/core/support/clispy.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/core/support/clispy
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/core/support/clispy.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4c50f262-d533-4ba4-9d4a-08899ec3a3d1
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a8c83be-f1de-4e90-bde0-bd097999a60c
-platformId: c82343a6-19d6-c36b-e899-11875ac005d7
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/core/support/clispy.md
 ---
 
-# Client Spy - Configuration Manager | Microsoft Learn
+# Client Spy - Configuration Manager
 
 *Applies to: Configuration Manager (current branch)*
 

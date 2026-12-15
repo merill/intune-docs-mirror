@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Synchronize the Software Update Point - Configuration Manager | Microsoft Learn
+description: In Configuration Manager, software updates must be synchronized before the update information is available in the Configuration Manager console.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/develop/sum/about-synchronizing-the-software-update-point
+platformId: 26fbe91a-cb66-02d7-2216-328c63cef32d
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -15,35 +18,27 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: In Configuration Manager, software updates must be synchronized before the update information is available in the Configuration Manager console.
-ms.date: 2016-09-20T00:00:00.0000000Z
+ms.date: 2016-09-20T00:00:00Z
 ms.subservice: sdk
 ms.topic: concept-article
 ms.collection: tier3
-locale: en-us
 document_id: de712ca4-49f3-d515-33f8-2ead764fa4a9
 document_version_independent_id: d28e840f-c96b-f766-b42a-bf8d38fc4777
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/develop/sum/about-synchronizing-the-software-update-point.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/develop/sum/about-synchronizing-the-software-update-point
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/develop/sum/about-synchronizing-the-software-update-point.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4c50f262-d533-4ba4-9d4a-08899ec3a3d1
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a8c83be-f1de-4e90-bde0-bd097999a60c
-platformId: 26fbe91a-cb66-02d7-2216-328c63cef32d
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/develop/sum/about-synchronizing-the-software-update-point.md
 ---
 
-# Synchronize the Software Update Point - Configuration Manager | Microsoft Learn
+# Synchronize the Software Update Point - Configuration Manager
 
 In Configuration Manager, software updates must be synchronized before the update information is available in the Configuration Manager console. Synchronization is initiated at the highest level site in the hierarchy that has a software update point.
 

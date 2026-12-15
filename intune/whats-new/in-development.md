@@ -1,48 +1,40 @@
 ---
-layout: Conceptual
 title: In development - Microsoft Intune | Microsoft Learn
+description: This article describes Microsoft Intune features that are in development.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/whats-new/in-development
+platformId: c5eb57bc-c27a-1714-8de9-d23a130c0177
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
-description: This article describes Microsoft Intune features that are in development.
-ms.date: 2026-11-30T00:00:00.0000000Z
+ms.date: 2026-11-30T00:00:00Z
 ms.topic: whats-new
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1030
 ms.reviewer: intuner
-ms.collection:
-- M365-identity-device-management
-locale: en-us
+ms.collection: M365-identity-device-management
 document_id: ce9feffb-f053-c29a-55c3-4ea91ddf31e9
 document_version_independent_id: ce9feffb-f053-c29a-55c3-4ea91ddf31e9
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/whats-new/in-development.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: whats-new/in-development
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/whats-new/in-development.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: c5eb57bc-c27a-1714-8de9-d23a130c0177
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/whats-new/in-development.md
 ---
 
-# In development - Microsoft Intune | Microsoft Learn
+# In development - Microsoft Intune
 
 To help in your readiness and planning, this article lists Intune UI updates and features that are in development but not yet released. Also:
 

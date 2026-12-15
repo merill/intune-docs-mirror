@@ -1,47 +1,40 @@
 ---
-layout: Conceptual
 title: Assign Apps to Groups in Microsoft Intune - Microsoft Intune | Microsoft Learn
+description: Learn how to assign an Intune app to groups of users or devices using Microsoft Intune.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/app-management/deployment/assign-groups
+platformId: 1bfc10fd-70d9-c355-5522-3711384bc081
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: wicale
 ms.author: wicale
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.collection:
 - M365-identity-device-management
 - FocusArea_Apps_Deploy
 ms.subservice: apps
-description: Learn how to assign an Intune app to groups of users or devices using Microsoft Intune.
-ms.date: 2026-08-06T00:00:00.0000000Z
+ms.date: 2026-08-06T00:00:00Z
 ms.topic: how-to
-locale: en-us
 document_id: d7c7c5e2-925b-0e18-d76b-5cf47c84552a
 document_version_independent_id: d7c7c5e2-925b-0e18-d76b-5cf47c84552a
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/app-management/deployment/assign-groups.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: app-management/deployment/assign-groups
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/app-management/deployment/assign-groups.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/aebdc4a3-c54b-4eea-94e3-663d5e166f57
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1baec8e6-ab38-4b56-bb59-f6282d94f311
-platformId: 1bfc10fd-70d9-c355-5522-3711384bc081
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/app-management/deployment/assign-groups.md
 ---
 
-# Assign Apps to Groups in Microsoft Intune - Microsoft Intune | Microsoft Learn
+# Assign Apps to Groups in Microsoft Intune - Microsoft Intune
 
 After you [add an app](./) to Microsoft Intune, you can assign the app to users and devices. You can deploy an app to a device whether or not the device is managed by Intune.
 

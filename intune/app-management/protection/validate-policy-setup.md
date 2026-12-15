@@ -1,45 +1,39 @@
 ---
-layout: Conceptual
 title: Validate Your App Protection Policy Setup - Microsoft Intune | Microsoft Learn
+description: Learn how to test that your app protection policy is set up and working correctly in Microsoft Intune.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/app-management/protection/validate-policy-setup
+platformId: 754e8198-dcd4-7051-2e97-89a44c4951dc
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: c-demello
 ms.author: cdemello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
-ms.collection:
-- M365-identity-device-management
+ms.collection: M365-identity-device-management
 ms.subservice: apps
-description: Learn how to test that your app protection policy is set up and working correctly in Microsoft Intune.
-ms.date: 2025-01-06T00:00:00.0000000Z
+ms.date: 2025-01-06T00:00:00Z
 ms.topic: how-to
 ms.reviewer: beflamm
-locale: en-us
 document_id: 4c0d159c-b74d-31a5-6712-ca3ec9117193
 document_version_independent_id: 4c0d159c-b74d-31a5-6712-ca3ec9117193
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/app-management/protection/validate-policy-setup.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: app-management/protection/validate-policy-setup
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/app-management/protection/validate-policy-setup.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: 754e8198-dcd4-7051-2e97-89a44c4951dc
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/app-management/protection/validate-policy-setup.md
 ---
 
-# Validate Your App Protection Policy Setup - Microsoft Intune | Microsoft Learn
+# Validate Your App Protection Policy Setup - Microsoft Intune
 
 Validate that your app protection policy is correctly set up and working. This guidance applies to app protection policies in the portal.
 

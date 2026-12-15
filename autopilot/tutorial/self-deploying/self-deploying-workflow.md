@@ -1,7 +1,11 @@
 ---
-layout: Conceptual
 title: Overview for Windows Autopilot self-deploying mode in Intune | Microsoft Learn
+description: Overview for Windows Autopilot self-deploying mode in Intune.
 canonicalUrl: https://learn.microsoft.com/en-us/autopilot/tutorial/self-deploying/self-deploying-workflow
+platformId: 8aaa900e-e33d-bf96-3380-ca2dc64739a8
+locale: en-us
+uhfHeaderId: MSDocsHeader-Windows
+page_type: conceptual
 author: madakeva
 ms.author: madakeva
 ms.service: windows-client
@@ -11,36 +15,25 @@ breadcrumb_path: /autopilot/breadcrumb/toc.json
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/ef1d6d38-fd1b-ec11-b6e7-0022481f8472
 feedback_system: Standard
 permissioned-type: public
-uhfHeaderId: MSDocsHeader-Windows
-description: Overview for Windows Autopilot self-deploying mode in Intune.
-ms.date: 2024-09-13T00:00:00.0000000Z
+ms.date: 2024-09-13T00:00:00Z
 ms.topic: tutorial
-locale: en-us
 document_id: c7394596-48ac-a3a1-5b31-f58f7d6db92e
 document_version_independent_id: c7394596-48ac-a3a1-5b31-f58f7d6db92e
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/autopilot/tutorial/self-deploying/self-deploying-workflow.md
 site_name: Docs
 depot_name: MSDN.autopilot
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.autopilot/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: tutorial/self-deploying/self-deploying-workflow
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: autopilot/tutorial/self-deploying/self-deploying-workflow.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4b132a0c-342a-42eb-91ff-8159e1ed413d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f2b71146-ce8e-46a8-9965-8aa8b3aa8235
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: 8aaa900e-e33d-bf96-3380-ca2dc64739a8
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/autopilot/tutorial/self-deploying/self-deploying-workflow.md
 ---
 
-# Overview for Windows Autopilot self-deploying mode in Intune | Microsoft Learn
+# Overview for Windows Autopilot self-deploying mode in Intune
 
 This step by step tutorial guides through using Intune to perform a Windows Autopilot self-deploying mode scenario.
 

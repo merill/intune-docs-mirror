@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Enable cloud attach - Configuration Manager | Microsoft Learn
+description: Enable cloud attach for Configuration Manager
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/cloud-attach/enable
+platformId: 9b6b1886-8bb2-3ff6-e331-7a47a8df8559
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -15,39 +18,27 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: Enable cloud attach for Configuration Manager
-ms.date: 2022-08-15T00:00:00.0000000Z
+ms.date: 2022-08-15T00:00:00Z
 ms.subservice: core-infra
 ms.topic: overview
 ms.collection: tier3
-locale: en-us
 document_id: cf10ea9a-477b-38c5-3728-87b3b5f161e6
 document_version_independent_id: cf10ea9a-477b-38c5-3728-87b3b5f161e6
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/cloud-attach/enable.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/cloud-attach/enable
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/cloud-attach/enable.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4c50f262-d533-4ba4-9d4a-08899ec3a3d1
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a8c83be-f1de-4e90-bde0-bd097999a60c
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-platformId: 9b6b1886-8bb2-3ff6-e331-7a47a8df8559
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/cloud-attach/enable.md
 ---
 
-# Enable cloud attach - Configuration Manager | Microsoft Learn
+# Enable cloud attach - Configuration Manager
 
 *Applies to: Configuration Manager (current branch)*
 

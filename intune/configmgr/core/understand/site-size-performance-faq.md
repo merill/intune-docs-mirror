@@ -1,15 +1,16 @@
 ---
-layout: FAQ
 title: Site size and performance FAQ - Configuration Manager | Microsoft Learn
+description: Answers to common Configuration Manager questions about site sizing and performance.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/core/understand/site-size-performance-faq
-summary: >
-  <p><em>Applies to: Configuration Manager (current branch)</em></p>
-
-  <p>This document addresses frequently asked questions about Configuration Manager site sizing guidance and common performance issues.</p>
+platformId: e15aea89-9304-38da-5034-44234132dbc7
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: faq
+summary: "<p><em>Applies to: Configuration Manager (current branch)</em></p>\n<p>This document addresses frequently asked questions about Configuration Manager site sizing guidance and common performance issues.</p>"
+schema: FAQ
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -19,34 +20,23 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: Answers to common Configuration Manager questions about site sizing and performance.
 ms.topic: faq
-ms.date: 2022-02-15T00:00:00.0000000Z
-locale: en-us
+ms.date: 2022-02-15T00:00:00Z
 document_id: 78ab3e28-1e25-a0b4-70b7-f02c34ac6f97
 document_version_independent_id: 73ee4954-c982-bc93-ff1b-6ef75f133490
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/core/understand/site-size-performance-faq.yml
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: faq
 toc_rel: ../toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/core/understand/site-size-performance-faq
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/core/understand/site-size-performance-faq.yml
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cbe4ca68-43ac-4375-aba5-5945a6394c20
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4c50f262-d533-4ba4-9d4a-08899ec3a3d1
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/ced846cc-6a3c-4c8f-9dfb-3de0e90e2742
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a8c83be-f1de-4e90-bde0-bd097999a60c
-platformId: e15aea89-9304-38da-5034-44234132dbc7
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/core/understand/site-size-performance-faq.yml
 ---
 
-# Site size and performance FAQ - Configuration Manager | Microsoft Learn
+# Site size and performance FAQ - Configuration Manager
 
 *Applies to: Configuration Manager (current branch)*
 

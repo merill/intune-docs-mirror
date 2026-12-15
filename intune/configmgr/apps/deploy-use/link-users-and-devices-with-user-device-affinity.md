@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Link users and devices with user device affinity - Configuration Manager | Microsoft Learn
+description: Link users and devices with user device affinity and automatically deploy apps to all devices associated with a user.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/apps/deploy-use/link-users-and-devices-with-user-device-affinity
+platformId: 459ceb1d-dd1b-854e-afce-255bbe315a45
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -15,37 +18,27 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: Link users and devices with user device affinity and automatically deploy apps to all devices associated with a user.
-ms.date: 2021-04-05T00:00:00.0000000Z
+ms.date: 2021-04-05T00:00:00Z
 ms.subservice: core-infra
 ms.topic: how-to
 ms.collection: tier3
-locale: en-us
 document_id: 183d1b87-6be5-3ee3-2746-c66eb81b84e8
 document_version_independent_id: f89f671f-a662-6ada-514b-4a5345cc2a50
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/apps/deploy-use/link-users-and-devices-with-user-device-affinity.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/apps/deploy-use/link-users-and-devices-with-user-device-affinity
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/apps/deploy-use/link-users-and-devices-with-user-device-affinity.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4c50f262-d533-4ba4-9d4a-08899ec3a3d1
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a8c83be-f1de-4e90-bde0-bd097999a60c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: 459ceb1d-dd1b-854e-afce-255bbe315a45
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/apps/deploy-use/link-users-and-devices-with-user-device-affinity.md
 ---
 
-# Link users and devices with user device affinity - Configuration Manager | Microsoft Learn
+# Link users and devices with user device affinity - Configuration Manager
 
 *Applies to: Configuration Manager (current branch)*
 

@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Clear a PXE Advertisement for a Resource - Configuration Manager | Microsoft Learn
+description: To clear a PXE advertisement for a Configuration Manager resource, call the SMS_Collection object ClearLastNBSAdvForMachines method.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/develop/osd/how-to-clear-a-pxe-advertisement-for-a-configuration-manager-resource
+platformId: ae34d3b4-bc46-b721-4db9-920c78e51129
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -15,35 +18,27 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: To clear a PXE advertisement for a Configuration Manager resource, call the SMS_Collection object ClearLastNBSAdvForMachines method.
-ms.date: 2016-09-20T00:00:00.0000000Z
+ms.date: 2016-09-20T00:00:00Z
 ms.subservice: sdk
 ms.topic: how-to
 ms.collection: tier3
-locale: en-us
 document_id: ccedaab2-d614-1c10-37a8-0b0f746e0535
 document_version_independent_id: ea8bd992-cedc-a285-7b62-f5115b24f1c2
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/develop/osd/how-to-clear-a-pxe-advertisement-for-a-configuration-manager-resource.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/develop/osd/how-to-clear-a-pxe-advertisement-for-a-configuration-manager-resource
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/develop/osd/how-to-clear-a-pxe-advertisement-for-a-configuration-manager-resource.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4c50f262-d533-4ba4-9d4a-08899ec3a3d1
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a8c83be-f1de-4e90-bde0-bd097999a60c
-platformId: ae34d3b4-bc46-b721-4db9-920c78e51129
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/develop/osd/how-to-clear-a-pxe-advertisement-for-a-configuration-manager-resource.md
 ---
 
-# Clear a PXE Advertisement for a Resource - Configuration Manager | Microsoft Learn
+# Clear a PXE Advertisement for a Resource - Configuration Manager
 
 To clear a PXE advertisement for a Configuration Manager resource, you call the [SMS_Collection](../reference/core/clients/collections/sms_collection-server-wmi-class) object [ClearLastNBSAdvForMachines](../reference/core/clients/collections/clearlastnbsadvformachines-method-in-class-sms_collection) method.
 

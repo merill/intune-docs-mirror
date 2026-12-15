@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: 'Tutorial: Enable Co-management for Existing Clients - Configuration Manager | Microsoft Learn'
+description: Configure co-management with Microsoft Intune when you already manage Windows devices with Configuration Manager.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/comanage/tutorial-co-manage-clients
+platformId: 14a75310-15db-ee2a-445b-e8157be56a10
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -15,40 +18,28 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: Configure co-management with Microsoft Intune when you already manage Windows devices with Configuration Manager.
-ms.date: 2026-10-29T00:00:00.0000000Z
+ms.date: 2026-10-29T00:00:00Z
 ms.subservice: co-management
 ms.topic: tutorial
 ms.collection: tier3
 ms.custom: sfi-ga-nochange
-locale: en-us
 document_id: b813a55b-0679-f80c-983f-782b394c748c
 document_version_independent_id: ea738339-f10c-10f2-91ab-a2b87b342b12
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/comanage/tutorial-co-manage-clients.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/comanage/tutorial-co-manage-clients
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/comanage/tutorial-co-manage-clients.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-platformId: 14a75310-15db-ee2a-445b-e8157be56a10
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/comanage/tutorial-co-manage-clients.md
 ---
 
-# Tutorial: Enable Co-management for Existing Clients - Configuration Manager | Microsoft Learn
+# Tutorial: Enable Co-management for Existing Clients - Configuration Manager
 
 By using co-management, you can keep your well-established processes for using Configuration Manager to manage PCs in your organization. At the same time, you're investing in the cloud through use of Intune for security and modern provisioning.
 

@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Call an Object Class Method by Using Managed Code - Configuration Manager | Microsoft Learn
+description: To call a SMS Provider class method in Configuration Manager, use the ExecuteMethod method.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/develop/core/understand/how-to-call-a-configuration-manager-object-class-method-by-using-managed-code
+platformId: b8719619-188f-cb03-a17b-5660d095dbff
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -15,35 +18,27 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: To call a SMS Provider class method in Configuration Manager, use the ExecuteMethod method.
-ms.date: 2016-09-20T00:00:00.0000000Z
+ms.date: 2016-09-20T00:00:00Z
 ms.subservice: sdk
 ms.topic: how-to
 ms.collection: tier3
-locale: en-us
 document_id: 9f56a096-dde2-b80f-2106-7cf70cecd3b8
 document_version_independent_id: 4b11fa08-7269-ce33-8671-1e3b5b6067e9
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/develop/core/understand/how-to-call-a-configuration-manager-object-class-method-by-using-managed-code.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/develop/core/understand/how-to-call-a-configuration-manager-object-class-method-by-using-managed-code
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/develop/core/understand/how-to-call-a-configuration-manager-object-class-method-by-using-managed-code.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4c50f262-d533-4ba4-9d4a-08899ec3a3d1
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a8c83be-f1de-4e90-bde0-bd097999a60c
-platformId: b8719619-188f-cb03-a17b-5660d095dbff
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/develop/core/understand/how-to-call-a-configuration-manager-object-class-method-by-using-managed-code.md
 ---
 
-# Call an Object Class Method by Using Managed Code - Configuration Manager | Microsoft Learn
+# Call an Object Class Method by Using Managed Code - Configuration Manager
 
 To call a SMS Provider class method, in Configuration Manager, you use the [ExecuteMethod](/en-us/previous-versions/system-center/developer/cc146186%28v=msdn.10%29) method. You populate a [Dictionary](/en-us/previous-versions/visualstudio/visual-studio-6.0/aa239680%28v=vs.60%29) object with the method's parameters, and the return value is an [IResultObject](/en-us/previous-versions/system-center/developer/cc147376%28v=msdn.10%29) object that contains the result of the method call.
 

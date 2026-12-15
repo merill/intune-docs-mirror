@@ -1,47 +1,39 @@
 ---
-layout: Conceptual
 title: What's new in Microsoft Intune - Microsoft Intune | Microsoft Learn
+description: Find out what's new in Microsoft Intune.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/whats-new/
+platformId: 5e3134c1-cb17-d9b3-ea93-be36e43875d6
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
-description: Find out what's new in Microsoft Intune.
-ms.date: 2026-11-30T00:00:00.0000000Z
+ms.date: 2026-12-09T00:00:00Z
 ms.topic: whats-new
 ai-usage: ai-assisted
-ms.custom: msecd-doc-authoring-1030
-ms.collection:
-- M365-identity-device-management
-locale: en-us
+ms.custom: msecd-doc-authoring-1032
+ms.collection: M365-identity-device-management
 document_id: 215c0d3a-52dc-8b5e-b2cf-b0bc48e4fa30
 document_version_independent_id: 215c0d3a-52dc-8b5e-b2cf-b0bc48e4fa30
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/whats-new/index.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: whats-new/index
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/whats-new/index.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: 5e3134c1-cb17-d9b3-ea93-be36e43875d6
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/whats-new/index.md
 ---
 
-# What's new in Microsoft Intune - Microsoft Intune | Microsoft Learn
+# What's new in Microsoft Intune - Microsoft Intune
 
 Learn what's new each week in Microsoft Intune.
 
@@ -65,6 +57,18 @@ For new information about Windows Autopilot solutions, see:
 - [Windows Autopilot: What's new](/en-us/autopilot/whats-new)
 
 You can use RSS to be notified when this page is updated. For more information, see [How to use the docs](../fundamentals/use-docs#notifications).
+
+## Week of December 7, 2026
+
+### Advanced capabilities (formerly "Microsoft Intune Suite")
+
+#### New Remote Help for Windows attended version available
+
+Remote Help for Windows version 5.2.1284.0 for attended support is now available. This release includes stability and user experience improvements.
+
+Applies to:
+
+- Windows
 
 ## Week of November 30, 2026
 
@@ -285,14 +289,13 @@ Applies to:
 
 - Windows
 
-#### Configure evaluation frequency for custom compliance scripts on Windows and macOS
+#### Configure evaluation frequency for custom compliance scripts on Windows
 
-Microsoft Intune now supports configurable evaluation intervals for custom compliance scripts on managed Windows and macOS devices. You can choose intervals of 15 minutes, 30 minutes, or one to eight hours to match your compliance and operational requirements. This flexibility helps you balance compliance responsiveness with device resource use.
+Microsoft Intune now supports configurable evaluation intervals for custom compliance scripts on managed Windows devices. You can choose intervals of 15 minutes, 30 minutes, or one to eight hours to match your compliance and operational requirements. This flexibility helps you balance compliance responsiveness with device resource use.
 
 Applies to:
 
 - Windows
-- macOS
 
 #### Manage Windows Server devices with Microsoft Intune (Insider preview)
 
@@ -975,7 +978,7 @@ Applies to:
 
 #### Activate an eSIM on a corporate-owned Android device
 
-Microsoft Intune now supports single-device eSIM activation for corporate-owned Android Enterprise devices running Android 15 and later. Turn on **Preview new device view**, select the device, then select **Activate eSIM** and enter the carrier activation code. Intune sends the request without first blocking it based on reported eSIM slot capacity and surfaces errors returned by Google. Personally owned work profile devices aren't supported.
+Microsoft Intune now supports single-device eSIM activation for corporate-owned Android Enterprise devices running Android 15 and later. Turn on **Preview new device view**, select the device, then select **Update cellular data plan** and enter the carrier activation code in GSMA SGP.22 format. Intune sends the request without first blocking it based on reported eSIM slot capacity and surfaces errors returned by Google. Personally owned work profile devices aren't supported.
 
 Applies to:
 

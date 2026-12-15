@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Release notes - Configuration Manager | Microsoft Learn
+description: Learn about urgent issues that aren't yet fixed in the product or covered in a Microsoft Support knowledge base article.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/core/servers/deploy/install/release-notes
+platformId: 6d4ce334-3afa-92d0-7981-3abf49ff1bb0
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -15,37 +18,27 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: Learn about urgent issues that aren't yet fixed in the product or covered in a Microsoft Support knowledge base article.
-ms.date: 2026-11-16T00:00:00.0000000Z
+ms.date: 2026-11-29T00:00:00Z
 ms.subservice: core-infra
 ms.topic: release-notes
 ms.collection: tier3
-locale: en-us
 document_id: bea18363-d497-9f92-2c82-e907bf385f36
 document_version_independent_id: 2d62fd48-3825-1ed2-c4e4-e42ff2621b29
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/core/servers/deploy/install/release-notes.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/core/servers/deploy/install/release-notes
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/core/servers/deploy/install/release-notes.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4c50f262-d533-4ba4-9d4a-08899ec3a3d1
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a8c83be-f1de-4e90-bde0-bd097999a60c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: 6d4ce334-3afa-92d0-7981-3abf49ff1bb0
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/core/servers/deploy/install/release-notes.md
 ---
 
-# Release notes - Configuration Manager | Microsoft Learn
+# Release notes - Configuration Manager
 
 *Applies to: Configuration Manager (current branch)*
 
@@ -103,6 +96,8 @@ After you upgrade to Configuration Manager version 2609, task sequences that use
 
 **smsts.log** records error `0x80072f9a` (`ERROR_WINHTTP_CLIENT_CERT_NO_ACCESS_PRIVATE_KEY`). Each failed attempt to send a status message is retried, adding delays to OS deployment. The Windows PE phase isn't affected.
 
+This issue is fixed in the replacement version 2609 update released on December 11, 2026 (package GUID: `A0A1C385-0CE3-4B70-9397-D0128C5AF4DA`). For more information, see [KB2377842](../../../../hotfix/2609/2377842#additional-fixes-and-changes-in-the-december-11-2026-release).
+
 To work around this issue, import the certificate's private key into a legacy cryptographic service provider (CSP), export the certificate and private key to a new Personal Information Exchange (PFX) file, and recreate the bootable media.
 
 Use an RSA certificate with an exportable private key. Protect the PFX files and their passwords from unauthorized access.
@@ -137,7 +132,17 @@ For more information, see [certutil](/en-us/windows-server/administration/window
 
 After you upgrade to Configuration Manager version 2609, clients and pull-distribution points might fail to download content from HTTPS distribution points that use public key infrastructure (PKI) certificates. Downloads can fail even when the downloading client or pull-distribution point has a valid client certificate.
 
-The source distribution point's IIS log records HTTP status `403.7`. **DataTransferService.log** and, for pull-distribution points, **PullDP.log** can record error `0x80190193`. Not all downloads are affected; connections that have already negotiated a valid client certificate might succeed.
+The source distribution point's IIS log records HTTP status `403.7`. Not all downloads are affected; connections that have already negotiated a valid client certificate might succeed.
+
+**DataTransferService.log** can record entries similar to the following:
+
+```text
+HttpRequestResponse HRESULT=87d0027e
+GetDirectoryList_HTTP Error sending DAV request. HTTP code 403, status 'Forbidden'
+GetDirectoryList_HTTP GetDirectoryList_HTTP('https://dp.contoso.com:443/SMS_DP_SMSPKG$/Content_<content-id>.1') failed with code 0x87d0027e.
+```
+
+This issue is fixed in the replacement version 2609 update released on December 11, 2026 (package GUID: `A0A1C385-0CE3-4B70-9397-D0128C5AF4DA`). For more information, see [KB2377842](../../../../hotfix/2609/2377842#additional-fixes-and-changes-in-the-december-11-2026-release).
 
 To identify whether a failed content download is affected by this issue, update the SSL settings on the affected distribution point and retry the download:
 
@@ -216,6 +221,8 @@ To resolve this issue, install [KB40345593](../../../../hotfix/2603/40345593), w
 *Applies to: version 2609*
 
 After you upgrade to Configuration Manager version 2609, a full [Microsoft Entra user group discovery](../configure/about-discovery-methods#bkmk_azuregroupdisco) cycle might remove Active Directory user-group relationships from the Configuration Manager database. User collections with query-based membership rules that depend on Active Directory group membership might lose some or all members after collection evaluation. Deployments targeted to these collections might no longer reach the intended users.
+
+This issue is fixed in the replacement version 2609 update released on December 11, 2026 (package GUID: `A0A1C385-0CE3-4B70-9397-D0128C5AF4DA`). For more information, see [KB2377842](../../../../hotfix/2609/2377842#additional-fixes-and-changes-in-the-december-11-2026-release).
 
 To prevent further occurrences, disable [Microsoft Entra user group discovery](../configure/configure-discovery-methods#bkmk_azuregroupdisco). Disabling discovery doesn't restore user-group relationships that have already been removed.
 

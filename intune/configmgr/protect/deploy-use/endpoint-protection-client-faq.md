@@ -1,15 +1,16 @@
 ---
-layout: FAQ
 title: Endpoint Protection client frequently asked questions - Configuration Manager | Microsoft Learn
+description: Get answers to frequently asked questions about Windows Defender and Endpoint Protection.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/protect/deploy-use/endpoint-protection-client-faq
-summary: >
-  <p><em>Applies to: Configuration Manager (current branch)</em></p>
-
-  <p>This FAQ is for computer users whose IT administrator has deployed Windows Defender or Endpoint Protection to their managed computer. The content here might not apply to other antimalware software. Microsoft System Center Endpoint Protection manages Windows Defender on Windows 10 or later. It can also deploy and manage the Endpoint Protection client to computers before Windows 10. While Windows Defender is described in this article, its information also applies to Endpoint Protection.</p>
+platformId: 3cd8a931-935a-cb6d-0a44-3803ece9908c
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: faq
+summary: "<p><em>Applies to: Configuration Manager (current branch)</em></p>\n<p>This FAQ is for computer users whose IT administrator has deployed Windows Defender or Endpoint Protection to their managed computer. The content here might not apply to other antimalware software. Microsoft System Center Endpoint Protection manages Windows Defender on Windows 10 or later. It can also deploy and manage the Endpoint Protection client to computers before Windows 10. While Windows Defender is described in this article, its information also applies to Endpoint Protection.</p>"
+schema: FAQ
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -19,35 +20,24 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: Get answers to frequently asked questions about Windows Defender and Endpoint Protection.
-ms.date: 2020-07-10T00:00:00.0000000Z
+ms.date: 2020-07-10T00:00:00Z
 ms.subservice: protect
 ms.topic: faq
-locale: en-us
 document_id: 9400a018-f0d0-56af-a79a-34b9a687724e
 document_version_independent_id: 7db2da9b-0db8-ba20-7c3e-e6010da3319e
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/protect/deploy-use/endpoint-protection-client-faq.yml
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: faq
 toc_rel: ../toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/protect/deploy-use/endpoint-protection-client-faq
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/protect/deploy-use/endpoint-protection-client-faq.yml
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-platformId: 3cd8a931-935a-cb6d-0a44-3803ece9908c
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/protect/deploy-use/endpoint-protection-client-faq.yml
 ---
 
-# Endpoint Protection client frequently asked questions - Configuration Manager | Microsoft Learn
+# Endpoint Protection client frequently asked questions - Configuration Manager
 
 *Applies to: Configuration Manager (current branch)*
 

@@ -1,44 +1,38 @@
 ---
-layout: Conceptual
 title: How to Use Intune in Environments Without Google Mobile Services - Microsoft Intune | Microsoft Learn
+description: Learn how to use Intune in environments without Google Mobile Services.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/app-management/manage-without-gms
+platformId: c801c09c-e467-ecdb-ec58-e19149465bc0
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: abigail-stein2
 ms.author: abigailstein
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
-ms.collection:
-- M365-identity-device-management
+ms.collection: M365-identity-device-management
 ms.subservice: apps
-description: Learn how to use Intune in environments without Google Mobile Services.
-ms.date: 2024-10-28T00:00:00.0000000Z
+ms.date: 2024-10-28T00:00:00Z
 ms.topic: how-to
-locale: en-us
 document_id: a6c09a43-d0e8-ba2d-bb4e-695dc47e42aa
 document_version_independent_id: a6c09a43-d0e8-ba2d-bb4e-695dc47e42aa
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/app-management/manage-without-gms.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: app-management/manage-without-gms
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/app-management/manage-without-gms.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: c801c09c-e467-ecdb-ec58-e19149465bc0
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/app-management/manage-without-gms.md
 ---
 
-# How to Use Intune in Environments Without Google Mobile Services - Microsoft Intune | Microsoft Learn
+# How to Use Intune in Environments Without Google Mobile Services - Microsoft Intune
 
 Microsoft Intune uses Google Mobile Services (GMS) to communicate with the Microsoft Intune company portal when managing Android devices. In some cases, devices can temporarily or permanently not have access to GMS. For example, a device might ship without GMS, or the device might be connecting to a closed network where GMS isn't available. This document summarizes the differences and limitations you can observe when installing and using Intune to manage Android devices without GMS.
 

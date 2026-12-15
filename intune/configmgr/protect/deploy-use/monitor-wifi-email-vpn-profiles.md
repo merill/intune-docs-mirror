@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Monitor Email, Wi-Fi and VPN profiles - Configuration Manager | Microsoft Learn
+description: Learn how to monitor the compliance status of email, Wi-Fi, and VPN profiles in Configuration Manager.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/protect/deploy-use/monitor-wifi-email-vpn-profiles
+platformId: a021eaac-2de3-3912-59a5-209daf8c1be9
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -15,37 +18,27 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: Learn how to monitor the compliance status of email, Wi-Fi, and VPN profiles in Configuration Manager.
-ms.date: 2022-03-29T00:00:00.0000000Z
+ms.date: 2022-03-29T00:00:00Z
 ms.subservice: protect
 ms.topic: how-to
 ms.collection: tier3
-locale: en-us
 document_id: 9fd12cd1-58c8-9fbf-0f6f-f8f7bd52b73b
 document_version_independent_id: 98ca1ffb-38e8-91f2-10ea-6f0b40cfaf97
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/protect/deploy-use/monitor-wifi-email-vpn-profiles.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/protect/deploy-use/monitor-wifi-email-vpn-profiles
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/protect/deploy-use/monitor-wifi-email-vpn-profiles.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4c50f262-d533-4ba4-9d4a-08899ec3a3d1
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a8c83be-f1de-4e90-bde0-bd097999a60c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
-platformId: a021eaac-2de3-3912-59a5-209daf8c1be9
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/protect/deploy-use/monitor-wifi-email-vpn-profiles.md
 ---
 
-# Monitor Email, Wi-Fi and VPN profiles - Configuration Manager | Microsoft Learn
+# Monitor Email, Wi-Fi and VPN profiles - Configuration Manager
 
 *Applies to: Configuration Manager (current branch)*
 

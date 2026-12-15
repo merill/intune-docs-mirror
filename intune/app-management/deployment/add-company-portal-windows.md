@@ -1,49 +1,40 @@
 ---
-layout: Conceptual
 title: Manually Add the Windows Company Portal App - Microsoft Intune | Microsoft Learn
+description: Learn how your workforce can manually add the Windows Company Portal app to their PC from the Microsoft Store.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/app-management/deployment/add-company-portal-windows
+platformId: b54e39d6-d661-694d-694b-a508b6e66010
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: nicolezhao-msftdocs
 ms.author: nicolezhao
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.collection:
 - M365-identity-device-management
 - Windows
 ms.subservice: apps
-description: Learn how your workforce can manually add the Windows Company Portal app to their PC from the Microsoft Store.
-ms.date: 2026-01-06T00:00:00.0000000Z
+ms.date: 2026-01-06T00:00:00Z
 ms.topic: how-to
-locale: en-us
 document_id: 520d1c3e-95c0-058c-8830-0c91559db004
 document_version_independent_id: 520d1c3e-95c0-058c-8830-0c91559db004
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/app-management/deployment/add-company-portal-windows.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: app-management/deployment/add-company-portal-windows
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/app-management/deployment/add-company-portal-windows.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4c50f262-d533-4ba4-9d4a-08899ec3a3d1
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a8c83be-f1de-4e90-bde0-bd097999a60c
-platformId: b54e39d6-d661-694d-694b-a508b6e66010
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/app-management/deployment/add-company-portal-windows.md
 ---
 
-# Manually Add the Windows Company Portal App - Microsoft Intune | Microsoft Learn
+# Manually Add the Windows Company Portal App - Microsoft Intune
 
 To manage devices and install apps, your users can install the Company Portal app themselves from the Microsoft Store. If your business needs require that you assign the Company Portal app to them, however, you can assign the Company Portal app for Windows directly from Intune.
 

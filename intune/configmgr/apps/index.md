@@ -1,12 +1,16 @@
 ---
-layout: Landing
 title: App management documentation - Configuration Manager | Microsoft Learn
+description: Use Configuration Manager to manage and deploy applications, scripts, and packages. Automate the deployments, or let users install apps from Software Center.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/apps/
+platformId: 8a5cfe11-2638-5d74-dbe9-e1f9c7d74230
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: landing
 summary: Use Configuration Manager to manage and deploy applications, scripts, and packages. Automate the deployments, or let users install apps from Software Center.
+schema: Landing
 author: nicolezhao-msftdocs
 ms.author: nicolezhao
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -16,32 +20,21 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: Use Configuration Manager to manage and deploy applications, scripts, and packages. Automate the deployments, or let users install apps from Software Center.
 ms.subservice: core-infra
 ms.topic: landing-page
-ms.date: 2021-09-23T00:00:00.0000000Z
-locale: en-us
+ms.date: 2021-09-23T00:00:00Z
 document_id: 6c759d89-8442-7d00-c502-c6c3507ace0d
 document_version_independent_id: ab1a5d4a-9b5b-5275-6401-05b6f4cb8bc1
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/apps/index.yml
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: landing
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/apps/index
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/apps/index.yml
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4c50f262-d533-4ba4-9d4a-08899ec3a3d1
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a8c83be-f1de-4e90-bde0-bd097999a60c
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: 8a5cfe11-2638-5d74-dbe9-e1f9c7d74230
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/apps/index.yml
 ---
 
 # App management documentation

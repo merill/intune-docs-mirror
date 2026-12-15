@@ -1,7 +1,11 @@
 ---
-layout: Conceptual
 title: Local Windows Autopilot Reset in Intune | Microsoft Learn
+description: Local Windows Autopilot Reset in Intune.
 canonicalUrl: https://learn.microsoft.com/en-us/autopilot/tutorial/reset/local-autopilot-reset
+platformId: f4334ac8-69d1-63b2-309f-083c42eec8e3
+locale: en-us
+uhfHeaderId: MSDocsHeader-Windows
+page_type: conceptual
 author: madakeva
 ms.author: madakeva
 ms.service: windows-client
@@ -11,36 +15,25 @@ breadcrumb_path: /autopilot/breadcrumb/toc.json
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/ef1d6d38-fd1b-ec11-b6e7-0022481f8472
 feedback_system: Standard
 permissioned-type: public
-uhfHeaderId: MSDocsHeader-Windows
-description: Local Windows Autopilot Reset in Intune.
-ms.date: 2025-04-01T00:00:00.0000000Z
+ms.date: 2025-04-01T00:00:00Z
 ms.topic: tutorial
-locale: en-us
 document_id: 60adeb34-955f-f5f6-dd77-09225ec7182d
 document_version_independent_id: 60adeb34-955f-f5f6-dd77-09225ec7182d
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/autopilot/tutorial/reset/local-autopilot-reset.md
 site_name: Docs
 depot_name: MSDN.autopilot
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.autopilot/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: tutorial/reset/local-autopilot-reset
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: autopilot/tutorial/reset/local-autopilot-reset.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4b132a0c-342a-42eb-91ff-8159e1ed413d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f2b71146-ce8e-46a8-9965-8aa8b3aa8235
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: f4334ac8-69d1-63b2-309f-083c42eec8e3
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/autopilot/tutorial/reset/local-autopilot-reset.md
 ---
 
-# Local Windows Autopilot Reset in Intune | Microsoft Learn
+# Local Windows Autopilot Reset in Intune
 
 To enable a local Windows Autopilot Reset, the **DisableAutomaticReDeploymentCredentials** policy must be configured. This policy is documented in the [Policy CSP](/en-us/windows/client-management/mdm/policy-csp-credentialproviders#disableautomaticredeploymentcredentials). By default, local Windows Autopilot Reset is disabled. This default ensures that a local Windows Autopilot Reset isn't accidentally triggered.
 

@@ -1,7 +1,11 @@
 ---
-layout: Conceptual
 title: Windows Autopilot customer consent | Microsoft Learn
+description: Learn how a cloud service provider (CSP) partner or an OEM can get customer authorization to register Windows Autopilot devices on the customer's behalf.
 canonicalUrl: https://learn.microsoft.com/en-us/autopilot/registration-auth
+platformId: 9adb087f-82f2-2b12-7abd-d110b84ed5e2
+locale: en-us
+uhfHeaderId: MSDocsHeader-Windows
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 ms.service: windows-client
@@ -11,43 +15,29 @@ breadcrumb_path: /autopilot/breadcrumb/toc.json
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/ef1d6d38-fd1b-ec11-b6e7-0022481f8472
 feedback_system: Standard
 permissioned-type: public
-uhfHeaderId: MSDocsHeader-Windows
-description: Learn how a cloud service provider (CSP) partner or an OEM can get customer authorization to register Windows Autopilot devices on the customer's behalf.
-ms.date: 2025-06-13T00:00:00.0000000Z
-ms.collection:
-- M365-modern-desktop
+ms.date: 2025-06-13T00:00:00Z
+ms.collection: M365-modern-desktop
 ms.topic: reference
 ms.custom:
 - sfi-ga-nochange
 - sfi-image-nochange
-locale: en-us
 document_id: 14a38eab-4bee-7c13-f4ad-6926c4e20d91
 document_version_independent_id: 14a38eab-4bee-7c13-f4ad-6926c4e20d91
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/autopilot/registration-auth.md
 site_name: Docs
 depot_name: MSDN.autopilot
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.autopilot/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: registration-auth
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: autopilot/registration-auth.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4b132a0c-342a-42eb-91ff-8159e1ed413d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/b1515367-9f16-464a-875b-f8be3ed7154a
-- https://authoring-docs-microsoft.poolparty.biz/devrel/486161dc-fa28-4625-9b1c-1a21d690bc8d
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f2b71146-ce8e-46a8-9965-8aa8b3aa8235
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/803ddb93-80fd-4a15-aea5-c9d217aa1f76
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5dd28c86-729c-4723-ab5a-57e26fcec2a8
-platformId: 9adb087f-82f2-2b12-7abd-d110b84ed5e2
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/autopilot/registration-auth.md
 ---
 
-# Windows Autopilot customer consent | Microsoft Learn
+# Windows Autopilot customer consent
 
 This article describes how a cloud service provider (CSP) partner (direct bill, indirect provider, or indirect reseller) or an OEM can get customer authorization to register Windows Autopilot devices on the customer's behalf.
 

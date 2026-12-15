@@ -1,12 +1,16 @@
 ---
-layout: Hub
 title: Microsoft Configuration Manager documentation - Configuration Manager | Microsoft Learn
+description: Official product documentation for Configuration Manager
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/
+platformId: f569f8de-5610-e677-c5bc-6eb843f3a9fc
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: hub
 summary: Official product documentation for Configuration Manager
+schema: Hub
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -18,31 +22,22 @@ ms.reviewer:
 - qiani
 ms.topic: hub-page
 ms.subservice: core-infra
-ms.date: 2026-10-20T00:00:00.0000000Z
+ms.date: 2026-10-20T00:00:00Z
 ms.collection:
 - highpri
 - essentials-navigation
 ms.custom: intro-overview
-locale: en-us
 document_id: 7c374180-a18c-c817-7c61-c19ca61c8e30
 document_version_independent_id: 813e5e24-9248-62c4-7726-2d8b87635fbf
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/index.yml
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: hub
-description: Official product documentation for Configuration Manager
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/index
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/index.yml
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4c50f262-d533-4ba4-9d4a-08899ec3a3d1
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a8c83be-f1de-4e90-bde0-bd097999a60c
-platformId: f569f8de-5610-e677-c5bc-6eb843f3a9fc
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/index.yml
 ---
 
 # Microsoft Configuration Manager documentation

@@ -1,17 +1,13 @@
 ---
-layout: FAQ
 title: Windows Autopilot Device Preparation Troubleshooting FAQ | Microsoft Learn
+description: Use this information to understand and troubleshoot some common Windows Autopilot device preparation issues that you might encounter.
 canonicalUrl: https://learn.microsoft.com/en-us/autopilot/device-preparation/troubleshooting-faq
-summary: >
-  <p><strong>Applies to:</strong></p>
-
-  <ul>
-
-  <li><a href="/windows/release-health/supported-versions-windows-client#windows-11-supported-versions">Windows 11</a></li>
-
-  </ul>
-
-  <p>This article provides troubleshooting for common Windows Autopilot device preparation issues.</p>
+platformId: af4bbec9-fc0a-321f-fe16-ec4897d08d9a
+locale: en-us
+uhfHeaderId: MSDocsHeader-Windows
+page_type: faq
+summary: "<p><strong>Applies to:</strong></p>\n<ul>\n<li><a href=\"/windows/release-health/supported-versions-windows-client#windows-11-supported-versions\">Windows 11</a></li>\n</ul>\n<p>This article provides troubleshooting for common Windows Autopilot device preparation issues.</p>"
+schema: FAQ
 author: madakeva
 ms.author: madakeva
 ms.service: windows-client
@@ -21,41 +17,52 @@ breadcrumb_path: /autopilot/breadcrumb/toc.json
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/ef1d6d38-fd1b-ec11-b6e7-0022481f8472
 feedback_system: Standard
 permissioned-type: public
-uhfHeaderId: MSDocsHeader-Windows
-description: Use this information to understand and troubleshoot some common Windows Autopilot device preparation issues that you might encounter.
-ms.date: 2026-10-23T00:00:00.0000000Z
-ms.collection:
-- M365-modern-desktop
+ms.date: 2026-10-23T00:00:00Z
+ms.collection: M365-modern-desktop
 ms.topic: faq
-locale: en-us
 document_id: b8f2b988-a367-f387-b7f1-f6897cf6cacd
 document_version_independent_id: b8f2b988-a367-f387-b7f1-f6897cf6cacd
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/autopilot/device-preparation/troubleshooting-faq.yml
 site_name: Docs
 depot_name: MSDN.autopilot
-page_type: faq
 toc_rel: ../toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: device-preparation/troubleshooting-faq
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: autopilot/device-preparation/troubleshooting-faq.yml
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4b132a0c-342a-42eb-91ff-8159e1ed413d
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f2b71146-ce8e-46a8-9965-8aa8b3aa8235
-platformId: af4bbec9-fc0a-321f-fe16-ec4897d08d9a
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/autopilot/device-preparation/troubleshooting-faq.yml
 ---
 
-# Windows Autopilot Device Preparation Troubleshooting FAQ | Microsoft Learn
+# Windows Autopilot Device Preparation Troubleshooting FAQ
 
 **Applies to:**
 
 - [Windows 11](/en-us/windows/release-health/supported-versions-windows-client#windows-11-supported-versions)
 
 This article provides troubleshooting for common Windows Autopilot device preparation issues.
+
+## Company Portal doesn't open after the initial sign-in.
+
+Check that the effective device preparation policy enables [the desktop onboarding experience in Company Portal](desktop-onboarding). Verify the app's version, **System** installation context, **Required** device-group assignment, and selection in the policy's **Apps** section. For more information, see [Requirements](desktop-onboarding#requirements).
+
+## Company Portal doesn't open automatically after a restart.
+
+This behavior is expected. Company Portal automatically launches only after the initial sign-in. Open Company Portal manually to return to the onboarding page. Until onboarding completes, the onboarding page appears when Company Portal is opened.
+
+## A required app isn't shown in the desktop onboarding experience in Company Portal.
+
+Check that the app's type is [supported](desktop-onboarding#limitations), its assignment is **Required**, and it was part of the initial onboarding app set. Line-of-business (LOB) apps aren't currently shown. Apps assigned as **Available**, or assignments changed after the initial set was captured, aren't added to that set.
+
+## The desktop onboarding experience in Company Portal doesn't reach its completion state.
+
+Check the device compliance status and whether any tracked required apps are still installing. Provisioning is complete when the device is compliant and all tracked required apps have reached a final installation state of **Installed** or **Failed**. For more information, see [Onboarding completion](desktop-onboarding#onboarding-completion).
+
+## An app installation fails during the desktop onboarding experience in Company Portal.
+
+Review the app's installation status and error information in Intune. Collect Company Portal logs if needed. Don't treat the onboarding completion message as confirmation that the app installed. A failed app is also considered to have reached a final installation state.
+
+To collect Company Portal logs, open **Help & support** in Company Portal and select **Upload logs**. Provide the diagnostic information through the support channel established for your organization.
 
 ## Export device information fails with "Export of device link information timed out. Please try again."
 

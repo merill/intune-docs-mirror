@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Checklist for 1610 - Configuration Manager | Microsoft Learn
+description: Learn about actions to take before updating to Configuration Manager version 1610.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/core/servers/manage/checklist-for-installing-update-1610
+platformId: 678fa529-f8cc-d671-e86d-ce1c178e8e1f
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -15,32 +18,28 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: Learn about actions to take before updating to Configuration Manager version 1610.
-ms.date: 2017-06-06T00:00:00.0000000Z
+ms.date: 2017-06-06T00:00:00Z
 ms.subservice: core-infra
 ms.topic: checklist
 ROBOTS: NOINDEX
 ms.collection: tier3
-locale: en-us
 document_id: 81f7f8ab-b41f-e616-1c9d-00dc1edccbf6
 document_version_independent_id: 40c8f1cd-872b-5c0d-c119-8cad28bf51d2
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/core/servers/manage/checklist-for-installing-update-1610.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/core/servers/manage/checklist-for-installing-update-1610
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/core/servers/manage/checklist-for-installing-update-1610.md
-platformId: 678fa529-f8cc-d671-e86d-ce1c178e8e1f
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/core/servers/manage/checklist-for-installing-update-1610.md
 ---
 
-# Checklist for 1610 - Configuration Manager | Microsoft Learn
+# Checklist for 1610 - Configuration Manager
 
 *Applies to: Configuration Manager (current branch)*
 

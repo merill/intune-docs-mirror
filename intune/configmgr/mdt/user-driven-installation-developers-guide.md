@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: User driven installation (UDI) - Configuration Manager | Microsoft Learn
+description: Developers guide for user driven installation (UDI) of Microsoft Deployment Toolkit (MDT)
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/mdt/user-driven-installation-developers-guide
+platformId: 9c8bcb01-2404-5736-e693-a0c2707ee719
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -15,39 +18,27 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: Developers guide for user driven installation (UDI) of Microsoft Deployment Toolkit (MDT)
-ms.date: 2016-09-09T00:00:00.0000000Z
+ms.date: 2016-09-09T00:00:00Z
 ms.subservice: mdt
 ms.topic: article
 ms.collection: tier3
-locale: en-us
 document_id: 8f9caa71-065c-faf0-b8d9-fe0fa2a68144
 document_version_independent_id: 66399b2f-d61a-5b9c-57a7-0c1c0470b11a
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/mdt/user-driven-installation-developers-guide.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/mdt/user-driven-installation-developers-guide
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/mdt/user-driven-installation-developers-guide.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e3e53a21-5c86-4f87-b1fb-893b77a777ba
-- https://authoring-docs-microsoft.poolparty.biz/devrel/4628cbd9-6f47-4ae1-b371-d34636609eaf
-- https://authoring-docs-microsoft.poolparty.biz/devrel/64b65f6c-101f-411a-9b83-9f577fab52d0
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/383e0c27-53d0-4bef-b930-1e0b0ae37c07
-- https://authoring-docs-microsoft.poolparty.biz/devrel/be21deb8-8c64-44b0-b71f-2dc56ca7364f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1a667fd1-8145-4b11-af0f-9f5de205a6e5
-platformId: 9c8bcb01-2404-5736-e693-a0c2707ee719
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/mdt/user-driven-installation-developers-guide.md
 ---
 
-# User driven installation (UDI) - Configuration Manager | Microsoft Learn
+# User driven installation (UDI) - Configuration Manager
 
 User Driven Installation (UDI) helps simplify the deployment of Windows® client operating systems, such as Windows 8.1, to computers using the operating system deployment (OSD) feature in Microsoft® System Center 2012 R2 Configuration Manager. UDI is part of the Microsoft Deployment Toolkit (MDT).
 

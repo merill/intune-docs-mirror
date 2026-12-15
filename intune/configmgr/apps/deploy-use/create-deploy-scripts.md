@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Create and run scripts - Configuration Manager | Microsoft Learn
+description: Create and run PowerShell scripts on client devices.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/apps/deploy-use/create-deploy-scripts
+platformId: ffc69522-bc4e-ee36-2404-901459a26706
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -15,38 +18,28 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: Create and run PowerShell scripts on client devices.
-ms.date: 2024-12-16T00:00:00.0000000Z
+ms.date: 2024-12-16T00:00:00Z
 ms.subservice: core-infra
 ms.topic: how-to
 ms.collection: tier3
 ms.custom: sfi-image-nochange
-locale: en-us
 document_id: 45ee8aa0-8e36-3e5b-ab3a-77400946aa82
 document_version_independent_id: a26d29fc-18f4-4a36-9e81-b2e9c59bce15
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/apps/deploy-use/create-deploy-scripts.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/apps/deploy-use/create-deploy-scripts
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/apps/deploy-use/create-deploy-scripts.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4c50f262-d533-4ba4-9d4a-08899ec3a3d1
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/5cf46315-b33f-4e99-8224-a1592697eff9
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a8c83be-f1de-4e90-bde0-bd097999a60c
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/715d24c3-3683-4219-82c5-1e3c813fb7fc
-platformId: ffc69522-bc4e-ee36-2404-901459a26706
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/apps/deploy-use/create-deploy-scripts.md
 ---
 
-# Create and run scripts - Configuration Manager | Microsoft Learn
+# Create and run scripts - Configuration Manager
 
 *Applies to: Configuration Manager (current branch)*
 

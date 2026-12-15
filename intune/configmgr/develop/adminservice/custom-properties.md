@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Custom properties for devices - Configuration Manager | Microsoft Learn
+description: Use the administration service to set custom property data on devices, for reporting or collections.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/develop/adminservice/custom-properties
+platformId: 1e0e8397-ae0d-100f-94be-fc6da4fa91a1
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -15,35 +18,27 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: Use the administration service to set custom property data on devices, for reporting or collections.
-ms.date: 2021-12-01T00:00:00.0000000Z
+ms.date: 2021-12-01T00:00:00Z
 ms.subservice: sdk
 ms.topic: how-to
 ms.collection: tier3
-locale: en-us
 document_id: 49090bd8-b448-2859-9e69-3929c126de08
 document_version_independent_id: f6934621-695c-fdb6-7b1c-a9dd0211a6e8
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/develop/adminservice/custom-properties.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/develop/adminservice/custom-properties
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/develop/adminservice/custom-properties.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4c50f262-d533-4ba4-9d4a-08899ec3a3d1
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a8c83be-f1de-4e90-bde0-bd097999a60c
-platformId: 1e0e8397-ae0d-100f-94be-fc6da4fa91a1
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/develop/adminservice/custom-properties.md
 ---
 
-# Custom properties for devices - Configuration Manager | Microsoft Learn
+# Custom properties for devices - Configuration Manager
 
 *Applies to: Configuration Manager (current branch)*
 

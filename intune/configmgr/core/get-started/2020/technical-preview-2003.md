@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Technical preview 2003 - Configuration Manager | Microsoft Learn
+description: Learn about new features available in the Configuration Manager technical preview branch version 2003.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/core/get-started/2020/technical-preview-2003
+platformId: aa176d30-8307-711a-5869-941e55488d74
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -15,32 +18,28 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: Learn about new features available in the Configuration Manager technical preview branch version 2003.
-ms.date: 2020-03-31T00:00:00.0000000Z
+ms.date: 2020-03-31T00:00:00Z
 ms.subservice: core-infra
 ms.topic: whats-new
 ROBOTS: NOINDEX
 ms.collection: tier3
-locale: en-us
 document_id: 9ef3e0ff-7b06-0065-b884-10e7f89e558e
 document_version_independent_id: 066b6b4a-ca6d-27ac-7be4-02f946bb4ef2
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/core/get-started/2020/technical-preview-2003.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/core/get-started/2020/technical-preview-2003
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/core/get-started/2020/technical-preview-2003.md
-platformId: aa176d30-8307-711a-5869-941e55488d74
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/core/get-started/2020/technical-preview-2003.md
 ---
 
-# Technical preview 2003 - Configuration Manager | Microsoft Learn
+# Technical preview 2003 - Configuration Manager
 
 *Applies to: Configuration Manager (technical preview branch)*
 

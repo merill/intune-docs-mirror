@@ -1,7 +1,11 @@
 ---
-layout: Conceptual
 title: Setting the BitLocker encryption algorithm for Windows Autopilot devices | Microsoft Learn
+description: Microsoft Intune provides a comprehensive set of configuration options to manage BitLocker on Windows devices.
 canonicalUrl: https://learn.microsoft.com/en-us/autopilot/bitlocker
+platformId: 7b0cedc4-2377-e288-cc3d-030a27513a6f
+locale: en-us
+uhfHeaderId: MSDocsHeader-Windows
+page_type: conceptual
 author: aanavath
 ms.author: aanavath
 ms.service: windows-client
@@ -11,38 +15,26 @@ breadcrumb_path: /autopilot/breadcrumb/toc.json
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/ef1d6d38-fd1b-ec11-b6e7-0022481f8472
 feedback_system: Standard
 permissioned-type: public
-uhfHeaderId: MSDocsHeader-Windows
-description: Microsoft Intune provides a comprehensive set of configuration options to manage BitLocker on Windows devices.
-ms.date: 2025-04-02T00:00:00.0000000Z
-ms.collection:
-- M365-modern-desktop
+ms.date: 2025-04-02T00:00:00Z
+ms.collection: M365-modern-desktop
 ms.topic: how-to
-locale: en-us
 document_id: 3603e723-6fc8-5046-6167-bd366f528dc8
 document_version_independent_id: 3603e723-6fc8-5046-6167-bd366f528dc8
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/autopilot/bitlocker.md
 site_name: Docs
 depot_name: MSDN.autopilot
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.autopilot/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: bitlocker
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: autopilot/bitlocker.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4b132a0c-342a-42eb-91ff-8159e1ed413d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f2b71146-ce8e-46a8-9965-8aa8b3aa8235
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: 7b0cedc4-2377-e288-cc3d-030a27513a6f
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/autopilot/bitlocker.md
 ---
 
-# Setting the BitLocker encryption algorithm for Windows Autopilot devices | Microsoft Learn
+# Setting the BitLocker encryption algorithm for Windows Autopilot devices
 
 BitLocker [automatically encrypts](/en-us/windows-hardware/design/device-experiences/oem-bitlocker#bitlocker-automatic-device-encryption) internal drives during the out-of-box experience (OOBE) for devices that support [Modern Standby](/en-us/windows-hardware/design/device-experiences/modern-standby) or meet the [Hardware Security Testability Specification (HSTI)](/en-us/windows-hardware/test/hlk/testref/hardware-security-testability-specification). By default, BitLocker uses XTS-AES 128-bit used space only for automatic encryption.
 

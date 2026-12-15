@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: File-based replication - Configuration Manager | Microsoft Learn
+description: Learn how Configuration Manager uses file-based replication to transfer data between sites in your hierarchy
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/core/plan-design/hierarchy/file-based-replication
+platformId: 5e6a0bec-e889-3b4f-80e3-ded93dfd42bd
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -15,35 +18,27 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: Learn how Configuration Manager uses file-based replication to transfer data between sites in your hierarchy
-ms.date: 2019-08-09T00:00:00.0000000Z
+ms.date: 2019-08-09T00:00:00Z
 ms.subservice: core-infra
 ms.topic: article
 ms.collection: tier3
-locale: en-us
 document_id: ba90da2c-368a-36de-849e-7d432f49c019
 document_version_independent_id: 77a8a10b-46a1-5137-e417-984fed0287be
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/core/plan-design/hierarchy/file-based-replication.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/core/plan-design/hierarchy/file-based-replication
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/core/plan-design/hierarchy/file-based-replication.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4c50f262-d533-4ba4-9d4a-08899ec3a3d1
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a8c83be-f1de-4e90-bde0-bd097999a60c
-platformId: 5e6a0bec-e889-3b4f-80e3-ded93dfd42bd
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/core/plan-design/hierarchy/file-based-replication.md
 ---
 
-# File-based replication - Configuration Manager | Microsoft Learn
+# File-based replication - Configuration Manager
 
 *Applies to: Configuration Manager (current branch)*
 

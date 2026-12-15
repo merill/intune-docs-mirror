@@ -1,7 +1,11 @@
 ---
-layout: Conceptual
 title: Windows Autopilot self-deploying mode - Step 1 of 5 - Set up Windows automatic Intune enrollment | Microsoft Learn
+description: How to - Windows Autopilot self-deploying mode - Step 1 of 5 - Set up Windows automatic Intune enrollment.
 canonicalUrl: https://learn.microsoft.com/en-us/autopilot/tutorial/self-deploying/self-deploying-automatic-enrollment
+platformId: af00bf40-3298-527c-cb24-4d40191eb096
+locale: en-us
+uhfHeaderId: MSDocsHeader-Windows
+page_type: conceptual
 author: madakeva
 ms.author: madakeva
 ms.service: windows-client
@@ -11,38 +15,25 @@ breadcrumb_path: /autopilot/breadcrumb/toc.json
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/ef1d6d38-fd1b-ec11-b6e7-0022481f8472
 feedback_system: Standard
 permissioned-type: public
-uhfHeaderId: MSDocsHeader-Windows
-description: How to - Windows Autopilot self-deploying mode - Step 1 of 5 - Set up Windows automatic Intune enrollment.
-ms.date: 2025-06-13T00:00:00.0000000Z
+ms.date: 2025-06-13T00:00:00Z
 ms.topic: tutorial
-locale: en-us
 document_id: 5976375a-5484-637d-a536-b6025ea95f29
 document_version_independent_id: 5976375a-5484-637d-a536-b6025ea95f29
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/autopilot/tutorial/self-deploying/self-deploying-automatic-enrollment.md
 site_name: Docs
 depot_name: MSDN.autopilot
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.autopilot/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: tutorial/self-deploying/self-deploying-automatic-enrollment
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: autopilot/tutorial/self-deploying/self-deploying-automatic-enrollment.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4b132a0c-342a-42eb-91ff-8159e1ed413d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f2b71146-ce8e-46a8-9965-8aa8b3aa8235
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: af00bf40-3298-527c-cb24-4d40191eb096
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/autopilot/tutorial/self-deploying/self-deploying-automatic-enrollment.md
 ---
 
-# Windows Autopilot self-deploying mode - Step 1 of 5 - Set up Windows automatic Intune enrollment | Microsoft Learn
+# Windows Autopilot self-deploying mode - Step 1 of 5 - Set up Windows automatic Intune enrollment
 
 Windows self-deploying mode steps:
 

@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Microsoft Store apps - Configuration Manager | Microsoft Learn
+description: Manage and deploy apps from the Microsoft Store for Business and Education with Configuration Manager.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/apps/deploy-use/manage-apps-from-the-windows-store-for-business
+platformId: 9a0ab858-85f1-d741-5f27-fb59b21ac953
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -15,35 +18,27 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: Manage and deploy apps from the Microsoft Store for Business and Education with Configuration Manager.
-ms.date: 2021-12-01T00:00:00.0000000Z
+ms.date: 2021-12-01T00:00:00Z
 ms.subservice: core-infra
 ms.topic: how-to
 ms.collection: tier3
-locale: en-us
 document_id: 766b1855-dc0a-3664-5d0f-184a34998900
 document_version_independent_id: d459b52e-76bb-1af1-6c99-4cd0b7e3f11e
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/apps/deploy-use/manage-apps-from-the-windows-store-for-business.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/apps/deploy-use/manage-apps-from-the-windows-store-for-business
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/apps/deploy-use/manage-apps-from-the-windows-store-for-business.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4c50f262-d533-4ba4-9d4a-08899ec3a3d1
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a8c83be-f1de-4e90-bde0-bd097999a60c
-platformId: 9a0ab858-85f1-d741-5f27-fb59b21ac953
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/apps/deploy-use/manage-apps-from-the-windows-store-for-business.md
 ---
 
-# Microsoft Store apps - Configuration Manager | Microsoft Learn
+# Microsoft Store apps - Configuration Manager
 
 Important
 

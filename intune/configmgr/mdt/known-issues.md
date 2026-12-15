@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: MDT known issues - Configuration Manager | Microsoft Learn
+description: Current limitations with the Microsoft Deployment Toolkit (MDT).
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/mdt/known-issues
+platformId: 44da215d-46d1-9d1b-6fda-7148f52865d2
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -15,39 +18,27 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: Current limitations with the Microsoft Deployment Toolkit (MDT).
-ms.date: 2022-03-08T00:00:00.0000000Z
+ms.date: 2022-03-08T00:00:00Z
 ms.subservice: mdt
 ms.topic: troubleshooting-known-issue
 ms.collection: tier3
-locale: en-us
 document_id: ec9b47d8-3c43-8cec-9fc4-186859a3e5d2
 document_version_independent_id: 65e95e53-f50a-74d1-bcd8-54cf80de2a7e
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/mdt/known-issues.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/mdt/known-issues
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/mdt/known-issues.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e3e53a21-5c86-4f87-b1fb-893b77a777ba
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4c50f262-d533-4ba4-9d4a-08899ec3a3d1
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/19ec6774-09b8-473e-a17e-b17b518bbad7
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/383e0c27-53d0-4bef-b930-1e0b0ae37c07
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a8c83be-f1de-4e90-bde0-bd097999a60c
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ade36b61-c646-4bd8-87ee-f3a843461962
-platformId: 44da215d-46d1-9d1b-6fda-7148f52865d2
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/mdt/known-issues.md
 ---
 
-# MDT known issues - Configuration Manager | Microsoft Learn
+# MDT known issues - Configuration Manager
 
 This article provides details of any current known issues and limitations with the Microsoft Deployment Toolkit (MDT). It assumes familiarity with MDT version concepts, features, and capabilities.
 

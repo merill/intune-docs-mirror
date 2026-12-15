@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Manage Windows 11 readiness dashboard - Configuration Manager | Microsoft Learn
+description: View the state of Windows 11 readiness dashboard using Configuration Manager
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/osd/deploy-use/manage-windows-11-readiness-dashboard
+platformId: f7ad32ef-f072-ce4d-d03f-7543f3146b2d
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -15,37 +18,27 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: View the state of Windows 11 readiness dashboard using Configuration Manager
-ms.date: 2023-09-18T00:00:00.0000000Z
+ms.date: 2023-09-18T00:00:00Z
 ms.subservice: software-updates
 ms.topic: article
 ms.collection: tier3
-locale: en-us
 document_id: 6a8cbbdc-df48-b5cd-731c-b6dfa9a7cc1d
 document_version_independent_id: 6a8cbbdc-df48-b5cd-731c-b6dfa9a7cc1d
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/osd/deploy-use/manage-windows-11-readiness-dashboard.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/osd/deploy-use/manage-windows-11-readiness-dashboard
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/osd/deploy-use/manage-windows-11-readiness-dashboard.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/19ec6774-09b8-473e-a17e-b17b518bbad7
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4c50f262-d533-4ba4-9d4a-08899ec3a3d1
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ade36b61-c646-4bd8-87ee-f3a843461962
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a8c83be-f1de-4e90-bde0-bd097999a60c
-platformId: f7ad32ef-f072-ce4d-d03f-7543f3146b2d
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/osd/deploy-use/manage-windows-11-readiness-dashboard.md
 ---
 
-# Manage Windows 11 readiness dashboard - Configuration Manager | Microsoft Learn
+# Manage Windows 11 readiness dashboard - Configuration Manager
 
 *Applies to: Configuration Manager (current branch)*
 

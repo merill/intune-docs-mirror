@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Data flow for CMG - Configuration Manager | Microsoft Learn
+description: Understand how data flows between components of the cloud management gateway (CMG), including network ports and internet endpoints.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/core/clients/manage/cmg/data-flow
+platformId: 067eff10-120d-c38d-ec4f-a1b74afe01b6
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -15,39 +18,27 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: Understand how data flows between components of the cloud management gateway (CMG), including network ports and internet endpoints.
-ms.date: 2022-04-08T00:00:00.0000000Z
+ms.date: 2022-04-08T00:00:00Z
 ms.subservice: core-infra
 ms.topic: reference
 ms.collection: tier3
-locale: en-us
 document_id: 47475d69-7187-22d4-fe47-874a7a74df82
 document_version_independent_id: ff5c3e09-2bbd-50bf-387d-ef8becb67b99
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/core/clients/manage/cmg/data-flow.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/core/clients/manage/cmg/data-flow
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/core/clients/manage/cmg/data-flow.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1ae5c491-970a-4062-8301-6336e69f9026
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f2c3e52e-3667-4e8a-bf11-20b9eaccdc8c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: 067eff10-120d-c38d-ec4f-a1b74afe01b6
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/core/clients/manage/cmg/data-flow.md
 ---
 
-# Data flow for CMG - Configuration Manager | Microsoft Learn
+# Data flow for CMG - Configuration Manager
 
 *Applies to: Configuration Manager (current branch)*
 

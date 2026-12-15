@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Maintain Mac clients - Configuration Manager | Microsoft Learn
+description: Maintenance tasks for Configuration Manager Mac clients.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/core/clients/manage/maintain-mac-clients
+platformId: 30e2fa3e-001a-fbcc-07fa-bb0a5bc4c068
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -15,35 +18,27 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: Maintenance tasks for Configuration Manager Mac clients.
-ms.date: 2022-01-05T00:00:00.0000000Z
+ms.date: 2022-01-05T00:00:00Z
 ms.subservice: core-infra
 ms.topic: how-to
 ms.collection: tier3
-locale: en-us
 document_id: ff06157b-b30f-88ae-9abc-81b250d62368
 document_version_independent_id: 4f8c79ec-0ce3-ec54-3b57-aab0e66419b7
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/core/clients/manage/maintain-mac-clients.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/core/clients/manage/maintain-mac-clients
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/core/clients/manage/maintain-mac-clients.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4c50f262-d533-4ba4-9d4a-08899ec3a3d1
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a8c83be-f1de-4e90-bde0-bd097999a60c
-platformId: 30e2fa3e-001a-fbcc-07fa-bb0a5bc4c068
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/core/clients/manage/maintain-mac-clients.md
 ---
 
-# Maintain Mac clients - Configuration Manager | Microsoft Learn
+# Maintain Mac clients - Configuration Manager
 
 *Applies to: Configuration Manager (current branch)*
 

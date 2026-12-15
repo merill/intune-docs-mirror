@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Add iOS Store Apps to Microsoft Intune - Microsoft Intune | Microsoft Learn
+description: Learn about adding iOS store apps to Microsoft Intune. You can assign apps using this method if the apps are free of charge in the App Store.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/app-management/deployment/add-store-ios
+platformId: aa20c0a8-cf30-1b32-5b8d-25379173c0de
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: beflamm
 ms.author: beflamm
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.collection:
@@ -13,34 +16,26 @@ ms.collection:
 - iOS/iPadOS
 - FocusArea_Apps_Store
 ms.subservice: apps
-description: Learn about adding iOS store apps to Microsoft Intune. You can assign apps using this method if the apps are free of charge in the App Store.
-ms.date: 2025-01-06T00:00:00.0000000Z
+ms.date: 2025-01-06T00:00:00Z
 ms.topic: how-to
-locale: en-us
 document_id: 44501f85-81c2-8a83-7d25-183b0c55a0de
 document_version_independent_id: 44501f85-81c2-8a83-7d25-183b0c55a0de
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/app-management/deployment/add-store-ios.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: app-management/deployment/add-store-ios
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/app-management/deployment/add-store-ios.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: aa20c0a8-cf30-1b32-5b8d-25379173c0de
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/app-management/deployment/add-store-ios.md
 ---
 
-# Add iOS Store Apps to Microsoft Intune - Microsoft Intune | Microsoft Learn
+# Add iOS Store Apps to Microsoft Intune - Microsoft Intune
 
 Use the information in this article to help you add iOS store apps to Microsoft Intune. iOS store apps are apps that Intune installs on your users' devices. A user is part of your company's workforce. iOS store apps are automatically updated.
 

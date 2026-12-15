@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Toolkit reference - Microsoft Deployment Toolkit (MDT) Scripts - Configuration Manager | Microsoft Learn
+description: Reference details for Microsoft Deployment Toolkit (MDT) Scripts
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/mdt/scripts
+platformId: 9534f73f-b6b0-27a4-b521-ec573507881b
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -15,39 +18,27 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: Reference details for Microsoft Deployment Toolkit (MDT) Scripts
-ms.date: 2016-09-09T00:00:00.0000000Z
+ms.date: 2016-09-09T00:00:00Z
 ms.subservice: mdt
 ms.topic: reference
 ms.collection: tier3
-locale: en-us
 document_id: 9d5128db-c464-7037-3773-462bf66f69b2
 document_version_independent_id: 9d5128db-c464-7037-3773-462bf66f69b2
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/mdt/scripts.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/mdt/scripts
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/mdt/scripts.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e3e53a21-5c86-4f87-b1fb-893b77a777ba
-- https://authoring-docs-microsoft.poolparty.biz/devrel/540ac133-a371-4dbb-8f94-28d6cc77a70b
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/383e0c27-53d0-4bef-b930-1e0b0ae37c07
-- https://authoring-docs-microsoft.poolparty.biz/devrel/60bfc045-f127-4841-9d00-ea35495a5800
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: 9534f73f-b6b0-27a4-b521-ec573507881b
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/mdt/scripts.md
 ---
 
-# Toolkit reference - Microsoft Deployment Toolkit (MDT) Scripts - Configuration Manager | Microsoft Learn
+# Toolkit reference - Microsoft Deployment Toolkit (MDT) Scripts - Configuration Manager
 
 The scripts used in LTI and ZTI deployments reference properties that determine the process steps and configuration settings used during the deployment process. Use this reference section to help it determine the correct scripts to include in actions and the valid arguments to provide when running each script. The following information is provided for each script:
 

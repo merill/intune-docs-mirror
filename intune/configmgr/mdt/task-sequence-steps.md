@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Toolkit reference - Microsoft Deployment Toolkit (MDT) Task Sequence Steps - Configuration Manager | Microsoft Learn
+description: Reference details for Microsoft Deployment Toolkit (MDT) Task Sequence Steps
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/mdt/task-sequence-steps
+platformId: fd2533e8-e350-4a46-0646-f971c2828a4e
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -15,39 +18,27 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: Reference details for Microsoft Deployment Toolkit (MDT) Task Sequence Steps
-ms.date: 2016-09-09T00:00:00.0000000Z
+ms.date: 2016-09-09T00:00:00Z
 ms.subservice: mdt
 ms.topic: reference
 ms.collection: tier3
-locale: en-us
 document_id: 9dbd89e4-a86e-a5cc-732b-a484bd54054d
 document_version_independent_id: 9dbd89e4-a86e-a5cc-732b-a484bd54054d
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/mdt/task-sequence-steps.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/mdt/task-sequence-steps
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/mdt/task-sequence-steps.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e3e53a21-5c86-4f87-b1fb-893b77a777ba
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5bfc2259-d89d-4d6b-97d7-584a51208ec1
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/383e0c27-53d0-4bef-b930-1e0b0ae37c07
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-- https://authoring-docs-microsoft.poolparty.biz/devrel/4e3dafb9-38f2-4708-bb18-eecf2c0a9843
-platformId: fd2533e8-e350-4a46-0646-f971c2828a4e
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/mdt/task-sequence-steps.md
 ---
 
-# Toolkit reference - Microsoft Deployment Toolkit (MDT) Task Sequence Steps - Configuration Manager | Microsoft Learn
+# Toolkit reference - Microsoft Deployment Toolkit (MDT) Task Sequence Steps - Configuration Manager
 
 *Task sequences* are created by the Task Sequence Editor and consist of a combined series of steps that are designed to complete an action. Task sequences can operate across a computer restart and can be configured to automate tasks on a computer without requiring user intervention. In addition, you can add task sequence steps to a task sequence group, which helps keep similar task sequence steps together for better organization and error control.
 

@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: CreateFromOEM Method - Configuration Manager | Microsoft Learn
+description: Creates a set of mass-storage SMS_Driver Server WMI Class objects referenced by the specified Txtsetup.oem file.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/develop/reference/osd/createfromoem-method-in-class-sms_driver
+platformId: 1791c05c-8653-359f-26d6-10fefffcaea7
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -15,37 +18,27 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: Creates a set of mass-storage SMS_Driver Server WMI Class objects referenced by the specified Txtsetup.oem file.
-ms.date: 2016-09-20T00:00:00.0000000Z
+ms.date: 2016-09-20T00:00:00Z
 ms.subservice: sdk
 ms.topic: reference
 ms.collection: tier3
-locale: en-us
 document_id: f4530285-9cf6-2935-0619-ba253f3b22a8
 document_version_independent_id: 4f852acf-9b61-c4bb-f7e5-6b18b60da540
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/develop/reference/osd/createfromoem-method-in-class-sms_driver.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/develop/reference/osd/createfromoem-method-in-class-sms_driver
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/develop/reference/osd/createfromoem-method-in-class-sms_driver.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4c50f262-d533-4ba4-9d4a-08899ec3a3d1
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a8c83be-f1de-4e90-bde0-bd097999a60c
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: 1791c05c-8653-359f-26d6-10fefffcaea7
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/develop/reference/osd/createfromoem-method-in-class-sms_driver.md
 ---
 
-# CreateFromOEM Method - Configuration Manager | Microsoft Learn
+# CreateFromOEM Method - Configuration Manager
 
 The `CreateFromOEM` Windows Management Instrumentation (WMI) class method, in Configuration Manager, creates a set of mass-storage [SMS_Driver Server WMI Class](sms_driver-server-wmi-class) objects referenced by the specified Txtsetup.oem file.
 

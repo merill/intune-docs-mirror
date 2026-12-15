@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: List Configuration Assignments - Configuration Manager | Microsoft Learn
+description: The following code examples show how to list the current configuration baseline assignments and a specific set of properties for each assignment in Configuration Manager.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/develop/compliance/how-to-list-configuration-assignments
+platformId: e6cd5309-5e4b-e14e-27d7-9f740837ec8d
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -15,35 +18,27 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: The following code examples show how to list the current configuration baseline assignments and a specific set of properties for each assignment in Configuration Manager.
-ms.date: 2016-09-20T00:00:00.0000000Z
+ms.date: 2016-09-20T00:00:00Z
 ms.subservice: sdk
 ms.topic: how-to
 ms.collection: tier3
-locale: en-us
 document_id: f4123308-cae5-5175-9206-22d526c32ea0
 document_version_independent_id: e0e8fd4f-488e-b24f-97be-ce04121f6376
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/develop/compliance/how-to-list-configuration-assignments.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/develop/compliance/how-to-list-configuration-assignments
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/develop/compliance/how-to-list-configuration-assignments.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4c50f262-d533-4ba4-9d4a-08899ec3a3d1
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a8c83be-f1de-4e90-bde0-bd097999a60c
-platformId: e6cd5309-5e4b-e14e-27d7-9f740837ec8d
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/develop/compliance/how-to-list-configuration-assignments.md
 ---
 
-# List Configuration Assignments - Configuration Manager | Microsoft Learn
+# List Configuration Assignments - Configuration Manager
 
 The following code examples show how to list the current configuration baseline assignments and a specific set of properties for each assignment in Configuration Manager.
 

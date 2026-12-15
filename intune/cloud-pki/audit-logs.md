@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Audit logs for Microsoft Intune cloud PKI - Microsoft Intune | Microsoft Learn
+description: Get audit logs for Microsoft cloud public key infrastructure (PKI) activity in the admin center.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/cloud-pki/audit-logs
+platformId: 7206dcb1-5df8-7ec0-3faf-cd612fbe6dc8
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: sdeines-msft
 ms.author: sdeines
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.collection:
@@ -13,34 +16,26 @@ ms.collection:
 - certificates
 ms.reviewer: wicale
 ms.subservice: suite
-description: Get audit logs for Microsoft cloud public key infrastructure (PKI) activity in the admin center.
-ms.date: 2024-12-06T00:00:00.0000000Z
+ms.date: 2024-12-06T00:00:00Z
 ms.topic: how-to
-locale: en-us
 document_id: ac8b6719-b883-f132-d11e-b5f03fa0b690
 document_version_independent_id: ac8b6719-b883-f132-d11e-b5f03fa0b690
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/cloud-pki/audit-logs.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: cloud-pki/audit-logs
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/cloud-pki/audit-logs.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: 7206dcb1-5df8-7ec0-3faf-cd612fbe6dc8
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/cloud-pki/audit-logs.md
 ---
 
-# Audit logs for Microsoft Intune cloud PKI - Microsoft Intune | Microsoft Learn
+# Audit logs for Microsoft Intune cloud PKI - Microsoft Intune
 
 This article describes how to access and utilize audit logs for Microsoft Cloud PKI admin actions. *Intune audit logs* are records of actions invoked by Intune administrators and authorized users. Audit logs provide information about who performed what action, when it occurred, and other data points relating to the actions executed. You can use the Microsoft PKI audit logs to monitor the creation, access, deletion, and modification of certification authorities and issued certificates in Intune.
 

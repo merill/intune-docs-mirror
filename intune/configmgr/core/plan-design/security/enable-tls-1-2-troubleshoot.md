@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Common issues when enabling TLS 1.2 - Configuration Manager | Microsoft Learn
+description: Describes common issues when enabling Transport Layer Security (TLS) 1.2
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/core/plan-design/security/enable-tls-1-2-troubleshoot
+platformId: 60b1d1aa-e9a0-1985-386d-39d42fdffdcd
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -15,39 +18,27 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: Describes common issues when enabling Transport Layer Security (TLS) 1.2
-ms.date: 2021-05-04T00:00:00.0000000Z
+ms.date: 2021-05-04T00:00:00Z
 ms.subservice: core-infra
 ms.topic: troubleshooting
 ms.collection: tier3
-locale: en-us
 document_id: 7cbe4a4a-6e34-dd2d-9b7c-e2db56b1a608
 document_version_independent_id: 31cee73d-5adf-1e8b-4de7-e201f0d24a92
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/core/plan-design/security/enable-tls-1-2-troubleshoot.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/core/plan-design/security/enable-tls-1-2-troubleshoot
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/core/plan-design/security/enable-tls-1-2-troubleshoot.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4c50f262-d533-4ba4-9d4a-08899ec3a3d1
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cbe4ca68-43ac-4375-aba5-5945a6394c20
-- https://authoring-docs-microsoft.poolparty.biz/devrel/7696cda6-0510-47f6-8302-71bb5d2e28cf
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a8c83be-f1de-4e90-bde0-bd097999a60c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/ced846cc-6a3c-4c8f-9dfb-3de0e90e2742
-- https://authoring-docs-microsoft.poolparty.biz/devrel/69c76c32-967e-4c65-b89a-74cc527db725
-platformId: 60b1d1aa-e9a0-1985-386d-39d42fdffdcd
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/core/plan-design/security/enable-tls-1-2-troubleshoot.md
 ---
 
-# Common issues when enabling TLS 1.2 - Configuration Manager | Microsoft Learn
+# Common issues when enabling TLS 1.2 - Configuration Manager
 
 This article provides advice for common issues that occur when you enable TLS 1.2 support in Configuration Manager.
 

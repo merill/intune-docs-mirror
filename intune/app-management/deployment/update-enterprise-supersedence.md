@@ -1,48 +1,41 @@
 ---
-layout: Conceptual
 title: Guided Update Supersedence for Enterprise App Management - Microsoft Intune | Microsoft Learn
+description: Learn how to update an Enterprise App Catalog app using supersedence with Microsoft Intune.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/app-management/deployment/update-enterprise-supersedence
+platformId: a3414d05-c576-a7f2-69ea-20327bb2bf71
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: nicolezhao-msftdocs
 ms.author: nicolezhao
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.collection:
 - M365-identity-device-management
 - FocusArea_Apps_EAM
 ms.subservice: apps
-description: Learn how to update an Enterprise App Catalog app using supersedence with Microsoft Intune.
-ms.date: 2025-11-06T00:00:00.0000000Z
+ms.date: 2025-11-06T00:00:00Z
 ms.topic: how-to
-ms.custom: 
-locale: en-us
+ms.custom: ''
 document_id: 34d8a83f-8e3b-3f0f-d911-a5b6275915d9
 document_version_independent_id: 34d8a83f-8e3b-3f0f-d911-a5b6275915d9
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/app-management/deployment/update-enterprise-supersedence.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: app-management/deployment/update-enterprise-supersedence
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/app-management/deployment/update-enterprise-supersedence.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/a3955c7b-f5ee-420d-aff5-d7119738f38b
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b31948f4-2f38-404b-ac93-c3c8c5b3ae33
-platformId: a3414d05-c576-a7f2-69ea-20327bb2bf71
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/app-management/deployment/update-enterprise-supersedence.md
 ---
 
-# Guided Update Supersedence for Enterprise App Management - Microsoft Intune | Microsoft Learn
+# Guided Update Supersedence for Enterprise App Management - Microsoft Intune
 
 Guided update supersedence for Enterprise App Management allows you to check for updates of Windows (Win32) Enterprise App Catalog apps. You can view an available update for the app and select the option to create a new app with a supersedence relationship for the app it’s updating. Prepopulated attributes are provided when creating the new app.
 

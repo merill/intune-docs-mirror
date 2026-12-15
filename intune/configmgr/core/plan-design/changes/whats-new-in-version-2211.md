@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: What's new in version 2211 - Configuration Manager | Microsoft Learn
+description: Get details about changes and new capabilities introduced in version 2211 of Configuration Manager current branch.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/core/plan-design/changes/whats-new-in-version-2211
+platformId: b969f68d-1727-2595-2b94-0ff8f53fa7fc
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -15,37 +18,27 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: Get details about changes and new capabilities introduced in version 2211 of Configuration Manager current branch.
-ms.date: 2022-12-05T00:00:00.0000000Z
+ms.date: 2022-12-05T00:00:00Z
 ms.subservice: core-infra
 ms.topic: whats-new
 ms.collection: tier3
-locale: en-us
 document_id: 5003034c-3e36-c118-671f-7f8db425cb55
 document_version_independent_id: 5003034c-3e36-c118-671f-7f8db425cb55
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/core/plan-design/changes/whats-new-in-version-2211.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/core/plan-design/changes/whats-new-in-version-2211
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/core/plan-design/changes/whats-new-in-version-2211.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4c50f262-d533-4ba4-9d4a-08899ec3a3d1
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/12ed19f9-ebdf-4c8a-8bcd-7a681836774d
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a8c83be-f1de-4e90-bde0-bd097999a60c
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3a764584-4f97-452b-8f1d-36f19b12f6ae
-platformId: b969f68d-1727-2595-2b94-0ff8f53fa7fc
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/core/plan-design/changes/whats-new-in-version-2211.md
 ---
 
-# What's new in version 2211 - Configuration Manager | Microsoft Learn
+# What's new in version 2211 - Configuration Manager
 
 *Applies to: Configuration Manager (current branch)*
 

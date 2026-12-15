@@ -1,43 +1,16 @@
 ---
-layout: FAQ
 title: FAQ for resource access deprecation - Configuration Manager | Microsoft Learn
+description: Frequently asked questions (FAQ) about the end of support for compliance settings for company resource access features.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/protect/plan-design/resource-access-deprecation-faq
-summary: >
-  <p><em>Applies to: Configuration Manager (current branch)</em></p>
-
-  <p>Starting in Configuration Manager version 2103, the following company resource access <a href="../../core/plan-design/changes/deprecated/removed-and-deprecated-cmfeatures">features are deprecated</a>:<!-- 9315387 --></p>
-
-  <ul>
-
-  <li>Certificate profiles, including the certificate registration point site system role <!--13951253--></li>
-
-  <li>VPN profiles</li>
-
-  <li>Wi-Fi profiles</li>
-
-  <li>Windows Hello for Business settings</li>
-
-  <li>Email profiles</li>
-
-  <li>The co-management resource access workload</li>
-
-  </ul>
-
-  <div class="IMPORTANT">
-
-  <p>Important</p>
-
-  <p>If above mentioned resource access profiles are configured in Intune, but the applicability to co-managed devices are controlled through the co-management Resource Access workload setting in Configuration Manager, post 2403 upgrade, the Resource Access workload is moved to Intune and hence all resource access profiles
-
-  configured in Intune are now applicable and enforced to co-managed devices.</p>
-
-  </div>
-
-  <p>This article answers your frequently asked questions about these deprecated features.</p>
+platformId: 78ac41d3-d1a2-65e5-2f8b-e4129bbdf597
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: faq
+summary: "<p><em>Applies to: Configuration Manager (current branch)</em></p>\n<p>Starting in Configuration Manager version 2103, the following company resource access <a href=\"../../core/plan-design/changes/deprecated/removed-and-deprecated-cmfeatures\">features are deprecated</a>:<!-- 9315387 --></p>\n<ul>\n<li>Certificate profiles, including the certificate registration point site system role <!--13951253--></li>\n<li>VPN profiles</li>\n<li>Wi-Fi profiles</li>\n<li>Windows Hello for Business settings</li>\n<li>Email profiles</li>\n<li>The co-management resource access workload</li>\n</ul>\n<div class=\"IMPORTANT\">\n<p>Important</p>\n<p>If above mentioned resource access profiles are configured in Intune, but the applicability to co-managed devices are controlled through the co-management Resource Access workload setting in Configuration Manager, post 2403 upgrade, the Resource Access workload is moved to Intune and hence all resource access profiles\nconfigured in Intune are now applicable and enforced to co-managed devices.</p>\n</div>\n<p>This article answers your frequently asked questions about these deprecated features.</p>"
+schema: FAQ
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -47,37 +20,24 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: Frequently asked questions (FAQ) about the end of support for compliance settings for company resource access features.
-ms.date: 2022-04-08T00:00:00.0000000Z
+ms.date: 2022-04-08T00:00:00Z
 ms.topic: faq
 ms.subservice: protect
-locale: en-us
 document_id: 69d7dbb1-ad01-f215-27e8-3342aa05e9f6
 document_version_independent_id: 69d7dbb1-ad01-f215-27e8-3342aa05e9f6
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/protect/plan-design/resource-access-deprecation-faq.yml
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: faq
 toc_rel: ../toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/protect/plan-design/resource-access-deprecation-faq
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/protect/plan-design/resource-access-deprecation-faq.yml
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4c50f262-d533-4ba4-9d4a-08899ec3a3d1
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a8c83be-f1de-4e90-bde0-bd097999a60c
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: 78ac41d3-d1a2-65e5-2f8b-e4129bbdf597
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/protect/plan-design/resource-access-deprecation-faq.yml
 ---
 
-# FAQ for resource access deprecation - Configuration Manager | Microsoft Learn
+# FAQ for resource access deprecation - Configuration Manager
 
 *Applies to: Configuration Manager (current branch)*
 

@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: OS deployment CreateMedia.exe - Configuration Manager | Microsoft Learn
+description: Create OS deployment media from the command-line or through a script.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/develop/reference/osd/operating-system-deployment-createmedia.exe
+platformId: 4363de96-f374-06bf-8be5-cb1d78bb3ffa
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -15,36 +18,28 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: Create OS deployment media from the command-line or through a script.
-ms.date: 2022-02-16T00:00:00.0000000Z
+ms.date: 2022-02-16T00:00:00Z
 ms.subservice: sdk
 ms.topic: reference
 ms.collection: tier3
 ms.custom: sfi-ropc-nochange
-locale: en-us
 document_id: 8a071107-6a4a-eaf5-68bc-9afea0c215cd
 document_version_independent_id: 76c228be-68ac-5055-d9da-ffa1e3a7c722
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/develop/reference/osd/operating-system-deployment-createmedia.exe.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/develop/reference/osd/operating-system-deployment-createmedia.exe
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/develop/reference/osd/operating-system-deployment-createmedia.exe.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4c50f262-d533-4ba4-9d4a-08899ec3a3d1
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a8c83be-f1de-4e90-bde0-bd097999a60c
-platformId: 4363de96-f374-06bf-8be5-cb1d78bb3ffa
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/develop/reference/osd/operating-system-deployment-createmedia.exe.md
 ---
 
-# OS deployment CreateMedia.exe - Configuration Manager | Microsoft Learn
+# OS deployment CreateMedia.exe - Configuration Manager
 
 Use `CreateMedia.exe` binary to create media from the command-line or through a script.
 

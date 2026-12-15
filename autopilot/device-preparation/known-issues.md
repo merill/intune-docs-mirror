@@ -1,7 +1,11 @@
 ---
-layout: Conceptual
 title: Windows Autopilot device preparation known issues | Microsoft Learn
+description: Information regarding known issues that might occur during a Windows Autopilot device preparation deployment.
 canonicalUrl: https://learn.microsoft.com/en-us/autopilot/device-preparation/known-issues
+platformId: 617e573f-d422-3218-484d-960e2be30f84
+locale: en-us
+uhfHeaderId: MSDocsHeader-Windows
+page_type: conceptual
 author: madakeva
 ms.author: madakeva
 ms.service: windows-client
@@ -11,40 +15,28 @@ breadcrumb_path: /autopilot/breadcrumb/toc.json
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/ef1d6d38-fd1b-ec11-b6e7-0022481f8472
 feedback_system: Standard
 permissioned-type: public
-uhfHeaderId: MSDocsHeader-Windows
-description: Information regarding known issues that might occur during a Windows Autopilot device preparation deployment.
-ms.date: 2026-11-18T00:00:00.0000000Z
+ms.date: 2026-11-18T00:00:00Z
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1030
-ms.collection:
-- M365-modern-desktop
+ms.collection: M365-modern-desktop
 ms.topic: troubleshooting
-locale: en-us
 document_id: dcdda1dd-4300-040a-95db-bd35d4576bdc
 document_version_independent_id: dcdda1dd-4300-040a-95db-bd35d4576bdc
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/autopilot/device-preparation/known-issues.md
 site_name: Docs
 depot_name: MSDN.autopilot
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.autopilot/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: device-preparation/known-issues
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: autopilot/device-preparation/known-issues.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4b132a0c-342a-42eb-91ff-8159e1ed413d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f2b71146-ce8e-46a8-9965-8aa8b3aa8235
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: 617e573f-d422-3218-484d-960e2be30f84
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/autopilot/device-preparation/known-issues.md
 ---
 
-# Windows Autopilot device preparation known issues | Microsoft Learn
+# Windows Autopilot device preparation known issues
 
 This article describes known issues that can often be resolved with:
 

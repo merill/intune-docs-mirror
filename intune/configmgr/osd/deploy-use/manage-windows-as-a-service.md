@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Manage Windows as a Service - Configuration Manager | Microsoft Learn
+description: View the state of Windows as a Service (WaaS) using Configuration Manager, create servicing plans to form deployment rings, and view alerts when Windows clients are near end of support.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/osd/deploy-use/manage-windows-as-a-service
+platformId: 6b33cfea-cf55-b80e-ed15-b9403e444e46
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -15,39 +18,27 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: View the state of Windows as a Service (WaaS) using Configuration Manager, create servicing plans to form deployment rings, and view alerts when Windows clients are near end of support.
-ms.date: 2024-06-20T00:00:00.0000000Z
+ms.date: 2024-06-20T00:00:00Z
 ms.subservice: software-updates
 ms.topic: how-to
 ms.collection: tier3
-locale: en-us
 document_id: 91ea5eed-86dd-2021-91cb-311773fad0ed
 document_version_independent_id: e569174e-e7cb-8a9c-54a0-90e046c121d8
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/osd/deploy-use/manage-windows-as-a-service.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/osd/deploy-use/manage-windows-as-a-service
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/osd/deploy-use/manage-windows-as-a-service.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4c50f262-d533-4ba4-9d4a-08899ec3a3d1
-- https://authoring-docs-microsoft.poolparty.biz/devrel/e0ffb20c-01c6-407b-a9bd-29111652a1dc
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a8c83be-f1de-4e90-bde0-bd097999a60c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/3904bce4-d817-48cf-85fd-b6146fca83b7
-platformId: 6b33cfea-cf55-b80e-ed15-b9403e444e46
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/osd/deploy-use/manage-windows-as-a-service.md
 ---
 
-# Manage Windows as a Service - Configuration Manager | Microsoft Learn
+# Manage Windows as a Service - Configuration Manager
 
 *Applies to: Configuration Manager (current branch)*
 

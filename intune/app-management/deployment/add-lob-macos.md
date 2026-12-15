@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: How to Add macOS Line-of-Business Apps to Microsoft Intune - Microsoft Intune | Microsoft Learn
+description: Learn about how to add macOS line-of-business (LOB) apps to Microsoft Intune.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/app-management/deployment/add-lob-macos
+platformId: bc9aa97e-f004-d154-91f6-acbaa9930ad0
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iye-ms
 ms.author: iye
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.collection:
@@ -13,35 +16,27 @@ ms.collection:
 - macOS
 - FocusArea_Apps_LOB
 ms.subservice: apps
-description: Learn about how to add macOS line-of-business (LOB) apps to Microsoft Intune.
-ms.date: 2026-04-14T00:00:00.0000000Z
+ms.date: 2026-04-14T00:00:00Z
 ms.topic: how-to
 ai-usage: ai-assisted
-locale: en-us
 document_id: 6b1bf0c4-1981-7115-6ef8-ff1785f83a94
 document_version_independent_id: 6b1bf0c4-1981-7115-6ef8-ff1785f83a94
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/app-management/deployment/add-lob-macos.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: app-management/deployment/add-lob-macos
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/app-management/deployment/add-lob-macos.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: bc9aa97e-f004-d154-91f6-acbaa9930ad0
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/app-management/deployment/add-lob-macos.md
 ---
 
-# How to Add macOS Line-of-Business Apps to Microsoft Intune - Microsoft Intune | Microsoft Learn
+# How to Add macOS Line-of-Business Apps to Microsoft Intune - Microsoft Intune
 
 Use the information in this article to help you add macOS line-of-business apps to Microsoft Intune.
 

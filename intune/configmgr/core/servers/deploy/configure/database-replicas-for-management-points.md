@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Management point database replicas - Configuration Manager | Microsoft Learn
+description: Use a database replica to reduce the CPU load placed on the site database server by management points.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/core/servers/deploy/configure/database-replicas-for-management-points
+platformId: 637d9c21-5581-45a5-0ac4-5a704b92bebd
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -15,35 +18,27 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: Use a database replica to reduce the CPU load placed on the site database server by management points.
-ms.date: 2021-04-27T00:00:00.0000000Z
+ms.date: 2021-04-27T00:00:00Z
 ms.subservice: core-infra
 ms.topic: article
 ms.collection: tier3
-locale: en-us
 document_id: b73a94dc-ff33-6490-6d99-5fc8d3d62ad8
 document_version_independent_id: 4b78696d-6b14-cd17-e714-be7bdaa331ed
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/core/servers/deploy/configure/database-replicas-for-management-points.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/core/servers/deploy/configure/database-replicas-for-management-points
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/core/servers/deploy/configure/database-replicas-for-management-points.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cbe4ca68-43ac-4375-aba5-5945a6394c20
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/ced846cc-6a3c-4c8f-9dfb-3de0e90e2742
-platformId: 637d9c21-5581-45a5-0ac4-5a704b92bebd
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/core/servers/deploy/configure/database-replicas-for-management-points.md
 ---
 
-# Management point database replicas - Configuration Manager | Microsoft Learn
+# Management point database replicas - Configuration Manager
 
 *Applies to: Configuration Manager (current branch)*
 

@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Interoperability between versions - Configuration Manager | Microsoft Learn
+description: Learn how to avoid conflicts between multiple Configuration Manager hierarchies on the same network.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/core/plan-design/hierarchy/interoperability-between-different-versions
+platformId: d6c3cbf9-ef69-c79a-002b-866ec4b19688
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -15,35 +18,27 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: Learn how to avoid conflicts between multiple Configuration Manager hierarchies on the same network.
-ms.date: 2021-04-05T00:00:00.0000000Z
+ms.date: 2021-04-05T00:00:00Z
 ms.subservice: core-infra
 ms.topic: article
 ms.collection: tier3
-locale: en-us
 document_id: ef656629-e2b8-10ee-3da9-6acf92ca59b4
 document_version_independent_id: 66d93797-dccf-34ba-8cc0-7426b39a08e3
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/core/plan-design/hierarchy/interoperability-between-different-versions.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/core/plan-design/hierarchy/interoperability-between-different-versions
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/core/plan-design/hierarchy/interoperability-between-different-versions.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4c50f262-d533-4ba4-9d4a-08899ec3a3d1
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a8c83be-f1de-4e90-bde0-bd097999a60c
-platformId: d6c3cbf9-ef69-c79a-002b-866ec4b19688
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/core/plan-design/hierarchy/interoperability-between-different-versions.md
 ---
 
-# Interoperability between versions - Configuration Manager | Microsoft Learn
+# Interoperability between versions - Configuration Manager
 
 *Applies to: Configuration Manager (current branch)*
 

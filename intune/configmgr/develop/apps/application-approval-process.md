@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Application approval process - Configuration Manager | Microsoft Learn
+description: Learn about the application approval process. See scenarios with code examples and view known issues.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/develop/apps/application-approval-process
+platformId: 1b29cced-c3c0-722a-3675-c95637a5a291
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: nicolezhao-msftdocs
 ms.author: nicolezhao
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -15,36 +18,28 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: Learn about the application approval process. See scenarios with code examples and view known issues.
-ms.date: 2021-08-02T00:00:00.0000000Z
+ms.date: 2021-08-02T00:00:00Z
 ms.subservice: sdk
 ms.topic: article
 ms.collection: tier3
 ms.custom: sfi-image-nochange
-locale: en-us
 document_id: da2c2de6-cf86-436e-3902-f1a3aa991e1a
 document_version_independent_id: cc00e4b1-43ac-d665-0567-a14689954199
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/develop/apps/application-approval-process.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/develop/apps/application-approval-process
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/develop/apps/application-approval-process.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4c50f262-d533-4ba4-9d4a-08899ec3a3d1
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a8c83be-f1de-4e90-bde0-bd097999a60c
-platformId: 1b29cced-c3c0-722a-3675-c95637a5a291
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/develop/apps/application-approval-process.md
 ---
 
-# Application approval process - Configuration Manager | Microsoft Learn
+# Application approval process - Configuration Manager
 
 One of the important scenarios for application management is providing a controlled installation and uninstallation process for software that requires approval. To reduce the overall load on the Configuration Manager infrastructure and improve performance, the workflow doesn't require creating individual collections to manage installations and uninstallations for each application.
 

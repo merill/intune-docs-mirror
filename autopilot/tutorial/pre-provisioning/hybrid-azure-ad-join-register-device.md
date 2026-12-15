@@ -1,7 +1,11 @@
 ---
-layout: Conceptual
 title: Windows Autopilot for pre-provisioned deployment Microsoft Entra hybrid join - Step 4 of 11 - Register devices as Windows Autopilot devices | Microsoft Learn
+description: How to - Windows Autopilot for pre-provisioned deployment Microsoft Entra hybrid join - Step 4 of 11 - Register devices as Windows Autopilot devices.
 canonicalUrl: https://learn.microsoft.com/en-us/autopilot/tutorial/pre-provisioning/hybrid-azure-ad-join-register-device
+platformId: 26e05102-6a03-afbd-703a-9c67618b2b27
+locale: en-us
+uhfHeaderId: MSDocsHeader-Windows
+page_type: conceptual
 author: madakeva
 ms.author: madakeva
 ms.service: windows-client
@@ -11,36 +15,25 @@ breadcrumb_path: /autopilot/breadcrumb/toc.json
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/ef1d6d38-fd1b-ec11-b6e7-0022481f8472
 feedback_system: Standard
 permissioned-type: public
-uhfHeaderId: MSDocsHeader-Windows
-description: How to - Windows Autopilot for pre-provisioned deployment Microsoft Entra hybrid join - Step 4 of 11 - Register devices as Windows Autopilot devices.
-ms.date: 2025-03-25T00:00:00.0000000Z
+ms.date: 2025-03-25T00:00:00Z
 ms.topic: tutorial
-locale: en-us
 document_id: 4a553716-e16d-cc88-b7ad-c9d7d2c4e14a
 document_version_independent_id: 4a553716-e16d-cc88-b7ad-c9d7d2c4e14a
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/autopilot/tutorial/pre-provisioning/hybrid-azure-ad-join-register-device.md
 site_name: Docs
 depot_name: MSDN.autopilot
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.autopilot/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: tutorial/pre-provisioning/hybrid-azure-ad-join-register-device
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: autopilot/tutorial/pre-provisioning/hybrid-azure-ad-join-register-device.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4b132a0c-342a-42eb-91ff-8159e1ed413d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f2b71146-ce8e-46a8-9965-8aa8b3aa8235
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: 26e05102-6a03-afbd-703a-9c67618b2b27
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/autopilot/tutorial/pre-provisioning/hybrid-azure-ad-join-register-device.md
 ---
 
-# Windows Autopilot for pre-provisioned deployment Microsoft Entra hybrid join - Step 4 of 11 - Register devices as Windows Autopilot devices | Microsoft Learn
+# Windows Autopilot for pre-provisioned deployment Microsoft Entra hybrid join - Step 4 of 11 - Register devices as Windows Autopilot devices
 
 Windows Autopilot for pre-provisioned deployment Microsoft Entra hybrid join steps:
 

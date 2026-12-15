@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Create Quiet Time Policies in Microsoft Intune - Microsoft Intune | Microsoft Learn
+description: Learn how to create quiet time policies for iOS/iPadOS and Android apps.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/app-management/protection/configure-quiet-time
+platformId: d3226f04-e0ee-9a26-9b78-cb4cf1b9cd86
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: c-demello
 ms.author: cdemello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
-ms.collection: 
+ms.collection: ''
 ms.subservice: apps
-description: Learn how to create quiet time policies for iOS/iPadOS and Android apps.
-ms.date: 2026-04-29T00:00:00.0000000Z
+ms.date: 2026-04-29T00:00:00Z
 ms.topic: overview
 ms.reviewer: cdemello
-locale: en-us
 document_id: 2416c2bb-a11a-8370-6e29-209f50f881fa
 document_version_independent_id: 2416c2bb-a11a-8370-6e29-209f50f881fa
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/app-management/protection/configure-quiet-time.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: app-management/protection/configure-quiet-time
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/app-management/protection/configure-quiet-time.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/3e34b70d-bca0-4369-a01b-71d1edfd427b
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8ca32b3f-fa14-46df-b09a-9c4a591d6396
-platformId: d3226f04-e0ee-9a26-9b78-cb4cf1b9cd86
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/app-management/protection/configure-quiet-time.md
 ---
 
-# Create Quiet Time Policies in Microsoft Intune - Microsoft Intune | Microsoft Learn
+# Create Quiet Time Policies in Microsoft Intune - Microsoft Intune
 
 The global quiet time settings allow you to create policies to schedule quiet time for your end users. These settings automatically mute Microsoft Outlook email and Teams notifications on iOS/iPadOS and Android platforms. These policies can be used to limit end user notifications received after work hours.
 

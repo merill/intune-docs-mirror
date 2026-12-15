@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Manage VDI clients - Configuration Manager | Microsoft Learn
+description: Manage Configuration Manager clients in a virtual desktop infrastructure (VDI).
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/core/clients/deploy/plan/considerations-for-managing-clients-in-a-vdi
+platformId: 3335d739-fb99-a71a-c11e-d7c52ea6d07e
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -15,39 +18,27 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: Manage Configuration Manager clients in a virtual desktop infrastructure (VDI).
-ms.date: 2020-08-11T00:00:00.0000000Z
+ms.date: 2020-08-11T00:00:00Z
 ms.subservice: core-infra
 ms.topic: article
 ms.collection: tier3
-locale: en-us
 document_id: 64816b5c-5fa3-8dc2-4d5a-ca2c75a46f4a
 document_version_independent_id: 16b9cf72-8c54-6e3c-9988-e4a49450c169
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/core/clients/deploy/plan/considerations-for-managing-clients-in-a-vdi.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/core/clients/deploy/plan/considerations-for-managing-clients-in-a-vdi
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/core/clients/deploy/plan/considerations-for-managing-clients-in-a-vdi.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4c50f262-d533-4ba4-9d4a-08899ec3a3d1
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ddab3cd8-636f-4a91-896e-1c23f399a6bd
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2ed91286-6cf7-4b83-810d-75d0ee3b09dd
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a8c83be-f1de-4e90-bde0-bd097999a60c
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f409bb5d-e203-40c5-9d95-0ee717231beb
-- https://authoring-docs-microsoft.poolparty.biz/devrel/6735bd7e-4f7b-457d-b58c-29e6f0198677
-platformId: 3335d739-fb99-a71a-c11e-d7c52ea6d07e
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/core/clients/deploy/plan/considerations-for-managing-clients-in-a-vdi.md
 ---
 
-# Manage VDI clients - Configuration Manager | Microsoft Learn
+# Manage VDI clients - Configuration Manager
 
 *Applies to: Configuration Manager (current branch)*
 

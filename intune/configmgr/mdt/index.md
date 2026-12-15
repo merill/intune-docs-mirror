@@ -1,12 +1,16 @@
 ---
-layout: Landing
 title: Microsoft Deployment Toolkit documentation - Configuration Manager | Microsoft Learn
+description: Microsoft Deployment Toolkit (MDT) provides a unified collection of tools, processes, and guidance for automating desktop and server deployments.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/mdt/
+platformId: 5a4e46d4-2617-41fb-32f2-5d90a73e6189
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: landing
 summary: Microsoft Deployment Toolkit (MDT) provides a unified collection of tools, processes, and guidance for automating desktop and server deployments.
+schema: Landing
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -16,31 +20,22 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: Microsoft Deployment Toolkit (MDT) provides a unified collection of tools, processes, and guidance for automating desktop and server deployments.
 ms.subservice: mdt
 ms.topic: landing-page
-ms.date: 2026-10-26T00:00:00.0000000Z
+ms.date: 2026-10-26T00:00:00Z
 ms.collection: openauth
-locale: en-us
 document_id: 08e7960f-ebad-cf6a-0640-79accd3311b9
 document_version_independent_id: 5d1ff970-8b29-6975-7a72-27e0ca0fb489
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/mdt/index.yml
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: landing
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/mdt/index
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/mdt/index.yml
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e3e53a21-5c86-4f87-b1fb-893b77a777ba
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/383e0c27-53d0-4bef-b930-1e0b0ae37c07
-platformId: 5a4e46d4-2617-41fb-32f2-5d90a73e6189
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/mdt/index.yml
 ---
 
 # Microsoft Deployment Toolkit documentation

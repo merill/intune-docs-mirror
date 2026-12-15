@@ -1,45 +1,40 @@
 ---
-layout: Conceptual
 title: Understanding Microsoft Intune Management Agent for macOS - Microsoft Intune | Microsoft Learn
+description: Learn about the Microsoft Intune management agent for macOS.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/app-management/deployment/management-agent-macos
+platformId: bb4a0449-c235-5330-22d5-65c92bdaa1b3
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iye-ms
 ms.author: iye
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.collection:
 - M365-identity-device-management
 - macOS
 ms.subservice: apps
-description: Learn about the Microsoft Intune management agent for macOS.
-ms.date: 2024-07-12T00:00:00.0000000Z
+ms.date: 2024-07-12T00:00:00Z
 ms.topic: how-to
-locale: en-us
 document_id: 45077568-779f-a677-700e-17541253e18e
 document_version_independent_id: 45077568-779f-a677-700e-17541253e18e
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/app-management/deployment/management-agent-macos.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: app-management/deployment/management-agent-macos
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/app-management/deployment/management-agent-macos.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: bb4a0449-c235-5330-22d5-65c92bdaa1b3
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/app-management/deployment/management-agent-macos.md
 ---
 
-# Understanding Microsoft Intune Management Agent for macOS - Microsoft Intune | Microsoft Learn
+# Understanding Microsoft Intune Management Agent for macOS - Microsoft Intune
 
 ## Why is the agent required?
 

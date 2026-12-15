@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Pull-distribution point - Configuration Manager | Microsoft Learn
+description: Learn about configurations and limitations for using a pull-distribution point with Configuration Manager.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/core/plan-design/hierarchy/use-a-pull-distribution-point
+platformId: 5c4588a3-16cc-0aac-6a39-1d03b3322e37
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -15,35 +18,27 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: Learn about configurations and limitations for using a pull-distribution point with Configuration Manager.
-ms.date: 2021-07-15T00:00:00.0000000Z
+ms.date: 2021-07-15T00:00:00Z
 ms.subservice: core-infra
 ms.topic: how-to
 ms.collection: tier3
-locale: en-us
 document_id: 7a39441b-ee2c-5b1b-5e64-ffd26fc7fd71
 document_version_independent_id: a28c1d6d-fec8-86d3-e584-e086b27b3ced
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/core/plan-design/hierarchy/use-a-pull-distribution-point.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/core/plan-design/hierarchy/use-a-pull-distribution-point
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/core/plan-design/hierarchy/use-a-pull-distribution-point.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4c50f262-d533-4ba4-9d4a-08899ec3a3d1
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a8c83be-f1de-4e90-bde0-bd097999a60c
-platformId: 5c4588a3-16cc-0aac-6a39-1d03b3322e37
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/core/plan-design/hierarchy/use-a-pull-distribution-point.md
 ---
 
-# Pull-distribution point - Configuration Manager | Microsoft Learn
+# Pull-distribution point - Configuration Manager
 
 *Applies to: Configuration Manager (current branch)*
 

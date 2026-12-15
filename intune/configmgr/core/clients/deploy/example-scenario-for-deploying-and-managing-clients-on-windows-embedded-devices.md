@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Example scenario - deploy Windows Embedded clients - Configuration Manager | Microsoft Learn
+description: See an example scenario for deploying and managing Configuration Manager clients on Windows Embedded devices.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/core/clients/deploy/example-scenario-for-deploying-and-managing-clients-on-windows-embedded-devices
+platformId: eaaa447f-71ba-e25b-e63b-e58144584c02
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -15,37 +18,27 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: See an example scenario for deploying and managing Configuration Manager clients on Windows Embedded devices.
-ms.date: 2017-04-23T00:00:00.0000000Z
+ms.date: 2017-04-23T00:00:00Z
 ms.subservice: core-infra
 ms.topic: install-set-up-deploy
 ms.collection: tier3
-locale: en-us
 document_id: 3e4eb3b9-ab49-b072-728f-fd28ce8910ed
 document_version_independent_id: 68a4d37a-161e-3d28-8100-5721c37a51f7
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/core/clients/deploy/example-scenario-for-deploying-and-managing-clients-on-windows-embedded-devices.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/core/clients/deploy/example-scenario-for-deploying-and-managing-clients-on-windows-embedded-devices
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/core/clients/deploy/example-scenario-for-deploying-and-managing-clients-on-windows-embedded-devices.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4c50f262-d533-4ba4-9d4a-08899ec3a3d1
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a8c83be-f1de-4e90-bde0-bd097999a60c
-platformId: eaaa447f-71ba-e25b-e63b-e58144584c02
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/core/clients/deploy/example-scenario-for-deploying-and-managing-clients-on-windows-embedded-devices.md
 ---
 
-# Example scenario - deploy Windows Embedded clients - Configuration Manager | Microsoft Learn
+# Example scenario - deploy Windows Embedded clients - Configuration Manager
 
 *Applies to: Configuration Manager (current branch)*
 

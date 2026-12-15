@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Create an OS Deployment Task Sequence Package - Configuration Manager | Microsoft Learn
+description: creates an instance of the SMS_TaskSequencePackage class. It is advertised to clients who can then run the task sequence.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/develop/osd/how-to-create-an-operating-system-deployment-task-sequence-package
+platformId: 376d7832-3b96-b2e9-5ecb-d26ee4b3b99f
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -15,35 +18,27 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: creates an instance of the SMS_TaskSequencePackage class. It is advertised to clients who can then run the task sequence.
-ms.date: 2016-09-20T00:00:00.0000000Z
+ms.date: 2016-09-20T00:00:00Z
 ms.subservice: sdk
 ms.topic: how-to
 ms.collection: tier3
-locale: en-us
 document_id: b1ec8ab7-8fe5-019a-e1b5-0c95efc1d6a2
 document_version_independent_id: d8bf61ea-0c52-a460-a974-36953b4c3450
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/develop/osd/how-to-create-an-operating-system-deployment-task-sequence-package.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/develop/osd/how-to-create-an-operating-system-deployment-task-sequence-package
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/develop/osd/how-to-create-an-operating-system-deployment-task-sequence-package.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4c50f262-d533-4ba4-9d4a-08899ec3a3d1
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a8c83be-f1de-4e90-bde0-bd097999a60c
-platformId: 376d7832-3b96-b2e9-5ecb-d26ee4b3b99f
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/develop/osd/how-to-create-an-operating-system-deployment-task-sequence-package.md
 ---
 
-# Create an OS Deployment Task Sequence Package - Configuration Manager | Microsoft Learn
+# Create an OS Deployment Task Sequence Package - Configuration Manager
 
 You create an operating system deployment task sequence, in Configuration Manager, by creating an instance of the [SMS_TaskSequencePackage](../reference/osd/sms_tasksequencepackage-server-wmi-class) class. This class derives from the [SMS_Package](../reference/core/servers/configure/sms_package-server-wmi-class) class and holds the task sequence. It is advertised to clients who can then run the task sequence. The task sequence is associated with the task sequence package by using the `SMS_TaskSequencePackage` class [SetSequence](../reference/osd/setsequence-method-in-class-sms_tasksequencepackage) method.
 

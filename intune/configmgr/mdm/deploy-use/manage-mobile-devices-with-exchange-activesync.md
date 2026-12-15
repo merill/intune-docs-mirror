@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Device management with Exchange - Configuration Manager | Microsoft Learn
+description: Manage mobile devices with the Exchange Server connector in Configuration Manager.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/mdm/deploy-use/manage-mobile-devices-with-exchange-activesync
+platformId: 491bbc23-f815-0f99-c3f3-6a7c1798d83a
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -15,37 +18,27 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: Manage mobile devices with the Exchange Server connector in Configuration Manager.
-ms.date: 2019-12-31T00:00:00.0000000Z
+ms.date: 2019-12-31T00:00:00Z
 ms.subservice: mdm
 ms.topic: article
 ms.collection: tier3
-locale: en-us
 document_id: c5ba2435-7ec6-45c4-e87b-02009e663c45
 document_version_independent_id: cd18ab8c-4ce1-3828-2f5c-d96da705ad85
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/mdm/deploy-use/manage-mobile-devices-with-exchange-activesync.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/mdm/deploy-use/manage-mobile-devices-with-exchange-activesync
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/mdm/deploy-use/manage-mobile-devices-with-exchange-activesync.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4c50f262-d533-4ba4-9d4a-08899ec3a3d1
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0b654e73-5728-4af3-8c2e-17bfbf4c9f23
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a8c83be-f1de-4e90-bde0-bd097999a60c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/11529658-843a-40bd-b2f8-5eed118be619
-platformId: 491bbc23-f815-0f99-c3f3-6a7c1798d83a
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/mdm/deploy-use/manage-mobile-devices-with-exchange-activesync.md
 ---
 
-# Device management with Exchange - Configuration Manager | Microsoft Learn
+# Device management with Exchange - Configuration Manager
 
 *Applies to: Configuration Manager (current branch)*
 

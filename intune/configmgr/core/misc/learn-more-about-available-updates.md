@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Learn about updates - Configuration Manager | Microsoft Learn
+description: Learn more about available updates
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/core/misc/learn-more-about-available-updates
+platformId: 10da3583-ee6c-79cc-2f66-74ad2b012d29
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: None
 ms.service: configuration-manager
 feedback_product_url: ''
@@ -15,32 +18,28 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: Learn more about available updates
-ms.date: 2016-10-06T00:00:00.0000000Z
+ms.date: 2016-10-06T00:00:00Z
 ms.topic: article
 ms.subservice: other
 ROBOTS: NOINDEX
 ms.collection: tier3
-locale: en-us
 document_id: 79f9b9df-9130-af0c-8f47-9a7b0a3a80a3
 document_version_independent_id: c20096f3-2807-6c41-15b8-e0069e0237e0
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/core/misc/learn-more-about-available-updates.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/core/misc/learn-more-about-available-updates
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/core/misc/learn-more-about-available-updates.md
-platformId: 10da3583-ee6c-79cc-2f66-74ad2b012d29
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/core/misc/learn-more-about-available-updates.md
 ---
 
-# Learn about updates - Configuration Manager | Microsoft Learn
+# Learn about updates - Configuration Manager
 
 *Applies to: Configuration Manager (current branch)*
 

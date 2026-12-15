@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Toolkit reference - Microsoft Deployment Toolkit (MDT) Tables and Views in the MDT DB - Configuration Manager | Microsoft Learn
+description: Reference details for Microsoft Deployment Toolkit (MDT) Tables and Views in the MDT DB
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/mdt/tables-views-mdt-db
+platformId: 9460a82a-5f8c-1464-63a6-db78a6f38c7f
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -15,37 +18,27 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: Reference details for Microsoft Deployment Toolkit (MDT) Tables and Views in the MDT DB
-ms.date: 2016-09-09T00:00:00.0000000Z
+ms.date: 2016-09-09T00:00:00Z
 ms.subservice: mdt
 ms.topic: reference
 ms.collection: tier3
-locale: en-us
 document_id: 14b8cfb6-ec19-818e-0adb-a1726ce7202f
 document_version_independent_id: 14b8cfb6-ec19-818e-0adb-a1726ce7202f
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/mdt/tables-views-mdt-db.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/mdt/tables-views-mdt-db
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/mdt/tables-views-mdt-db.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e3e53a21-5c86-4f87-b1fb-893b77a777ba
-- https://authoring-docs-microsoft.poolparty.biz/devrel/545d40c6-c50c-444b-b422-1c707eeab28e
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/383e0c27-53d0-4bef-b930-1e0b0ae37c07
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b908d601-32e8-445a-b044-a507b5d1689e
-platformId: 9460a82a-5f8c-1464-63a6-db78a6f38c7f
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/mdt/tables-views-mdt-db.md
 ---
 
-# Toolkit reference - Microsoft Deployment Toolkit (MDT) Tables and Views in the MDT DB - Configuration Manager | Microsoft Learn
+# Toolkit reference - Microsoft Deployment Toolkit (MDT) Tables and Views in the MDT DB - Configuration Manager
 
 In MDT, many property settings can be stored (typically configured in the CustomSettings.ini file) in a database. Configuring the properties in a database helps create a generic CustomSettings.ini file that requires fewer modifications and allows one CustomSettings.ini file to be used in more images (because the file is more generic).
 

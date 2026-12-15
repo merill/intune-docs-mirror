@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Use maintenance windows - Configuration Manager | Microsoft Learn
+description: Use collections and maintenance windows to effectively manage clients in Configuration Manager.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/core/clients/manage/collections/use-maintenance-windows
+platformId: dcb2e747-0c7a-fdc7-925d-ea644c79fa2f
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -15,35 +18,27 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: Use collections and maintenance windows to effectively manage clients in Configuration Manager.
-ms.date: 2025-07-25T00:00:00.0000000Z
+ms.date: 2025-07-25T00:00:00Z
 ms.subservice: core-infra
 ms.topic: how-to
 ms.collection: tier3
-locale: en-us
 document_id: 41833b7b-2c49-1d57-72cb-b177ea054c2f
 document_version_independent_id: 8bb9cc02-2b06-c8a0-1d45-693c1ddd60f5
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/core/clients/manage/collections/use-maintenance-windows.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/core/clients/manage/collections/use-maintenance-windows
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/core/clients/manage/collections/use-maintenance-windows.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: dcb2e747-0c7a-fdc7-925d-ea644c79fa2f
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/core/clients/manage/collections/use-maintenance-windows.md
 ---
 
-# Use maintenance windows - Configuration Manager | Microsoft Learn
+# Use maintenance windows - Configuration Manager
 
 *Applies to: Configuration Manager (current branch)*
 

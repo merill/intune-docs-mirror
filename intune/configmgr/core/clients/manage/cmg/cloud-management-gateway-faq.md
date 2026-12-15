@@ -1,15 +1,16 @@
 ---
-layout: FAQ
 title: CMG FAQ - Configuration Manager | Microsoft Learn
+description: Use this article to answer frequently asked questions about the cloud management gateway (CMG).
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/core/clients/manage/cmg/cloud-management-gateway-faq
-summary: >
-  <p><em>Applies to: Configuration Manager (current branch)</em></p>
-
-  <p>This article answers your frequently asked questions about the cloud management gateway (CMG). For more information, see <a href="overview">Overview of CMG</a>.</p>
+platformId: 9c3cd31e-3693-d962-522b-84044f98337c
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: faq
+summary: "<p><em>Applies to: Configuration Manager (current branch)</em></p>\n<p>This article answers your frequently asked questions about the cloud management gateway (CMG). For more information, see <a href=\"overview\">Overview of CMG</a>.</p>"
+schema: FAQ
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -19,39 +20,26 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: Use this article to answer frequently asked questions about the cloud management gateway (CMG).
-ms.date: 2024-12-04T00:00:00.0000000Z
+ms.date: 2024-12-04T00:00:00Z
 ms.topic: faq
 ms.subservice: core-infra
 ms.collection: highpri
 ms.custom: sfi-ga-nochange
-locale: en-us
 document_id: 2c4b4c37-ca79-22a4-1fc8-e942fc78c301
 document_version_independent_id: d37d4853-8dde-23f9-89fc-e337e3cc162d
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/core/clients/manage/cmg/cloud-management-gateway-faq.yml
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: faq
 toc_rel: ../../../toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/core/clients/manage/cmg/cloud-management-gateway-faq
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/core/clients/manage/cmg/cloud-management-gateway-faq.yml
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4c50f262-d533-4ba4-9d4a-08899ec3a3d1
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a8c83be-f1de-4e90-bde0-bd097999a60c
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: 9c3cd31e-3693-d962-522b-84044f98337c
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/core/clients/manage/cmg/cloud-management-gateway-faq.yml
 ---
 
-# CMG FAQ - Configuration Manager | Microsoft Learn
+# CMG FAQ - Configuration Manager
 
 *Applies to: Configuration Manager (current branch)*
 

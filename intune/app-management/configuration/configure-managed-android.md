@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Configure Managed Android Apps with Microsoft Intune - Microsoft Intune | Microsoft Learn
+description: Use Microsoft Intune app configuration policies to supply settings to Managed Google Play, Android LOB, and AOSP referenced apps on managed devices.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/app-management/configuration/configure-managed-android
+platformId: cd496ac6-5f71-0e8e-e0d2-c9e5fe088a22
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.collection:
@@ -13,39 +16,29 @@ ms.collection:
 - Android
 - FocusArea_Apps_Configure
 ms.subservice: apps
-description: Use Microsoft Intune app configuration policies to supply settings to Managed Google Play, Android LOB, and AOSP referenced apps on managed devices.
-ms.date: 2026-10-21T00:00:00.0000000Z
+ms.date: 2026-10-21T00:00:00Z
 ms.topic: how-to
 ms.custom: msecd-doc-authoring-1030
 ai-usage: ai-assisted
 ms.reviewer: esalter
-locale: en-us
 document_id: 53340b5a-14a2-5330-9c7d-5b82e0cad5c5
 document_version_independent_id: 53340b5a-14a2-5330-9c7d-5b82e0cad5c5
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/app-management/configuration/configure-managed-android.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: app-management/configuration/configure-managed-android
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/app-management/configuration/configure-managed-android.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/80beb97b-18aa-44f8-9420-8f2a4cd448eb
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8c09e0ef-0fde-4b6d-bf1b-b517e4db7f80
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: cd496ac6-5f71-0e8e-e0d2-c9e5fe088a22
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/app-management/configuration/configure-managed-android.md
 ---
 
-# Configure Managed Android Apps with Microsoft Intune - Microsoft Intune | Microsoft Learn
+# Configure Managed Android Apps with Microsoft Intune - Microsoft Intune
 
 App configuration policies in Microsoft Intune supply settings to Managed Google Play apps and directly deployed line-of-business (LOB) apps on managed Android Enterprise devices, and to AOSP referenced apps on Android Open Source Project (AOSP) devices.
 

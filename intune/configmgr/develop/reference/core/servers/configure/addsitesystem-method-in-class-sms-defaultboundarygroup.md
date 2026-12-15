@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: AddSiteSystem method in class SMS_DefaultBoundaryGroup - Configuration Manager | Microsoft Learn
+description: Learn how the AddSiteSystem class method adds one or more site system servers to a default boundary group.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/develop/reference/core/servers/configure/addsitesystem-method-in-class-sms-defaultboundarygroup
+platformId: 1afde691-add8-2595-4d41-c5ece8017ec8
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -15,39 +18,27 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-ms.date: 2016-03-13T00:00:00.0000000Z
+ms.date: 2016-03-13T00:00:00Z
 ms.subservice: sdk
 ms.topic: reference
 ms.collection: tier3
-description: Learn how the AddSiteSystem class method adds one or more site system servers to a default boundary group.
-locale: en-us
 document_id: a2c02a35-dfde-3422-ee30-fa625e760963
 document_version_independent_id: 777366b5-9d86-ff0b-b435-1e3bc78eadb0
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/develop/reference/core/servers/configure/addsitesystem-method-in-class-sms-defaultboundarygroup.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/develop/reference/core/servers/configure/addsitesystem-method-in-class-sms-defaultboundarygroup
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/develop/reference/core/servers/configure/addsitesystem-method-in-class-sms-defaultboundarygroup.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4c50f262-d533-4ba4-9d4a-08899ec3a3d1
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a8c83be-f1de-4e90-bde0-bd097999a60c
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: 1afde691-add8-2595-4d41-c5ece8017ec8
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/develop/reference/core/servers/configure/addsitesystem-method-in-class-sms-defaultboundarygroup.md
 ---
 
-# AddSiteSystem method in class SMS_DefaultBoundaryGroup - Configuration Manager | Microsoft Learn
+# AddSiteSystem method in class SMS_DefaultBoundaryGroup - Configuration Manager
 
 The `AddSiteSystem` Windows Management Instrumentation (WMI) class method, in Configuration Manager, adds one or more site system servers to a default boundary group.
 

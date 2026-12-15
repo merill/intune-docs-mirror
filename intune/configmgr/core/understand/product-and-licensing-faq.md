@@ -1,15 +1,16 @@
 ---
-layout: FAQ
 title: Product and licensing FAQ - Configuration Manager | Microsoft Learn
+description: Find answers for common product and license questions for Configuration Manager.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/core/understand/product-and-licensing-faq
-summary: >
-  <p><em>Applies to: Configuration Manager (current branch) &amp; System Center Configuration Manager (long-term servicing branch)</em></p>
-
-  <p>This FAQ addresses common licensing questions about Configuration Manager current branch and the long-term servicing branch (LTSB) versions, available through Microsoft Volume Licensing programs. This article is for informational purposes. It doesn't supersede or replace any documentation covering Configuration Manager licensing. For more information, see the <a href="https://www.microsoftvolumelicensing.com/DocumentSearch.aspx?Mode=3&amp;DocumentTypeId=53">Product Terms</a>. The Product Terms describe the use terms for all Microsoft products in Volume Licensing.</p>
+platformId: fe44311e-a92d-2862-6049-8e92409b4824
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: faq
+summary: "<p><em>Applies to: Configuration Manager (current branch) &amp; System Center Configuration Manager (long-term servicing branch)</em></p>\n<p>This FAQ addresses common licensing questions about Configuration Manager current branch and the long-term servicing branch (LTSB) versions, available through Microsoft Volume Licensing programs. This article is for informational purposes. It doesn't supersede or replace any documentation covering Configuration Manager licensing. For more information, see the <a href=\"https://www.microsoftvolumelicensing.com/DocumentSearch.aspx?Mode=3&amp;DocumentTypeId=53\">Product Terms</a>. The Product Terms describe the use terms for all Microsoft products in Volume Licensing.</p>"
+schema: FAQ
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -19,36 +20,25 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: Find answers for common product and license questions for Configuration Manager.
-ms.date: 2024-12-16T00:00:00.0000000Z
+ms.date: 2024-12-16T00:00:00Z
 ms.subservice: core-infra
 ms.topic: faq
 ms.collection: highpri
-locale: en-us
 document_id: 6f3023a8-ab6c-1d77-0111-77cc7583347c
 document_version_independent_id: 26debf60-c3c1-caa6-7f78-a04a8b8e73af
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/core/understand/product-and-licensing-faq.yml
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: faq
 toc_rel: ../toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/core/understand/product-and-licensing-faq
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/core/understand/product-and-licensing-faq.yml
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4c50f262-d533-4ba4-9d4a-08899ec3a3d1
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a8c83be-f1de-4e90-bde0-bd097999a60c
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: fe44311e-a92d-2862-6049-8e92409b4824
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/core/understand/product-and-licensing-faq.yml
 ---
 
-# Product and licensing FAQ - Configuration Manager | Microsoft Learn
+# Product and licensing FAQ - Configuration Manager
 
 *Applies to: Configuration Manager (current branch) & System Center Configuration Manager (long-term servicing branch)*
 

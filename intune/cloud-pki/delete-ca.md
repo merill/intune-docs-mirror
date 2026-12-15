@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Delete issued PKI certificates with Microsoft Intune - Microsoft Intune | Microsoft Learn
+description: Delete certificates issued via Microsoft Intune cloud PKI.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/cloud-pki/delete-ca
+platformId: a079c1d4-52e3-f94a-bf52-0302681ad9ee
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: sdeines-msft
 ms.author: sdeines
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.collection:
@@ -13,34 +16,26 @@ ms.collection:
 - certificates
 ms.reviewer: wicale
 ms.subservice: suite
-description: Delete certificates issued via Microsoft Intune cloud PKI.
-ms.date: 2024-12-06T00:00:00.0000000Z
+ms.date: 2024-12-06T00:00:00Z
 ms.topic: how-to
-locale: en-us
 document_id: becc979e-e60d-6c5c-6b07-554253cd9b8c
 document_version_independent_id: becc979e-e60d-6c5c-6b07-554253cd9b8c
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/cloud-pki/delete-ca.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: cloud-pki/delete-ca
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/cloud-pki/delete-ca.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: a079c1d4-52e3-f94a-bf52-0302681ad9ee
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/cloud-pki/delete-ca.md
 ---
 
-# Delete issued PKI certificates with Microsoft Intune - Microsoft Intune | Microsoft Learn
+# Delete issued PKI certificates with Microsoft Intune - Microsoft Intune
 
 Delete an issuing and root certification authority (CA) from the Microsoft Cloud PKI service in Microsoft Intune. You can use the following actions in the Microsoft Intune admin center to manage certification authorities (CAs) in your tenant:
 

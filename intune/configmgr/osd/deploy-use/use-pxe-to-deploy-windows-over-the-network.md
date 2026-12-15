@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Use PXE for OSD over the network - Configuration Manager | Microsoft Learn
+description: Use PXE-initiated OS deployments to refresh a computer's operating system or to install a new version of Windows on a new computer.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/osd/deploy-use/use-pxe-to-deploy-windows-over-the-network
+platformId: 8bf60695-2824-15c6-220a-3d237fc591ac
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -15,39 +18,27 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: Use PXE-initiated OS deployments to refresh a computer's operating system or to install a new version of Windows on a new computer.
-ms.date: 2025-09-02T00:00:00.0000000Z
+ms.date: 2025-09-02T00:00:00Z
 ms.subservice: osd
 ms.topic: how-to
 ms.collection: tier3
-locale: en-us
 document_id: bce1206a-d7e8-c37a-79e3-74e44e395582
 document_version_independent_id: cc54a729-cb96-5cb1-3416-d0ac9380673e
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/osd/deploy-use/use-pxe-to-deploy-windows-over-the-network.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/osd/deploy-use/use-pxe-to-deploy-windows-over-the-network
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/osd/deploy-use/use-pxe-to-deploy-windows-over-the-network.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4c50f262-d533-4ba4-9d4a-08899ec3a3d1
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68e4b2d8-b70c-4019-b49a-d1f8881e2aea
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a8c83be-f1de-4e90-bde0-bd097999a60c
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/67b2ba1a-6f74-4044-a48a-f0f8ad076b8f
-platformId: 8bf60695-2824-15c6-220a-3d237fc591ac
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/osd/deploy-use/use-pxe-to-deploy-windows-over-the-network.md
 ---
 
-# Use PXE for OSD over the network - Configuration Manager | Microsoft Learn
+# Use PXE for OSD over the network - Configuration Manager
 
 *Applies to: Configuration Manager (current branch)*
 

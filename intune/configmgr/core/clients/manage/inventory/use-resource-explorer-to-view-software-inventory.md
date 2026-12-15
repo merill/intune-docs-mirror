@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: View software inventory with Resource Explorer - Configuration Manager | Microsoft Learn
+description: Use Resource Explorer to view software inventory in Configuration Manager.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/core/clients/manage/inventory/use-resource-explorer-to-view-software-inventory
+platformId: 595f2a9f-e854-a85b-aaba-b023e5e98914
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -15,35 +18,27 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: Use Resource Explorer to view software inventory in Configuration Manager.
-ms.date: 2020-04-01T00:00:00.0000000Z
+ms.date: 2020-04-01T00:00:00Z
 ms.subservice: core-infra
 ms.topic: how-to
 ms.collection: tier3
-locale: en-us
 document_id: 12c9f632-8479-2e14-803b-da7cf1ff3624
 document_version_independent_id: 2d4994c2-3a84-9f76-928f-49e2faef6d5a
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/core/clients/manage/inventory/use-resource-explorer-to-view-software-inventory.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/core/clients/manage/inventory/use-resource-explorer-to-view-software-inventory
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/core/clients/manage/inventory/use-resource-explorer-to-view-software-inventory.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4c50f262-d533-4ba4-9d4a-08899ec3a3d1
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a8c83be-f1de-4e90-bde0-bd097999a60c
-platformId: 595f2a9f-e854-a85b-aaba-b023e5e98914
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/core/clients/manage/inventory/use-resource-explorer-to-view-software-inventory.md
 ---
 
-# View software inventory with Resource Explorer - Configuration Manager | Microsoft Learn
+# View software inventory with Resource Explorer - Configuration Manager
 
 *Applies to: Configuration Manager (current branch)*
 

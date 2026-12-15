@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Configure a VPN or Per-App VPN for Android Enterprise Devices in Microsoft Intune - Microsoft Intune | Microsoft Learn
+description: Use an app configuration policy to add or create a VPN or per-app VPN profile for Android Enterprise devices in Microsoft Intune.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/app-management/configuration/configure-vpn-android
+platformId: 68282549-ff41-6e03-3434-78be5060c70b
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: sdeines-msft
 ms.author: sdeines
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.collection:
@@ -13,36 +16,26 @@ ms.collection:
 - Android
 - FocusArea_Apps_Configure
 ms.subservice: apps
-description: Use an app configuration policy to add or create a VPN or per-app VPN profile for Android Enterprise devices in Microsoft Intune.
-ms.date: 2024-11-21T00:00:00.0000000Z
+ms.date: 2024-11-21T00:00:00Z
 ms.topic: how-to
-locale: en-us
 document_id: 786acfba-a97a-d7a9-a7c5-efff1483060c
 document_version_independent_id: 786acfba-a97a-d7a9-a7c5-efff1483060c
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/app-management/configuration/configure-vpn-android.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: app-management/configuration/configure-vpn-android
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/app-management/configuration/configure-vpn-android.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/80beb97b-18aa-44f8-9420-8f2a4cd448eb
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8c09e0ef-0fde-4b6d-bf1b-b517e4db7f80
-platformId: 68282549-ff41-6e03-3434-78be5060c70b
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/app-management/configuration/configure-vpn-android.md
 ---
 
-# Configure a VPN or Per-App VPN for Android Enterprise Devices in Microsoft Intune - Microsoft Intune | Microsoft Learn
+# Configure a VPN or Per-App VPN for Android Enterprise Devices in Microsoft Intune - Microsoft Intune
 
 Virtual private networks (VPN) allow users to access organization resources remotely, including from home, hotels, cafes, and more. In Microsoft Intune, you can configure VPN client apps on Android Enterprise devices using an app configuration policy. Then, deploy this policy with its VPN configuration to devices in your organization.
 

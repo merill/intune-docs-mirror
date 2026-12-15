@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: OneDrive for Business Profiles - Configuration Manager | Microsoft Learn
+description: Redirect Windows known folders to OneDrive for Business using a OneDrive for Business profile in Configuration Manager.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/compliance/deploy-use/onedrive-profile
+platformId: 7643bda6-7ece-af67-6c74-e1ca23f26a6b
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -15,39 +18,27 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: Redirect Windows known folders to OneDrive for Business using a OneDrive for Business profile in Configuration Manager.
-ms.date: 2021-10-05T00:00:00.0000000Z
+ms.date: 2021-10-05T00:00:00Z
 ms.subservice: compliance
 ms.topic: article
 ms.collection: tier3
-locale: en-us
 document_id: c5453486-e657-0e95-f0cf-73c06928ed40
 document_version_independent_id: 7e9fe802-25b6-c3c1-2257-7f5003a4f3d7
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/compliance/deploy-use/onedrive-profile.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/compliance/deploy-use/onedrive-profile
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/compliance/deploy-use/onedrive-profile.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/7428317a-e6c2-4461-ad3e-8a8ad3608734
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4c50f262-d533-4ba4-9d4a-08899ec3a3d1
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/e4f59707-f107-48f2-8d75-0afd91868cd7
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a8c83be-f1de-4e90-bde0-bd097999a60c
-platformId: 7643bda6-7ece-af67-6c74-e1ca23f26a6b
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/compliance/deploy-use/onedrive-profile.md
 ---
 
-# OneDrive for Business Profiles - Configuration Manager | Microsoft Learn
+# OneDrive for Business Profiles - Configuration Manager
 
 Starting in Configuration Manager version 1902, you can create OneDrive for Business Profiles for moving Windows known folders to OneDrive for Business. These folders include Desktop, Documents, and Pictures. In each profile, you can specify settings for moving the Windows known folders. For more information on OneDrive for Business, see [Redirect and move Windows known folders to OneDrive](/en-us/onedrive/redirect-known-folders). 
 

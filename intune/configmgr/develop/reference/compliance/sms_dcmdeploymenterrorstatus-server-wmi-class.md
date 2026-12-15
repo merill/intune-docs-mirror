@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: SMS_DCMDeploymentErrorStatus Class - Configuration Manager | Microsoft Learn
+description: The SMS_DCMDeploymentErrorStatus WMI class is an SMS Provider server class that represents error status for a deployment.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/develop/reference/compliance/sms_dcmdeploymenterrorstatus-server-wmi-class
+platformId: cceab1e4-492b-309f-c347-cd285f8e3932
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -15,35 +18,27 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: The SMS_DCMDeploymentErrorStatus WMI class is an SMS Provider server class that represents error status for a deployment.
-ms.date: 2016-09-20T00:00:00.0000000Z
+ms.date: 2016-09-20T00:00:00Z
 ms.subservice: sdk
 ms.topic: reference
 ms.collection: tier3
-locale: en-us
 document_id: 650d2603-023f-8171-8122-4e591d70e1f9
 document_version_independent_id: 47261f4e-91bf-d9b9-6424-fc84d41aea2f
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/develop/reference/compliance/sms_dcmdeploymenterrorstatus-server-wmi-class.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/develop/reference/compliance/sms_dcmdeploymenterrorstatus-server-wmi-class
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/develop/reference/compliance/sms_dcmdeploymenterrorstatus-server-wmi-class.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: cceab1e4-492b-309f-c347-cd285f8e3932
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/develop/reference/compliance/sms_dcmdeploymenterrorstatus-server-wmi-class.md
 ---
 
-# SMS_DCMDeploymentErrorStatus Class - Configuration Manager | Microsoft Learn
+# SMS_DCMDeploymentErrorStatus Class - Configuration Manager
 
 The `SMS_DCMDeploymentErrorStatus` Windows Management Instrumentation (WMI) class is an SMS Provider server class, in Configuration Manager, that represents error status for a deployment.
 

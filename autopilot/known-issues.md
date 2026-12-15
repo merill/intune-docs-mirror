@@ -1,7 +1,11 @@
 ---
-layout: Conceptual
 title: Windows Autopilot known issues | Microsoft Learn
+description: Be informed about known issues that might occur during Windows Autopilot deployment.
 canonicalUrl: https://learn.microsoft.com/en-us/autopilot/known-issues
+platformId: e3a4ef28-0446-e835-8a20-d6fa80e2db5c
+locale: en-us
+uhfHeaderId: MSDocsHeader-Windows
+page_type: conceptual
 author: madakeva
 ms.author: madakeva
 ms.service: windows-client
@@ -11,38 +15,26 @@ breadcrumb_path: /autopilot/breadcrumb/toc.json
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/ef1d6d38-fd1b-ec11-b6e7-0022481f8472
 feedback_system: Standard
 permissioned-type: public
-uhfHeaderId: MSDocsHeader-Windows
-description: Be informed about known issues that might occur during Windows Autopilot deployment.
-ms.date: 2026-11-16T00:00:00.0000000Z
-ms.collection:
-- M365-modern-desktop
+ms.date: 2026-11-16T00:00:00Z
+ms.collection: M365-modern-desktop
 ms.topic: troubleshooting
-locale: en-us
 document_id: 553e535a-45fd-69d9-b727-26bf1cbe06c2
 document_version_independent_id: 553e535a-45fd-69d9-b727-26bf1cbe06c2
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/autopilot/known-issues.md
 site_name: Docs
 depot_name: MSDN.autopilot
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.autopilot/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: known-issues
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: autopilot/known-issues.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4b132a0c-342a-42eb-91ff-8159e1ed413d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f2b71146-ce8e-46a8-9965-8aa8b3aa8235
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: e3a4ef28-0446-e835-8a20-d6fa80e2db5c
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/autopilot/known-issues.md
 ---
 
-# Windows Autopilot known issues | Microsoft Learn
+# Windows Autopilot known issues
 
 This article describes known issues that can often be resolved with configuration changes or via cumulative updates. Some known issues might also be resolved automatically in a future release.
 

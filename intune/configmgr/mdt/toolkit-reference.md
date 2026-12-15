@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Toolkit reference - Configuration Manager | Microsoft Learn
+description: Reference details for Microsoft Deployment Toolkit (MDT)
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/mdt/toolkit-reference
+platformId: 573b211c-bb4f-5263-fc03-bedf2c343a1c
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -15,35 +18,27 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: Reference details for Microsoft Deployment Toolkit (MDT)
-ms.date: 2016-09-09T00:00:00.0000000Z
+ms.date: 2016-09-09T00:00:00Z
 ms.subservice: mdt
 ms.topic: reference
 ms.collection: tier3
-locale: en-us
 document_id: e33cbdc8-9978-5d86-0070-e30a4a33af8e
 document_version_independent_id: 8e5e7777-ea21-e144-7396-d5e9162e9a22
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/mdt/toolkit-reference.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/mdt/toolkit-reference
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/mdt/toolkit-reference.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e3e53a21-5c86-4f87-b1fb-893b77a777ba
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/383e0c27-53d0-4bef-b930-1e0b0ae37c07
-platformId: 573b211c-bb4f-5263-fc03-bedf2c343a1c
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/mdt/toolkit-reference.md
 ---
 
-# Toolkit reference - Configuration Manager | Microsoft Learn
+# Toolkit reference - Configuration Manager
 
 This reference is part of Microsoft® Deployment Toolkit (MDT) 2013 and provides configuration settings that you can use in the deployment process. Review the MDT 2013 documents [Microsoft Deployment Toolkit Samples Guide](samples-guide) and [Using the Microsoft Deployment Toolkit](use-the-mdt) for help in customizing configuration settings for the deployment environment.
 

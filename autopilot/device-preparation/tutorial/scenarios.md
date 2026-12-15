@@ -1,7 +1,11 @@
 ---
-layout: Conceptual
 title: Windows Autopilot device preparation scenarios | Microsoft Learn
+description: Describes the different Windows Autopilot device preparation scenarios.
 canonicalUrl: https://learn.microsoft.com/en-us/autopilot/device-preparation/tutorial/scenarios
+platformId: cb0bc95a-61d3-c5b7-8add-9f927b473b1d
+locale: en-us
+uhfHeaderId: MSDocsHeader-Windows
+page_type: conceptual
 author: madakeva
 ms.author: madakeva
 ms.service: windows-client
@@ -11,38 +15,26 @@ breadcrumb_path: /autopilot/breadcrumb/toc.json
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/ef1d6d38-fd1b-ec11-b6e7-0022481f8472
 feedback_system: Standard
 permissioned-type: public
-uhfHeaderId: MSDocsHeader-Windows
-description: Describes the different Windows Autopilot device preparation scenarios.
-ms.date: 2025-11-21T00:00:00.0000000Z
+ms.date: 2025-11-21T00:00:00Z
 ms.topic: tutorial
-ms.collection:
-- essentials-get-started
-locale: en-us
+ms.collection: essentials-get-started
 document_id: 9c411766-edd1-c647-48c3-25c1a968b8cc
 document_version_independent_id: 9c411766-edd1-c647-48c3-25c1a968b8cc
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/autopilot/device-preparation/tutorial/scenarios.md
 site_name: Docs
 depot_name: MSDN.autopilot
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.autopilot/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: device-preparation/tutorial/scenarios
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: autopilot/device-preparation/tutorial/scenarios.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4b132a0c-342a-42eb-91ff-8159e1ed413d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/72cb4d1c-66f7-4281-99d5-e04a64d084fc
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f2b71146-ce8e-46a8-9965-8aa8b3aa8235
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/d9ebaec0-4879-449e-9781-0afdce99fe0a
-platformId: cb0bc95a-61d3-c5b7-8add-9f927b473b1d
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/autopilot/device-preparation/tutorial/scenarios.md
 ---
 
-# Windows Autopilot device preparation scenarios | Microsoft Learn
+# Windows Autopilot device preparation scenarios
 
 The following table summarizes the scenarios that are available in Windows Autopilot:
 

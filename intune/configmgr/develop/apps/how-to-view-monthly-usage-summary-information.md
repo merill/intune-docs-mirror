@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: View Monthly Usage Summary Information - Configuration Manager | Microsoft Learn
+description: Use the SMS_MeteredFiles, SMS_MonthlyUsageSummary, SMS_MeteredUser, and SMS_R_System classes to view the monthly usage summary information.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/develop/apps/how-to-view-monthly-usage-summary-information
+platformId: b2cf90c7-84de-a220-e4f4-22433693c473
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -15,37 +18,27 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: Use the SMS_MeteredFiles, SMS_MonthlyUsageSummary, SMS_MeteredUser, and SMS_R_System classes to view the monthly usage summary information.
-ms.date: 2016-09-20T00:00:00.0000000Z
+ms.date: 2016-09-20T00:00:00Z
 ms.subservice: sdk
 ms.topic: how-to
 ms.collection: tier3
-locale: en-us
 document_id: 2cf4b77d-1467-88e0-cc3a-1531c25582cf
 document_version_independent_id: 24ee6273-4150-1fb0-3d20-31b0c5d33e34
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/develop/apps/how-to-view-monthly-usage-summary-information.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/develop/apps/how-to-view-monthly-usage-summary-information
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/develop/apps/how-to-view-monthly-usage-summary-information.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4c50f262-d533-4ba4-9d4a-08899ec3a3d1
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a8c83be-f1de-4e90-bde0-bd097999a60c
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: b2cf90c7-84de-a220-e4f4-22433693c473
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/develop/apps/how-to-view-monthly-usage-summary-information.md
 ---
 
-# View Monthly Usage Summary Information - Configuration Manager | Microsoft Learn
+# View Monthly Usage Summary Information - Configuration Manager
 
 You view monthly usage summary information, in Configuration Manager, by using the [SMS_MeteredFiles](../reference/apps/sms_meteredfiles-server-wmi-class), [SMS_MonthlyUsageSummary](../reference/apps/sms_monthlyusagesummary-server-wmi-class), [SMS_MeteredUser](../reference/apps/sms_metereduser-server-wmi-class) and [SMS_R_System](../reference/core/clients/manage/sms_r_system-server-wmi-class) classes.
 

@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: AssemblyType Action - Configuration Manager | Microsoft Learn
+description: Learn how the AssemblyType action defines the type and assembly for a method that is called by the Configuration Manager console.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/develop/core/servers/console/assemblytype-action
+platformId: 689a4f73-91e9-f210-be46-89ed7fe4a2e1
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -15,35 +18,27 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: Learn how the AssemblyType action defines the type and assembly for a method that is called by the Configuration Manager console.
-ms.date: 2016-09-20T00:00:00.0000000Z
+ms.date: 2016-09-20T00:00:00Z
 ms.subservice: sdk
 ms.topic: article
 ms.collection: tier3
-locale: en-us
 document_id: 8c4544f3-64f4-9bdd-c81e-be2092def8d3
 document_version_independent_id: f353af72-f78f-1d5c-4468-f8f7da8a7377
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/develop/core/servers/console/assemblytype-action.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/develop/core/servers/console/assemblytype-action
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/develop/core/servers/console/assemblytype-action.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4c50f262-d533-4ba4-9d4a-08899ec3a3d1
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a8c83be-f1de-4e90-bde0-bd097999a60c
-platformId: 689a4f73-91e9-f210-be46-89ed7fe4a2e1
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/develop/core/servers/console/assemblytype-action.md
 ---
 
-# AssemblyType Action - Configuration Manager | Microsoft Learn
+# AssemblyType Action - Configuration Manager
 
 The `AssemblyType` action defines the type and assembly for a method that is called by the Configuration Manager console.
 

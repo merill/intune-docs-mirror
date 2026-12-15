@@ -1,7 +1,11 @@
 ---
-layout: Conceptual
 title: Windows Autopilot for Pre-provisioned Deployment Microsoft Entra Join - Step 8 of 9 - Technician Flow | Microsoft Learn
+description: 'In this tutorial series, learn to implement Windows Autopilot for pre-provisioned deployment Microsoft Entra join: Step 8 of 9 - Technician flow.'
 canonicalUrl: https://learn.microsoft.com/en-us/autopilot/tutorial/pre-provisioning/azure-ad-join-technician-flow
+platformId: c21b04ec-bd99-790c-13af-5d7155564216
+locale: en-us
+uhfHeaderId: MSDocsHeader-Windows
+page_type: conceptual
 author: TimShererWithAquent
 ms.author: v-tishe
 ms.service: windows-client
@@ -11,36 +15,25 @@ breadcrumb_path: /autopilot/breadcrumb/toc.json
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/ef1d6d38-fd1b-ec11-b6e7-0022481f8472
 feedback_system: Standard
 permissioned-type: public
-uhfHeaderId: MSDocsHeader-Windows
-description: 'In this tutorial series, learn to implement Windows Autopilot for pre-provisioned deployment Microsoft Entra join: Step 8 of 9 - Technician flow.'
-ms.date: 2026-11-17T00:00:00.0000000Z
+ms.date: 2026-11-17T00:00:00Z
 ms.topic: tutorial
-locale: en-us
 document_id: 315d4b65-f44e-ac3d-cfb2-a22946acabc3
 document_version_independent_id: 315d4b65-f44e-ac3d-cfb2-a22946acabc3
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/autopilot/tutorial/pre-provisioning/azure-ad-join-technician-flow.md
 site_name: Docs
 depot_name: MSDN.autopilot
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.autopilot/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: tutorial/pre-provisioning/azure-ad-join-technician-flow
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: autopilot/tutorial/pre-provisioning/azure-ad-join-technician-flow.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4b132a0c-342a-42eb-91ff-8159e1ed413d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1ae5c491-970a-4062-8301-6336e69f9026
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f2b71146-ce8e-46a8-9965-8aa8b3aa8235
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f2c3e52e-3667-4e8a-bf11-20b9eaccdc8c
-platformId: c21b04ec-bd99-790c-13af-5d7155564216
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/autopilot/tutorial/pre-provisioning/azure-ad-join-technician-flow.md
 ---
 
-# Windows Autopilot for Pre-provisioned Deployment Microsoft Entra Join - Step 8 of 9 - Technician Flow | Microsoft Learn
+# Windows Autopilot for Pre-provisioned Deployment Microsoft Entra Join - Step 8 of 9 - Technician Flow
 
 Windows Autopilot for pre-provisioned deployment Microsoft Entra join steps:
 

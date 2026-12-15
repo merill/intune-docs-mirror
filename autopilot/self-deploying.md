@@ -1,7 +1,11 @@
 ---
-layout: Conceptual
 title: Windows Autopilot Self-deploying Mode | Microsoft Learn
+description: Self-deploying mode allows you to deploy a device without user interaction. Deploy Windows as a kiosk, digital signage device, or a shared device.
 canonicalUrl: https://learn.microsoft.com/en-us/autopilot/self-deploying
+platformId: ec39217f-1a2e-7974-9713-edadf18d10b4
+locale: en-us
+uhfHeaderId: MSDocsHeader-Windows
+page_type: conceptual
 author: madakeva
 ms.author: madakeva
 ms.service: windows-client
@@ -11,37 +15,26 @@ breadcrumb_path: /autopilot/breadcrumb/toc.json
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/ef1d6d38-fd1b-ec11-b6e7-0022481f8472
 feedback_system: Standard
 permissioned-type: public
-uhfHeaderId: MSDocsHeader-Windows
-description: Self-deploying mode allows you to deploy a device without user interaction. Deploy Windows as a kiosk, digital signage device, or a shared device.
-ms.date: 2026-10-28T00:00:00.0000000Z
+ms.date: 2026-10-28T00:00:00Z
 ms.collection: M365-modern-desktop
 ms.topic: how-to
-locale: en-us
 document_id: 437a06dd-58a8-f33f-e6d9-aff9df6d08fc
 document_version_independent_id: 437a06dd-58a8-f33f-e6d9-aff9df6d08fc
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/autopilot/self-deploying.md
 site_name: Docs
 depot_name: MSDN.autopilot
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.autopilot/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: self-deploying
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: autopilot/self-deploying.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4b132a0c-342a-42eb-91ff-8159e1ed413d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f2b71146-ce8e-46a8-9965-8aa8b3aa8235
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: ec39217f-1a2e-7974-9713-edadf18d10b4
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/autopilot/self-deploying.md
 ---
 
-# Windows Autopilot Self-deploying Mode | Microsoft Learn
+# Windows Autopilot Self-deploying Mode
 
 Note
 

@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Deployment models for Microsoft Intune cloud PKI - Microsoft Intune | Microsoft Learn
+description: Describes the deployment options for Microsoft Intune cloud PKI.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/cloud-pki/deployment-models
+platformId: 7dd4391f-e9a2-4812-eec8-844df07ee24d
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: sdeines-msft
 ms.author: sdeines
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.collection:
@@ -13,38 +16,26 @@ ms.collection:
 - certificates
 ms.reviewer: wicale
 ms.subservice: suite
-description: Describes the deployment options for Microsoft Intune cloud PKI.
-ms.date: 2024-12-06T00:00:00.0000000Z
+ms.date: 2024-12-06T00:00:00Z
 ms.topic: concept-article
-locale: en-us
 document_id: 7d46c56a-d385-0439-67d7-bbc4e3369e76
 document_version_independent_id: 7d46c56a-d385-0439-67d7-bbc4e3369e76
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/cloud-pki/deployment-models.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: cloud-pki/deployment-models
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/cloud-pki/deployment-models.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/37da4cc9-0cfc-42a9-ba5e-805706b01ef8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3661fb96-d414-4a4e-b7ad-9370637790dd
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-platformId: 7dd4391f-e9a2-4812-eec8-844df07ee24d
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/cloud-pki/deployment-models.md
 ---
 
-# Deployment models for Microsoft Intune cloud PKI - Microsoft Intune | Microsoft Learn
+# Deployment models for Microsoft Intune cloud PKI - Microsoft Intune
 
 This article describes the deployment models supported by Microsoft Intune and the Microsoft Cloud PKI service.
 

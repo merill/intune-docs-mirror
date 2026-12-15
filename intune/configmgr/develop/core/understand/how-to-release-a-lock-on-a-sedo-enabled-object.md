@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Release a Lock on a SEDO-Enabled Object - Configuration Manager | Microsoft Learn
+description: Learn about how to release a locked SEDO-enabled object using its object path by creating a ReleaseLock method.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/develop/core/understand/how-to-release-a-lock-on-a-sedo-enabled-object
+platformId: 2ebfa8f1-af0f-dd2c-8959-3173091e132a
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -15,37 +18,27 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-ms.date: 2016-09-20T00:00:00.0000000Z
+ms.date: 2016-09-20T00:00:00Z
 ms.subservice: sdk
 ms.topic: how-to
 ms.collection: tier3
-description: Learn about how to release a locked SEDO-enabled object using its object path by creating a ReleaseLock method.
-locale: en-us
 document_id: 1aaa0db3-73af-0a70-4561-721464a13c8d
 document_version_independent_id: 7c05f2c4-366a-ae56-21f2-2d76f7b61041
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/develop/core/understand/how-to-release-a-lock-on-a-sedo-enabled-object.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/develop/core/understand/how-to-release-a-lock-on-a-sedo-enabled-object
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/develop/core/understand/how-to-release-a-lock-on-a-sedo-enabled-object.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4c50f262-d533-4ba4-9d4a-08899ec3a3d1
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a8c83be-f1de-4e90-bde0-bd097999a60c
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: 2ebfa8f1-af0f-dd2c-8959-3173091e132a
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/develop/core/understand/how-to-release-a-lock-on-a-sedo-enabled-object.md
 ---
 
-# Release a Lock on a SEDO-Enabled Object - Configuration Manager | Microsoft Learn
+# Release a Lock on a SEDO-Enabled Object - Configuration Manager
 
 ### To Release an Explicit Lock on a SEDO-enabled Object
 

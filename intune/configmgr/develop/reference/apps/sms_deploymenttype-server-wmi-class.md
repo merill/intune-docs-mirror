@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: SMS_DeploymentType Class - Configuration Manager | Microsoft Learn
+description: In Configuration Manager, the SMS_DeploymentType Windows Management Instrumentation class is an SMS Provider server class that represents the deployment type of an application.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/develop/reference/apps/sms_deploymenttype-server-wmi-class
+platformId: 37c2dd96-3cc7-d4a4-e0a6-c14a4bc8dc6f
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -15,35 +18,27 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: In Configuration Manager, the SMS_DeploymentType Windows Management Instrumentation class is an SMS Provider server class that represents the deployment type of an application.
-ms.date: 2016-09-20T00:00:00.0000000Z
+ms.date: 2016-09-20T00:00:00Z
 ms.subservice: sdk
 ms.topic: reference
 ms.collection: tier3
-locale: en-us
 document_id: 58d2c918-ccd3-ed22-d61c-69718416180c
 document_version_independent_id: 006aac75-0851-425e-d45c-8e18c58cba62
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/develop/reference/apps/sms_deploymenttype-server-wmi-class.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/develop/reference/apps/sms_deploymenttype-server-wmi-class
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/develop/reference/apps/sms_deploymenttype-server-wmi-class.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: 37c2dd96-3cc7-d4a4-e0a6-c14a4bc8dc6f
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/develop/reference/apps/sms_deploymenttype-server-wmi-class.md
 ---
 
-# SMS_DeploymentType Class - Configuration Manager | Microsoft Learn
+# SMS_DeploymentType Class - Configuration Manager
 
 The `SMS_DeploymentType` Windows Management Instrumentation (WMI) class is an SMS Provider server class, in Configuration Manager, that represents the deployment type of an application. This is read-only class. For creation, modification, or deletion of deployment types, refer to [SMS_Application Server WMI Class](sms_application-server-wmi-class).
 

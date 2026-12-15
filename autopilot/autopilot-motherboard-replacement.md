@@ -1,7 +1,11 @@
 ---
-layout: Conceptual
 title: Windows Autopilot Motherboard Replacement | Microsoft Learn
+description: Understand how Windows Autopilot deployments function when the motherboard is replaced on a device and other servicing scenarios.
 canonicalUrl: https://learn.microsoft.com/en-us/autopilot/autopilot-motherboard-replacement
+platformId: 1bb912cc-ee22-6933-cc4e-fd66dab404f4
+locale: en-us
+uhfHeaderId: MSDocsHeader-Windows
+page_type: conceptual
 author: madakeva
 ms.author: madakeva
 ms.service: windows-client
@@ -11,38 +15,27 @@ breadcrumb_path: /autopilot/breadcrumb/toc.json
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/ef1d6d38-fd1b-ec11-b6e7-0022481f8472
 feedback_system: Standard
 permissioned-type: public
-uhfHeaderId: MSDocsHeader-Windows
-description: Understand how Windows Autopilot deployments function when the motherboard is replaced on a device and other servicing scenarios.
-ms.date: 2026-10-28T00:00:00.0000000Z
+ms.date: 2026-10-28T00:00:00Z
 ms.reviewer: v-tishe
 ms.collection: M365-modern-desktop
 ms.topic: how-to
-locale: en-us
 document_id: 636874f1-de48-eeb3-ebdc-fca3d280fdc2
 document_version_independent_id: 636874f1-de48-eeb3-ebdc-fca3d280fdc2
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/autopilot/autopilot-motherboard-replacement.md
 site_name: Docs
 depot_name: MSDN.autopilot
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.autopilot/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: autopilot-motherboard-replacement
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: autopilot/autopilot-motherboard-replacement.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4b132a0c-342a-42eb-91ff-8159e1ed413d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f2b71146-ce8e-46a8-9965-8aa8b3aa8235
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: 1bb912cc-ee22-6933-cc4e-fd66dab404f4
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/autopilot/autopilot-motherboard-replacement.md
 ---
 
-# Windows Autopilot Motherboard Replacement | Microsoft Learn
+# Windows Autopilot Motherboard Replacement
 
 This article offers guidance for Windows Autopilot device repair scenarios that Microsoft partners can use in motherboard replacement situations, and other servicing scenarios.
 

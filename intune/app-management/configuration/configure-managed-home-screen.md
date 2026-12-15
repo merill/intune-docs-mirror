@@ -1,50 +1,43 @@
 ---
-layout: Conceptual
 title: Configure the Microsoft Managed Home Screen App - Microsoft Intune | Microsoft Learn
+description: Learn how to configure the Microsoft Managed Home Screen app.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/app-management/configuration/configure-managed-home-screen
+platformId: 32f31159-c840-b9ed-bf4d-b50a340d879e
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.collection:
 - M365-identity-device-management
 - Android
 ms.subservice: apps
-description: Learn how to configure the Microsoft Managed Home Screen app.
-ms.date: 2026-09-23T00:00:00.0000000Z
+ms.date: 2026-09-23T00:00:00Z
 ms.topic: how-to
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1032
 ms.reviewer: abigailstein
-locale: en-us
 document_id: 5f1cbc09-34f3-e954-098e-9b98d740518a
 document_version_independent_id: 5f1cbc09-34f3-e954-098e-9b98d740518a
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/app-management/configuration/configure-managed-home-screen.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: app-management/configuration/configure-managed-home-screen
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/app-management/configuration/configure-managed-home-screen.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: 32f31159-c840-b9ed-bf4d-b50a340d879e
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/app-management/configuration/configure-managed-home-screen.md
 ---
 
-# Configure the Microsoft Managed Home Screen App - Microsoft Intune | Microsoft Learn
+# Configure the Microsoft Managed Home Screen App - Microsoft Intune
 
 The Managed Home Screen app is for corporate-owned Android Enterprise dedicated devices and fully managed, user-affiliated devices that are enrolled in Intune and run in multi-app kiosk mode. For these devices, the Managed Home Screen acts as the launcher for other approved apps to run on top of it. The Managed Home Screen provides IT admins the ability to customize their devices and to restrict the capabilities that the end user can access. For even more details, see [How to setup Microsoft Managed Home Screen on Dedicated devices in multi-app kiosk mode](https://techcommunity.microsoft.com/t5/intune-customer-success/how-to-setup-microsoft-managed-home-screen-on-dedicated-devices/ba-p/1388060).
 

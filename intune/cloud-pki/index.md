@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Microsoft Cloud PKI for Microsoft Intune - Microsoft Intune | Microsoft Learn
+description: An overview of the Microsoft Cloud PKI service, available with Microsoft Intune Suite or as a standalone capability.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/cloud-pki/
+platformId: 287bcd92-2e68-f9a6-c0a4-8cd391da3055
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: sdeines-msft
 ms.author: sdeines
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.collection:
@@ -13,34 +16,26 @@ ms.collection:
 - certificates
 ms.reviewer: wicale
 ms.subservice: suite
-description: An overview of the Microsoft Cloud PKI service, available with Microsoft Intune Suite or as a standalone capability.
-ms.date: 2026-09-08T00:00:00.0000000Z
+ms.date: 2026-09-08T00:00:00Z
 ms.topic: overview
-locale: en-us
 document_id: 96dd180f-c64f-d341-9317-549a231ab7d5
 document_version_independent_id: 96dd180f-c64f-d341-9317-549a231ab7d5
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/cloud-pki/index.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: cloud-pki/index
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/cloud-pki/index.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: 287bcd92-2e68-f9a6-c0a4-8cd391da3055
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/cloud-pki/index.md
 ---
 
-# Microsoft Cloud PKI for Microsoft Intune - Microsoft Intune | Microsoft Learn
+# Microsoft Cloud PKI for Microsoft Intune - Microsoft Intune
 
 Use Microsoft Cloud PKI to issue certificates for Intune-managed devices. Microsoft Cloud PKI is a cloud-based service that simplifies and automates certificate lifecycle management for Intune-managed devices. It provides a dedicated public key infrastructure (PKI) for your organization, without requiring any on-premises servers, connectors, or hardware. It handles the certificate issuance, renewal, and revocation for all Intune supported platforms.
 
@@ -200,4 +195,4 @@ For the latest changes and additions, see [What's new in Microsoft Intune](../wh
     - Cloud PKI Root CA
     - Cloud PKI Issuing CA
     - BYOCA Issuing CA
-- A [data residency option](../privacy/data-handling/data-storage-processing#data-residency-option) is currently not available to customers using Cloud PKI.
+- Additional considerations apply for existing Cloud PKI customers who want to take part in the [data residency option](../privacy/data-handling/data-storage-processing#data-residency-option). These considerations don't apply to customers whose tenant is already in a local geography.

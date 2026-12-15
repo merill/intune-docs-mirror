@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Create configuration items for Windows 10 or later - Configuration Manager | Microsoft Learn
+description: Use a configuration item to manage settings for Windows 10 or later computers that are managed by the Configuration Manager client.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/compliance/deploy-use/create-configuration-items-for-windows-10-devices-managed-with-the-client
+platformId: eb81a215-ad52-dd4c-17ec-c15fb5eb2e27
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -15,37 +18,27 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: Use a configuration item to manage settings for Windows 10 or later computers that are managed by the Configuration Manager client.
-ms.date: 2021-10-05T00:00:00.0000000Z
+ms.date: 2021-10-05T00:00:00Z
 ms.subservice: compliance
 ms.topic: how-to
 ms.collection: tier3
-locale: en-us
 document_id: ca8b245c-4347-54e5-cf58-c4d0cfdfdf68
 document_version_independent_id: 7b9ab0e9-ba9a-7429-d26e-48f44df9a652
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/compliance/deploy-use/create-configuration-items-for-windows-10-devices-managed-with-the-client.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/compliance/deploy-use/create-configuration-items-for-windows-10-devices-managed-with-the-client
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/compliance/deploy-use/create-configuration-items-for-windows-10-devices-managed-with-the-client.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/e0ffb20c-01c6-407b-a9bd-29111652a1dc
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4c50f262-d533-4ba4-9d4a-08899ec3a3d1
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/3904bce4-d817-48cf-85fd-b6146fca83b7
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a8c83be-f1de-4e90-bde0-bd097999a60c
-platformId: eb81a215-ad52-dd4c-17ec-c15fb5eb2e27
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/compliance/deploy-use/create-configuration-items-for-windows-10-devices-managed-with-the-client.md
 ---
 
-# Create configuration items for Windows 10 or later - Configuration Manager | Microsoft Learn
+# Create configuration items for Windows 10 or later - Configuration Manager
 
 Use the Configuration Manager **Windows 10 or later** configuration item to manage settings for Windows 10 or later computers that are managed by the Configuration Manager client.
 

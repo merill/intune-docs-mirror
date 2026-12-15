@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: What's new in version 2409 - Configuration Manager | Microsoft Learn
+description: Get details about changes and new capabilities introduced in version 2409 of Configuration Manager current branch.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/core/plan-design/changes/whats-new-in-version-2409
+platformId: d3566f71-f240-0792-4bf3-780e4256a0af
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -15,38 +18,28 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: Get details about changes and new capabilities introduced in version 2409 of Configuration Manager current branch.
-ms.date: 2024-12-03T00:00:00.0000000Z
+ms.date: 2024-12-03T00:00:00Z
 ms.subservice: core-infra
 ms.topic: whats-new
 ms.collection: tier3
 ms.custom: sfi-ga-nochange
-locale: en-us
 document_id: dcc2e030-743e-6d6d-c2d5-c06b4b63dd39
 document_version_independent_id: dcc2e030-743e-6d6d-c2d5-c06b4b63dd39
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/core/plan-design/changes/whats-new-in-version-2409.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/core/plan-design/changes/whats-new-in-version-2409
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/core/plan-design/changes/whats-new-in-version-2409.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4c50f262-d533-4ba4-9d4a-08899ec3a3d1
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cbe4ca68-43ac-4375-aba5-5945a6394c20
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a8c83be-f1de-4e90-bde0-bd097999a60c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/ced846cc-6a3c-4c8f-9dfb-3de0e90e2742
-platformId: d3566f71-f240-0792-4bf3-780e4256a0af
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/core/plan-design/changes/whats-new-in-version-2409.md
 ---
 
-# What's new in version 2409 - Configuration Manager | Microsoft Learn
+# What's new in version 2409 - Configuration Manager
 
 *Applies to: Configuration Manager (current branch)*
 

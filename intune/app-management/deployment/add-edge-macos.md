@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Add Microsoft Edge to macOS Devices Using Microsoft Intune - Microsoft Intune | Microsoft Learn
+description: Learn about adding Microsoft Edge to macOS devices using Microsoft Intune.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/app-management/deployment/add-edge-macos
+platformId: 33c73a1c-84e4-2ba2-5c0f-400a5ca8e6f5
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iye-ms
 ms.author: iye
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.collection:
@@ -13,36 +16,26 @@ ms.collection:
 - macOS
 - FocusArea_Apps_Add
 ms.subservice: apps
-description: Learn about adding Microsoft Edge to macOS devices using Microsoft Intune.
-ms.date: 2025-10-02T00:00:00.0000000Z
+ms.date: 2025-10-02T00:00:00Z
 ms.topic: how-to
-locale: en-us
 document_id: 9696d130-030c-0cc1-9b3e-6782b81a2341
 document_version_independent_id: 9696d130-030c-0cc1-9b3e-6782b81a2341
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/app-management/deployment/add-edge-macos.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: app-management/deployment/add-edge-macos
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/app-management/deployment/add-edge-macos.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5287f575-02f0-405f-92b7-800456526b0c
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/06e86142-34c2-4b94-ab9c-9477c21f7152
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: 33c73a1c-84e4-2ba2-5c0f-400a5ca8e6f5
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/app-management/deployment/add-edge-macos.md
 ---
 
-# Add Microsoft Edge to macOS Devices Using Microsoft Intune - Microsoft Intune | Microsoft Learn
+# Add Microsoft Edge to macOS Devices Using Microsoft Intune - Microsoft Intune
 
 Before you can deploy, configure, monitor, or protect apps, you must add them to Intune. One of the available [app types](./#app-types-in-microsoft-intune) is Microsoft Edge *version 77 and later*. By selecting this app type in Intune, you can assign and install Microsoft Edge *version 77 and later* to devices you manage that run macOS. This app type makes it easy for you to assign Microsoft Edge to macOS devices without requiring you to use the macOS app wrapping tool. To help keep the apps more secure and up to date, the app comes with Microsoft AutoUpdate (MAU).
 

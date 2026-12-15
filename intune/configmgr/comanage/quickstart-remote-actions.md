@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Remote actions with co-management - Configuration Manager | Microsoft Learn
+description: Run remote actions from Intune for co-managed devices
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/comanage/quickstart-remote-actions
+platformId: 0cc3b4cc-e0dc-6310-a9b1-8a1c9f5e4c27
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -15,39 +18,27 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: Run remote actions from Intune for co-managed devices
-ms.date: 2021-11-08T00:00:00.0000000Z
+ms.date: 2021-11-08T00:00:00Z
 ms.subservice: co-management
 ms.topic: article
 ms.collection: tier3
-locale: en-us
 document_id: 3fb77e43-2878-baba-6ebf-114b7aa48704
 document_version_independent_id: 9320a651-b523-3011-4998-d2424507e554
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/comanage/quickstart-remote-actions.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/comanage/quickstart-remote-actions
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/comanage/quickstart-remote-actions.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4c50f262-d533-4ba4-9d4a-08899ec3a3d1
-- https://authoring-docs-microsoft.poolparty.biz/devrel/540ac133-a371-4dbb-8f94-28d6cc77a70b
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a8c83be-f1de-4e90-bde0-bd097999a60c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/60bfc045-f127-4841-9d00-ea35495a5800
-platformId: 0cc3b4cc-e0dc-6310-a9b1-8a1c9f5e4c27
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/comanage/quickstart-remote-actions.md
 ---
 
-# Remote actions with co-management - Configuration Manager | Microsoft Learn
+# Remote actions with co-management - Configuration Manager
 
 You need to make sure that every device you manage is reachable, no matter where it is, whenever it connects. You also need to provide each user with everything they need to stay productive, while protecting the apps and data. With the device actions supported by Intune, you can remotely solve these critical functions.
 

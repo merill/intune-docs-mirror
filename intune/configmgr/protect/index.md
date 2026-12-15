@@ -1,12 +1,16 @@
 ---
-layout: Landing
 title: Protect data and infrastructure documentation - Configuration Manager | Microsoft Learn
+description: Protect both your infrastructure and your data from exposure or malicious attack using Configuration Manager.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/protect/
+platformId: 88346d64-69b8-7666-537a-1caf3124195d
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: landing
 summary: Protect both your infrastructure and your data from exposure or malicious attack using Configuration Manager.
+schema: Landing
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -16,34 +20,21 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: Protect both your infrastructure and your data from exposure or malicious attack using Configuration Manager.
 ms.subservice: protect
 ms.topic: landing-page
-ms.date: 2021-09-23T00:00:00.0000000Z
-locale: en-us
+ms.date: 2021-09-23T00:00:00Z
 document_id: 19df3d55-85c6-4733-c1ce-640aa943ed39
 document_version_independent_id: 423627b7-9cdc-b301-f3f1-330a0d16d277
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/protect/index.yml
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: landing
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/protect/index
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/protect/index.yml
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4c50f262-d533-4ba4-9d4a-08899ec3a3d1
-- https://authoring-docs-microsoft.poolparty.biz/devrel/a3955c7b-f5ee-420d-aff5-d7119738f38b
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a8c83be-f1de-4e90-bde0-bd097999a60c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b31948f4-2f38-404b-ac93-c3c8c5b3ae33
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: 88346d64-69b8-7666-537a-1caf3124195d
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/protect/index.yml
 ---
 
 # Protect data and infrastructure documentation

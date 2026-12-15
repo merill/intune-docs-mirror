@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Use Objects Passed to a Form - Configuration Manager | Microsoft Learn
+description: Learn how to use the SmsPageControl.PropertyManager object to access objects selected in the Configuration Manager console.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/develop/core/servers/console/how-to-use-objects-passed-to-a-configuration-manager-form
+platformId: 6349bb90-2c18-5c0e-b0c9-cc736fd9d1dc
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -15,39 +18,27 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: Learn how to use the SmsPageControl.PropertyManager object to access objects selected in the Configuration Manager console.
-ms.date: 2016-09-20T00:00:00.0000000Z
+ms.date: 2016-09-20T00:00:00Z
 ms.subservice: sdk
 ms.topic: how-to
 ms.collection: tier3
-locale: en-us
 document_id: 485f8370-0b88-3624-5306-d0c88ded2af4
 document_version_independent_id: 7824514d-f11e-08c2-3952-4ccd2ea617b8
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/develop/core/servers/console/how-to-use-objects-passed-to-a-configuration-manager-form.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/develop/core/servers/console/how-to-use-objects-passed-to-a-configuration-manager-form
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/develop/core/servers/console/how-to-use-objects-passed-to-a-configuration-manager-form.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4c50f262-d533-4ba4-9d4a-08899ec3a3d1
-- https://authoring-docs-microsoft.poolparty.biz/devrel/97159432-14a9-4307-a469-d2f2c75f0e33
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a8c83be-f1de-4e90-bde0-bd097999a60c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/50565c62-5f6b-4687-be38-323113c72c2e
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: 6349bb90-2c18-5c0e-b0c9-cc736fd9d1dc
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/develop/core/servers/console/how-to-use-objects-passed-to-a-configuration-manager-form.md
 ---
 
-# Use Objects Passed to a Form - Configuration Manager | Microsoft Learn
+# Use Objects Passed to a Form - Configuration Manager
 
 In Configuration Manager, you use the [SmsPageControl.PropertyManager](/en-us/previous-versions/system-center/developer/cc146982%28v=msdn.10%29) object to access objects that are selected in the Configuration Manager console.
 

@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Read an Object by Using Managed Code - Configuration Manager | Microsoft Learn
+description: The GetInstance method takes a string that identifies a specific object instance and returns an IResultObject that is used to access the object.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/develop/core/understand/how-to-read-a-configuration-manager-object-by-using-managed-code
+platformId: 8fd79538-cdf8-68d2-4417-4a9acda83093
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -15,35 +18,27 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: The GetInstance method takes a string that identifies a specific object instance and returns an IResultObject that is used to access the object.
-ms.date: 2016-09-20T00:00:00.0000000Z
+ms.date: 2016-09-20T00:00:00Z
 ms.subservice: sdk
 ms.topic: how-to
 ms.collection: tier3
-locale: en-us
 document_id: a23b6af7-0652-a38b-f661-84059fea72fb
 document_version_independent_id: fc1d0292-f84c-5de1-222c-225d6a87aa48
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/develop/core/understand/how-to-read-a-configuration-manager-object-by-using-managed-code.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/develop/core/understand/how-to-read-a-configuration-manager-object-by-using-managed-code
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/develop/core/understand/how-to-read-a-configuration-manager-object-by-using-managed-code.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4c50f262-d533-4ba4-9d4a-08899ec3a3d1
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a8c83be-f1de-4e90-bde0-bd097999a60c
-platformId: 8fd79538-cdf8-68d2-4417-4a9acda83093
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/develop/core/understand/how-to-read-a-configuration-manager-object-by-using-managed-code.md
 ---
 
-# Read an Object by Using Managed Code - Configuration Manager | Microsoft Learn
+# Read an Object by Using Managed Code - Configuration Manager
 
 To read a Configuration Manager object instance by using the managed SMS Provider, use *WqlConnectionManager.GetInstance*. The [GetInstance](/en-us/previous-versions/system-center/developer/cc146190%28v=msdn.10%29) method takes a string that identifies a specific object instance and returns an [IResultObject](/en-us/previous-versions/system-center/developer/cc147376%28v=msdn.10%29) object that is used to access the object.
 

@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Modify an Object by Using Managed Code - Configuration Manager | Microsoft Learn
+description: Learn how to modify a configuration manager object by using managed code with the provided examples and links.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/develop/core/understand/how-to-modify-a-configuration-manager-object-by-using-managed-code
+platformId: c6f0ed98-602b-9229-80bc-15b4e0521c1c
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -15,35 +18,27 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-ms.date: 2016-09-20T00:00:00.0000000Z
+ms.date: 2016-09-20T00:00:00Z
 ms.subservice: sdk
 ms.topic: how-to
 ms.collection: tier3
-description: Learn how to modify a configuration manager object by using managed code with the provided examples and links.
-locale: en-us
 document_id: b439265b-11e6-3312-bac7-3f20b4090383
 document_version_independent_id: 7280795f-d66f-249b-c73b-246639d2fb4e
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/develop/core/understand/how-to-modify-a-configuration-manager-object-by-using-managed-code.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/develop/core/understand/how-to-modify-a-configuration-manager-object-by-using-managed-code
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/develop/core/understand/how-to-modify-a-configuration-manager-object-by-using-managed-code.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4c50f262-d533-4ba4-9d4a-08899ec3a3d1
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a8c83be-f1de-4e90-bde0-bd097999a60c
-platformId: c6f0ed98-602b-9229-80bc-15b4e0521c1c
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/develop/core/understand/how-to-modify-a-configuration-manager-object-by-using-managed-code.md
 ---
 
-# Modify an Object by Using Managed Code - Configuration Manager | Microsoft Learn
+# Modify an Object by Using Managed Code - Configuration Manager
 
 To modify a Configuration Manager object instance by using the managed SMS Provider, use the object's [IResultObject](/en-us/previous-versions/system-center/developer/cc147376%28v=msdn.10%29) interface to make modifications. You then call the [IResultObject.Put](/en-us/previous-versions/system-center/developer/cc146500%28v=msdn.10%29) method to submit the changes.
 

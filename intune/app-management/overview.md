@@ -1,47 +1,42 @@
 ---
-layout: Conceptual
 title: What Is App Management in Microsoft Intune? - Microsoft Intune | Microsoft Learn
+description: Learn about client app management capabilities by platform for Microsoft Intune.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/app-management/overview
+platformId: f78e77ee-edee-f8e5-a297-4ce915fe3f8b
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.collection:
 - M365-identity-device-management
 - FocusArea_Apps_AppManagement
 ms.subservice: apps
-description: Learn about client app management capabilities by platform for Microsoft Intune.
-ms.date: 2026-03-19T00:00:00.0000000Z
+ms.date: 2026-03-19T00:00:00Z
 ms.topic: overview
 ms.reviewer: bryanke
 ai-usage: ai-assisted
-locale: en-us
 document_id: 6c054e6a-fdcd-22d9-d2ab-df0a20110286
 document_version_independent_id: 6c054e6a-fdcd-22d9-d2ab-df0a20110286
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/app-management/overview.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: app-management/overview
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/app-management/overview.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: f78e77ee-edee-f8e5-a297-4ce915fe3f8b
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/app-management/overview.md
 ---
 
-# What Is App Management in Microsoft Intune? - Microsoft Intune | Microsoft Learn
+# What Is App Management in Microsoft Intune? - Microsoft Intune
 
 Microsoft Intune is a cloud-based service that protects your organization's data by using mobile device management (MDM) and mobile application management (MAM). You can use Intune to protect your organization's data at the app level (MAM) on both company devices and users' personal devices, such as smartphones, tablets, and laptops. Intune provides data protection for apps that have been enhanced to support Intune and deployed using Intune, as well as data protection for devices that have been enrolled in Intune.
 

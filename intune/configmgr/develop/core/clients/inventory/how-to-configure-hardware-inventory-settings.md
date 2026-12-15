@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Configure Hardware Inventory Settings - Configuration Manager | Microsoft Learn
+description: Set the Hardware Inventory Client Agent settings by modifying the necessary site control file settings.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/develop/core/clients/inventory/how-to-configure-hardware-inventory-settings
+platformId: 660379af-b31e-462e-ef21-e28ce3c30504
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -15,35 +18,27 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: Set the Hardware Inventory Client Agent settings by modifying the necessary site control file settings.
-ms.date: 2016-09-20T00:00:00.0000000Z
+ms.date: 2016-09-20T00:00:00Z
 ms.subservice: sdk
 ms.topic: how-to
 ms.collection: tier3
-locale: en-us
 document_id: 31aca8f9-0c3a-5871-5f52-78d0f1b0b363
 document_version_independent_id: ea90988a-93a8-1c35-7e73-574d3b766898
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/develop/core/clients/inventory/how-to-configure-hardware-inventory-settings.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/develop/core/clients/inventory/how-to-configure-hardware-inventory-settings
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/develop/core/clients/inventory/how-to-configure-hardware-inventory-settings.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4c50f262-d533-4ba4-9d4a-08899ec3a3d1
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a8c83be-f1de-4e90-bde0-bd097999a60c
-platformId: 660379af-b31e-462e-ef21-e28ce3c30504
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/develop/core/clients/inventory/how-to-configure-hardware-inventory-settings.md
 ---
 
-# Configure Hardware Inventory Settings - Configuration Manager | Microsoft Learn
+# Configure Hardware Inventory Settings - Configuration Manager
 
 You set the Hardware Inventory Client Agent settings, in Configuration Manager, by modifying the necessary site control file settings.
 

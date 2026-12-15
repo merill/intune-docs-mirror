@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Device Query for Multiple Devices - Microsoft Intune | Microsoft Learn
+description: Use device query for multiple devices in Microsoft Intune to run KQL queries, analyze inventory trends, and start querying your managed fleet now.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/advanced-analytics/device-query-multiple-devices
+platformId: 3c00b531-93c2-a357-92df-6f62871126dd
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: dagerrit
 ms.author: dagerrit
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.subservice: suite
-description: Use device query for multiple devices in Microsoft Intune to run KQL queries, analyze inventory trends, and start querying your managed fleet now.
-ms.date: 2026-09-01T00:00:00.0000000Z
+ms.date: 2026-09-01T00:00:00Z
 ms.topic: how-to
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1026
-locale: en-us
 document_id: 7ec3f415-0808-5d2a-06b5-bd0c9318027a
 document_version_independent_id: 7ec3f415-0808-5d2a-06b5-bd0c9318027a
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/advanced-analytics/device-query-multiple-devices.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: advanced-analytics/device-query-multiple-devices
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/advanced-analytics/device-query-multiple-devices.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/540ac133-a371-4dbb-8f94-28d6cc77a70b
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c6f99e62-1cf6-4b71-af9b-649b05f80cce
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://authoring-docs-microsoft.poolparty.biz/devrel/60bfc045-f127-4841-9d00-ea35495a5800
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3f56b378-07a9-4fa1-afe8-9889fdc77628
-platformId: 3c00b531-93c2-a357-92df-6f62871126dd
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/advanced-analytics/device-query-multiple-devices.md
 ---
 
-# Device Query for Multiple Devices - Microsoft Intune | Microsoft Learn
+# Device Query for Multiple Devices - Microsoft Intune
 
 Use Device query for multiple devices in Microsoft Intune to run Kusto Query Language (KQL) queries across device inventory data and identify trends across your managed fleet. This article explains prerequisites, how to create and run queries in the Intune admin center, how to work with results, and which operators, functions, and properties are supported.
 

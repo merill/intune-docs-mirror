@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Provisioning mode - Configuration Manager | Microsoft Learn
+description: Learn about client provisioning mode during the Configuration Manager task sequence.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/osd/understand/provisioning-mode
+platformId: ae1b8473-25cc-97db-fe2d-33169dc394be
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -15,35 +18,27 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: Learn about client provisioning mode during the Configuration Manager task sequence.
-ms.date: 2021-10-01T00:00:00.0000000Z
+ms.date: 2021-10-01T00:00:00Z
 ms.subservice: osd
 ms.topic: troubleshooting
 ms.collection: tier3
-locale: en-us
 document_id: 57e0016e-cf49-89e2-6242-b67878fcbe9b
 document_version_independent_id: 17fbd9cf-2c31-0778-6bad-fc656e5974fd
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/osd/understand/provisioning-mode.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/osd/understand/provisioning-mode
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/osd/understand/provisioning-mode.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4c50f262-d533-4ba4-9d4a-08899ec3a3d1
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a8c83be-f1de-4e90-bde0-bd097999a60c
-platformId: ae1b8473-25cc-97db-fe2d-33169dc394be
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/osd/understand/provisioning-mode.md
 ---
 
-# Provisioning mode - Configuration Manager | Microsoft Learn
+# Provisioning mode - Configuration Manager
 
 *Applies to: Configuration Manager (current branch)*
 

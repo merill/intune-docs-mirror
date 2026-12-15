@@ -1,45 +1,39 @@
 ---
-layout: Conceptual
 title: Data Transfer Policy Exceptions for Apps - Microsoft Intune | Microsoft Learn
+description: Create exceptions to the Intune App Protection Policy (APP) data transfer policy.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/app-management/protection/create-data-transfer-exceptions
+platformId: a34f5020-06c2-1c7f-4b56-a966029b46ef
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: c-demello
 ms.author: cdemello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
-ms.collection:
-- M365-identity-device-management
+ms.collection: M365-identity-device-management
 ms.subservice: apps
-description: Create exceptions to the Intune App Protection Policy (APP) data transfer policy.
-ms.date: 2025-12-02T00:00:00.0000000Z
+ms.date: 2025-12-02T00:00:00Z
 ms.topic: how-to
 ms.reviewer: beflamm
-locale: en-us
 document_id: 44a6314f-c71d-db73-fa43-261eba04fc68
 document_version_independent_id: 44a6314f-c71d-db73-fa43-261eba04fc68
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/app-management/protection/create-data-transfer-exceptions.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: app-management/protection/create-data-transfer-exceptions
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/app-management/protection/create-data-transfer-exceptions.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: a34f5020-06c2-1c7f-4b56-a966029b46ef
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/app-management/protection/create-data-transfer-exceptions.md
 ---
 
-# Data Transfer Policy Exceptions for Apps - Microsoft Intune | Microsoft Learn
+# Data Transfer Policy Exceptions for Apps - Microsoft Intune
 
 As an administrator, you can create exceptions to the Intune App Protection Policy (APP) data transfer policy. An exception allows you to specifically choose which unmanaged apps can transfer data to and from managed apps. Your IT must trust the unmanaged apps that you include in the exception list.
 

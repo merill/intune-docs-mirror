@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: In-console Updates - Configuration Manager | Microsoft Learn
+description: Install in-console updates for Configuration Manager from the top-level site. Learn how to start, monitor, and complete updates across your hierarchy.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/core/servers/manage/install-in-console-updates
+platformId: a7df6d0a-1282-e338-b388-c418758c8d2b
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -15,35 +18,27 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: Install in-console updates for Configuration Manager from the top-level site. Learn how to start, monitor, and complete updates across your hierarchy.
-ms.date: 2026-10-29T00:00:00.0000000Z
+ms.date: 2026-10-29T00:00:00Z
 ms.subservice: core-infra
 ms.topic: how-to
 ms.collection: tier3
-locale: en-us
 document_id: bed9bf43-c83b-5f63-a8f4-b3e51a9e6de6
 document_version_independent_id: 3c9e8f56-3cbf-6cad-6b39-93fc91517cfb
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/core/servers/manage/install-in-console-updates.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/core/servers/manage/install-in-console-updates
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/core/servers/manage/install-in-console-updates.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4c50f262-d533-4ba4-9d4a-08899ec3a3d1
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a8c83be-f1de-4e90-bde0-bd097999a60c
-platformId: a7df6d0a-1282-e338-b388-c418758c8d2b
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/core/servers/manage/install-in-console-updates.md
 ---
 
-# In-console Updates - Configuration Manager | Microsoft Learn
+# In-console Updates - Configuration Manager
 
 *Applies to: Configuration Manager (current branch)*
 

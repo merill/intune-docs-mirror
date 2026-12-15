@@ -1,47 +1,40 @@
 ---
-layout: Conceptual
 title: Add App Configuration Policies for Managed iOS/iPadOS Devices - Microsoft Intune | Microsoft Learn
+description: Configure managed iOS/iPadOS apps with Intune app configuration policies. Learn how to use the configuration designer or XML data to customize app behavior.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/app-management/configuration/configure-managed-ios
+platformId: 7823a358-f2bd-6e52-d2a5-b44976ad501f
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: c-demello
 ms.author: cdemello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.collection:
 - M365-identity-device-management
 - iOS/iPadOS
 ms.subservice: apps
-description: Configure managed iOS/iPadOS apps with Intune app configuration policies. Learn how to use the configuration designer or XML data to customize app behavior.
-ms.date: 2026-11-16T00:00:00.0000000Z
+ms.date: 2026-11-16T00:00:00Z
 ms.topic: how-to
-locale: en-us
 document_id: 58a20d92-e639-08ec-e9bc-acb126913eb1
 document_version_independent_id: 58a20d92-e639-08ec-e9bc-acb126913eb1
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/app-management/configuration/configure-managed-ios.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: app-management/configuration/configure-managed-ios
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/app-management/configuration/configure-managed-ios.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/80beb97b-18aa-44f8-9420-8f2a4cd448eb
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8c09e0ef-0fde-4b6d-bf1b-b517e4db7f80
-platformId: 7823a358-f2bd-6e52-d2a5-b44976ad501f
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/app-management/configuration/configure-managed-ios.md
 ---
 
-# Add App Configuration Policies for Managed iOS/iPadOS Devices - Microsoft Intune | Microsoft Learn
+# Add App Configuration Policies for Managed iOS/iPadOS Devices - Microsoft Intune
 
 Use app configuration policies in Microsoft Intune to provide custom configuration settings for an iOS/iPadOS app. These configuration settings allow an app to be customized based on the app supplier's direction. Get these configuration settings from the supplier of the app. To configure the app, you specify the settings as keys and values, or as XML containing the keys and values.
 

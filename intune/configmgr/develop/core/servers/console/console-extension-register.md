@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Console extension registration through community hub - Configuration Manager | Microsoft Learn
+description: Register a console extension through community hub
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/develop/core/servers/console/console-extension-register
+platformId: 13b898ef-3518-1e77-d151-e58fe76c547b
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -15,35 +18,27 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: Register a console extension through community hub
-ms.date: 2021-11-19T00:00:00.0000000Z
+ms.date: 2021-11-19T00:00:00Z
 ms.subservice: sdk
 ms.topic: how-to
 ms.collection: tier3
-locale: en-us
 document_id: 0d64ac00-ec71-3019-d24b-138c0d264871
 document_version_independent_id: e65e7839-c4c5-eaba-0764-70d3aaab0158
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/develop/core/servers/console/console-extension-register.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/develop/core/servers/console/console-extension-register
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/develop/core/servers/console/console-extension-register.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4c50f262-d533-4ba4-9d4a-08899ec3a3d1
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a8c83be-f1de-4e90-bde0-bd097999a60c
-platformId: 13b898ef-3518-1e77-d151-e58fe76c547b
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/develop/core/servers/console/console-extension-register.md
 ---
 
-# Console extension registration through community hub - Configuration Manager | Microsoft Learn
+# Console extension registration through community hub - Configuration Manager
 
 Console extension authors can contribute extensions they've written to the community hub. Community hub users can download the extensions and manage the installation of them across their Configuration Manager hierarchy. Contributing extensions through Community hub supersedes the [previous deployment process](console-extension-deployment).
 
@@ -109,28 +104,80 @@ Once you have the files for your extension created, you'll create the `manifest.
 Manifest.xml format:
 
 ```xml
-<CustomExtensionManifest ExtensionID="{A GUID to identify this extension}" Name="{Name of the extension to be shown in the Console Extension node}" Description="{Description of the extension to be shown in the Console Extension node" Version="{The version of the extension to be shown in the Console Extension node. For example:1.0}" Author="{The author of the extension to be shown in the Console Extension node}"><Deployments>	<ActionExtensionDeployment ParentNode="{the GUID that identify the folder/node you want to place the action under}">		<FileList>			<File Name="{The name of the xml file that defines the action. For example: MyAction.xml}">				<Hash Algorithm="sha256">{The SHA256 hash of this file}</Hash>			</File>		</FileList>	</ActionExtensionDeployment>	<NodeExtensionDeployment ParentNode="{the GUID that identify the folder you want to place the node under}">		<FileList>			<File Name="{The name of the xml file that defines the node. For example: MyNode.xml}">				<Hash Algorithm="sha256">{The SHA256 hash of this file}</Hash>			</File>		</FileList>	</NodeExtensionDeployment>	<FormExtensionDeployment>		<FileList>			<File Name="{The name of the xml file that defines the form. For example: MyForm.xml}">				<Hash Algorithm="sha256">{The SHA256 hash of this file}</Hash>			</File>			<File Name="{The name of the dll file that defines the form. For example: MyForm.dll}">				<Hash Algorithm="sha256">{The SHA256 hash of this file}</Hash>			</File>		</FileList>	</FormExtensionDeployment>	<ManagementClassExtensionDeployment>		<FileList>			<File Name="{The name of the xml file that defines the WMI class. For example: MyClass.xml}">				<Hash Algorithm="sha256">{The SHA256 hash of this file}</Hash>			</File>			<File Name="{The name of the dll file that defines the WMI class. For example: MyClass.dll}">				<Hash Algorithm="sha256">{The SHA256 hash of this file}</Hash>			</File>		</FileList>	</ManagementClassExtensionDeployment>	<ViewExtensionDeployment>		<FileList>			<File Name="{The name of the dll file that defines the view. For example: MyView.dll}">				<Hash Algorithm="sha256">{The SHA256 hash of this file}</Hash>			</File>		</FileList>	</ViewExtensionDeployment>
+<CustomExtensionManifest ExtensionID="{A GUID to identify this extension}" Name="{Name of the extension to be shown in the Console Extension node}" Description="{Description of the extension to be shown in the Console Extension node" Version="{The version of the extension to be shown in the Console Extension node. For example:1.0}" Author="{The author of the extension to be shown in the Console Extension node}">
+	<Deployments>
+		<ActionExtensionDeployment ParentNode="{the GUID that identify the folder/node you want to place the action under}">
+			<FileList>
+				<File Name="{The name of the xml file that defines the action. For example: MyAction.xml}">
+					<Hash Algorithm="sha256">{The SHA256 hash of this file}</Hash>
+				</File>
+			</FileList>
+		</ActionExtensionDeployment>
+		<NodeExtensionDeployment ParentNode="{the GUID that identify the folder you want to place the node under}">
+			<FileList>
+				<File Name="{The name of the xml file that defines the node. For example: MyNode.xml}">
+					<Hash Algorithm="sha256">{The SHA256 hash of this file}</Hash>
+				</File>
+			</FileList>
+		</NodeExtensionDeployment>
+		<FormExtensionDeployment>
+			<FileList>
+				<File Name="{The name of the xml file that defines the form. For example: MyForm.xml}">
+					<Hash Algorithm="sha256">{The SHA256 hash of this file}</Hash>
+				</File>
+				<File Name="{The name of the dll file that defines the form. For example: MyForm.dll}">
+					<Hash Algorithm="sha256">{The SHA256 hash of this file}</Hash>
+				</File>
+			</FileList>
+		</FormExtensionDeployment>
+		<ManagementClassExtensionDeployment>
+			<FileList>
+				<File Name="{The name of the xml file that defines the WMI class. For example: MyClass.xml}">
+					<Hash Algorithm="sha256">{The SHA256 hash of this file}</Hash>
+				</File>
+				<File Name="{The name of the dll file that defines the WMI class. For example: MyClass.dll}">
+					<Hash Algorithm="sha256">{The SHA256 hash of this file}</Hash>
+				</File>
+			</FileList>
+		</ManagementClassExtensionDeployment>
+		<ViewExtensionDeployment>
+			<FileList>
+				<File Name="{The name of the dll file that defines the view. For example: MyView.dll}">
+					<Hash Algorithm="sha256">{The SHA256 hash of this file}</Hash>
+				</File>
+			</FileList>
+		</ViewExtensionDeployment>
         <CabExtensionDeployment>
             <FileList>
                 <File Name="{The name of the cab file to deploy. CabExtensionDeployment is used when your payload cab file contains a cab within it that needs to be deployed.  For example: MyCab.cab}">
                     <Hash Algorithm="sha256">{The SHA256 hash of this file}</Hash>
                 </File>
             </FileList>
-        </CabExtensionDeployment></Deployments>
+        </CabExtensionDeployment>
+	</Deployments>
 </CustomExtensionManifest>
 ```
 
 Example manifest.xml file:
 
 ```xml
-<CustomExtensionManifest ExtensionID="808b9ce3-e574-49be-82be-64ed35d800c5" Name="Nice Console Node and Console Action Extension" Description="Very Useful Extension" Version="1.1" Author="Me"><Deployments>	<NodeExtensionDeployment ParentNode="d61498cb-7b3f-4748-ae3e-026674fb0cbd">		<FileList>			<File Name="Test.xml">				<Hash Algorithm="sha256">543F2947AEA734B6833F275091AC6A159C0FCD341373D6E53062E37281B602B3</Hash>			</File>		</FileList>	</NodeExtensionDeployment>
+<CustomExtensionManifest ExtensionID="808b9ce3-e574-49be-82be-64ed35d800c5" Name="Nice Console Node and Console Action Extension" Description="Very Useful Extension" Version="1.1" Author="Me">
+	<Deployments>
+		<NodeExtensionDeployment ParentNode="d61498cb-7b3f-4748-ae3e-026674fb0cbd">
+			<FileList>
+				<File Name="Test.xml">
+					<Hash Algorithm="sha256">543F2947AEA734B6833F275091AC6A159C0FCD341373D6E53062E37281B602B3</Hash>
+				</File>
+			</FileList>
+		</NodeExtensionDeployment>
       <ActionExtensionDeployment ParentNode="172d85e7-bb7a-4479-a6a2-768f175b75cb">
         <FileList>
           <File Name="Test2.xml">
             <Hash Algorithm="sha256">C60FB69B86BF9B2E924FF272292CA2C97864D636B8190C95DC926049651A002E</Hash>
           </File>
         </FileList>
-      </ActionExtensionDeployment></Deployments>
+      </ActionExtensionDeployment>
+	</Deployments>
 </CustomExtensionManifest>
 ```
 

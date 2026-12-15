@@ -1,8 +1,13 @@
 ---
-layout: Landing
 title: Windows Autopilot and Windows Autopilot Device Preparation Documentation | Microsoft Learn
+description: Windows Autopilot and Windows Autopilot device preparation is a collection of technologies used to set up and pre-configure new devices, getting them ready for productive use.
 canonicalUrl: https://learn.microsoft.com/en-us/autopilot/
+platformId: 0406bb03-fb07-a57a-6851-2af06fd422ba
+locale: en-us
+uhfHeaderId: MSDocsHeader-Windows
+page_type: landing
 summary: Windows Autopilot and Windows Autopilot device preparation is a collection of technologies used to set up and pre-configure new devices, getting them ready for productive use.
+schema: Landing
 author: madakeva
 ms.author: madakeva
 ms.service: windows-client
@@ -12,32 +17,21 @@ breadcrumb_path: /autopilot/breadcrumb/toc.json
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/ef1d6d38-fd1b-ec11-b6e7-0022481f8472
 feedback_system: Standard
 permissioned-type: public
-uhfHeaderId: MSDocsHeader-Windows
-description: Windows Autopilot and Windows Autopilot device preparation is a collection of technologies used to set up and pre-configure new devices, getting them ready for productive use.
 ms.topic: landing-page
-ms.collection:
-- essentials-navigation
-ms.date: 2026-11-17T00:00:00.0000000Z
-locale: en-us
+ms.collection: essentials-navigation
+ms.date: 2026-11-17T00:00:00Z
 document_id: 1da15d10-d677-06a8-8e92-4742b6feed5b
 document_version_independent_id: 1da15d10-d677-06a8-8e92-4742b6feed5b
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/autopilot/index.yml
 site_name: Docs
 depot_name: MSDN.autopilot
-page_type: landing
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: index
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: autopilot/index.yml
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4b132a0c-342a-42eb-91ff-8159e1ed413d
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f2b71146-ce8e-46a8-9965-8aa8b3aa8235
-platformId: 0406bb03-fb07-a57a-6851-2af06fd422ba
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/autopilot/index.yml
 ---
 
 # Windows Autopilot documentation

@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Checklist for 1606 - Configuration Manager | Microsoft Learn
+description: Learn about actions to take before updating from Configuration Manager version 1511 or 1602 to version 1606.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/core/servers/manage/checklist-for-installing-update-1606
+platformId: cab5238a-c3da-44c3-b643-8c6da20a4e32
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -15,32 +18,28 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: Learn about actions to take before updating from Configuration Manager version 1511 or 1602 to version 1606.
-ms.date: 2017-06-06T00:00:00.0000000Z
+ms.date: 2017-06-06T00:00:00Z
 ms.subservice: core-infra
 ms.topic: checklist
 ROBOTS: NOINDEX
 ms.collection: tier3
-locale: en-us
 document_id: 5bc27f61-9d85-d5be-0f92-5a2cc4222a0a
 document_version_independent_id: f9e2b3c2-4775-de6d-6bf5-90825928be7b
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/core/servers/manage/checklist-for-installing-update-1606.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/core/servers/manage/checklist-for-installing-update-1606
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/core/servers/manage/checklist-for-installing-update-1606.md
-platformId: cab5238a-c3da-44c3-b643-8c6da20a4e32
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/core/servers/manage/checklist-for-installing-update-1606.md
 ---
 
-# Checklist for 1606 - Configuration Manager | Microsoft Learn
+# Checklist for 1606 - Configuration Manager
 
 *Applies to: Configuration Manager (current branch)*
 

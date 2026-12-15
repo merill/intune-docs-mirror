@@ -1,50 +1,41 @@
 ---
-layout: Conceptual
 title: Configure Microsoft Edge for Windows with Intune - Microsoft Intune | Microsoft Learn
+description: Use Intune configuration policies with Edge for Windows to ensure corporate websites are always accessed with safeguards in place.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/app-management/configuration/configure-edge-windows
+platformId: 30e74378-90f8-870b-e7d0-7326dd671733
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.collection:
 - M365-identity-device-management
 - Windows
 ms.subservice: apps
-description: Use Intune configuration policies with Edge for Windows to ensure corporate websites are always accessed with safeguards in place.
-ms.date: 2024-08-08T00:00:00.0000000Z
+ms.date: 2024-08-08T00:00:00Z
 ms.topic: how-to
 ms.reviewer: demerson
-locale: en-us
 document_id: ab768b84-b8e0-7d18-e194-bb902509c3bf
 document_version_independent_id: ab768b84-b8e0-7d18-e194-bb902509c3bf
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/app-management/configuration/configure-edge-windows.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: app-management/configuration/configure-edge-windows
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/app-management/configuration/configure-edge-windows.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5287f575-02f0-405f-92b7-800456526b0c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/06e86142-34c2-4b94-ab9c-9477c21f7152
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: 30e74378-90f8-870b-e7d0-7326dd671733
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/app-management/configuration/configure-edge-windows.md
 ---
 
-# Configure Microsoft Edge for Windows with Intune - Microsoft Intune | Microsoft Learn
+# Configure Microsoft Edge for Windows with Intune - Microsoft Intune
 
 Edge for Windows is designed to enable users to browse the web and supports multi-identity. Users can add a work account, as well as a personal account, for browsing. There is complete separation between the two identities, which is also offered in other Microsoft mobile apps.
 

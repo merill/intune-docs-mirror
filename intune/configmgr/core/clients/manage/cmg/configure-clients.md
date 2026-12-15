@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Configure clients for CMG - Configuration Manager | Microsoft Learn
+description: Understand how to configure clients to use the cloud management gateway (CMG).
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/core/clients/manage/cmg/configure-clients
+platformId: 065319ac-1ac6-60fa-b42d-2476e55c878e
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -15,35 +18,27 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: Understand how to configure clients to use the cloud management gateway (CMG).
-ms.date: 2022-02-16T00:00:00.0000000Z
+ms.date: 2022-02-16T00:00:00Z
 ms.subservice: core-infra
 ms.topic: how-to
 ms.collection: tier3
-locale: en-us
 document_id: 233e999e-4316-08ba-d14f-e04814a70fe8
 document_version_independent_id: b8c760e4-fb95-420f-f5c0-520c8aea02b5
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/core/clients/manage/cmg/configure-clients.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/core/clients/manage/cmg/configure-clients
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/core/clients/manage/cmg/configure-clients.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4c50f262-d533-4ba4-9d4a-08899ec3a3d1
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a8c83be-f1de-4e90-bde0-bd097999a60c
-platformId: 065319ac-1ac6-60fa-b42d-2476e55c878e
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/core/clients/manage/cmg/configure-clients.md
 ---
 
-# Configure clients for CMG - Configuration Manager | Microsoft Learn
+# Configure clients for CMG - Configuration Manager
 
 *Applies to: Configuration Manager (current branch)*
 

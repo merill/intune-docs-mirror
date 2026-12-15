@@ -1,48 +1,41 @@
 ---
-layout: Conceptual
 title: How to Configure the Intune Company Portal Apps, Company Portal Website, and Intune App - Microsoft Intune | Microsoft Learn
+description: Learn how you can configure the Intune Company Portal apps, Company Portal website, and Intune app.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/app-management/configuration/configure-company-portal
+platformId: 44601d55-410f-ad5e-77f2-87d300bdc550
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: rishitasarin-ms
 ms.author: rishitasarin
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.collection:
 - M365-identity-device-management
 - FocusArea_Apps_SpecificApp
 ms.subservice: apps
-description: Learn how you can configure the Intune Company Portal apps, Company Portal website, and Intune app.
-ms.date: 2025-10-02T00:00:00.0000000Z
+ms.date: 2025-10-02T00:00:00Z
 ms.topic: how-to
 ai-usage: ai-assisted
-locale: en-us
 document_id: 2705bf6b-0c95-df31-1523-805e8a8029f0
 document_version_independent_id: 2705bf6b-0c95-df31-1523-805e8a8029f0
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/app-management/configuration/configure-company-portal.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: app-management/configuration/configure-company-portal
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/app-management/configuration/configure-company-portal.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4c50f262-d533-4ba4-9d4a-08899ec3a3d1
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a8c83be-f1de-4e90-bde0-bd097999a60c
-platformId: 44601d55-410f-ad5e-77f2-87d300bdc550
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/app-management/configuration/configure-company-portal.md
 ---
 
-# How to Configure the Intune Company Portal Apps, Company Portal Website, and Intune App - Microsoft Intune | Microsoft Learn
+# How to Configure the Intune Company Portal Apps, Company Portal Website, and Intune App - Microsoft Intune
 
 The Company Portal apps, Company Portal website, and Intune app on Android are where users access company data and do common tasks. Common tasks include enrolling devices, installing apps, and locating information for IT assistance. Users securely access company resources. The end-user experience provides several pages: Home, Apps, App details, Devices, and Device details. To quickly find apps, filter them on the Apps page.
 

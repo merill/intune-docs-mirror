@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Set up hybrid Microsoft Entra ID - Configuration Manager | Microsoft Learn
+description: If your environment currently has domain-joined Windows devices, set up hybrid Microsoft Entra ID before you enable co-management
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/comanage/quickstart-setup-hybrid-aad
+platformId: 1fc5b6cd-539a-9e49-f718-7b2d47b5a1c9
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -15,39 +18,27 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: If your environment currently has domain-joined Windows devices, set up hybrid Microsoft Entra ID before you enable co-management
-ms.date: 2021-11-08T00:00:00.0000000Z
+ms.date: 2021-11-08T00:00:00Z
 ms.subservice: co-management
 ms.topic: install-set-up-deploy
 ms.collection: tier3
-locale: en-us
 document_id: e049675e-6a8d-c715-85ac-8719eb810fe8
 document_version_independent_id: a86a5a8d-8fcd-b4dc-cae2-d9a9f83f5392
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/comanage/quickstart-setup-hybrid-aad.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/comanage/quickstart-setup-hybrid-aad
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/comanage/quickstart-setup-hybrid-aad.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: 1fc5b6cd-539a-9e49-f718-7b2d47b5a1c9
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/comanage/quickstart-setup-hybrid-aad.md
 ---
 
-# Set up hybrid Microsoft Entra ID - Configuration Manager | Microsoft Learn
+# Set up hybrid Microsoft Entra ID - Configuration Manager
 
 If you have Windows 10 or later devices joined to on-premises Active Directory, before you enable co-management in Configuration Manager, first join these devices to Microsoft Entra ID. This process is called Microsoft Entra hybrid join.
 

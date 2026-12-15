@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Configuration Manager Tools - Configuration Manager | Microsoft Learn
+description: Learn about the tools to help you manage and troubleshoot your Configuration Manager infrastructure.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/core/support/tools
+platformId: a5d1f08f-2dc2-4db3-d1af-a0c9eaefc214
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -15,37 +18,29 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: Learn about the tools to help you manage and troubleshoot your Configuration Manager infrastructure.
-ms.date: 2026-10-26T00:00:00.0000000Z
+ms.date: 2026-10-26T00:00:00Z
 ms.subservice: core-infra
 ms.topic: overview
 ms.collection:
 - tier3
 - essentials-manage
-locale: en-us
 document_id: aa68c3c1-8f4a-5e56-0dc1-d45832598a1c
 document_version_independent_id: 77c73540-9395-3fe7-71df-8e7a63ee439c
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/core/support/tools.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/core/support/tools
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/core/support/tools.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4c50f262-d533-4ba4-9d4a-08899ec3a3d1
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a8c83be-f1de-4e90-bde0-bd097999a60c
-platformId: a5d1f08f-2dc2-4db3-d1af-a0c9eaefc214
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/core/support/tools.md
 ---
 
-# Configuration Manager Tools - Configuration Manager | Microsoft Learn
+# Configuration Manager Tools - Configuration Manager
 
 *Applies to: Configuration Manager (current branch)*
 

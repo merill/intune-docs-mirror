@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Size and scale - Configuration Manager | Microsoft Learn
+description: Determine the number of site system roles and sites that you'll need to support the devices in your environment.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/core/plan-design/configs/size-and-scale-numbers
+platformId: 33f62ed5-28c3-45f4-667a-d1a57dc4c505
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -15,37 +18,27 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: Determine the number of site system roles and sites that you'll need to support the devices in your environment.
-ms.date: 2021-04-05T00:00:00.0000000Z
+ms.date: 2021-04-05T00:00:00Z
 ms.subservice: core-infra
 ms.topic: article
 ms.collection: tier3
-locale: en-us
 document_id: d27466ee-1312-d1c4-8154-f7293a34fcc3
 document_version_independent_id: f7d964e5-b230-9b95-3248-f9cf206b5bec
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/core/plan-design/configs/size-and-scale-numbers.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/core/plan-design/configs/size-and-scale-numbers
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/core/plan-design/configs/size-and-scale-numbers.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4c50f262-d533-4ba4-9d4a-08899ec3a3d1
-- https://authoring-docs-microsoft.poolparty.biz/devrel/486161dc-fa28-4625-9b1c-1a21d690bc8d
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a8c83be-f1de-4e90-bde0-bd097999a60c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5dd28c86-729c-4723-ab5a-57e26fcec2a8
-platformId: 33f62ed5-28c3-45f4-667a-d1a57dc4c505
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/core/plan-design/configs/size-and-scale-numbers.md
 ---
 
-# Size and scale - Configuration Manager | Microsoft Learn
+# Size and scale - Configuration Manager
 
 *Applies to: Configuration Manager (current branch)*
 

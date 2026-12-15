@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Setup downloader tool - Configuration Manager | Microsoft Learn
+description: Use the standalone tool to download current versions of key installation files for setup.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/core/servers/deploy/install/setup-downloader
+platformId: e75efda0-5ba3-1177-e13e-f4e4c5a5fe4e
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -15,39 +18,27 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: Use the standalone tool to download current versions of key installation files for setup.
-ms.date: 2022-02-16T00:00:00.0000000Z
+ms.date: 2022-02-16T00:00:00Z
 ms.subservice: core-infra
 ms.topic: install-set-up-deploy
 ms.collection: tier3
-locale: en-us
 document_id: 259a975e-42ef-fd14-c283-39dcf2bdb82c
 document_version_independent_id: b0878117-7032-d943-abfb-a36030ad58a0
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/core/servers/deploy/install/setup-downloader.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/core/servers/deploy/install/setup-downloader
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/core/servers/deploy/install/setup-downloader.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4c50f262-d533-4ba4-9d4a-08899ec3a3d1
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c6f99e62-1cf6-4b71-af9b-649b05f80cce
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cbe4ca68-43ac-4375-aba5-5945a6394c20
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a8c83be-f1de-4e90-bde0-bd097999a60c
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3f56b378-07a9-4fa1-afe8-9889fdc77628
-- https://authoring-docs-microsoft.poolparty.biz/devrel/ced846cc-6a3c-4c8f-9dfb-3de0e90e2742
-platformId: e75efda0-5ba3-1177-e13e-f4e4c5a5fe4e
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/core/servers/deploy/install/setup-downloader.md
 ---
 
-# Setup downloader tool - Configuration Manager | Microsoft Learn
+# Setup downloader tool - Configuration Manager
 
 *Applies to: Configuration Manager (current branch)*
 

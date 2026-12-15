@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Plug-in configuration XML - Configuration Manager | Microsoft Learn
+description: Technical reference for the XML elements of the Package Conversion Manager plug-in.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/apps/pcm/plugin-config-xml
+platformId: 6bad0242-ad0b-daaf-8365-084356345549
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -15,32 +18,28 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: Technical reference for the XML elements of the Package Conversion Manager plug-in.
-ms.date: 2018-08-24T00:00:00.0000000Z
+ms.date: 2018-08-24T00:00:00Z
 ms.subservice: core-infra
 ms.topic: reference
 ROBOTS: NOINDEX
 ms.collection: tier3
-locale: en-us
 document_id: 7ab2dfce-c7f3-82a5-4448-a7c582f0d98b
 document_version_independent_id: b4c8839d-08b9-d3c1-7784-2d62d82fe0a7
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/apps/pcm/plugin-config-xml.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/apps/pcm/plugin-config-xml
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/apps/pcm/plugin-config-xml.md
-platformId: 6bad0242-ad0b-daaf-8365-084356345549
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/apps/pcm/plugin-config-xml.md
 ---
 
-# Plug-in configuration XML - Configuration Manager | Microsoft Learn
+# Plug-in configuration XML - Configuration Manager
 
 *Applies to: Configuration Manager (current branch)*
 

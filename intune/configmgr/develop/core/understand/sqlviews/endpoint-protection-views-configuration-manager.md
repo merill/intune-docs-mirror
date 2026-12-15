@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Endpoint protection views - Configuration Manager | Microsoft Learn
+description: Information about the status of Endpoint Protection clients and malware activity in your Configuration Manager site.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/develop/core/understand/sqlviews/endpoint-protection-views-configuration-manager
+platformId: 7c03a839-58ff-5a4a-c5dc-b34ca0f3d66c
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -15,35 +18,27 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: Information about the status of Endpoint Protection clients and malware activity in your Configuration Manager site.
-ms.date: 2019-04-30T00:00:00.0000000Z
+ms.date: 2019-04-30T00:00:00Z
 ms.subservice: sdk
 ms.topic: reference
 ms.collection: tier3
-locale: en-us
 document_id: 6c070dac-6049-f858-7924-2cbb14d9cb28
 document_version_independent_id: 7fa3b26f-8f9a-9c0f-6f4a-db99750c98b5
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/develop/core/understand/sqlviews/endpoint-protection-views-configuration-manager.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/develop/core/understand/sqlviews/endpoint-protection-views-configuration-manager
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/develop/core/understand/sqlviews/endpoint-protection-views-configuration-manager.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4c50f262-d533-4ba4-9d4a-08899ec3a3d1
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a8c83be-f1de-4e90-bde0-bd097999a60c
-platformId: 7c03a839-58ff-5a4a-c5dc-b34ca0f3d66c
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/develop/core/understand/sqlviews/endpoint-protection-views-configuration-manager.md
 ---
 
-# Endpoint protection views - Configuration Manager | Microsoft Learn
+# Endpoint protection views - Configuration Manager
 
 The Configuration�Manager�Endpoint�Protection views provide information about the status of Endpoint Protection clients and malware activity in your Configuration Manager site.
 

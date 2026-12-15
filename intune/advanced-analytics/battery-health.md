@@ -1,42 +1,37 @@
 ---
-layout: Conceptual
 title: Battery Health Report in Endpoint Analytics - Microsoft Intune | Microsoft Learn
+description: Learn how to use the battery health report in Microsoft Intune to detect battery degradation, plan proactive replacements, and improve user experience.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/advanced-analytics/battery-health
+platformId: 815b1c72-fb31-52eb-905d-94cc84da7ad4
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: dagerrit
 ms.author: dagerrit
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.subservice: suite
-description: Learn how to use the battery health report in Microsoft Intune to detect battery degradation, plan proactive replacements, and improve user experience.
-ms.date: 2026-03-24T00:00:00.0000000Z
+ms.date: 2026-03-24T00:00:00Z
 ms.topic: concept-article
-locale: en-us
 document_id: 0e3265a3-2870-c107-7936-873b9f188205
 document_version_independent_id: 0e3265a3-2870-c107-7936-873b9f188205
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/advanced-analytics/battery-health.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: advanced-analytics/battery-health
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/advanced-analytics/battery-health.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: 815b1c72-fb31-52eb-905d-94cc84da7ad4
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/advanced-analytics/battery-health.md
 ---
 
-# Battery Health Report in Endpoint Analytics - Microsoft Intune | Microsoft Learn
+# Battery Health Report in Endpoint Analytics - Microsoft Intune
 
 The battery health report provides visibility into the health of batteries in your organization's devices and its influence on user experience.
 

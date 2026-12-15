@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Capabilities in Technical Preview 1609 - Configuration Manager | Microsoft Learn
+description: Learn about features available in the Technical Preview for Configuration Manager, version 1609.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/core/get-started/capabilities-in-technical-preview-1609
+platformId: 58138772-79ea-bbda-5069-f911b952d1da
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -15,32 +18,28 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: Learn about features available in the Technical Preview for Configuration Manager, version 1609.
-ms.date: 2017-01-23T00:00:00.0000000Z
+ms.date: 2017-01-23T00:00:00Z
 ms.subservice: core-infra
 ms.topic: whats-new
 ROBOTS: NOINDEX
 ms.collection: tier3
-locale: en-us
 document_id: 8942c632-ade6-b48a-cb12-aba580043d98
 document_version_independent_id: 4af51fea-349d-1eca-6c41-d91f6d60ac5d
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/core/get-started/capabilities-in-technical-preview-1609.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/core/get-started/capabilities-in-technical-preview-1609
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/core/get-started/capabilities-in-technical-preview-1609.md
-platformId: 58138772-79ea-bbda-5069-f911b952d1da
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/core/get-started/capabilities-in-technical-preview-1609.md
 ---
 
-# Capabilities in Technical Preview 1609 - Configuration Manager | Microsoft Learn
+# Capabilities in Technical Preview 1609 - Configuration Manager
 
 *Applies to: Configuration Manager (technical preview branch)*
 

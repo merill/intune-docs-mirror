@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Configure Google Chrome for Android Devices Using Intune - Microsoft Intune | Microsoft Learn
+description: Use Intune configuration policies with Google Chrome for Android devices.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/app-management/configuration/configure-chrome-android
+platformId: 16046e18-69ae-4722-9d96-161dfd796097
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.collection:
@@ -13,35 +16,27 @@ ms.collection:
 - Android
 - FocusArea_Apps_Add
 ms.subservice: apps
-description: Use Intune configuration policies with Google Chrome for Android devices.
-ms.date: 2024-11-21T00:00:00.0000000Z
+ms.date: 2024-11-21T00:00:00Z
 ms.topic: how-to
 ms.reviewer: esalter
-locale: en-us
 document_id: b92909cd-5383-d6eb-660c-c19185c910b0
 document_version_independent_id: b92909cd-5383-d6eb-660c-c19185c910b0
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/app-management/configuration/configure-chrome-android.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: app-management/configuration/configure-chrome-android
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/app-management/configuration/configure-chrome-android.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: 16046e18-69ae-4722-9d96-161dfd796097
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/app-management/configuration/configure-chrome-android.md
 ---
 
-# Configure Google Chrome for Android Devices Using Intune - Microsoft Intune | Microsoft Learn
+# Configure Google Chrome for Android Devices Using Intune - Microsoft Intune
 
 You can use an Intune app configuration policy to configure Google Chrome for Android devices. The settings for the app can be automatically applied. For example, you can specifically set the bookmarks and the URLs that you would like to block or allow.
 

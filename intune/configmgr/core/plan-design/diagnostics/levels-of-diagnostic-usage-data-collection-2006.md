@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Diagnostic and usage data for 2006 - Configuration Manager | Microsoft Learn
+description: Learn about the specific data that Configuration Manager collects at each level in version 2006.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/core/plan-design/diagnostics/levels-of-diagnostic-usage-data-collection-2006
+platformId: fa2ab3e8-0c55-b5eb-6a92-1eeefba4dfda
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -15,36 +18,28 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: Learn about the specific data that Configuration Manager collects at each level in version 2006.
-ms.date: 2020-10-06T00:00:00.0000000Z
+ms.date: 2020-10-06T00:00:00Z
 ms.subservice: core-infra
 ms.topic: reference
 ROBOTS: NOINDEX
 ms.collection: tier3
-locale: en-us
 document_id: 20bdb9dc-d7a9-0a08-3822-31f3192cd2b8
 document_version_independent_id: 1e799c78-866b-2026-efbb-cf8931d3f71e
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/core/plan-design/diagnostics/levels-of-diagnostic-usage-data-collection-2006.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/core/plan-design/diagnostics/levels-of-diagnostic-usage-data-collection-2006
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/core/plan-design/diagnostics/levels-of-diagnostic-usage-data-collection-2006.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cbe4ca68-43ac-4375-aba5-5945a6394c20
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-platformId: fa2ab3e8-0c55-b5eb-6a92-1eeefba4dfda
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/core/plan-design/diagnostics/levels-of-diagnostic-usage-data-collection-2006.md
 ---
 
-# Diagnostic and usage data for 2006 - Configuration Manager | Microsoft Learn
+# Diagnostic and usage data for 2006 - Configuration Manager
 
 *Applies to: Configuration Manager (current branch)*
 

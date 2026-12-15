@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: BitLocker recovery service - Configuration Manager | Microsoft Learn
+description: Learn about the BitLocker recovery service in Configuration Manager.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/protect/deploy-use/bitlocker/recovery-service
+platformId: 191ce943-047b-6922-c685-66ff68b5379a
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: aanavath
 ms.author: aanavath
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -15,35 +18,27 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: Learn about the BitLocker recovery service in Configuration Manager.
-ms.date: 2021-12-01T00:00:00.0000000Z
+ms.date: 2021-12-01T00:00:00Z
 ms.subservice: protect
 ms.topic: concept-article
 ms.collection: tier3
-locale: en-us
 document_id: fd50f653-19e6-2063-edb0-312d6d5d7762
 document_version_independent_id: fd50f653-19e6-2063-edb0-312d6d5d7762
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/protect/deploy-use/bitlocker/recovery-service.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/protect/deploy-use/bitlocker/recovery-service
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/protect/deploy-use/bitlocker/recovery-service.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4c50f262-d533-4ba4-9d4a-08899ec3a3d1
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a8c83be-f1de-4e90-bde0-bd097999a60c
-platformId: 191ce943-047b-6922-c685-66ff68b5379a
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/protect/deploy-use/bitlocker/recovery-service.md
 ---
 
-# BitLocker recovery service - Configuration Manager | Microsoft Learn
+# BitLocker recovery service - Configuration Manager
 
 *Applies to: Configuration Manager (current branch)*
 

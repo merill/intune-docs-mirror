@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Site Configuration Server WMI Classes - Configuration Manager | Microsoft Learn
+description: The site configuration server WMI classes in Configuration Manager relate to an installation that consists of one or more computers running the Configuration Manager components.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/develop/reference/core/servers/configure/site-configuration-server-wmi-classes
+platformId: 53b50c4f-5211-e500-572e-207e2d6aaf01
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -15,35 +18,27 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: The site configuration server WMI classes in Configuration Manager relate to an installation that consists of one or more computers running the Configuration Manager components.
-ms.date: 2017-03-13T00:00:00.0000000Z
+ms.date: 2017-03-13T00:00:00Z
 ms.subservice: sdk
 ms.topic: reference
 ms.collection: tier3
-locale: en-us
 document_id: efb926db-adc6-1fc9-23f0-8eb7a9b21388
 document_version_independent_id: 3ff43894-5a76-4680-b2b8-bdb831615fdc
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/develop/reference/core/servers/configure/site-configuration-server-wmi-classes.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/develop/reference/core/servers/configure/site-configuration-server-wmi-classes
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/develop/reference/core/servers/configure/site-configuration-server-wmi-classes.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4c50f262-d533-4ba4-9d4a-08899ec3a3d1
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a8c83be-f1de-4e90-bde0-bd097999a60c
-platformId: 53b50c4f-5211-e500-572e-207e2d6aaf01
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/develop/reference/core/servers/configure/site-configuration-server-wmi-classes.md
 ---
 
-# Site Configuration Server WMI Classes - Configuration Manager | Microsoft Learn
+# Site Configuration Server WMI Classes - Configuration Manager
 
 This section contains detailed reference information about the site configuration server WMI classes in Configuration Manager. These classes include classes that relate to an installation of Configuration Manager that consists of one or more computers running the Configuration Manager components.
 

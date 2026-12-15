@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Technical preview 2103 - Configuration Manager | Microsoft Learn
+description: Learn about new features available in the Configuration Manager technical preview branch version 2103.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/core/get-started/2021/technical-preview-2103
+platformId: 3c09b8f3-2d23-eccb-0109-5d534d32bb2d
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -15,32 +18,28 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: Learn about new features available in the Configuration Manager technical preview branch version 2103.
-ms.date: 2021-03-03T00:00:00.0000000Z
+ms.date: 2021-03-03T00:00:00Z
 ms.subservice: core-infra
 ms.topic: whats-new
 ROBOTS: NOINDEX
 ms.collection: tier3
-locale: en-us
 document_id: f29b8a56-19c6-cf8a-9cc4-e3d3b31c88f3
 document_version_independent_id: 78d54b7f-7d18-cc45-318d-bba5d08abf22
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/core/get-started/2021/technical-preview-2103.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/core/get-started/2021/technical-preview-2103
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/core/get-started/2021/technical-preview-2103.md
-platformId: 3c09b8f3-2d23-eccb-0109-5d534d32bb2d
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/core/get-started/2021/technical-preview-2103.md
 ---
 
-# Technical preview 2103 - Configuration Manager | Microsoft Learn
+# Technical preview 2103 - Configuration Manager
 
 *Applies to: Configuration Manager (technical preview branch)*
 

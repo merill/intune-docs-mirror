@@ -1,7 +1,11 @@
 ---
-layout: Conceptual
 title: Windows Autopilot Requirements | Microsoft Learn
+description: Windows Autopilot requirements cover software, networking, licensing, and configuration. Review supported Windows editions and get your devices ready to deploy.
 canonicalUrl: https://learn.microsoft.com/en-us/autopilot/requirements
+platformId: 202d0e31-a477-f3c8-8fca-df1e2c2c5069
+locale: en-us
+uhfHeaderId: MSDocsHeader-Windows
+page_type: conceptual
 author: madakeva
 ms.author: madakeva
 ms.service: windows-client
@@ -11,42 +15,29 @@ breadcrumb_path: /autopilot/breadcrumb/toc.json
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/ef1d6d38-fd1b-ec11-b6e7-0022481f8472
 feedback_system: Standard
 permissioned-type: public
-uhfHeaderId: MSDocsHeader-Windows
-description: Windows Autopilot requirements cover software, networking, licensing, and configuration. Review supported Windows editions and get your devices ready to deploy.
-ms.date: 2026-11-17T00:00:00.0000000Z
+ms.date: 2026-11-17T00:00:00Z
 ms.collection: M365-modern-desktop
 ms.topic: article
 ms.custom:
 - CI 116757
 - CSSTroubleshooting
-locale: en-us
 document_id: bae99d36-424f-dda3-562e-cba08dc4af9f
 document_version_independent_id: bae99d36-424f-dda3-562e-cba08dc4af9f
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/autopilot/requirements.md
 site_name: Docs
 depot_name: MSDN.autopilot
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.autopilot/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: requirements
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: autopilot/requirements.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4b132a0c-342a-42eb-91ff-8159e1ed413d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/19ec6774-09b8-473e-a17e-b17b518bbad7
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f2b71146-ce8e-46a8-9965-8aa8b3aa8235
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ade36b61-c646-4bd8-87ee-f3a843461962
-platformId: 202d0e31-a477-f3c8-8fca-df1e2c2c5069
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/autopilot/requirements.md
 ---
 
-# Windows Autopilot Requirements | Microsoft Learn
+# Windows Autopilot Requirements
 
 Tip
 

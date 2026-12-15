@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Task sequence steps - Configuration Manager | Microsoft Learn
+description: Learn about the steps that you can add to a Configuration Manager task sequence.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/osd/understand/task-sequence-steps
+platformId: de992fbf-b0b7-cda5-86ed-88eb2e854f1d
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -15,35 +18,27 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: Learn about the steps that you can add to a Configuration Manager task sequence.
-ms.date: 2024-04-30T00:00:00.0000000Z
+ms.date: 2024-04-30T00:00:00Z
 ms.subservice: osd
 ms.topic: reference
 ms.collection: tier3
-locale: en-us
 document_id: d8d2232b-5503-07b6-29fd-8afcdcea9a89
 document_version_independent_id: 9621b35d-5928-2319-1048-eff6fa6a2e70
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/osd/understand/task-sequence-steps.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/osd/understand/task-sequence-steps
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/osd/understand/task-sequence-steps.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: de992fbf-b0b7-cda5-86ed-88eb2e854f1d
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/osd/understand/task-sequence-steps.md
 ---
 
-# Task sequence steps - Configuration Manager | Microsoft Learn
+# Task sequence steps - Configuration Manager
 
 *Applies to: Configuration Manager (current branch)*
 

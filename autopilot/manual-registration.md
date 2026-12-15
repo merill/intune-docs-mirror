@@ -1,7 +1,11 @@
 ---
-layout: Conceptual
 title: Manual Registration of Devices for Windows Autopilot | Microsoft Learn
+description: Manual registration for Windows Autopilot lets you add VMs, legacy devices, and non-partner hardware. Learn when to register manually and which platform to use.
 canonicalUrl: https://learn.microsoft.com/en-us/autopilot/manual-registration
+platformId: ea01639a-c5be-424f-59e7-899b90998775
+locale: en-us
+uhfHeaderId: MSDocsHeader-Windows
+page_type: conceptual
 author: madakeva
 ms.author: madakeva
 ms.service: windows-client
@@ -11,39 +15,28 @@ breadcrumb_path: /autopilot/breadcrumb/toc.json
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/ef1d6d38-fd1b-ec11-b6e7-0022481f8472
 feedback_system: Standard
 permissioned-type: public
-uhfHeaderId: MSDocsHeader-Windows
-description: Manual registration for Windows Autopilot lets you add VMs, legacy devices, and non-partner hardware. Learn when to register manually and which platform to use.
-ms.date: 2026-10-30T00:00:00.0000000Z
+ms.date: 2026-10-30T00:00:00Z
 ms.topic: how-to
 ms.collection:
 - M365-modern-desktop
 - m365initiative-coredeploy
-locale: en-us
 document_id: dd1c237d-d25d-e10b-f19e-e4cbd093e4e9
 document_version_independent_id: dd1c237d-d25d-e10b-f19e-e4cbd093e4e9
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/autopilot/manual-registration.md
 site_name: Docs
 depot_name: MSDN.autopilot
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.autopilot/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: manual-registration
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: autopilot/manual-registration.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4b132a0c-342a-42eb-91ff-8159e1ed413d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f2b71146-ce8e-46a8-9965-8aa8b3aa8235
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: ea01639a-c5be-424f-59e7-899b90998775
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/autopilot/manual-registration.md
 ---
 
-# Manual Registration of Devices for Windows Autopilot | Microsoft Learn
+# Manual Registration of Devices for Windows Autopilot
 
 Ideally, the manufacturer, reseller, or distributor from which you purchased the device registers the device with Windows Autopilot. You can also register devices manually. You might need to manually register a device if:
 

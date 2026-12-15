@@ -1,7 +1,11 @@
 ---
-layout: Conceptual
 title: What's new in Windows Autopilot | Microsoft Learn
+description: News and resources about the latest updates and past versions of Windows Autopilot.
 canonicalUrl: https://learn.microsoft.com/en-us/autopilot/whats-new
+platformId: ca41399c-7519-f6ae-1691-036df6dfcdca
+locale: en-us
+uhfHeaderId: MSDocsHeader-Windows
+page_type: conceptual
 author: madakeva
 ms.author: madakeva
 ms.service: windows-client
@@ -11,40 +15,26 @@ breadcrumb_path: /autopilot/breadcrumb/toc.json
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/ef1d6d38-fd1b-ec11-b6e7-0022481f8472
 feedback_system: Standard
 permissioned-type: public
-uhfHeaderId: MSDocsHeader-Windows
-description: News and resources about the latest updates and past versions of Windows Autopilot.
-ms.date: 2026-11-13T00:00:00.0000000Z
-ms.collection:
-- M365-modern-desktop
+ms.date: 2026-11-13T00:00:00Z
+ms.collection: M365-modern-desktop
 ms.topic: whats-new
-locale: en-us
 document_id: bd82152d-82c5-495a-d390-25acb9c7a96e
 document_version_independent_id: bd82152d-82c5-495a-d390-25acb9c7a96e
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/autopilot/whats-new.md
 site_name: Docs
 depot_name: MSDN.autopilot
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.autopilot/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: whats-new
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: autopilot/whats-new.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4b132a0c-342a-42eb-91ff-8159e1ed413d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f2b71146-ce8e-46a8-9965-8aa8b3aa8235
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: ca41399c-7519-f6ae-1691-036df6dfcdca
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/autopilot/whats-new.md
 ---
 
-# What's new in Windows Autopilot | Microsoft Learn
+# What's new in Windows Autopilot
 
 Tip
 

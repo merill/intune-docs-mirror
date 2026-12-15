@@ -1,7 +1,11 @@
 ---
-layout: Conceptual
 title: Overview for Windows Autopilot for pre-provisioned deployment Microsoft Entra join in Intune | Microsoft Learn
+description: Set up Windows Autopilot for pre-provisioned deployment with Microsoft Entra join in Intune. In this tutorial, learn the technician and user flows.
 canonicalUrl: https://learn.microsoft.com/en-us/autopilot/tutorial/pre-provisioning/azure-ad-join-workflow
+platformId: 96375545-3244-d567-928a-f1c3a69ee1b5
+locale: en-us
+uhfHeaderId: MSDocsHeader-Windows
+page_type: conceptual
 author: madakeva
 ms.author: madakeva
 ms.service: windows-client
@@ -11,36 +15,25 @@ breadcrumb_path: /autopilot/breadcrumb/toc.json
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/ef1d6d38-fd1b-ec11-b6e7-0022481f8472
 feedback_system: Standard
 permissioned-type: public
-uhfHeaderId: MSDocsHeader-Windows
-description: Set up Windows Autopilot for pre-provisioned deployment with Microsoft Entra join in Intune. In this tutorial, learn the technician and user flows.
-ms.date: 2026-11-17T00:00:00.0000000Z
+ms.date: 2026-11-17T00:00:00Z
 ms.topic: tutorial
-locale: en-us
 document_id: 23d19294-5d89-4ed9-8dfb-366638b2a48d
 document_version_independent_id: 23d19294-5d89-4ed9-8dfb-366638b2a48d
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/autopilot/tutorial/pre-provisioning/azure-ad-join-workflow.md
 site_name: Docs
 depot_name: MSDN.autopilot
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.autopilot/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: tutorial/pre-provisioning/azure-ad-join-workflow
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: autopilot/tutorial/pre-provisioning/azure-ad-join-workflow.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4b132a0c-342a-42eb-91ff-8159e1ed413d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f2b71146-ce8e-46a8-9965-8aa8b3aa8235
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: 96375545-3244-d567-928a-f1c3a69ee1b5
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/autopilot/tutorial/pre-provisioning/azure-ad-join-workflow.md
 ---
 
-# Overview for Windows Autopilot for pre-provisioned deployment Microsoft Entra join in Intune | Microsoft Learn
+# Overview for Windows Autopilot for pre-provisioned deployment Microsoft Entra join in Intune
 
 This step-by-step tutorial guides you through using Intune to perform a Windows Autopilot for pre-provisioned deployment scenario when the devices are strictly Microsoft Entra joined.
 

@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Backup sites - Configuration Manager | Microsoft Learn
+description: Learn to back up your sites before the event of failure or data loss in Configuration Manager.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/core/servers/manage/backup-and-recovery
+platformId: ba359b19-33f7-96eb-bf1b-6aa78d393f50
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -15,35 +18,27 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: Learn to back up your sites before the event of failure or data loss in Configuration Manager.
-ms.date: 2020-10-08T00:00:00.0000000Z
+ms.date: 2020-10-08T00:00:00Z
 ms.subservice: core-infra
 ms.topic: how-to
 ms.collection: tier3
-locale: en-us
 document_id: d0fb93f9-a354-a4d4-56d8-012e0848248d
 document_version_independent_id: a4629cb8-ecfb-4f7f-e4ea-b8649340cced
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/core/servers/manage/backup-and-recovery.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/core/servers/manage/backup-and-recovery
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/core/servers/manage/backup-and-recovery.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/aebdc4a3-c54b-4eea-94e3-663d5e166f57
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1baec8e6-ab38-4b56-bb59-f6282d94f311
-platformId: ba359b19-33f7-96eb-bf1b-6aa78d393f50
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/core/servers/manage/backup-and-recovery.md
 ---
 
-# Backup sites - Configuration Manager | Microsoft Learn
+# Backup sites - Configuration Manager
 
 *Applies to: Configuration Manager (current branch)*
 

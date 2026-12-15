@@ -1,42 +1,37 @@
 ---
-layout: Conceptual
 title: Device Scopes - Microsoft Intune | Microsoft Learn
+description: Learn how to use device scopes in Microsoft Intune with scope tags for custom device reporting and targeted insights.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/advanced-analytics/device-scopes
+platformId: d5594e5c-6077-6524-72c7-44c8fc5ac37c
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: dagerrit
 ms.author: dagerrit
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.subservice: suite
-description: Learn how to use device scopes in Microsoft Intune with scope tags for custom device reporting and targeted insights.
-ms.date: 2026-03-24T00:00:00.0000000Z
+ms.date: 2026-03-24T00:00:00Z
 ms.topic: concept-article
-locale: en-us
 document_id: 5e046374-2889-4c7c-560d-093e7f56afdb
 document_version_independent_id: 5e046374-2889-4c7c-560d-093e7f56afdb
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/advanced-analytics/device-scopes.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: advanced-analytics/device-scopes
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/advanced-analytics/device-scopes.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: d5594e5c-6077-6524-72c7-44c8fc5ac37c
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/advanced-analytics/device-scopes.md
 ---
 
-# Device Scopes - Microsoft Intune | Microsoft Learn
+# Device Scopes - Microsoft Intune
 
 Device scopes use scope tags to filter endpoint analytics reports to a subset of devices, allowing you to see scores, insights, and recommendations for a specific subset of devices.
 

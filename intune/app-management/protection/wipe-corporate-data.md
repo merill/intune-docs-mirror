@@ -1,45 +1,39 @@
 ---
-layout: Conceptual
 title: How to Wipe Only Corporate Data From Apps - Microsoft Intune | Microsoft Learn
+description: Selectively wipe corporate data from Intune-managed apps while keeping personal data intact. Learn how to create, monitor, and delete wipe requests in Intune.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/app-management/protection/wipe-corporate-data
+platformId: 26a6add7-87de-a82b-ef56-e4652ef56a37
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: c-demello
 ms.author: cdemello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
-ms.collection:
-- M365-identity-device-management
+ms.collection: M365-identity-device-management
 ms.subservice: apps
-description: Selectively wipe corporate data from Intune-managed apps while keeping personal data intact. Learn how to create, monitor, and delete wipe requests in Intune.
-ms.date: 2026-11-16T00:00:00.0000000Z
+ms.date: 2026-11-16T00:00:00Z
 ms.topic: how-to
 ms.reviewer: bryanke
-locale: en-us
 document_id: d07b91da-2fbd-c792-6673-787a685ff0e9
 document_version_independent_id: d07b91da-2fbd-c792-6673-787a685ff0e9
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/app-management/protection/wipe-corporate-data.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: app-management/protection/wipe-corporate-data
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/app-management/protection/wipe-corporate-data.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: 26a6add7-87de-a82b-ef56-e4652ef56a37
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/app-management/protection/wipe-corporate-data.md
 ---
 
-# How to Wipe Only Corporate Data From Apps - Microsoft Intune | Microsoft Learn
+# How to Wipe Only Corporate Data From Apps - Microsoft Intune
 
 When a device is lost or stolen, or if the employee leaves your company, you want to make sure company app data is removed from the device. You might not want to remove personal data on the device, especially if the device is an employee-owned device.
 

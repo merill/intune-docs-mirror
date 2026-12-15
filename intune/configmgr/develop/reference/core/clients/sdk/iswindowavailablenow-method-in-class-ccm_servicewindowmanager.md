@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: IsWindowAvailableNow Method - Configuration Manager | Microsoft Learn
+description: Learn how to determine if a service window of a specified type and duration is available to run using IsWindowAvailableNow.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/develop/reference/core/clients/sdk/iswindowavailablenow-method-in-class-ccm_servicewindowmanager
+platformId: 81023bc5-c5b6-826b-96cd-53a6644b75f3
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -15,37 +18,27 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: Learn how to determine if a service window of a specified type and duration is available to run using IsWindowAvailableNow.
-ms.date: 2016-09-20T00:00:00.0000000Z
+ms.date: 2016-09-20T00:00:00Z
 ms.subservice: sdk
 ms.topic: reference
 ms.collection: tier3
-locale: en-us
 document_id: c42bb57d-71fd-a92c-e71b-908f95ccdfd7
 document_version_independent_id: ab0f4e3a-2bdd-df48-7107-8fd0a914e059
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/develop/reference/core/clients/sdk/iswindowavailablenow-method-in-class-ccm_servicewindowmanager.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/develop/reference/core/clients/sdk/iswindowavailablenow-method-in-class-ccm_servicewindowmanager
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/develop/reference/core/clients/sdk/iswindowavailablenow-method-in-class-ccm_servicewindowmanager.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4c50f262-d533-4ba4-9d4a-08899ec3a3d1
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a8c83be-f1de-4e90-bde0-bd097999a60c
-platformId: 81023bc5-c5b6-826b-96cd-53a6644b75f3
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/develop/reference/core/clients/sdk/iswindowavailablenow-method-in-class-ccm_servicewindowmanager.md
 ---
 
-# IsWindowAvailableNow Method - Configuration Manager | Microsoft Learn
+# IsWindowAvailableNow Method - Configuration Manager
 
 The `IsWindowAvailableNow` WMI class method, in Configuration Manager, determines whether a service window of a specified type and the given duration is available to run at the point of time when the call is made.
 

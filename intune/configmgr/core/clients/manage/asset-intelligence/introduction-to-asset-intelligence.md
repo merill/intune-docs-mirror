@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Asset intelligence introduction - Configuration Manager | Microsoft Learn
+description: Use asset intelligence in Configuration Manager to inventory and manage software license usage throughout your enterprise.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/core/clients/manage/asset-intelligence/introduction-to-asset-intelligence
+platformId: be6a7777-730d-86bc-3352-af89296ca4cb
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -15,35 +18,27 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: Use asset intelligence in Configuration Manager to inventory and manage software license usage throughout your enterprise.
-ms.date: 2021-12-01T00:00:00.0000000Z
+ms.date: 2021-12-01T00:00:00Z
 ms.subservice: core-infra
 ms.topic: article
 ms.collection: tier3
-locale: en-us
 document_id: 80828b1b-4dd1-5f44-cdd2-0b7ae7be26c7
 document_version_independent_id: d2d0e2d6-33f7-4739-d42f-b85a562bb454
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/core/clients/manage/asset-intelligence/introduction-to-asset-intelligence.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/core/clients/manage/asset-intelligence/introduction-to-asset-intelligence
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/core/clients/manage/asset-intelligence/introduction-to-asset-intelligence.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4c50f262-d533-4ba4-9d4a-08899ec3a3d1
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a8c83be-f1de-4e90-bde0-bd097999a60c
-platformId: be6a7777-730d-86bc-3352-af89296ca4cb
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/core/clients/manage/asset-intelligence/introduction-to-asset-intelligence.md
 ---
 
-# Asset intelligence introduction - Configuration Manager | Microsoft Learn
+# Asset intelligence introduction - Configuration Manager
 
 *Applies to: Configuration Manager (current branch)*
 

@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Install applications for a device - Configuration Manager | Microsoft Learn
+description: Use Configuration Manager to immediately install an application to a device without a collection.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/apps/deploy-use/install-app-for-device
+platformId: 03f7e952-d118-9f91-c82f-835781860cb0
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: nicolezhao-msftdocs
 ms.author: nicolezhao
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -15,37 +18,27 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: Use Configuration Manager to immediately install an application to a device without a collection.
-ms.date: 2021-12-01T00:00:00.0000000Z
+ms.date: 2021-12-01T00:00:00Z
 ms.subservice: core-infra
 ms.topic: install-set-up-deploy
 ms.collection: tier3
-locale: en-us
 document_id: 4922f55e-e8f9-19b3-f7e1-20305c29f2b0
 document_version_independent_id: 8fcf314b-7839-f81c-2943-5a1f50b44c76
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/apps/deploy-use/install-app-for-device.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/apps/deploy-use/install-app-for-device
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/apps/deploy-use/install-app-for-device.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4c50f262-d533-4ba4-9d4a-08899ec3a3d1
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a8c83be-f1de-4e90-bde0-bd097999a60c
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: 03f7e952-d118-9f91-c82f-835781860cb0
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/apps/deploy-use/install-app-for-device.md
 ---
 
-# Install applications for a device - Configuration Manager | Microsoft Learn
+# Install applications for a device - Configuration Manager
 
 From the Configuration Manager console you can install applications to a device in real time. This feature can help reduce the need for separate collections for every application.
 

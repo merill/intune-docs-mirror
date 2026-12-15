@@ -1,7 +1,11 @@
 ---
-layout: Conceptual
 title: Windows Autopilot scenarios and capabilities | Microsoft Learn
+description: Follow along with several typical Windows Autopilot deployment scenarios, such as redeploying a device in a business-ready state.
 canonicalUrl: https://learn.microsoft.com/en-us/autopilot/windows-autopilot-scenarios
+platformId: 8a6157f0-0c52-bea7-09e9-82719980c15d
+locale: en-us
+uhfHeaderId: MSDocsHeader-Windows
+page_type: conceptual
 author: madakeva
 ms.author: madakeva
 ms.service: windows-client
@@ -11,38 +15,26 @@ breadcrumb_path: /autopilot/breadcrumb/toc.json
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/ef1d6d38-fd1b-ec11-b6e7-0022481f8472
 feedback_system: Standard
 permissioned-type: public
-uhfHeaderId: MSDocsHeader-Windows
-description: Follow along with several typical Windows Autopilot deployment scenarios, such as redeploying a device in a business-ready state.
-ms.date: 2025-06-13T00:00:00.0000000Z
-ms.collection:
-- M365-modern-desktop
+ms.date: 2025-06-13T00:00:00Z
+ms.collection: M365-modern-desktop
 ms.topic: article
-locale: en-us
 document_id: af443b25-ab57-77ef-9689-556ee535467c
 document_version_independent_id: af443b25-ab57-77ef-9689-556ee535467c
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/autopilot/windows-autopilot-scenarios.md
 site_name: Docs
 depot_name: MSDN.autopilot
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.autopilot/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: windows-autopilot-scenarios
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: autopilot/windows-autopilot-scenarios.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4b132a0c-342a-42eb-91ff-8159e1ed413d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f2b71146-ce8e-46a8-9965-8aa8b3aa8235
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: 8a6157f0-0c52-bea7-09e9-82719980c15d
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/autopilot/windows-autopilot-scenarios.md
 ---
 
-# Windows Autopilot scenarios and capabilities | Microsoft Learn
+# Windows Autopilot scenarios and capabilities
 
 ## Scenarios
 

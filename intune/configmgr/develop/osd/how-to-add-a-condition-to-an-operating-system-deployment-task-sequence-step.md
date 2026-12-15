@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Add a Condition to an OS Deployment Task Sequence Step - Configuration Manager | Microsoft Learn
+description: How to Add a Condition to an Operating System Deployment Task Sequence Step
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/develop/osd/how-to-add-a-condition-to-an-operating-system-deployment-task-sequence-step
+platformId: a755296a-fe80-4b34-f05a-c550bb0288ee
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -15,39 +18,27 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: How to Add a Condition to an Operating System Deployment Task Sequence Step
-ms.date: 2016-09-20T00:00:00.0000000Z
+ms.date: 2016-09-20T00:00:00Z
 ms.subservice: sdk
 ms.topic: how-to
 ms.collection: tier3
-locale: en-us
 document_id: 0743a427-1a7e-453d-ff54-e6b66a405fc1
 document_version_independent_id: 19bd7ba3-65f5-40aa-ae74-1d090f67d912
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/develop/osd/how-to-add-a-condition-to-an-operating-system-deployment-task-sequence-step.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/develop/osd/how-to-add-a-condition-to-an-operating-system-deployment-task-sequence-step
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/develop/osd/how-to-add-a-condition-to-an-operating-system-deployment-task-sequence-step.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4c50f262-d533-4ba4-9d4a-08899ec3a3d1
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8b896464-3b7d-4e1f-84b0-9bb45aeb5f64
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a8c83be-f1de-4e90-bde0-bd097999a60c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1d2d671-9549-46e8-918c-24349120dbf5
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: a755296a-fe80-4b34-f05a-c550bb0288ee
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/develop/osd/how-to-add-a-condition-to-an-operating-system-deployment-task-sequence-step.md
 ---
 
-# Add a Condition to an OS Deployment Task Sequence Step - Configuration Manager | Microsoft Learn
+# Add a Condition to an OS Deployment Task Sequence Step - Configuration Manager
 
 Conditions can be added to an operating system deployment step (action and group), in Configuration Manager, by creating a [SMS_TaskSequence_Condition](../reference/osd/sms_tasksequence_condition-server-wmi-class) class instance and then associating it with the step. If the condition operands are all met, then the step is processed; otherwise it is not. The condition can have one or more operands that are instances of SMS\_TaskSequence\_Condition derived classes. You specify operators for the operands with instances of [SMS_TaskSequence_ConditionOperator](../reference/osd/sms_tasksequence_conditionoperator-server-wmi-class).
 

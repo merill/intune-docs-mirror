@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Windows in-place upgrade - Configuration Manager | Microsoft Learn
+description: Learn how to use Configuration Manager to upgrade Windows to a later version.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/osd/deploy-use/upgrade-windows-to-the-latest-version
+platformId: 885f67db-a5b0-2869-fa2a-893df025ddaf
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -15,37 +18,27 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: Learn how to use Configuration Manager to upgrade Windows to a later version.
-ms.date: 2024-12-19T00:00:00.0000000Z
+ms.date: 2024-12-19T00:00:00Z
 ms.subservice: osd
 ms.topic: upgrade-and-migration-article
 ms.collection: tier3
-locale: en-us
 document_id: 8ec3d0e5-23c8-c4cb-4b66-ce45eba6688d
 document_version_independent_id: c8f05518-42e6-8835-0855-cca23b18a149
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/osd/deploy-use/upgrade-windows-to-the-latest-version.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/osd/deploy-use/upgrade-windows-to-the-latest-version
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/osd/deploy-use/upgrade-windows-to-the-latest-version.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-platformId: 885f67db-a5b0-2869-fa2a-893df025ddaf
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/osd/deploy-use/upgrade-windows-to-the-latest-version.md
 ---
 
-# Windows in-place upgrade - Configuration Manager | Microsoft Learn
+# Windows in-place upgrade - Configuration Manager
 
 *Applies to: Configuration Manager (current branch)*
 

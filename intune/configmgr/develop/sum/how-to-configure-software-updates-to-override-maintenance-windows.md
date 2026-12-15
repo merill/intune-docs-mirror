@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Configure Software Updates to Override Maintenance Windows - Configuration Manager | Microsoft Learn
+description: Learn about how to update the OverrideServiceWindows property of deployment to configure software updates to override maintenance windows.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/develop/sum/how-to-configure-software-updates-to-override-maintenance-windows
+platformId: e8947ae3-d375-7e6e-9614-45a3dcc68d8d
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -15,37 +18,27 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-ms.date: 2016-09-20T00:00:00.0000000Z
+ms.date: 2016-09-20T00:00:00Z
 ms.subservice: sdk
 ms.topic: how-to
 ms.collection: tier3
-description: Learn about how to update the OverrideServiceWindows property of deployment to configure software updates to override maintenance windows.
-locale: en-us
 document_id: ea80c5b0-86f4-a1ae-a85a-f9a12f03d440
 document_version_independent_id: 4cab5f49-a64f-be76-cc95-d5917a1cfd9e
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/develop/sum/how-to-configure-software-updates-to-override-maintenance-windows.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/develop/sum/how-to-configure-software-updates-to-override-maintenance-windows
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/develop/sum/how-to-configure-software-updates-to-override-maintenance-windows.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4c50f262-d533-4ba4-9d4a-08899ec3a3d1
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a8c83be-f1de-4e90-bde0-bd097999a60c
-platformId: e8947ae3-d375-7e6e-9614-45a3dcc68d8d
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/develop/sum/how-to-configure-software-updates-to-override-maintenance-windows.md
 ---
 
-# Configure Software Updates to Override Maintenance Windows - Configuration Manager | Microsoft Learn
+# Configure Software Updates to Override Maintenance Windows - Configuration Manager
 
 You configure software updates to override maintenance windows, in Configuration Manager, by updating the `OverrideServiceWindows` property of an assignment (deployment).
 

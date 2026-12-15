@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Troubleshoot Connected Cache - Configuration Manager | Microsoft Learn
+description: Technical details for Microsoft Connected Cache to help you troubleshoot issues.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/core/servers/deploy/configure/troubleshoot-microsoft-connected-cache
+platformId: 713d9548-4206-0033-b6e1-ba34afe2dad7
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -15,39 +18,27 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: Technical details for Microsoft Connected Cache to help you troubleshoot issues.
-ms.date: 2021-11-23T00:00:00.0000000Z
+ms.date: 2021-11-23T00:00:00Z
 ms.subservice: core-infra
 ms.topic: troubleshooting
 ms.collection: tier3
-locale: en-us
 document_id: 30ebeddc-a833-92a7-c1d4-4c7af579d99f
 document_version_independent_id: bbbae6d5-a470-e475-3262-0f304ecd619f
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/core/servers/deploy/configure/troubleshoot-microsoft-connected-cache.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/core/servers/deploy/configure/troubleshoot-microsoft-connected-cache
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/core/servers/deploy/configure/troubleshoot-microsoft-connected-cache.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4c50f262-d533-4ba4-9d4a-08899ec3a3d1
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/befac1c4-b371-401f-bb32-b2c555258404
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a8c83be-f1de-4e90-bde0-bd097999a60c
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://authoring-docs-microsoft.poolparty.biz/devrel/a3a42e80-4ec5-48ab-90ee-478df3614861
-platformId: 713d9548-4206-0033-b6e1-ba34afe2dad7
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/core/servers/deploy/configure/troubleshoot-microsoft-connected-cache.md
 ---
 
-# Troubleshoot Connected Cache - Configuration Manager | Microsoft Learn
+# Troubleshoot Connected Cache - Configuration Manager
 
 This article provides technical details about Microsoft Connected Cache with Configuration Manager. Use it to help troubleshoot issues that you might have in your environment. For more information on how it works and how to use it, see [Microsoft Connected Cache with Configuration Manager](../../../plan-design/hierarchy/microsoft-connected-cache).
 

@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: View File Usage Summary Information - Configuration Manager | Microsoft Learn
+description: Learn how to use the SMS_MeteredFiles and SMS_FileUsageSummary classes to view file usage summary in Configuration Manager.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/develop/apps/how-to-view-file-usage-summary-information
+platformId: e27b9261-3400-d77b-215e-9ebd92618989
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -15,35 +18,27 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: Learn how to use the SMS_MeteredFiles and SMS_FileUsageSummary classes to view file usage summary in Configuration Manager.
-ms.date: 2016-09-20T00:00:00.0000000Z
+ms.date: 2016-09-20T00:00:00Z
 ms.subservice: sdk
 ms.topic: how-to
 ms.collection: tier3
-locale: en-us
 document_id: c076d20c-fb75-b2b2-9002-eee53f77809d
 document_version_independent_id: 6dcecc6b-9d02-422d-78ce-acdf0bfff2a6
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/develop/apps/how-to-view-file-usage-summary-information.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/develop/apps/how-to-view-file-usage-summary-information
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/develop/apps/how-to-view-file-usage-summary-information.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4c50f262-d533-4ba4-9d4a-08899ec3a3d1
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a8c83be-f1de-4e90-bde0-bd097999a60c
-platformId: e27b9261-3400-d77b-215e-9ebd92618989
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/develop/apps/how-to-view-file-usage-summary-information.md
 ---
 
-# View File Usage Summary Information - Configuration Manager | Microsoft Learn
+# View File Usage Summary Information - Configuration Manager
 
 You view file usage summary information, in Configuration Manager, by using the [SMS_MeteredFiles](../reference/apps/sms_meteredfiles-server-wmi-class) and [SMS_FileUsageSummary](../reference/apps/sms_fileusagesummary-server-wmi-class) classes.
 

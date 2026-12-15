@@ -1,38 +1,33 @@
 ---
-layout: Hub
 title: Microsoft Intune documentation - Microsoft Intune | Microsoft Learn
+description: Explore guides, tutorials, and references for Microsoft Intune.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/
+platformId: 7cb1de0b-8d90-41a2-fa3a-475c4bf5e963
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: hub
 summary: Explore guides, tutorials, and references for Microsoft Intune.
+schema: Hub
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.topic: hub-page
-ms.date: 2026-02-06T00:00:00.0000000Z
+ms.date: 2026-02-06T00:00:00Z
 ms.custom: intro-hub-or-landing
-locale: en-us
 document_id: 8a9212a2-5315-4f6e-2ff4-f12d8f590148
 document_version_independent_id: 9a250467-c79b-eccc-d33a-6decc2de4abf
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/index.yml
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: hub
-description: Explore guides, tutorials, and references for Microsoft Intune.
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: index
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/index.yml
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: 7cb1de0b-8d90-41a2-fa3a-475c4bf5e963
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/index.yml
 ---
 
 # Microsoft Intune documentation

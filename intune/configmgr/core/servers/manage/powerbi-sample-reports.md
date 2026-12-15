@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Install Power BI sample reports - Configuration Manager | Microsoft Learn
+description: Learn how to install the Power BI sample reports in Configuration Manager
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/core/servers/manage/powerbi-sample-reports
+platformId: 73f5fac5-4ecf-237e-2b07-fdfdf1b09fea
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -15,38 +18,28 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: Learn how to install the Power BI sample reports in Configuration Manager
-ms.date: 2021-11-03T00:00:00.0000000Z
+ms.date: 2021-11-03T00:00:00Z
 ms.subservice: core-infra
 ms.topic: install-set-up-deploy
 ms.collection: tier3
 ms.custom: sfi-image-nochange
-locale: en-us
 document_id: 266131e1-466d-ec44-35d2-e1f4fc08d27c
 document_version_independent_id: 063515f6-2ea9-0d47-455b-982e14ea5580
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/core/servers/manage/powerbi-sample-reports.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/core/servers/manage/powerbi-sample-reports
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/core/servers/manage/powerbi-sample-reports.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d3197845-b4ce-44c6-a237-cd4be160e76c
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4c50f262-d533-4ba4-9d4a-08899ec3a3d1
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/aea905fb-0a9d-4d46-b30f-e9cbaf772d1b
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a8c83be-f1de-4e90-bde0-bd097999a60c
-platformId: 73f5fac5-4ecf-237e-2b07-fdfdf1b09fea
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/core/servers/manage/powerbi-sample-reports.md
 ---
 
-# Install Power BI sample reports - Configuration Manager | Microsoft Learn
+# Install Power BI sample reports - Configuration Manager
 
 *Applies to: Configuration Manager (current branch)*
 

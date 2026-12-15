@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Current branch versions - Configuration Manager | Microsoft Learn
+description: Review the Configuration Manager version history, and learn about the phases of service offered.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/core/servers/manage/current-branch-versions-supported
+platformId: c7659406-edef-f4aa-9164-30ff28f75b16
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -15,35 +18,27 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: Review the Configuration Manager version history, and learn about the phases of service offered.
-ms.date: 2022-04-08T00:00:00.0000000Z
+ms.date: 2022-04-08T00:00:00Z
 ms.subservice: core-infra
 ms.topic: article
 ms.collection: tier3
-locale: en-us
 document_id: 7b77ead4-2190-b412-93c3-8279e5d99a4b
 document_version_independent_id: 144ec596-87a7-783c-55cf-55c434fd5dda
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/core/servers/manage/current-branch-versions-supported.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/core/servers/manage/current-branch-versions-supported
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/core/servers/manage/current-branch-versions-supported.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4c50f262-d533-4ba4-9d4a-08899ec3a3d1
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a8c83be-f1de-4e90-bde0-bd097999a60c
-platformId: c7659406-edef-f4aa-9164-30ff28f75b16
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/core/servers/manage/current-branch-versions-supported.md
 ---
 
-# Current branch versions - Configuration Manager | Microsoft Learn
+# Current branch versions - Configuration Manager
 
 *Applies to: Configuration Manager (current branch)*
 

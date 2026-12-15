@@ -1,48 +1,41 @@
 ---
-layout: Conceptual
 title: Add Win32 app supersedence - Microsoft Intune | Microsoft Learn
+description: Learn how to create supersedence relationships between Win32 apps in Microsoft Intune to update or replace existing apps with newer versions.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/app-management/deployment/configure-win32-supersedence
+platformId: b0be6591-0fb2-cbba-5af2-9a7a99f6615c
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: nicolezhao-msftdocs
 ms.author: nicolezhao
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.collection:
 - M365-identity-device-management
 - FocusArea_Apps_Win32
 ms.subservice: apps
-description: Learn how to create supersedence relationships between Win32 apps in Microsoft Intune to update or replace existing apps with newer versions.
-ms.date: 2026-04-06T00:00:00.0000000Z
+ms.date: 2026-04-06T00:00:00Z
 ms.topic: how-to
-ms.custom: 
-locale: en-us
+ms.custom: ''
 document_id: 23c63db7-36ea-e225-2d55-123d9dbcfba0
 document_version_independent_id: 23c63db7-36ea-e225-2d55-123d9dbcfba0
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/app-management/deployment/configure-win32-supersedence.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: app-management/deployment/configure-win32-supersedence
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/app-management/deployment/configure-win32-supersedence.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/caec7b7f-4941-4578-b79f-c63b1c1f5af4
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/754dea88-f800-4835-b6b5-280cb5d81e88
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: b0be6591-0fb2-cbba-5af2-9a7a99f6615c
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/app-management/deployment/configure-win32-supersedence.md
 ---
 
-# Add Win32 app supersedence - Microsoft Intune | Microsoft Learn
+# Add Win32 app supersedence - Microsoft Intune
 
 After you [add a Win32 app to Intune](add-win32), you can use Intune to create one or more supersedence relationships between apps. In general, supersedence is where you update or replace something. In Intune, supersedence enables you to update and replace existing Win32 apps with newer versions of the same app or an entirely different Win32 app. This article provides an overview of the supersedence feature.
 

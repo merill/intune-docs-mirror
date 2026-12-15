@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Troubleshoot Endpoint Protection - Configuration Manager | Microsoft Learn
+description: Learn how to troubleshoot problems with Windows Defender and Endpoint Protection.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/protect/deploy-use/troubleshoot-endpoint-client
+platformId: 43e760c2-9e84-96e1-03d6-cefb80fedf5b
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -15,38 +18,28 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: Learn how to troubleshoot problems with Windows Defender and Endpoint Protection.
-ms.date: 2019-09-10T00:00:00.0000000Z
+ms.date: 2019-09-10T00:00:00Z
 ms.subservice: protect
 ms.topic: article
 ms.collection: tier3
 ms.topicc: troubleshooting-general
-locale: en-us
 document_id: 7679a607-828a-8605-8cfa-02ea2b102b16
 document_version_independent_id: a0277e67-d28a-8225-9d48-32a21dc90f6d
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/protect/deploy-use/troubleshoot-endpoint-client.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/protect/deploy-use/troubleshoot-endpoint-client
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/protect/deploy-use/troubleshoot-endpoint-client.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-platformId: 43e760c2-9e84-96e1-03d6-cefb80fedf5b
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/protect/deploy-use/troubleshoot-endpoint-client.md
 ---
 
-# Troubleshoot Endpoint Protection - Configuration Manager | Microsoft Learn
+# Troubleshoot Endpoint Protection - Configuration Manager
 
 *Applies to: Configuration Manager (current branch)*
 

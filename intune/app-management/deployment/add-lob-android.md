@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Add an Android Line-of-Business App to Microsoft Intune - Microsoft Intune | Microsoft Learn
+description: Learn about how to add a Android line-of-business (LOB) app to Microsoft Intune.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/app-management/deployment/add-lob-android
+platformId: 31af9ff3-f386-6047-87d9-4f1f7db8f4d2
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: abigail-stein2
 ms.author: abigailstein
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.collection:
@@ -13,35 +16,27 @@ ms.collection:
 - Android
 - FocusArea_Apps_LOB
 ms.subservice: apps
-description: Learn about how to add a Android line-of-business (LOB) app to Microsoft Intune.
-ms.date: 2026-05-11T00:00:00.0000000Z
+ms.date: 2026-05-11T00:00:00Z
 ms.topic: how-to
 ai-usage: ai-assisted
-locale: en-us
 document_id: c443aa68-5fba-1b77-a4aa-78d5fd4f82f6
 document_version_independent_id: c443aa68-5fba-1b77-a4aa-78d5fd4f82f6
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/app-management/deployment/add-lob-android.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: app-management/deployment/add-lob-android
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/app-management/deployment/add-lob-android.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: 31af9ff3-f386-6047-87d9-4f1f7db8f4d2
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/app-management/deployment/add-lob-android.md
 ---
 
-# Add an Android Line-of-Business App to Microsoft Intune - Microsoft Intune | Microsoft Learn
+# Add an Android Line-of-Business App to Microsoft Intune - Microsoft Intune
 
 A line-of-business (LOB) app is an app that you add to Intune from an app installation file. This kind of app is typically written in-house. Intune installs the LOB app on the user's device.
 

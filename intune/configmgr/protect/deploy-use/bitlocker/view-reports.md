@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: View BitLocker reports - Configuration Manager | Microsoft Learn
+description: Learn about the BitLocker management reports in Configuration Manager
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/protect/deploy-use/bitlocker/view-reports
+platformId: 6fa11397-3c0f-970f-d288-ade955e66f16
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: aanavath
 ms.author: aanavath
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -15,38 +18,28 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: Learn about the BitLocker management reports in Configuration Manager
-ms.date: 2021-11-23T00:00:00.0000000Z
+ms.date: 2021-11-23T00:00:00Z
 ms.subservice: protect
 ms.topic: reference
 ms.collection: tier3
 ms.custom: sfi-image-nochange
-locale: en-us
 document_id: ec4c8398-a7f9-abd8-e76e-b472c647958f
 document_version_independent_id: c9667799-90fd-295b-18d7-f114474a1da8
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/protect/deploy-use/bitlocker/view-reports.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/protect/deploy-use/bitlocker/view-reports
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/protect/deploy-use/bitlocker/view-reports.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4c50f262-d533-4ba4-9d4a-08899ec3a3d1
-- https://authoring-docs-microsoft.poolparty.biz/devrel/7cbaac1e-1137-4825-819f-cd751d73c036
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a8c83be-f1de-4e90-bde0-bd097999a60c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/eda7d4a5-11e2-4d6f-b379-0d496f2a17a5
-platformId: 6fa11397-3c0f-970f-d288-ade955e66f16
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/protect/deploy-use/bitlocker/view-reports.md
 ---
 
-# View BitLocker reports - Configuration Manager | Microsoft Learn
+# View BitLocker reports - Configuration Manager
 
 *Applies to: Configuration Manager (current branch)*
 

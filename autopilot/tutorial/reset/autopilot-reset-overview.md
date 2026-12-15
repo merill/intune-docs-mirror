@@ -1,7 +1,11 @@
 ---
-layout: Conceptual
 title: Overview for Windows Autopilot Reset in Intune | Microsoft Learn
+description: Overview for Windows Autopilot Reset in Intune.
 canonicalUrl: https://learn.microsoft.com/en-us/autopilot/tutorial/reset/autopilot-reset-overview
+platformId: 2e6080f7-5edc-2fe8-97df-34965382cc2f
+locale: en-us
+uhfHeaderId: MSDocsHeader-Windows
+page_type: conceptual
 author: madakeva
 ms.author: madakeva
 ms.service: windows-client
@@ -11,34 +15,25 @@ breadcrumb_path: /autopilot/breadcrumb/toc.json
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/ef1d6d38-fd1b-ec11-b6e7-0022481f8472
 feedback_system: Standard
 permissioned-type: public
-uhfHeaderId: MSDocsHeader-Windows
-description: Overview for Windows Autopilot Reset in Intune.
-ms.date: 2024-10-08T00:00:00.0000000Z
+ms.date: 2024-10-08T00:00:00Z
 ms.topic: tutorial
-locale: en-us
 document_id: 3660d4d8-c38a-a02c-99d4-a0a4654ef6c1
 document_version_independent_id: 3660d4d8-c38a-a02c-99d4-a0a4654ef6c1
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/autopilot/tutorial/reset/autopilot-reset-overview.md
 site_name: Docs
 depot_name: MSDN.autopilot
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.autopilot/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: tutorial/reset/autopilot-reset-overview
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: autopilot/tutorial/reset/autopilot-reset-overview.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4b132a0c-342a-42eb-91ff-8159e1ed413d
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f2b71146-ce8e-46a8-9965-8aa8b3aa8235
-platformId: 2e6080f7-5edc-2fe8-97df-34965382cc2f
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/autopilot/tutorial/reset/autopilot-reset-overview.md
 ---
 
-# Overview for Windows Autopilot Reset in Intune | Microsoft Learn
+# Overview for Windows Autopilot Reset in Intune
 
 Windows Autopilot Reset takes the device back to a business-ready state, allowing the next user to sign in and get productive quickly and simply. In addition, once the Windows Autopilot Reset begins, it blocks the user from accessing the desktop until information is restored, including reapplying any provisioning packages. Windows Autopilot Reset also blocks the new user from accessing the desktop until an Intune sync is completed.
 

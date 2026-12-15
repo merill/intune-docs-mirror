@@ -1,47 +1,39 @@
 ---
-layout: Conceptual
 title: Supported Microsoft Intune Apps - Microsoft Intune | Microsoft Learn
+description: This article provides lists of support partner and Microsoft apps that are commonly used with Microsoft Intune.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/app-management/ref-protected-apps
+platformId: 038967bb-30f3-e4bb-df36-099adf958a35
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
-ms.collection:
-- M365-identity-device-management
+ms.collection: M365-identity-device-management
 ms.subservice: apps
-description: This article provides lists of support partner and Microsoft apps that are commonly used with Microsoft Intune.
-ms.date: 2026-04-28T00:00:00.0000000Z
+ms.date: 2026-04-28T00:00:00Z
 ms.topic: reference
 ms.reviewer: cdemello
-locale: en-us
 document_id: ac37fdc8-e950-73c7-f8af-26cc0fdb648d
 document_version_independent_id: ac37fdc8-e950-73c7-f8af-26cc0fdb648d
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/app-management/ref-protected-apps.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: app-management/ref-protected-apps
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/app-management/ref-protected-apps.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: 038967bb-30f3-e4bb-df36-099adf958a35
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/app-management/ref-protected-apps.md
 ---
 
-# Supported Microsoft Intune Apps - Microsoft Intune | Microsoft Learn
+# Supported Microsoft Intune Apps - Microsoft Intune
 
 The apps listed in this article are supported partner and Microsoft apps that are commonly used with Microsoft Intune. Intune protected apps are enabled with a rich set of mobile application protection policies.
 

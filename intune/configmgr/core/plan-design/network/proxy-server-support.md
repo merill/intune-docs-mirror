@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Proxy server support - Configuration Manager | Microsoft Learn
+description: Learn how Configuration Manager systems use proxy servers.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/core/plan-design/network/proxy-server-support
+platformId: 9350a2ad-8f78-8407-c5ed-ba3f498c7ea6
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -15,37 +18,27 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: Learn how Configuration Manager systems use proxy servers.
-ms.date: 2026-06-08T00:00:00.0000000Z
+ms.date: 2026-06-08T00:00:00Z
 ms.subservice: core-infra
 ms.topic: how-to
 ms.collection: tier3
-locale: en-us
 document_id: c7038be9-dfd9-c75b-1224-f54a06dcef1a
 document_version_independent_id: b33009c7-4ed4-21ca-d786-43f746c4a638
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/core/plan-design/network/proxy-server-support.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/core/plan-design/network/proxy-server-support
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/core/plan-design/network/proxy-server-support.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4c50f262-d533-4ba4-9d4a-08899ec3a3d1
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a8c83be-f1de-4e90-bde0-bd097999a60c
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: 9350a2ad-8f78-8407-c5ed-ba3f498c7ea6
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/core/plan-design/network/proxy-server-support.md
 ---
 
-# Proxy server support - Configuration Manager | Microsoft Learn
+# Proxy server support - Configuration Manager
 
 *Applies to: Configuration Manager (current branch)*
 

@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Requirements of IDMIF files - Configuration Manager | Microsoft Learn
+description: Two delta header comments are required for an IDMIF file, the name of the architecture you want to create or modify and a unique ID for the instance.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/develop/core/clients/inventory/requirements-of-idmif-files
+platformId: 71d7b13a-4626-8b2d-e945-e5ba7ea2798d
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -15,37 +18,27 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: Two delta header comments are required for an IDMIF file, the name of the architecture you want to create or modify and a unique ID for the instance.
-ms.date: 2017-01-03T00:00:00.0000000Z
+ms.date: 2017-01-03T00:00:00Z
 ms.subservice: sdk
 ms.topic: article
 ms.collection: tier3
-locale: en-us
 document_id: 4ba49d22-af6f-9281-49d8-e5021f2ac708
 document_version_independent_id: d8ff7a68-5da5-9b29-c29a-9270bdb9b50b
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/develop/core/clients/inventory/requirements-of-idmif-files.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/develop/core/clients/inventory/requirements-of-idmif-files
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/develop/core/clients/inventory/requirements-of-idmif-files.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4c50f262-d533-4ba4-9d4a-08899ec3a3d1
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a8c83be-f1de-4e90-bde0-bd097999a60c
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: 71d7b13a-4626-8b2d-e945-e5ba7ea2798d
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/develop/core/clients/inventory/requirements-of-idmif-files.md
 ---
 
-# Requirements of IDMIF files - Configuration Manager | Microsoft Learn
+# Requirements of IDMIF files - Configuration Manager
 
 Two delta header comments are required for an IDMIF file. Other comments are optional. The comments you must include are:
 

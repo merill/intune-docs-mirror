@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Use a Custom Action Control - Configuration Manager | Microsoft Learn
+description: The custom action control is used to configure a custom action that you have defined. The custom action then becomes a step in the task sequence you are editing.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/develop/osd/how-to-use-a-configuration-manager-custom-action-control
+platformId: f4bd46d2-522b-ab31-7347-4fbdafacca89
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -15,35 +18,27 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: The custom action control is used to configure a custom action that you have defined. The custom action then becomes a step in the task sequence you are editing.
-ms.date: 2016-09-20T00:00:00.0000000Z
+ms.date: 2016-09-20T00:00:00Z
 ms.subservice: sdk
 ms.topic: how-to
 ms.collection: tier3
-locale: en-us
 document_id: bc03f2c7-b6bc-749f-b5ab-66343d56060d
 document_version_independent_id: e8fe001b-ec43-e2e9-871a-f4857c175f7b
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/develop/osd/how-to-use-a-configuration-manager-custom-action-control.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/develop/osd/how-to-use-a-configuration-manager-custom-action-control
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/develop/osd/how-to-use-a-configuration-manager-custom-action-control.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4c50f262-d533-4ba4-9d4a-08899ec3a3d1
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a8c83be-f1de-4e90-bde0-bd097999a60c
-platformId: f4bd46d2-522b-ab31-7347-4fbdafacca89
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/develop/osd/how-to-use-a-configuration-manager-custom-action-control.md
 ---
 
-# Use a Custom Action Control - Configuration Manager | Microsoft Learn
+# Use a Custom Action Control - Configuration Manager
 
 In Configuration Manager, you use a custom action control by selecting it in the Configuration Manager console Task Sequence Editor. The custom action control is used to configure a custom action that you have defined. The custom action becomes a step in the task sequence you are editing. The following procedure assumes that you have completed the tasks in the following topics:
 

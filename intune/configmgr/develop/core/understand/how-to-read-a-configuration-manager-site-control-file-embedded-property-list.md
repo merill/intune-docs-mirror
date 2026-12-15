@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Read a Site Control File Embedded Property List - Configuration Manager | Microsoft Learn
+description: Learn how to read a Configuration Manager site control embedded property list in Configuration Manager.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/develop/core/understand/how-to-read-a-configuration-manager-site-control-file-embedded-property-list
+platformId: dedddb67-1559-e396-205e-8edaf0d6fab2
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -15,35 +18,27 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: Learn how to read a Configuration Manager site control embedded property list in Configuration Manager.
-ms.date: 2016-09-20T00:00:00.0000000Z
+ms.date: 2016-09-20T00:00:00Z
 ms.subservice: sdk
 ms.topic: how-to
 ms.collection: tier3
-locale: en-us
 document_id: cc9c515e-b1bb-153c-f7d7-cca12966aa84
 document_version_independent_id: eef65c07-f84d-1e1c-8866-b95ec4074141
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/develop/core/understand/how-to-read-a-configuration-manager-site-control-file-embedded-property-list.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/develop/core/understand/how-to-read-a-configuration-manager-site-control-file-embedded-property-list
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/develop/core/understand/how-to-read-a-configuration-manager-site-control-file-embedded-property-list.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4c50f262-d533-4ba4-9d4a-08899ec3a3d1
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a8c83be-f1de-4e90-bde0-bd097999a60c
-platformId: dedddb67-1559-e396-205e-8edaf0d6fab2
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/develop/core/understand/how-to-read-a-configuration-manager-site-control-file-embedded-property-list.md
 ---
 
-# Read a Site Control File Embedded Property List - Configuration Manager | Microsoft Learn
+# Read a Site Control File Embedded Property List - Configuration Manager
 
 In Configuration Manager, you read an embedded property list from a site control file resource by getting the [SMS_EmbeddedPropertyList](../../reference/core/servers/configure/sms_embeddedpropertylist-server-wmi-class) object for the embedded object from the resources *PropLists* property array.
 

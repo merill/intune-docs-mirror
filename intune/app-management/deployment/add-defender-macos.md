@@ -1,48 +1,41 @@
 ---
-layout: Conceptual
 title: Add Microsoft Defender for Endpoint to macOS Devices Using Microsoft Intune - Microsoft Intune | Microsoft Learn
+description: Learn about adding Microsoft Defender for Endpoint to macOS devices using Microsoft Intune.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/app-management/deployment/add-defender-macos
+platformId: badcd1a5-3d57-afe7-09c3-a24f38e30929
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.collection:
 - M365-identity-device-management
 - macOS
 ms.subservice: apps
-description: Learn about adding Microsoft Defender for Endpoint to macOS devices using Microsoft Intune.
-ms.date: 2024-04-17T00:00:00.0000000Z
+ms.date: 2024-04-17T00:00:00Z
 ms.topic: how-to
 ms.reviewer: arnab
-locale: en-us
 document_id: 109fca48-73f3-16b7-ac4d-212618099d00
 document_version_independent_id: 109fca48-73f3-16b7-ac4d-212618099d00
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/app-management/deployment/add-defender-macos.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: app-management/deployment/add-defender-macos
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/app-management/deployment/add-defender-macos.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-platformId: badcd1a5-3d57-afe7-09c3-a24f38e30929
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/app-management/deployment/add-defender-macos.md
 ---
 
-# Add Microsoft Defender for Endpoint to macOS Devices Using Microsoft Intune - Microsoft Intune | Microsoft Learn
+# Add Microsoft Defender for Endpoint to macOS Devices Using Microsoft Intune - Microsoft Intune
 
 Before you can deploy, configure, monitor, or protect apps, you must add them to Intune. One of the available [app types](./#app-types-in-microsoft-intune) is Microsoft Defender for Endpoint. By selecting this app type in Intune, you can assign and install Microsoft Defender for Endpoint to devices you manage that run macOS. This app type makes it easy for you to assign Microsoft Defender for Endpoint to macOS devices without requiring you to use the macOS app wrapping tool. To help keep the apps more secure and up to date, the app comes with Microsoft AutoUpdate (MAU).
 

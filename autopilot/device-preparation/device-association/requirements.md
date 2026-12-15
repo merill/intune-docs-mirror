@@ -1,7 +1,11 @@
 ---
-layout: Conceptual
 title: Requirements for Windows Autopilot device association | Microsoft Learn
+description: Software, hardware, networking, licensing, and RBAC requirements for Windows Autopilot device association.
 canonicalUrl: https://learn.microsoft.com/en-us/autopilot/device-preparation/device-association/requirements
+platformId: 53ceb5ed-3bd4-c8a2-7ebc-5f0bf88555f6
+locale: en-us
+uhfHeaderId: MSDocsHeader-Windows
+page_type: conceptual
 author: madakeva
 ms.author: madakeva
 ms.service: windows-client
@@ -11,38 +15,26 @@ breadcrumb_path: /autopilot/breadcrumb/toc.json
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/ef1d6d38-fd1b-ec11-b6e7-0022481f8472
 feedback_system: Standard
 permissioned-type: public
-uhfHeaderId: MSDocsHeader-Windows
-description: Software, hardware, networking, licensing, and RBAC requirements for Windows Autopilot device association.
-ms.date: 2026-10-01T00:00:00.0000000Z
-ms.collection:
-- M365-modern-desktop
+ms.date: 2026-10-01T00:00:00Z
+ms.collection: M365-modern-desktop
 ms.topic: article
-locale: en-us
 document_id: db5eb83f-c5da-eb12-2197-90ffc59398e6
 document_version_independent_id: db5eb83f-c5da-eb12-2197-90ffc59398e6
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/autopilot/device-preparation/device-association/requirements.md
 site_name: Docs
 depot_name: MSDN.autopilot
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.autopilot/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: device-preparation/device-association/requirements
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: autopilot/device-preparation/device-association/requirements.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4b132a0c-342a-42eb-91ff-8159e1ed413d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/19ec6774-09b8-473e-a17e-b17b518bbad7
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f2b71146-ce8e-46a8-9965-8aa8b3aa8235
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ade36b61-c646-4bd8-87ee-f3a843461962
-platformId: 53ceb5ed-3bd4-c8a2-7ebc-5f0bf88555f6
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/autopilot/device-preparation/device-association/requirements.md
 ---
 
-# Requirements for Windows Autopilot device association | Microsoft Learn
+# Requirements for Windows Autopilot device association
 
 The list of requirements for Windows Autopilot device association is organized into five categories:
 

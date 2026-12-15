@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Approve applications - Configuration Manager | Microsoft Learn
+description: Learn about the settings and behaviors for application approval in Configuration Manager.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/apps/deploy-use/app-approval
+platformId: 92808bc6-5160-1f17-dbb5-a3df3240f534
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -15,38 +18,30 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: Learn about the settings and behaviors for application approval in Configuration Manager.
-ms.date: 2022-08-12T00:00:00.0000000Z
+ms.date: 2022-08-12T00:00:00Z
 ms.subservice: core-infra
 ms.topic: how-to
 ms.collection: tier3
 ms.custom:
 - sfi-ga-nochange
 - sfi-ropc-nochange
-locale: en-us
 document_id: 56ff5731-8104-6514-4372-d6a0f28badb1
 document_version_independent_id: 13539fef-47e2-16ce-5f6b-e3e40c64fe7d
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/apps/deploy-use/app-approval.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/apps/deploy-use/app-approval
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/apps/deploy-use/app-approval.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4c50f262-d533-4ba4-9d4a-08899ec3a3d1
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a8c83be-f1de-4e90-bde0-bd097999a60c
-platformId: 92808bc6-5160-1f17-dbb5-a3df3240f534
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/apps/deploy-use/app-approval.md
 ---
 
-# Approve applications - Configuration Manager | Microsoft Learn
+# Approve applications - Configuration Manager
 
 *Applies to: Configuration Manager (current branch)*
 

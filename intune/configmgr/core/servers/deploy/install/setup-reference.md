@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Setup reference - Configuration Manager | Microsoft Learn
+description: Review this reference to help you prepare to install a Configuration Manager site or hierarchy.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/core/servers/deploy/install/setup-reference
+platformId: a4ded123-9004-86eb-8ab7-be2643450883
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -15,35 +18,27 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: Review this reference to help you prepare to install a Configuration Manager site or hierarchy.
-ms.date: 2022-01-04T00:00:00.0000000Z
+ms.date: 2022-01-04T00:00:00Z
 ms.subservice: core-infra
 ms.topic: reference
 ms.collection: tier3
-locale: en-us
 document_id: 14b63c0d-d45f-a976-a527-f73ea8d3671b
 document_version_independent_id: 0504ebc8-c781-1c69-cb1d-e1b44e3a9156
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/core/servers/deploy/install/setup-reference.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/core/servers/deploy/install/setup-reference
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/core/servers/deploy/install/setup-reference.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4c50f262-d533-4ba4-9d4a-08899ec3a3d1
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a8c83be-f1de-4e90-bde0-bd097999a60c
-platformId: a4ded123-9004-86eb-8ab7-be2643450883
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/core/servers/deploy/install/setup-reference.md
 ---
 
-# Setup reference - Configuration Manager | Microsoft Learn
+# Setup reference - Configuration Manager
 
 *Applies to: Configuration Manager (current branch)*
 

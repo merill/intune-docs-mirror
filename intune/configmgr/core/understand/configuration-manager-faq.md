@@ -1,15 +1,16 @@
 ---
-layout: FAQ
 title: Microsoft Configuration Manager FAQ - Configuration Manager | Microsoft Learn
+description: Frequently asked questions about Microsoft Configuration Manager
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/core/understand/configuration-manager-faq
-summary: >
-  <p><em>Applies to: Configuration Manager (current branch, technical preview branch)</em></p>
-
-  <p>Configuration Manager is part of the Microsoft Intune family of products. This article provides answers to frequently asked questions.</p>
+platformId: 768319ab-4459-edf7-f838-51d4ac82fd62
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: faq
+summary: "<p><em>Applies to: Configuration Manager (current branch, technical preview branch)</em></p>\n<p>Configuration Manager is part of the Microsoft Intune family of products. This article provides answers to frequently asked questions.</p>"
+schema: FAQ
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -19,36 +20,25 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: Frequently asked questions about Microsoft Configuration Manager
-ms.date: 2021-04-16T00:00:00.0000000Z
+ms.date: 2021-04-16T00:00:00Z
 ms.subservice: core-infra
 ms.topic: faq
 ms.collection: highpri
-locale: en-us
 document_id: 674d2576-d2d5-b6ba-23de-5f2e431f9976
 document_version_independent_id: 674d2576-d2d5-b6ba-23de-5f2e431f9976
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/core/understand/configuration-manager-faq.yml
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: faq
 toc_rel: ../toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/core/understand/configuration-manager-faq
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/core/understand/configuration-manager-faq.yml
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4c50f262-d533-4ba4-9d4a-08899ec3a3d1
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a8c83be-f1de-4e90-bde0-bd097999a60c
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: 768319ab-4459-edf7-f838-51d4ac82fd62
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/core/understand/configuration-manager-faq.yml
 ---
 
-# Microsoft Configuration Manager FAQ - Configuration Manager | Microsoft Learn
+# Microsoft Configuration Manager FAQ - Configuration Manager
 
 *Applies to: Configuration Manager (current branch, technical preview branch)*
 

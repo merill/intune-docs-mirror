@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Read a Task Sequence from a Task Sequence Package - Configuration Manager | Microsoft Learn
+description: Read a task sequence from a task sequence package, in Configuration Manager, by calling the SMS_TaskSequencePackage method.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/develop/osd/how-to-read-a-task-sequence-from-a-task-sequence-package
+platformId: ed65df90-7f86-3d4e-e480-bd3ffb6f029e
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -15,35 +18,27 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: Read a task sequence from a task sequence package, in Configuration Manager, by calling the SMS_TaskSequencePackage method.
-ms.date: 2016-09-20T00:00:00.0000000Z
+ms.date: 2016-09-20T00:00:00Z
 ms.subservice: sdk
 ms.topic: how-to
 ms.collection: tier3
-locale: en-us
 document_id: ded4499f-54b3-1cee-ef53-d2ecf1a624a5
 document_version_independent_id: 3ff66621-46b1-e3f5-4a24-9cc7133e73fe
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/develop/osd/how-to-read-a-task-sequence-from-a-task-sequence-package.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/develop/osd/how-to-read-a-task-sequence-from-a-task-sequence-package
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/develop/osd/how-to-read-a-task-sequence-from-a-task-sequence-package.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4c50f262-d533-4ba4-9d4a-08899ec3a3d1
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a8c83be-f1de-4e90-bde0-bd097999a60c
-platformId: ed65df90-7f86-3d4e-e480-bd3ffb6f029e
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/develop/osd/how-to-read-a-task-sequence-from-a-task-sequence-package.md
 ---
 
-# Read a Task Sequence from a Task Sequence Package - Configuration Manager | Microsoft Learn
+# Read a Task Sequence from a Task Sequence Package - Configuration Manager
 
 You read a task sequence from a task sequence package, in Configuration Manager, by calling the [SMS_TaskSequencePackage](../reference/osd/sms_tasksequencepackage-server-wmi-class) class [GetSequence](../reference/osd/getsequence-method-in-class-sms_tasksequencepackage) method. GetSequence returns an [SMS_TaskSequence](../reference/osd/sms_tasksequence-server-wmi-class) object that you can change and then put back in the package by using the [SetSequence](../reference/osd/setsequence-method-in-class-sms_tasksequencepackage) method. For an example of using SetSequence, see [How to Create an Operating System Deployment Task Sequence Package](how-to-create-an-operating-system-deployment-task-sequence-package).
 

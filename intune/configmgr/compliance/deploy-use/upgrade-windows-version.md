@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Upgrade Windows devices to a different version - Configuration Manager | Microsoft Learn
+description: Use Configuration Manager to automatically upgrade Windows 11 and Windows 10 devices to a different Windows edition.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/compliance/deploy-use/upgrade-windows-version
+platformId: 768668bc-a356-ef38-cce7-f9a889a6e992
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -15,39 +18,27 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: Use Configuration Manager to automatically upgrade Windows 11 and Windows 10 devices to a different Windows edition.
-ms.date: 2023-09-15T00:00:00.0000000Z
+ms.date: 2023-09-15T00:00:00Z
 ms.subservice: compliance
 ms.topic: upgrade-and-migration-article
 ms.collection: tier3
-locale: en-us
 document_id: 1e835f3b-3591-b242-c7c3-2383a1702ded
 document_version_independent_id: 28b0c836-b4b4-5fe5-1507-7702615c61f9
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/compliance/deploy-use/upgrade-windows-version.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/compliance/deploy-use/upgrade-windows-version
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/compliance/deploy-use/upgrade-windows-version.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/19ec6774-09b8-473e-a17e-b17b518bbad7
-- https://authoring-docs-microsoft.poolparty.biz/devrel/e0ffb20c-01c6-407b-a9bd-29111652a1dc
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4c50f262-d533-4ba4-9d4a-08899ec3a3d1
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ade36b61-c646-4bd8-87ee-f3a843461962
-- https://authoring-docs-microsoft.poolparty.biz/devrel/3904bce4-d817-48cf-85fd-b6146fca83b7
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a8c83be-f1de-4e90-bde0-bd097999a60c
-platformId: 768668bc-a356-ef38-cce7-f9a889a6e992
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/compliance/deploy-use/upgrade-windows-version.md
 ---
 
-# Upgrade Windows devices to a different version - Configuration Manager | Microsoft Learn
+# Upgrade Windows devices to a different version - Configuration Manager
 
 *Applies to: Configuration Manager (current branch)*
 

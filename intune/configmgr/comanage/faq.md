@@ -1,15 +1,16 @@
 ---
-layout: FAQ
 title: FAQ for co-management - Configuration Manager | Microsoft Learn
+description: Frequently asked questions (FAQ) about co-management.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/comanage/faq
-summary: >
-  <p><em>Applies to: Configuration Manager (current branch)</em></p>
-
-  <p>This article answers your frequently asked questions about co-management.<!--9582670--> For more information, see <a href="overview">What is co-management?</a>.</p>
+platformId: ae32f74b-4c1e-2ad5-1b14-16d13371fec2
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: faq
+summary: "<p><em>Applies to: Configuration Manager (current branch)</em></p>\n<p>This article answers your frequently asked questions about co-management.<!--9582670--> For more information, see <a href=\"overview\">What is co-management?</a>.</p>"
+schema: FAQ
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -19,37 +20,24 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: Frequently asked questions (FAQ) about co-management.
-ms.date: 2022-01-26T00:00:00.0000000Z
+ms.date: 2022-01-26T00:00:00Z
 ms.topic: faq
 ms.subservice: co-management
-locale: en-us
 document_id: 80de3b43-0d8d-c2cf-36b7-812b47386e94
 document_version_independent_id: 19fee417-4124-a971-4bfc-bea219059dff
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/comanage/faq.yml
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: faq
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/comanage/faq
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/comanage/faq.yml
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4c50f262-d533-4ba4-9d4a-08899ec3a3d1
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a8c83be-f1de-4e90-bde0-bd097999a60c
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: ae32f74b-4c1e-2ad5-1b14-16d13371fec2
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/comanage/faq.yml
 ---
 
-# FAQ for co-management - Configuration Manager | Microsoft Learn
+# FAQ for co-management - Configuration Manager
 
 *Applies to: Configuration Manager (current branch)*
 

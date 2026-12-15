@@ -1,49 +1,42 @@
 ---
-layout: Conceptual
 title: App Configuration Policies for Microsoft Intune - Microsoft Intune | Microsoft Learn
+description: Learn how to use app configuration policies on an iOS/iPadOS or Android device in Microsoft Intune.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/app-management/configuration/overview
+platformId: c1e97b35-c229-fe19-4b3f-e64cc2fa9e60
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.collection:
 - M365-identity-device-management
 - FocusArea_Apps_Configure
 ms.subservice: apps
-description: Learn how to use app configuration policies on an iOS/iPadOS or Android device in Microsoft Intune.
-ms.date: 2026-04-23T00:00:00.0000000Z
+ms.date: 2026-04-23T00:00:00Z
 ms.topic: how-to
 ai-usage: ai-assisted
 ms.reviewer: bryanke
-locale: en-us
 document_id: 65b2a951-6dee-294f-cdca-6fa5618af847
 document_version_independent_id: 65b2a951-6dee-294f-cdca-6fa5618af847
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/app-management/configuration/overview.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: app-management/configuration/overview
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/app-management/configuration/overview.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/80beb97b-18aa-44f8-9420-8f2a4cd448eb
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8c09e0ef-0fde-4b6d-bf1b-b517e4db7f80
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: c1e97b35-c229-fe19-4b3f-e64cc2fa9e60
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/app-management/configuration/overview.md
 ---
 
-# App Configuration Policies for Microsoft Intune - Microsoft Intune | Microsoft Learn
+# App Configuration Policies for Microsoft Intune - Microsoft Intune
 
 App configuration policies can help you eliminate app setup problems by letting you assign configuration settings to a policy that is assigned to end-users before they run the app. The settings are then supplied automatically when the app is configured on the end-users device, and end-users don't need to take action. The configuration settings are unique for each app.
 

@@ -1,44 +1,38 @@
 ---
-layout: Conceptual
 title: Line-of-Business App Versioning in Intune - Microsoft Intune | Microsoft Learn
+description: Introduces how app versions are used in Intune when an app is added or updated.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/app-management/deployment/ref-lob-app-versioning
+platformId: c1f747e2-1772-2d36-f21e-7a99c3577105
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
-ms.collection:
-- M365-identity-device-management
+ms.collection: M365-identity-device-management
 ms.subservice: apps
-description: Introduces how app versions are used in Intune when an app is added or updated.
-ms.date: 2024-11-18T00:00:00.0000000Z
+ms.date: 2024-11-18T00:00:00Z
 ms.topic: reference
-locale: en-us
 document_id: 70304bdb-b0e6-1340-21af-7a18b719be45
 document_version_independent_id: 70304bdb-b0e6-1340-21af-7a18b719be45
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/app-management/deployment/ref-lob-app-versioning.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: app-management/deployment/ref-lob-app-versioning
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/app-management/deployment/ref-lob-app-versioning.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: c1f747e2-1772-2d36-f21e-7a99c3577105
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/app-management/deployment/ref-lob-app-versioning.md
 ---
 
-# Line-of-Business App Versioning in Intune - Microsoft Intune | Microsoft Learn
+# Line-of-Business App Versioning in Intune - Microsoft Intune
 
 When you add or update a line-of-business (LOB) app in Microsoft Intune, the version property of the app is extracted to detect and install the app on devices. The version value is stored in the **identityVersion** property of the LOB app entity. When the LOB app is updated, the Intune service compares the versions of the existing and updated app packages. If the versions are the same, the Intune service rejects the update.
 

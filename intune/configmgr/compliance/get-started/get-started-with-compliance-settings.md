@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Get started with compliance settings - Configuration Manager | Microsoft Learn
+description: Learn about core concepts and how compliance settings work
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/compliance/get-started/get-started-with-compliance-settings
+platformId: 3dee3798-ea6f-8152-6157-efcf392adf91
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -15,37 +18,27 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: Learn about core concepts and how compliance settings work
-ms.date: 2022-01-04T00:00:00.0000000Z
+ms.date: 2022-01-04T00:00:00Z
 ms.subservice: compliance
 ms.topic: get-started
 ms.collection: tier3
-locale: en-us
 document_id: 417aa1d0-f01f-e528-790d-de3a3d21a88e
 document_version_independent_id: 9958ab1a-e7a1-7c68-1c4f-08e0699bebd2
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/compliance/get-started/get-started-with-compliance-settings.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/compliance/get-started/get-started-with-compliance-settings
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/compliance/get-started/get-started-with-compliance-settings.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4c50f262-d533-4ba4-9d4a-08899ec3a3d1
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a8c83be-f1de-4e90-bde0-bd097999a60c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: 3dee3798-ea6f-8152-6157-efcf392adf91
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/compliance/get-started/get-started-with-compliance-settings.md
 ---
 
-# Get started with compliance settings - Configuration Manager | Microsoft Learn
+# Get started with compliance settings - Configuration Manager
 
 *Applies to: Configuration Manager (current branch)*
 

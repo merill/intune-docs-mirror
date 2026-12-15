@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Test database update - Configuration Manager | Microsoft Learn
+description: Test upgrade the site database when installing updates for Configuration Manager.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/core/servers/manage/test-database-upgrade
+platformId: 021d8323-62de-a836-fe7e-59176332bd39
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -15,35 +18,27 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: Test upgrade the site database when installing updates for Configuration Manager.
-ms.date: 2022-02-16T00:00:00.0000000Z
+ms.date: 2022-02-16T00:00:00Z
 ms.subservice: core-infra
 ms.topic: how-to
 ms.collection: tier3
-locale: en-us
 document_id: cdfbb8bf-e68c-201a-2973-b3f85c329845
 document_version_independent_id: df82b414-e376-7c0b-4d6c-fdbe69f48194
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/core/servers/manage/test-database-upgrade.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/core/servers/manage/test-database-upgrade
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/core/servers/manage/test-database-upgrade.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4c50f262-d533-4ba4-9d4a-08899ec3a3d1
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a8c83be-f1de-4e90-bde0-bd097999a60c
-platformId: 021d8323-62de-a836-fe7e-59176332bd39
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/core/servers/manage/test-database-upgrade.md
 ---
 
-# Test database update - Configuration Manager | Microsoft Learn
+# Test database update - Configuration Manager
 
 *Applies to: Configuration Manager (current branch)*
 

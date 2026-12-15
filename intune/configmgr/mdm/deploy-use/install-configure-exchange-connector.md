@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Install the Exchange connector - Configuration Manager | Microsoft Learn
+description: Install and configure the Exchange connector for Configuration Manager to manage mobile devices via ActiveSync.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/mdm/deploy-use/install-configure-exchange-connector
+platformId: 5fc6d5e9-3e4f-0fb4-263d-857a24535b92
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -15,37 +18,27 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: Install and configure the Exchange connector for Configuration Manager to manage mobile devices via ActiveSync.
-ms.date: 2019-12-31T00:00:00.0000000Z
+ms.date: 2019-12-31T00:00:00Z
 ms.subservice: mdm
 ms.topic: install-set-up-deploy
 ms.collection: tier3
-locale: en-us
 document_id: 823121f8-69af-29c0-e734-a32880be9084
 document_version_independent_id: 3a25bec4-bf65-9eac-8e21-e2990613cf31
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/mdm/deploy-use/install-configure-exchange-connector.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/mdm/deploy-use/install-configure-exchange-connector
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/mdm/deploy-use/install-configure-exchange-connector.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0b654e73-5728-4af3-8c2e-17bfbf4c9f23
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4c50f262-d533-4ba4-9d4a-08899ec3a3d1
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/11529658-843a-40bd-b2f8-5eed118be619
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a8c83be-f1de-4e90-bde0-bd097999a60c
-platformId: 5fc6d5e9-3e4f-0fb4-263d-857a24535b92
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/mdm/deploy-use/install-configure-exchange-connector.md
 ---
 
-# Install the Exchange connector - Configuration Manager | Microsoft Learn
+# Install the Exchange connector - Configuration Manager
 
 *Applies to: Configuration Manager (current branch)*
 

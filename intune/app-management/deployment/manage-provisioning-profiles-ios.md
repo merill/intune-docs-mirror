@@ -1,45 +1,40 @@
 ---
-layout: Conceptual
 title: iOS/iPadOS App Provisioning Profiles in Microsoft Intune - Microsoft Intune | Microsoft Learn
+description: Intune gives you the tools to proactively assign a new provisioning profile to devices that have apps that are nearing expiry.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/app-management/deployment/manage-provisioning-profiles-ios
+platformId: c149508f-6202-2524-5645-83491887ba4b
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: beflamm
 ms.author: beflamm
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.collection:
 - M365-identity-device-management
 - iOS/iPadOS
 ms.subservice: apps
-description: Intune gives you the tools to proactively assign a new provisioning profile to devices that have apps that are nearing expiry.
-ms.date: 2025-01-06T00:00:00.0000000Z
+ms.date: 2025-01-06T00:00:00Z
 ms.topic: how-to
-locale: en-us
 document_id: 4568d87b-4966-276e-6b35-5d404c8e57a5
 document_version_independent_id: 4568d87b-4966-276e-6b35-5d404c8e57a5
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/app-management/deployment/manage-provisioning-profiles-ios.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: app-management/deployment/manage-provisioning-profiles-ios
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/app-management/deployment/manage-provisioning-profiles-ios.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: c149508f-6202-2524-5645-83491887ba4b
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/app-management/deployment/manage-provisioning-profiles-ios.md
 ---
 
-# iOS/iPadOS App Provisioning Profiles in Microsoft Intune - Microsoft Intune | Microsoft Learn
+# iOS/iPadOS App Provisioning Profiles in Microsoft Intune - Microsoft Intune
 
 ## Introduction
 

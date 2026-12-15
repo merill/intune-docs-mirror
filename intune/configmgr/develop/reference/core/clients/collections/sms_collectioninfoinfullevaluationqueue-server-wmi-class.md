@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: SMS_CollectionInfoInFullEvaluationQueue class - Configuration Manager | Microsoft Learn
+description: Show collection info from full evaluation queue.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/develop/reference/core/clients/collections/sms_collectioninfoinfullevaluationqueue-server-wmi-class
+platformId: 2bd216c0-1e0c-91c0-c4eb-b5be2bb94a30
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -15,37 +18,27 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: Show collection info from full evaluation queue.
-ms.date: 2020-11-30T00:00:00.0000000Z
+ms.date: 2020-11-30T00:00:00Z
 ms.subservice: sdk
 ms.topic: reference
 ms.collection: tier3
-locale: en-us
 document_id: 42f4845b-507f-470e-474b-5b56189003a1
 document_version_independent_id: 7782dd55-157c-56df-c1a0-f676d6dd9d47
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/develop/reference/core/clients/collections/sms_collectioninfoinfullevaluationqueue-server-wmi-class.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/develop/reference/core/clients/collections/sms_collectioninfoinfullevaluationqueue-server-wmi-class
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/develop/reference/core/clients/collections/sms_collectioninfoinfullevaluationqueue-server-wmi-class.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4c50f262-d533-4ba4-9d4a-08899ec3a3d1
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a8c83be-f1de-4e90-bde0-bd097999a60c
-platformId: 2bd216c0-1e0c-91c0-c4eb-b5be2bb94a30
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/develop/reference/core/clients/collections/sms_collectioninfoinfullevaluationqueue-server-wmi-class.md
 ---
 
-# SMS_CollectionInfoInFullEvaluationQueue class - Configuration Manager | Microsoft Learn
+# SMS_CollectionInfoInFullEvaluationQueue class - Configuration Manager
 
 Starting in version 2010, the `SMS_CollectionInfoInFullEvaluationQueue` WMI class is an SMS Provider server class in Configuration Manager. It represents a collection of resources related logically by rules along with collection information.
 

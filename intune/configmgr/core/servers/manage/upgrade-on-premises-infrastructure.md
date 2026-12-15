@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Upgrade on-premises infrastructure - Configuration Manager | Microsoft Learn
+description: Learn how to upgrade infrastructure, such as SQL Server and the OS of site systems.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/core/servers/manage/upgrade-on-premises-infrastructure
+platformId: 384adcab-06b9-4469-caca-5875520f1c51
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -15,39 +18,27 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: Learn how to upgrade infrastructure, such as SQL Server and the OS of site systems.
-ms.date: 2025-12-08T00:00:00.0000000Z
+ms.date: 2025-12-08T00:00:00Z
 ms.subservice: core-infra
 ms.topic: upgrade-and-migration-article
 ms.collection: tier3
-locale: en-us
 document_id: d966b168-c00d-bdd5-0839-ec95bebbac43
 document_version_independent_id: 7ef0960d-3f56-8534-7e98-34fa47f0cd7c
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/core/servers/manage/upgrade-on-premises-infrastructure.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/core/servers/manage/upgrade-on-premises-infrastructure
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/core/servers/manage/upgrade-on-premises-infrastructure.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4c50f262-d533-4ba4-9d4a-08899ec3a3d1
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cbe4ca68-43ac-4375-aba5-5945a6394c20
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a8c83be-f1de-4e90-bde0-bd097999a60c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/ced846cc-6a3c-4c8f-9dfb-3de0e90e2742
-platformId: 384adcab-06b9-4469-caca-5875520f1c51
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/core/servers/manage/upgrade-on-premises-infrastructure.md
 ---
 
-# Upgrade on-premises infrastructure - Configuration Manager | Microsoft Learn
+# Upgrade on-premises infrastructure - Configuration Manager
 
 *Applies to: Configuration Manager (current branch)*
 

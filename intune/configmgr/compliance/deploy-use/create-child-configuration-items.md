@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Create child configuration items - Configuration Manager | Microsoft Learn
+description: Create child configuration items in Configuration Manager.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/compliance/deploy-use/create-child-configuration-items
+platformId: 4141f93d-5c72-34b3-a60f-d9fb084193f7
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -15,35 +18,27 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: Create child configuration items in Configuration Manager.
-ms.date: 2019-05-07T00:00:00.0000000Z
+ms.date: 2019-05-07T00:00:00Z
 ms.subservice: compliance
 ms.topic: how-to
 ms.collection: tier3
-locale: en-us
 document_id: d79b60de-08cd-97ae-c1e1-739ee0848ed9
 document_version_independent_id: 3669ac41-09a9-7aab-687c-b1813a47138d
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/compliance/deploy-use/create-child-configuration-items.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/compliance/deploy-use/create-child-configuration-items
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/compliance/deploy-use/create-child-configuration-items.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4c50f262-d533-4ba4-9d4a-08899ec3a3d1
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a8c83be-f1de-4e90-bde0-bd097999a60c
-platformId: 4141f93d-5c72-34b3-a60f-d9fb084193f7
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/compliance/deploy-use/create-child-configuration-items.md
 ---
 
-# Create child configuration items - Configuration Manager | Microsoft Learn
+# Create child configuration items - Configuration Manager
 
 *Applies to: Configuration Manager (current branch)*
 

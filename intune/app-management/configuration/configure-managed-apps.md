@@ -1,46 +1,38 @@
 ---
-layout: Conceptual
 title: Configuration Policies for Intune App SDK Managed Apps - Microsoft Intune | Microsoft Learn
+description: Learn how to configure policies for Intune App SDK managed apps.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/app-management/configuration/configure-managed-apps
+platformId: af7d8df3-1713-41ee-c314-85bb205ec42c
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: c-demello
 ms.author: cdemello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
-ms.collection:
-- M365-identity-device-management
+ms.collection: M365-identity-device-management
 ms.subservice: apps
-description: Learn how to configure policies for Intune App SDK managed apps.
-ms.date: 2025-04-28T00:00:00.0000000Z
+ms.date: 2025-04-28T00:00:00Z
 ms.topic: how-to
-locale: en-us
 document_id: 46ae5a17-d9a2-8b50-4b93-5c8ef9ce544a
 document_version_independent_id: 46ae5a17-d9a2-8b50-4b93-5c8ef9ce544a
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/app-management/configuration/configure-managed-apps.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: app-management/configuration/configure-managed-apps
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/app-management/configuration/configure-managed-apps.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/80beb97b-18aa-44f8-9420-8f2a4cd448eb
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8c09e0ef-0fde-4b6d-bf1b-b517e4db7f80
-platformId: af7d8df3-1713-41ee-c314-85bb205ec42c
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/app-management/configuration/configure-managed-apps.md
 ---
 
-# Configuration Policies for Intune App SDK Managed Apps - Microsoft Intune | Microsoft Learn
+# Configuration Policies for Intune App SDK Managed Apps - Microsoft Intune
 
 The Intune App Software Development Kit (SDK) supports app configuration delivery through the mobile app management (MAM) channel. Within the Intune admin center, the MAM channel is referred to as a Managed Apps app configuration policy. The MAM channel is different than the mobile device management (MDM) OS platform channels that are offered when a device is enrolled.
 

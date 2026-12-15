@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Create PFX certificate profiles - Configuration Manager | Microsoft Learn
+description: Learn how to use PFX files in Configuration Manager to generate user-specific certificates that support encrypted data exchange.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/mdm/deploy-use/create-pfx-certificate-profiles
+platformId: afa1ca6a-d335-8d00-1146-a6542da28b31
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -15,35 +18,27 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: Learn how to use PFX files in Configuration Manager to generate user-specific certificates that support encrypted data exchange.
-ms.date: 2019-11-29T00:00:00.0000000Z
+ms.date: 2019-11-29T00:00:00Z
 ms.subservice: protect
 ms.topic: how-to
 ms.collection: tier3
-locale: en-us
 document_id: b1d6a983-4fd7-e590-4ee4-eab195c10073
 document_version_independent_id: cab2da4d-f936-2318-a511-1d68caa16f47
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/mdm/deploy-use/create-pfx-certificate-profiles.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/mdm/deploy-use/create-pfx-certificate-profiles
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/mdm/deploy-use/create-pfx-certificate-profiles.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4c50f262-d533-4ba4-9d4a-08899ec3a3d1
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a8c83be-f1de-4e90-bde0-bd097999a60c
-platformId: afa1ca6a-d335-8d00-1146-a6542da28b31
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/mdm/deploy-use/create-pfx-certificate-profiles.md
 ---
 
-# Create PFX certificate profiles - Configuration Manager | Microsoft Learn
+# Create PFX certificate profiles - Configuration Manager
 
 *Applies to: Configuration Manager (current branch)*
 

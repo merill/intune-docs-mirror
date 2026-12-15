@@ -1,45 +1,40 @@
 ---
-layout: Conceptual
 title: Add and Assign an App - Microsoft Intune | Microsoft Learn
+description: Learn how to add and assign apps to user groups in Microsoft Intune. Ensure your workforce has access to the apps they need.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/app-management/deployment/quickstart-add-assign
+platformId: 1fca3389-37ea-8fa7-bc1a-75a584cbb6f3
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: nicolezhao-msftdocs
 ms.author: nicolezhao
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.collection:
 - M365-identity-device-management
 - FocusArea_Apps_Add
 ms.subservice: apps
-description: Learn how to add and assign apps to user groups in Microsoft Intune. Ensure your workforce has access to the apps they need.
-ms.date: 2026-01-20T00:00:00.0000000Z
+ms.date: 2026-01-20T00:00:00Z
 ms.topic: how-to
-locale: en-us
 document_id: d0e5e51e-6cc5-7455-b57f-34a059ad493a
 document_version_independent_id: d0e5e51e-6cc5-7455-b57f-34a059ad493a
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/app-management/deployment/quickstart-add-assign.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: app-management/deployment/quickstart-add-assign
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/app-management/deployment/quickstart-add-assign.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: 1fca3389-37ea-8fa7-bc1a-75a584cbb6f3
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/app-management/deployment/quickstart-add-assign.md
 ---
 
-# Add and Assign an App - Microsoft Intune | Microsoft Learn
+# Add and Assign an App - Microsoft Intune
 
 In this article, you use Intune to add and assign an app to your company's workforce. The goal is to assign apps that users need to do their work. For example, you can assign Microsoft 365 Apps so users can read email, and create and edit documents and spreadsheets.
 

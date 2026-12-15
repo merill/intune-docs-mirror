@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Community hub and GitHub - Configuration Manager | Microsoft Learn
+description: Enable and use Community hub in Configuration Manager
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/core/servers/manage/community-hub
+platformId: f99528f0-fc28-6cf6-96b6-6cada682f3b0
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -15,40 +18,28 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: Enable and use Community hub in Configuration Manager
-ms.date: 2022-06-20T00:00:00.0000000Z
+ms.date: 2022-06-20T00:00:00Z
 ms.subservice: other
 ms.topic: article
 ms.collection: tier3
 ms.custom: sfi-image-nochange
-locale: en-us
 document_id: 6fac7d23-fe47-b861-656a-8fedddf87246
 document_version_independent_id: 0bb21e00-8a0c-cdb1-2f0c-1f0e5a738a1b
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/core/servers/manage/community-hub.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/core/servers/manage/community-hub
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/core/servers/manage/community-hub.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4c50f262-d533-4ba4-9d4a-08899ec3a3d1
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9bdc1705-9b40-49d6-8377-caa0b71fda66
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/12ed19f9-ebdf-4c8a-8bcd-7a681836774d
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a8c83be-f1de-4e90-bde0-bd097999a60c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/686ed158-d915-41e9-9760-efa46ba88f6d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3a764584-4f97-452b-8f1d-36f19b12f6ae
-platformId: f99528f0-fc28-6cf6-96b6-6cada682f3b0
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/core/servers/manage/community-hub.md
 ---
 
-# Community hub and GitHub - Configuration Manager | Microsoft Learn
+# Community hub and GitHub - Configuration Manager
 
 *Applies to: Configuration Manager (current branch)*
 

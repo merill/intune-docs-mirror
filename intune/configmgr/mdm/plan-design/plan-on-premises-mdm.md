@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Plan on-premises MDM - Configuration Manager | Microsoft Learn
+description: Plan for on-premises mobile device management to manage mobile devices in Configuration Manager
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/mdm/plan-design/plan-on-premises-mdm
+platformId: 2679e7ef-bbe6-99c9-9e60-62e02c59aa10
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -15,37 +18,27 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: Plan for on-premises mobile device management to manage mobile devices in Configuration Manager
-ms.date: 2020-01-09T00:00:00.0000000Z
+ms.date: 2020-01-09T00:00:00Z
 ms.subservice: mdm
 ms.topic: article
 ms.collection: tier3
-locale: en-us
 document_id: 947c7037-6d4f-2676-3215-0cfb3612c72e
 document_version_independent_id: ca70eaad-4909-ea1f-520a-f1068e981dc1
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/mdm/plan-design/plan-on-premises-mdm.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/mdm/plan-design/plan-on-premises-mdm
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/mdm/plan-design/plan-on-premises-mdm.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4c50f262-d533-4ba4-9d4a-08899ec3a3d1
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a8c83be-f1de-4e90-bde0-bd097999a60c
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: 2679e7ef-bbe6-99c9-9e60-62e02c59aa10
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/mdm/plan-design/plan-on-premises-mdm.md
 ---
 
-# Plan on-premises MDM - Configuration Manager | Microsoft Learn
+# Plan on-premises MDM - Configuration Manager
 
 *Applies to: Configuration Manager (current branch)*
 

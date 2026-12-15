@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Create an Object by Using Managed Code - Configuration Manager | Microsoft Learn
+description: Learn how to create a configuration manager object by using managed code, with included examples and links.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/develop/core/understand/how-to-create-a-configuration-manager-object-by-using-managed-code
+platformId: 0d465e3e-7c48-3e81-d038-814335411aec
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -15,35 +18,27 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-ms.date: 2016-09-20T00:00:00.0000000Z
+ms.date: 2016-09-20T00:00:00Z
 ms.subservice: sdk
 ms.topic: how-to
 ms.collection: tier3
-description: Learn how to create a configuration manager object by using managed code, with included examples and links.
-locale: en-us
 document_id: 705c2832-04ed-8bb4-b8e5-46adbc12072b
 document_version_independent_id: f368e08a-c6b4-7791-3247-1cc483f70b28
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/develop/core/understand/how-to-create-a-configuration-manager-object-by-using-managed-code.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/develop/core/understand/how-to-create-a-configuration-manager-object-by-using-managed-code
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/develop/core/understand/how-to-create-a-configuration-manager-object-by-using-managed-code.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4c50f262-d533-4ba4-9d4a-08899ec3a3d1
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a8c83be-f1de-4e90-bde0-bd097999a60c
-platformId: 0d465e3e-7c48-3e81-d038-814335411aec
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/develop/core/understand/how-to-create-a-configuration-manager-object-by-using-managed-code.md
 ---
 
-# Create an Object by Using Managed Code - Configuration Manager | Microsoft Learn
+# Create an Object by Using Managed Code - Configuration Manager
 
 To create a Configuration Manager object by using the managed SMS Provider, use *WqlConnectionManager.CreateInstance* method. The [ConnectionManagerBase.CreateInstance](/en-us/previous-versions/system-center/developer/cc146180%28v=msdn.10%29) method takes the required object type as a string parameter and returns an [IResultObject](/en-us/previous-versions/system-center/developer/cc147376%28v=msdn.10%29) object that is used to populate the new object. The [IResultObject.Put](/en-us/previous-versions/system-center/developer/cc146500%28v=msdn.10%29) method must be called to submit the object to the SMS Provider.
 

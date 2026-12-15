@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Which branch should I use - Configuration Manager | Microsoft Learn
+description: Learn the differences between available branches of Configuration Manager.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/core/understand/which-branch-should-i-use
+platformId: 03701fc8-6ec5-edc6-be45-7a58d0b02319
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -15,37 +18,27 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: Learn the differences between available branches of Configuration Manager.
-ms.date: 2019-11-29T00:00:00.0000000Z
+ms.date: 2019-11-29T00:00:00Z
 ms.subservice: core-infra
 ms.topic: article
 ms.collection: tier3
-locale: en-us
 document_id: 1bb99ed5-cf3a-2d1b-88d4-f33ab81617dc
 document_version_independent_id: 7c47f406-1f19-b583-e3d4-5ac4ba3d5cef
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/core/understand/which-branch-should-i-use.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/core/understand/which-branch-should-i-use
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/core/understand/which-branch-should-i-use.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4c50f262-d533-4ba4-9d4a-08899ec3a3d1
-- https://authoring-docs-microsoft.poolparty.biz/devrel/aa9d0281-4c35-44bb-8c75-a0920bde2014
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a8c83be-f1de-4e90-bde0-bd097999a60c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/c7449412-70b0-48ea-831f-3b132eafb97e
-platformId: 03701fc8-6ec5-edc6-be45-7a58d0b02319
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/core/understand/which-branch-should-i-use.md
 ---
 
-# Which branch should I use - Configuration Manager | Microsoft Learn
+# Which branch should I use - Configuration Manager
 
 *Applies to: Configuration Manager (current branch & technical preview branch) & System Center Configuration Manager (long-term servicing branch)*
 

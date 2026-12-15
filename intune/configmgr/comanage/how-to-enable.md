@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Enable co-management - Configuration Manager | Microsoft Learn
+description: Quickly enable co-management in Configuration Manager to gain immediate value.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/comanage/how-to-enable
+platformId: 3067395e-0c5f-c5ca-1579-19fd98bc4776
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -15,39 +18,27 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: Quickly enable co-management in Configuration Manager to gain immediate value.
-ms.date: 2025-08-29T00:00:00.0000000Z
+ms.date: 2025-08-29T00:00:00Z
 ms.subservice: co-management
 ms.topic: how-to
 ms.collection: tier3
-locale: en-us
 document_id: 96f4b08d-966b-c023-b9df-cee774b1d4de
 document_version_independent_id: 16bb8aae-2f24-0c77-f1c8-b59e93353174
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/comanage/how-to-enable.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/comanage/how-to-enable
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/comanage/how-to-enable.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4c50f262-d533-4ba4-9d4a-08899ec3a3d1
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a8c83be-f1de-4e90-bde0-bd097999a60c
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-platformId: 3067395e-0c5f-c5ca-1579-19fd98bc4776
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/comanage/how-to-enable.md
 ---
 
-# Enable co-management - Configuration Manager | Microsoft Learn
+# Enable co-management - Configuration Manager
 
 When you enable co-management, you can gain immediate value. Then once you're ready, you can start transitioning workloads as needed and if desired in your environment.
 

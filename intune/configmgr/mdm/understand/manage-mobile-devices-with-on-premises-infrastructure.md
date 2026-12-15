@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: On-premises MDM - Configuration Manager | Microsoft Learn
+description: Learn about on-premises mobile device management (MDM) in Configuration Manager
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/mdm/understand/manage-mobile-devices-with-on-premises-infrastructure
+platformId: 1b773ac3-ef4f-235f-b6ea-09159f75e1f4
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -15,37 +18,27 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: Learn about on-premises mobile device management (MDM) in Configuration Manager
-ms.date: 2021-12-01T00:00:00.0000000Z
+ms.date: 2021-12-01T00:00:00Z
 ms.subservice: mdm
 ms.topic: article
 ms.collection: tier3
-locale: en-us
 document_id: b770bda3-426d-60f9-4fdf-b63223c62d8a
 document_version_independent_id: 9b6c2f4b-278f-f980-9625-c6b3cd9088b0
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/mdm/understand/manage-mobile-devices-with-on-premises-infrastructure.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/mdm/understand/manage-mobile-devices-with-on-premises-infrastructure
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/mdm/understand/manage-mobile-devices-with-on-premises-infrastructure.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4c50f262-d533-4ba4-9d4a-08899ec3a3d1
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a8c83be-f1de-4e90-bde0-bd097999a60c
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: 1b773ac3-ef4f-235f-b6ea-09159f75e1f4
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/mdm/understand/manage-mobile-devices-with-on-premises-infrastructure.md
 ---
 
-# On-premises MDM - Configuration Manager | Microsoft Learn
+# On-premises MDM - Configuration Manager
 
 *Applies to: Configuration Manager (current branch)*
 

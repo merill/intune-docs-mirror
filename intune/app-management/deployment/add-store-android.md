@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Add Android Store Apps to Microsoft Intune - Microsoft Intune | Microsoft Learn
+description: Learn how to add Android store apps from the Google Play store to Microsoft Intune.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/app-management/deployment/add-store-android
+platformId: a2dbaba9-da88-572d-ee1b-e5b6cbda83b3
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: abigail-stein2
 ms.author: abigailstein
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.collection:
@@ -13,34 +16,26 @@ ms.collection:
 - Android
 - FocusArea_Apps_Store
 ms.subservice: apps
-description: Learn how to add Android store apps from the Google Play store to Microsoft Intune.
-ms.date: 2025-01-06T00:00:00.0000000Z
+ms.date: 2025-01-06T00:00:00Z
 ms.topic: how-to
-locale: en-us
 document_id: d069e8c7-706c-2809-bdfb-3a0675b59e1e
 document_version_independent_id: d069e8c7-706c-2809-bdfb-3a0675b59e1e
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/app-management/deployment/add-store-android.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: app-management/deployment/add-store-android
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/app-management/deployment/add-store-android.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: a2dbaba9-da88-572d-ee1b-e5b6cbda83b3
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/app-management/deployment/add-store-android.md
 ---
 
-# Add Android Store Apps to Microsoft Intune - Microsoft Intune | Microsoft Learn
+# Add Android Store Apps to Microsoft Intune - Microsoft Intune
 
 Before you assign an app to a device or a group of users, you must first add the app to Microsoft Intune.
 

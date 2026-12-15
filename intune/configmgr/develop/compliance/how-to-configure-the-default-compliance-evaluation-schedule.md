@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Configure the Default Compliance Evaluation Schedule - Configuration Manager | Microsoft Learn
+description: In Configuration Manager, the site control file maintains configuration for the configuration of the site.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/develop/compliance/how-to-configure-the-default-compliance-evaluation-schedule
+platformId: d33db3d6-9ebe-ba4b-aba9-ea3bb9480e87
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -15,35 +18,27 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: In Configuration Manager, the site control file maintains configuration for the configuration of the site.
-ms.date: 2016-09-20T00:00:00.0000000Z
+ms.date: 2016-09-20T00:00:00Z
 ms.subservice: sdk
 ms.topic: how-to
 ms.collection: tier3
-locale: en-us
 document_id: e63f6bc2-3463-ee74-de8b-86041947ad61
 document_version_independent_id: 44f1ef66-369d-fd64-da0c-519bfc9fde3c
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/develop/compliance/how-to-configure-the-default-compliance-evaluation-schedule.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/develop/compliance/how-to-configure-the-default-compliance-evaluation-schedule
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/develop/compliance/how-to-configure-the-default-compliance-evaluation-schedule.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4c50f262-d533-4ba4-9d4a-08899ec3a3d1
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a8c83be-f1de-4e90-bde0-bd097999a60c
-platformId: d33db3d6-9ebe-ba4b-aba9-ea3bb9480e87
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/develop/compliance/how-to-configure-the-default-compliance-evaluation-schedule.md
 ---
 
-# Configure the Default Compliance Evaluation Schedule - Configuration Manager | Microsoft Learn
+# Configure the Default Compliance Evaluation Schedule - Configuration Manager
 
 In Configuration Manager, the site control file maintains configuration for the configuration of the site. These code samples query for the specific site control file item Configuration Management Agent, and change the EvaluationSchedule value to set the client agent evaluation schedule.
 

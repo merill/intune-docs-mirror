@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Handle Synchronous Errors by Using Managed Code - Configuration Manager | Microsoft Learn
+description: To handle a Configuration Manager error raised in a synchronous query, catch the SmsQueryException exception.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/develop/core/understand/how-to-handle-configuration-manager-synchronous-errors-by-using-managed-code
+platformId: d564c035-2f12-6557-07e1-13e3432c4cde
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -15,35 +18,27 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: To handle a Configuration Manager error raised in a synchronous query, catch the SmsQueryException exception.
-ms.date: 2016-09-20T00:00:00.0000000Z
+ms.date: 2016-09-20T00:00:00Z
 ms.subservice: sdk
 ms.topic: how-to
 ms.collection: tier3
-locale: en-us
 document_id: f17f6913-9b3e-6665-bbc3-9311b403a7c7
 document_version_independent_id: 0f159c68-0a4b-8432-139b-a181ee1457d7
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/develop/core/understand/how-to-handle-configuration-manager-synchronous-errors-by-using-managed-code.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/develop/core/understand/how-to-handle-configuration-manager-synchronous-errors-by-using-managed-code
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/develop/core/understand/how-to-handle-configuration-manager-synchronous-errors-by-using-managed-code.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4c50f262-d533-4ba4-9d4a-08899ec3a3d1
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a8c83be-f1de-4e90-bde0-bd097999a60c
-platformId: d564c035-2f12-6557-07e1-13e3432c4cde
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/develop/core/understand/how-to-handle-configuration-manager-synchronous-errors-by-using-managed-code.md
 ---
 
-# Handle Synchronous Errors by Using Managed Code - Configuration Manager | Microsoft Learn
+# Handle Synchronous Errors by Using Managed Code - Configuration Manager
 
 To handle a Configuration Manager error that is raised in a synchronous query, you catch the [SmsQueryException](/en-us/previous-versions/system-center/developer/cc147436%28v=msdn.10%29) exception. Because this exception is also caught by SMS\_Exception], you can catch it and the [SmsConnectionException](/en-us/previous-versions/system-center/developer/cc147431%28v=msdn.10%29) exception in the same catch block.
 

@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Manage Microsoft 365 (Office) for iOS and Android With Intune - Microsoft Intune | Microsoft Learn
+description: Use Intune app protection and configuration policies with Microsoft 365 (Office) for iOS and Android to ensure collaboration experiences are always accessed with safeguards in place.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/app-management/configuration/configure-microsoft-365-mobile
+platformId: 12cd454f-b333-131a-b19e-b021c7923b3c
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.collection:
@@ -14,39 +17,27 @@ ms.collection:
 - Android
 - FocusArea_Apps_SpecificApp
 ms.subservice: apps
-description: Use Intune app protection and configuration policies with Microsoft 365 (Office) for iOS and Android to ensure collaboration experiences are always accessed with safeguards in place.
-ms.date: 2025-06-12T00:00:00.0000000Z
+ms.date: 2025-06-12T00:00:00Z
 ms.topic: how-to
 ms.reviewer: beflamm
-locale: en-us
 document_id: d2cba981-8fe3-7a1d-d8ee-7c5261f166e8
 document_version_independent_id: d2cba981-8fe3-7a1d-d8ee-7c5261f166e8
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/app-management/configuration/configure-microsoft-365-mobile.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: app-management/configuration/configure-microsoft-365-mobile
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/app-management/configuration/configure-microsoft-365-mobile.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-- https://authoring-docs-microsoft.poolparty.biz/devrel/e93f3d5f-c77d-4365-a7fb-c9f2234416c7
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/62e8d07a-cc62-4934-b30b-e168a571e51d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: 12cd454f-b333-131a-b19e-b021c7923b3c
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/app-management/configuration/configure-microsoft-365-mobile.md
 ---
 
-# Manage Microsoft 365 (Office) for iOS and Android With Intune - Microsoft Intune | Microsoft Learn
+# Manage Microsoft 365 (Office) for iOS and Android With Intune - Microsoft Intune
 
 Microsoft 365 (Office) for iOS and Android delivers several key benefits including:
 

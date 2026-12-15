@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Manage & monitor phased deployments - Configuration Manager | Microsoft Learn
+description: Understand how to manage and monitor phased deployments for software in Configuration Manager.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/osd/deploy-use/manage-monitor-phased-deployments
+platformId: aaeeca2f-6f8a-ebf7-5c89-580e20f089ee
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -15,39 +18,27 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: Understand how to manage and monitor phased deployments for software in Configuration Manager.
-ms.date: 2020-08-21T00:00:00.0000000Z
+ms.date: 2020-08-21T00:00:00Z
 ms.subservice: osd
 ms.topic: how-to
 ms.collection: tier3
-locale: en-us
 document_id: 8492cdb5-f3ad-c159-a949-bc9098de5687
 document_version_independent_id: 7e5cff3d-0da0-1040-4fcf-61b63f272481
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/osd/deploy-use/manage-monitor-phased-deployments.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/osd/deploy-use/manage-monitor-phased-deployments
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/osd/deploy-use/manage-monitor-phased-deployments.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/6ab06385-661e-4214-8870-bbe4071c960d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/131ba09e-4280-4ae7-8622-1f9f1c0daad1
-platformId: aaeeca2f-6f8a-ebf7-5c89-580e20f089ee
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/osd/deploy-use/manage-monitor-phased-deployments.md
 ---
 
-# Manage & monitor phased deployments - Configuration Manager | Microsoft Learn
+# Manage & monitor phased deployments - Configuration Manager
 
 This article describes how to manage and monitor phased deployments. Management tasks include manually beginning the next phase, and suspend or resume a phase.
 

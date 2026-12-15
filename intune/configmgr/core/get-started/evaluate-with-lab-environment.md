@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Evaluate in a lab environment - Configuration Manager | Microsoft Learn
+description: Create a lab environment to evaluate Configuration Manager for use in your organization.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/core/get-started/evaluate-with-lab-environment
+platformId: 53a88437-aea4-a972-27f6-61e72050269a
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -15,35 +18,27 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: Create a lab environment to evaluate Configuration Manager for use in your organization.
-ms.date: 2017-02-28T00:00:00.0000000Z
+ms.date: 2017-02-28T00:00:00Z
 ms.subservice: core-infra
 ms.topic: article
 ms.collection: tier3
-locale: en-us
 document_id: f2711061-e6ed-1a6c-6f5d-c88bebed6ca1
 document_version_independent_id: 5a45e0c7-a947-2f9c-c9b2-f012ca2c5a87
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/core/get-started/evaluate-with-lab-environment.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/core/get-started/evaluate-with-lab-environment
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/core/get-started/evaluate-with-lab-environment.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4c50f262-d533-4ba4-9d4a-08899ec3a3d1
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a8c83be-f1de-4e90-bde0-bd097999a60c
-platformId: 53a88437-aea4-a972-27f6-61e72050269a
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/core/get-started/evaluate-with-lab-environment.md
 ---
 
-# Evaluate in a lab environment - Configuration Manager | Microsoft Learn
+# Evaluate in a lab environment - Configuration Manager
 
 *Applies to: Configuration Manager (current branch)*
 

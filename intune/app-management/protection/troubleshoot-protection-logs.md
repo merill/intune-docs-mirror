@@ -1,49 +1,39 @@
 ---
-layout: Conceptual
 title: Review App Protection Policy Logs - Microsoft Intune | Microsoft Learn
+description: This topic describes how to configure Intune app protection policy (APP) logs.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/app-management/protection/troubleshoot-protection-logs
+platformId: c130ede5-4ffa-a5a1-04bf-4bf7352bcaff
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: c-demello
 ms.author: cdemello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
-ms.collection:
-- M365-identity-device-management
+ms.collection: M365-identity-device-management
 ms.subservice: apps
-description: This topic describes how to configure Intune app protection policy (APP) logs.
-ms.date: 2025-10-23T00:00:00.0000000Z
+ms.date: 2025-10-23T00:00:00Z
 ms.topic: troubleshooting
 ms.reviewer: demerson
-locale: en-us
 document_id: c9d29c01-b318-374a-7565-98b806c798be
 document_version_independent_id: c9d29c01-b318-374a-7565-98b806c798be
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/app-management/protection/troubleshoot-protection-logs.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: app-management/protection/troubleshoot-protection-logs
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/app-management/protection/troubleshoot-protection-logs.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/7428317a-e6c2-4461-ad3e-8a8ad3608734
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://authoring-docs-microsoft.poolparty.biz/devrel/e4f59707-f107-48f2-8d75-0afd91868cd7
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: c130ede5-4ffa-a5a1-04bf-4bf7352bcaff
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/app-management/protection/troubleshoot-protection-logs.md
 ---
 
-# Review App Protection Policy Logs - Microsoft Intune | Microsoft Learn
+# Review App Protection Policy Logs - Microsoft Intune
 
 Learn about the settings you can review in the app protection logs. Access logs by enabling Intune Diagnostics on a mobile client.
 

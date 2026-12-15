@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Custom Action MOF Files - Configuration Manager | Microsoft Learn
+description: In Configuration Manager, operating system deployment actions are defined in the Managed Object Format (MOF) file.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/develop/osd/about-configuration-manager-custom-action-mof-files
+platformId: 0e991cd1-4d4a-02a4-4c77-8554535fb469
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -15,35 +18,27 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: In Configuration Manager, operating system deployment actions are defined in the Managed Object Format (MOF) file.
-ms.date: 2016-09-20T00:00:00.0000000Z
+ms.date: 2016-09-20T00:00:00Z
 ms.subservice: sdk
 ms.topic: concept-article
 ms.collection: tier3
-locale: en-us
 document_id: 60086cc6-42e9-c380-2c7c-804be5071911
 document_version_independent_id: 09024ebb-160f-c19a-171c-674789806469
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/develop/osd/about-configuration-manager-custom-action-mof-files.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/develop/osd/about-configuration-manager-custom-action-mof-files
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/develop/osd/about-configuration-manager-custom-action-mof-files.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4c50f262-d533-4ba4-9d4a-08899ec3a3d1
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a8c83be-f1de-4e90-bde0-bd097999a60c
-platformId: 0e991cd1-4d4a-02a4-4c77-8554535fb469
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/develop/osd/about-configuration-manager-custom-action-mof-files.md
 ---
 
-# Custom Action MOF Files - Configuration Manager | Microsoft Learn
+# Custom Action MOF Files - Configuration Manager
 
 In Configuration Manager, operating system deployment actions are defined in the Managed Object Format (MOF) file, %*ProgramFiles*%\Microsoft Configuration Manager\bin\i386\\_tasksequenceprovider.mof.
 

@@ -1,39 +1,34 @@
 ---
-layout: Landing
 title: App protection - Microsoft Intune | Microsoft Learn
+description: Create and manage app protection policies in Microsoft Intune to safeguard corporate data, control data transfer, and enforce conditional launch rules.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/app-management/protection/
+platformId: 0948273b-339c-c700-c182-1e6464be4d73
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: landing
 summary: Protect corporate data on managed and unmanaged devices with app protection policies, conditional launch rules, and data transfer controls.
+schema: Landing
 author: c-demello
 ms.author: cdemello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.subservice: apps
-description: Create and manage app protection policies in Microsoft Intune to safeguard corporate data, control data transfer, and enforce conditional launch rules.
 ms.topic: landing-page
-ms.date: 2026-04-30T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-04-30T00:00:00Z
 document_id: bf4b276a-d6fd-82cb-effb-3025431627d8
 document_version_independent_id: bf4b276a-d6fd-82cb-effb-3025431627d8
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/app-management/protection/index.yml
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: landing
 toc_rel: ../../toc.json
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: app-management/protection/index
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/app-management/protection/index.yml
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: 0948273b-339c-c700-c182-1e6464be4d73
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/app-management/protection/index.yml
 ---
 
 # App protection

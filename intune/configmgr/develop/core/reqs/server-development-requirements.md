@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Server Development Requirements - Configuration Manager | Microsoft Learn
+description: The SMS Provider and associated technologies can be programmed by using managed code, VBScript, C++, and other languages.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/develop/core/reqs/server-development-requirements
+platformId: 46122bec-8cb4-ae23-cc59-a0c1b73ff020
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -15,37 +18,27 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: The SMS Provider and associated technologies can be programmed by using managed code, VBScript, C++, and other languages.
-ms.date: 2016-09-20T00:00:00.0000000Z
+ms.date: 2016-09-20T00:00:00Z
 ms.subservice: sdk
 ms.topic: reference
 ms.collection: tier3
-locale: en-us
 document_id: a9b45a14-76e7-0d04-b781-f1161e0dbbfd
 document_version_independent_id: 5a7e8408-7e6e-b283-2d73-ce1095f9bb3c
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/develop/core/reqs/server-development-requirements.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/develop/core/reqs/server-development-requirements
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/develop/core/reqs/server-development-requirements.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4c50f262-d533-4ba4-9d4a-08899ec3a3d1
-- https://authoring-docs-microsoft.poolparty.biz/devrel/7696cda6-0510-47f6-8302-71bb5d2e28cf
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a8c83be-f1de-4e90-bde0-bd097999a60c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/69c76c32-967e-4c65-b89a-74cc527db725
-platformId: 46122bec-8cb4-ae23-cc59-a0c1b73ff020
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/develop/core/reqs/server-development-requirements.md
 ---
 
-# Server Development Requirements - Configuration Manager | Microsoft Learn
+# Server Development Requirements - Configuration Manager
 
 In Configuration Manager, the SMS Provider and associated technologies can be programmed by using the following programming languages.
 

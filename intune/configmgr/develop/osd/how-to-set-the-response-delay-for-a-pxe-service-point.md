@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Set the Response Delay for a PXE Service Point - Configuration Manager | Microsoft Learn
+description: In Configuration Manager, you set the operating system deployment PXE service point response delay by updating the ResponseDelay embedded property.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/develop/osd/how-to-set-the-response-delay-for-a-pxe-service-point
+platformId: ad709539-1baa-78e0-36d7-e7a76f55836d
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -15,35 +18,27 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-ms.date: 2016-09-20T00:00:00.0000000Z
+ms.date: 2016-09-20T00:00:00Z
 ms.subservice: sdk
 ms.topic: how-to
 ms.collection: tier3
-description: In Configuration Manager, you set the operating system deployment PXE service point response delay by updating the ResponseDelay embedded property.
-locale: en-us
 document_id: 3d980247-3723-ec44-5e93-1bc310f53003
 document_version_independent_id: da55b878-9488-fa67-1671-819788ff77e8
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/develop/osd/how-to-set-the-response-delay-for-a-pxe-service-point.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/develop/osd/how-to-set-the-response-delay-for-a-pxe-service-point
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/develop/osd/how-to-set-the-response-delay-for-a-pxe-service-point.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4c50f262-d533-4ba4-9d4a-08899ec3a3d1
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a8c83be-f1de-4e90-bde0-bd097999a60c
-platformId: ad709539-1baa-78e0-36d7-e7a76f55836d
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/develop/osd/how-to-set-the-response-delay-for-a-pxe-service-point.md
 ---
 
-# Set the Response Delay for a PXE Service Point - Configuration Manager | Microsoft Learn
+# Set the Response Delay for a PXE Service Point - Configuration Manager
 
 In Configuration Manager, you set the operating system deployment PXE service point response delay by updating the *ResponseDelay* embedded property. *ResponseDelay* specifies how long the delay should be for this PXE service point before it responds to computer requests when multiple PXE service points are used. By default, the Configuration Manager PXE service point will respond immediately to the network PXE requests.
 

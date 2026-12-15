@@ -1,46 +1,41 @@
 ---
-layout: Conceptual
 title: Manage Transferring Data Between iOS Apps - Microsoft Intune | Microsoft Learn
+description: Understand how to use mobile app management policies in Microsoft Intune to manage data transfers between apps.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/app-management/protection/manage-data-transfer-ios
+platformId: ae57cf3c-01a0-e5e5-6112-d278c9c94a98
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: c-demello
 ms.author: cdemello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.collection:
 - M365-identity-device-management
 - iOS/iPadOS
 ms.subservice: apps
-description: Understand how to use mobile app management policies in Microsoft Intune to manage data transfers between apps.
-ms.date: 2025-06-12T00:00:00.0000000Z
+ms.date: 2025-06-12T00:00:00Z
 ms.topic: how-to
 ms.reviewer: arnab
-locale: en-us
 document_id: afd6c938-3e23-33ee-d5a4-3cef4cd612c4
 document_version_independent_id: afd6c938-3e23-33ee-d5a4-3cef4cd612c4
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/app-management/protection/manage-data-transfer-ios.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: app-management/protection/manage-data-transfer-ios
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/app-management/protection/manage-data-transfer-ios.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: ae57cf3c-01a0-e5e5-6112-d278c9c94a98
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/app-management/protection/manage-data-transfer-ios.md
 ---
 
-# Manage Transferring Data Between iOS Apps - Microsoft Intune | Microsoft Learn
+# Manage Transferring Data Between iOS Apps - Microsoft Intune
 
 To help protect company data, restrict file transfers to only the apps that you manage. You can manage iOS apps in the following ways:
 
