@@ -1,49 +1,39 @@
 ---
-layout: Conceptual
 title: Intune Data Warehouse Application-Only Authentication - Microsoft Intune | Microsoft Learn
+description: This topic describes Data Warehouse application-only authentication for Microsoft Intune.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/developer/data-warehouse/configure-app-only-auth
+platformId: b1cd8ebf-009f-6f72-b6eb-6fb51161eda4
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
-ms.collection:
-- M365-identity-device-management
+ms.collection: M365-identity-device-management
 ms.reviewer: jamiesil
 ms.subservice: developer
-description: This topic describes Data Warehouse application-only authentication for Microsoft Intune.
-ms.date: 2024-11-18T00:00:00.0000000Z
+ms.date: 2024-11-18T00:00:00Z
 ms.topic: reference
-locale: en-us
 document_id: 66717635-bdf6-3cf9-8cab-b168150697ed
 document_version_independent_id: 66717635-bdf6-3cf9-8cab-b168150697ed
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/developer/data-warehouse/configure-app-only-auth.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: developer/data-warehouse/configure-app-only-auth
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/developer/data-warehouse/configure-app-only-auth.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-platformId: b1cd8ebf-009f-6f72-b6eb-6fb51161eda4
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/developer/data-warehouse/configure-app-only-auth.md
 ---
 
-# Intune Data Warehouse Application-Only Authentication - Microsoft Intune | Microsoft Learn
+# Intune Data Warehouse Application-Only Authentication - Microsoft Intune
 
 You can set up an application using Microsoft Entra ID and authenticate to the Intune Data Warehouse. This process is useful for websites, apps, and background processes where the application should not have access to user credentials. Using the following steps, you authorize your application with Microsoft Entra ID using OAuth 2.0.
 

@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Certificate profile prerequisites - Configuration Manager | Microsoft Learn
+description: Learn about certificate profiles in Configuration Manager and their external dependencies and dependencies in the product.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/protect/plan-design/prerequisites-for-certificate-profiles
+platformId: 7c84920e-cf26-b31b-56ac-f8b58ce1e485
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -15,39 +18,27 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: Learn about certificate profiles in Configuration Manager and their external dependencies and dependencies in the product.
-ms.date: 2022-03-29T00:00:00.0000000Z
+ms.date: 2022-03-29T00:00:00Z
 ms.subservice: protect
 ms.topic: article
 ms.collection: tier3
-locale: en-us
 document_id: 33226d87-6434-a82a-5e8d-75b1ad39be3d
 document_version_independent_id: 6d50eaa1-2698-4d12-203e-f8d43b6f5fec
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/protect/plan-design/prerequisites-for-certificate-profiles.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/protect/plan-design/prerequisites-for-certificate-profiles
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/protect/plan-design/prerequisites-for-certificate-profiles.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4c50f262-d533-4ba4-9d4a-08899ec3a3d1
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/37da4cc9-0cfc-42a9-ba5e-805706b01ef8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a8c83be-f1de-4e90-bde0-bd097999a60c
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3661fb96-d414-4a4e-b7ad-9370637790dd
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-platformId: 7c84920e-cf26-b31b-56ac-f8b58ce1e485
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/protect/plan-design/prerequisites-for-certificate-profiles.md
 ---
 
-# Certificate profile prerequisites - Configuration Manager | Microsoft Learn
+# Certificate profile prerequisites - Configuration Manager
 
 *Applies to: Configuration Manager (current branch)*
 

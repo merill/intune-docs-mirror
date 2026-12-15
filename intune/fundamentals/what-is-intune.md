@@ -1,44 +1,38 @@
 ---
-layout: Conceptual
 title: What is Microsoft Intune? - Microsoft Intune | Microsoft Learn
+description: Microsoft Intune is a cloud-based endpoint management service that secures and manages devices and apps. Learn what it does and how it works.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/fundamentals/what-is-intune
+platformId: 979357f8-416e-e109-9b92-bb71c5f0e9e8
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
-ms.collection:
-- M365-identity-device-management
+ms.collection: M365-identity-device-management
 ms.subservice: fundamentals
-description: Microsoft Intune is a cloud-based endpoint management service that secures and manages devices and apps. Learn what it does and how it works.
-ms.date: 2026-05-06T00:00:00.0000000Z
+ms.date: 2026-05-06T00:00:00Z
 ms.topic: overview
-locale: en-us
 document_id: a7291c37-5f62-9ccb-67d8-a93dd81ca5ff
 document_version_independent_id: a7291c37-5f62-9ccb-67d8-a93dd81ca5ff
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/fundamentals/what-is-intune.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: fundamentals/what-is-intune
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/fundamentals/what-is-intune.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: 979357f8-416e-e109-9b92-bb71c5f0e9e8
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/fundamentals/what-is-intune.md
 ---
 
-# What is Microsoft Intune? - Microsoft Intune | Microsoft Learn
+# What is Microsoft Intune? - Microsoft Intune
 
 Microsoft Intune is a cloud-based endpoint management service that secures and manages your organization's devices and apps. Use Intune to enroll, configure, secure, and update devices, deploy and protect apps, and control which users and devices can access organization resources.
 

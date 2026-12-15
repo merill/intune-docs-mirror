@@ -1,44 +1,37 @@
 ---
-layout: Conceptual
 title: Use the Microsoft Tunnel app for iOS - Microsoft Intune | Microsoft Learn
+description: Learn how to connect over VPN using Microsoft Tunnel for iOS.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/user-help/vpn/microsoft-tunnel-ios
+platformId: 106b93a2-d62e-f9eb-6afe-2c9538682b41
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: OluchiC
 ms.author: ochukwunyere
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.subservice: end-user
 ms.topic: end-user-help
-description: Learn how to connect over VPN using Microsoft Tunnel for iOS.
-ms.date: 2023-11-14T00:00:00.0000000Z
-locale: en-us
+ms.date: 2023-11-14T00:00:00Z
 document_id: b88843d8-8fd8-2b42-81ae-f234a9a57caf
 document_version_independent_id: b88843d8-8fd8-2b42-81ae-f234a9a57caf
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/user-help/vpn/microsoft-tunnel-ios.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: user-help/vpn/microsoft-tunnel-ios
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/user-help/vpn/microsoft-tunnel-ios.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-platformId: 106b93a2-d62e-f9eb-6afe-2c9538682b41
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/user-help/vpn/microsoft-tunnel-ios.md
 ---
 
-# Use the Microsoft Tunnel app for iOS - Microsoft Intune | Microsoft Learn
+# Use the Microsoft Tunnel app for iOS - Microsoft Intune
 
 Microsoft Tunnel uses Microsoft Defender for Endpoint as The Microsoft Tunnel client app on iOS.
 

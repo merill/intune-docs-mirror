@@ -1,48 +1,40 @@
 ---
-layout: Conceptual
 title: Connect to the Data Warehouse With Power BI - Microsoft Intune | Microsoft Learn
+description: You can download a file for use with Microsoft Power BI that allows you to load interactive, dynamically generated reports for your Microsoft Intune tenant.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/developer/data-warehouse/connect-power-bi
+platformId: 1dcf4b2a-e983-1300-b452-3b7a6b89fb95
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
-ms.collection:
-- M365-identity-device-management
+ms.collection: M365-identity-device-management
 ms.reviewer: jamiesil
 ms.subservice: developer
-description: You can download a file for use with Microsoft Power BI that allows you to load interactive, dynamically generated reports for your Microsoft Intune tenant.
-ms.date: 2026-03-31T00:00:00.0000000Z
+ms.date: 2026-03-31T00:00:00Z
 ms.topic: reference
 ai-usage: ai-assisted
-locale: en-us
 document_id: 4dc8ebc2-6eb5-ac5d-657a-ef9b861811bd
 document_version_independent_id: 4dc8ebc2-6eb5-ac5d-657a-ef9b861811bd
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/developer/data-warehouse/connect-power-bi.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: developer/data-warehouse/connect-power-bi
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/developer/data-warehouse/connect-power-bi.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d3197845-b4ce-44c6-a237-cd4be160e76c
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://authoring-docs-microsoft.poolparty.biz/devrel/aea905fb-0a9d-4d46-b30f-e9cbaf772d1b
-platformId: 1dcf4b2a-e983-1300-b452-3b7a6b89fb95
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/developer/data-warehouse/connect-power-bi.md
 ---
 
-# Connect to the Data Warehouse With Power BI - Microsoft Intune | Microsoft Learn
+# Connect to the Data Warehouse With Power BI - Microsoft Intune
 
 Important
 

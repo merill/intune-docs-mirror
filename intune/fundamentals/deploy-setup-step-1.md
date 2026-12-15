@@ -1,45 +1,40 @@
 ---
-layout: Conceptual
 title: Set up Intune - Microsoft Intune | Microsoft Learn
+description: Step 1 for deploying or setting up Intune. The starting point is to review supported configurations, sign up for the trial, configure the custom domain name, add users and groups to Intune, assign licenses to users, manage roles, grant admin permissions, and set the MDM authority.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/fundamentals/deploy-setup-step-1
+platformId: 34461f09-ec34-d838-6628-9192e0d53741
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.collection:
 - M365-identity-device-management
 - ContentFreshnessFY24
 ms.subservice: fundamentals
-description: Step 1 for deploying or setting up Intune. The starting point is to review supported configurations, sign up for the trial, configure the custom domain name, add users and groups to Intune, assign licenses to users, manage roles, grant admin permissions, and set the MDM authority.
-ms.date: 2026-03-18T00:00:00.0000000Z
+ms.date: 2026-03-18T00:00:00Z
 ms.topic: install-set-up-deploy
-locale: en-us
 document_id: 0aaa5473-a95d-7c23-296d-71970f4ca38c
 document_version_independent_id: 0aaa5473-a95d-7c23-296d-71970f4ca38c
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/fundamentals/deploy-setup-step-1.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: fundamentals/deploy-setup-step-1
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/fundamentals/deploy-setup-step-1.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: 34461f09-ec34-d838-6628-9192e0d53741
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/fundamentals/deploy-setup-step-1.md
 ---
 
-# Set up Intune - Microsoft Intune | Microsoft Learn
+# Set up Intune - Microsoft Intune
 
 The first step when deploying Microsoft Intune is to set up your Intune environment.
 

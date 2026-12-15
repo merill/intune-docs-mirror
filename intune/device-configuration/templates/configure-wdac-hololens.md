@@ -1,48 +1,38 @@
 ---
-layout: Conceptual
 title: Use Windows Defender Application Control on HoloLens 2 devices in Microsoft Intune - Microsoft Intune | Microsoft Learn
+description: Configure the Windows Defender Application Control (WDAC) CSP to allow or block apps from opening on HoloLens 2 devices in Microsoft Intune. Use PowerShell and a custom configuration profile.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/device-configuration/templates/configure-wdac-hololens
+platformId: ec7ec880-bd9e-1dad-7acb-7dbc64d9b259
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: nicolezhao-msftdocs
 ms.author: nicolezhao
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
-ms.collection:
-- M365-identity-device-management
+ms.collection: M365-identity-device-management
 ms.subservice: configuration
-description: Configure the Windows Defender Application Control (WDAC) CSP to allow or block apps from opening on HoloLens 2 devices in Microsoft Intune. Use PowerShell and a custom configuration profile.
-ms.date: 2024-06-06T00:00:00.0000000Z
+ms.date: 2024-06-06T00:00:00Z
 ms.topic: how-to
-locale: en-us
 document_id: 1b553cd1-995c-9a2b-ff57-3200b18f047f
 document_version_independent_id: 1b553cd1-995c-9a2b-ff57-3200b18f047f
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/device-configuration/templates/configure-wdac-hololens.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: device-configuration/templates/configure-wdac-hololens
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/device-configuration/templates/configure-wdac-hololens.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/05616262-6974-4662-ac87-15adf94b9c3a
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://authoring-docs-microsoft.poolparty.biz/devrel/25c95491-bd10-484c-89ce-1fa29173d007
-platformId: ec7ec880-bd9e-1dad-7acb-7dbc64d9b259
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/device-configuration/templates/configure-wdac-hololens.md
 ---
 
-# Use Windows Defender Application Control on HoloLens 2 devices in Microsoft Intune - Microsoft Intune | Microsoft Learn
+# Use Windows Defender Application Control on HoloLens 2 devices in Microsoft Intune - Microsoft Intune
 
 Microsoft HoloLens 2 devices support the [Windows Defender Application Control (WDAC) CSP](/en-us/windows/client-management/mdm/applicationcontrol-csp), which replaces the [AppLocker CSP](/en-us/windows/client-management/mdm/applocker-csp).
 

@@ -1,48 +1,38 @@
 ---
-layout: Conceptual
 title: Add VPN settings to devices in Microsoft Intune - Microsoft Intune | Microsoft Learn
+description: On Android device administrator, Android Enterprise, iOS, iPadOS, macOS, and Windows devices, use built-in settings to create virtual private network (VPN) connections in Microsoft Intune.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/device-configuration/templates/configure-vpn
+platformId: b84dddac-44d5-c513-2355-2f6733ce27aa
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: sdeines-msft
 ms.author: sdeines
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
-ms.collection:
-- M365-identity-device-management
+ms.collection: M365-identity-device-management
 ms.subservice: configuration
-description: On Android device administrator, Android Enterprise, iOS, iPadOS, macOS, and Windows devices, use built-in settings to create virtual private network (VPN) connections in Microsoft Intune.
-ms.date: 2026-06-18T00:00:00.0000000Z
+ms.date: 2026-06-18T00:00:00Z
 ms.topic: how-to
-locale: en-us
 document_id: cd2cd958-2bb3-89c3-8798-973ea99e3c2a
 document_version_independent_id: cd2cd958-2bb3-89c3-8798-973ea99e3c2a
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/device-configuration/templates/configure-vpn.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: device-configuration/templates/configure-vpn
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/device-configuration/templates/configure-vpn.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/80beb97b-18aa-44f8-9420-8f2a4cd448eb
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8c09e0ef-0fde-4b6d-bf1b-b517e4db7f80
-platformId: b84dddac-44d5-c513-2355-2f6733ce27aa
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/device-configuration/templates/configure-vpn.md
 ---
 
-# Add VPN settings to devices in Microsoft Intune - Microsoft Intune | Microsoft Learn
+# Add VPN settings to devices in Microsoft Intune - Microsoft Intune
 
 Virtual private networks (VPNs) give users secure remote access to your organization network. Devices use a VPN connection profile to start a connection with the VPN server. **VPN profiles** in Microsoft Intune assign VPN settings to users and devices in your organization. Use these settings so users can easily and securely connect to your organizational network.
 

@@ -1,44 +1,38 @@
 ---
-layout: Conceptual
 title: 'Device Action: BitLocker Key Rotation - Microsoft Intune | Microsoft Learn'
+description: Learn how to rotate the BitLocker recovery key with Microsoft Intune.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/device-management/actions/rotate-bitlocker-keys
+platformId: 06677f0a-3e34-6bf7-b29a-428984f37cd9
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: aanavath
 ms.author: aanavath
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
-ms.collection:
-- M365-identity-device-management
+ms.collection: M365-identity-device-management
 ms.subservice: remote-actions
-description: Learn how to rotate the BitLocker recovery key with Microsoft Intune.
-ms.date: 2025-10-27T00:00:00.0000000Z
+ms.date: 2025-10-27T00:00:00Z
 ms.topic: how-to
-locale: en-us
 document_id: 45012c25-81e4-9be1-193f-584dfb78f417
 document_version_independent_id: 45012c25-81e4-9be1-193f-584dfb78f417
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/device-management/actions/rotate-bitlocker-keys.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: device-management/actions/rotate-bitlocker-keys
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/device-management/actions/rotate-bitlocker-keys.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: 06677f0a-3e34-6bf7-b29a-428984f37cd9
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/device-management/actions/rotate-bitlocker-keys.md
 ---
 
-# Device Action: BitLocker Key Rotation - Microsoft Intune | Microsoft Learn
+# Device Action: BitLocker Key Rotation - Microsoft Intune
 
 The *BitLocker key rotation* action in Microsoft Intune lets IT admins remotely refresh the recovery key for the operating system drive on BitLocker-encrypted Windows devices. This helps reduce the risk of unauthorized access if a recovery key has been used or potentially exposed.
 

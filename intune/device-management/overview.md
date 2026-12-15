@@ -1,43 +1,37 @@
 ---
-layout: Conceptual
 title: Device management in Microsoft Intune - Microsoft Intune | Microsoft Learn
+description: Understand how to manage enrolled devices from the Devices area of the Microsoft Intune admin center, including device details, actions, inventory, scripts, reports, and integrations.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/device-management/overview
+platformId: a3c4c345-80ad-cbf6-a993-1119aad680ba
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
-ms.collection:
-- M365-identity-device-management
-description: Understand how to manage enrolled devices from the Devices area of the Microsoft Intune admin center, including device details, actions, inventory, scripts, reports, and integrations.
-ms.date: 2026-07-05T00:00:00.0000000Z
+ms.collection: M365-identity-device-management
+ms.date: 2026-07-05T00:00:00Z
 ms.topic: overview
-locale: en-us
 document_id: d60c46fc-882b-9385-0a65-f9c01fed47f3
 document_version_independent_id: d60c46fc-882b-9385-0a65-f9c01fed47f3
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/device-management/overview.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: device-management/overview
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/device-management/overview.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: a3c4c345-80ad-cbf6-a993-1119aad680ba
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/device-management/overview.md
 ---
 
-# Device management in Microsoft Intune - Microsoft Intune | Microsoft Learn
+# Device management in Microsoft Intune - Microsoft Intune
 
 After devices enroll in Microsoft Intune, you manage them from the **Devices** area of the [Microsoft Intune admin center](https://go.microsoft.com/fwlink/?linkid=2109431). From one place, you can review the devices in your organization, inspect the information Intune collects from each one, run remote actions, deploy scripts, monitor health through reports, and connect Intune to other services.
 

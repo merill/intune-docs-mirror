@@ -1,48 +1,40 @@
 ---
-layout: Conceptual
 title: Use the Intune Data Warehouse - Microsoft Intune | Microsoft Learn
+description: Use the Intune Data Warehouse to build reports that provide insight into your enterprise mobile environment.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/developer/data-warehouse/create-reports
+platformId: 993db920-81ca-2c92-8caa-ed91932eb7d3
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
-ms.collection:
-- M365-identity-device-management
+ms.collection: M365-identity-device-management
 ms.reviewer: jamiesil
 ms.subservice: developer
-description: Use the Intune Data Warehouse to build reports that provide insight into your enterprise mobile environment.
-ms.date: 2026-03-31T00:00:00.0000000Z
+ms.date: 2026-03-31T00:00:00Z
 ms.topic: reference
 ai-usage: ai-assisted
-locale: en-us
 document_id: 77d49d4f-6fe6-2107-cee1-36101c432cfe
 document_version_independent_id: 77d49d4f-6fe6-2107-cee1-36101c432cfe
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/developer/data-warehouse/create-reports.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: developer/data-warehouse/create-reports
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/developer/data-warehouse/create-reports.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d3197845-b4ce-44c6-a237-cd4be160e76c
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://authoring-docs-microsoft.poolparty.biz/devrel/aea905fb-0a9d-4d46-b30f-e9cbaf772d1b
-platformId: 993db920-81ca-2c92-8caa-ed91932eb7d3
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/developer/data-warehouse/create-reports.md
 ---
 
-# Use the Intune Data Warehouse - Microsoft Intune | Microsoft Learn
+# Use the Intune Data Warehouse - Microsoft Intune
 
 Important
 

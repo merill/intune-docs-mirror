@@ -1,46 +1,38 @@
 ---
-layout: Conceptual
 title: 'Device Action: Full Scan - Microsoft Intune | Microsoft Learn'
+description: Learn how to initiate on demand Microsoft Defender full scan with Microsoft Intune.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/device-management/actions/full-scan
+platformId: e8dabd11-cf2a-1ef7-9b2f-f5bd488a2f57
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
-ms.collection:
-- M365-identity-device-management
+ms.collection: M365-identity-device-management
 ms.subservice: remote-actions
-description: Learn how to initiate on demand Microsoft Defender full scan with Microsoft Intune.
-ms.date: 2025-10-27T00:00:00.0000000Z
+ms.date: 2025-10-27T00:00:00Z
 ms.topic: how-to
-locale: en-us
 document_id: 40a64814-5e85-b0f9-7519-9d2e56f4e13f
 document_version_independent_id: 40a64814-5e85-b0f9-7519-9d2e56f4e13f
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/device-management/actions/full-scan.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: device-management/actions/full-scan
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/device-management/actions/full-scan.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-platformId: e8dabd11-cf2a-1ef7-9b2f-f5bd488a2f57
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/device-management/actions/full-scan.md
 ---
 
-# Device Action: Full Scan - Microsoft Intune | Microsoft Learn
+# Device Action: Full Scan - Microsoft Intune
 
 The *full scan* action in Intune lets IT admins trigger a comprehensive malware scan on managed Windows devices using Microsoft Defender Antivirus. It checks all files and running processes, helping detect threats missed by quick scans.
 

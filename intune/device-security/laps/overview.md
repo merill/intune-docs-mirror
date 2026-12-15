@@ -1,50 +1,41 @@
 ---
-layout: Conceptual
 title: Overview of Windows LAPS with Microsoft Intune - Microsoft Intune | Microsoft Learn
+description: Learn how you can use Microsoft Microsoft Intune and application protection policy to manage the local administrator accounts on Windows devices.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/device-security/laps/overview
+platformId: 3679af0e-ca8d-093d-f8b2-02437dae5256
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.collection:
 - M365-identity-device-management
 - sub-secure-endpoints
 ms.subservice: protect
-description: Learn how you can use Microsoft Microsoft Intune and application protection policy to manage the local administrator accounts on Windows devices.
-ms.date: 2026-11-11T00:00:00.0000000Z
+ms.date: 2026-11-11T00:00:00Z
 ms.topic: how-to
 ms.reviewer: laarrizz
-locale: en-us
 document_id: b2f60278-2893-4250-db93-f48e92f6eabb
 document_version_independent_id: b2f60278-2893-4250-db93-f48e92f6eabb
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/device-security/laps/overview.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: device-security/laps/overview
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/device-security/laps/overview.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-platformId: 3679af0e-ca8d-093d-f8b2-02437dae5256
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/device-security/laps/overview.md
 ---
 
-# Overview of Windows LAPS with Microsoft Intune - Microsoft Intune | Microsoft Learn
+# Overview of Windows LAPS with Microsoft Intune - Microsoft Intune
 
 Every Windows machine has a built-in local administrator account that you can't delete, and it has full permissions to the device. Securing this account is an important step in securing your organization. Windows devices include *Windows Local Administrator Password Solution* ([LAPS](/en-us/windows-server/identity/laps/laps-overview)), a built-in solution to help manage local admin accounts.
 

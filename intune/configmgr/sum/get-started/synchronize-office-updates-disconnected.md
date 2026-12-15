@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Synchronize Microsoft 365 Apps updates with no Internet connection - Configuration Manager | Microsoft Learn
+description: Synchronize Microsoft 365 Apps updates on the top-level software update point that is disconnected from the Internet.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/sum/get-started/synchronize-office-updates-disconnected
+platformId: c39d5eea-5569-7cc3-02ff-9b9ce36fdb03
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -15,37 +18,27 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: Synchronize Microsoft 365 Apps updates on the top-level software update point that is disconnected from the Internet.
-ms.date: 2024-06-20T00:00:00.0000000Z
+ms.date: 2024-06-20T00:00:00Z
 ms.topic: how-to
 ms.subservice: software-updates
 ms.collection: tier3
-locale: en-us
 document_id: cb3eb96d-3e56-39ac-99b8-c0c6eb01b7a6
 document_version_independent_id: d9cc7d86-a4be-05bb-96b1-deac0695db44
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/sum/get-started/synchronize-office-updates-disconnected.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/sum/get-started/synchronize-office-updates-disconnected
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/sum/get-started/synchronize-office-updates-disconnected.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e2c9f30c-00ec-44c0-846c-b20dbfb3283f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4c50f262-d533-4ba4-9d4a-08899ec3a3d1
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/702271fe-87d7-4493-828b-2d6fde3de8ab
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a8c83be-f1de-4e90-bde0-bd097999a60c
-platformId: c39d5eea-5569-7cc3-02ff-9b9ce36fdb03
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/sum/get-started/synchronize-office-updates-disconnected.md
 ---
 
-# Synchronize Microsoft 365 Apps updates with no Internet connection - Configuration Manager | Microsoft Learn
+# Synchronize Microsoft 365 Apps updates with no Internet connection - Configuration Manager
 
 *Applies to: Configuration Manager (current branch)*
 

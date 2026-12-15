@@ -1,44 +1,37 @@
 ---
-layout: Conceptual
 title: Get Work or School Apps for iOS - Microsoft Intune | Microsoft Learn
+description: Get work or school apps on your iPhone or iPad. Find out how to install managed apps, identify protected apps, and request new ones through Company Portal.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/user-help/apps/managed-apps-ios
+platformId: 1e19f78e-8c12-f6a5-4fdb-db967b495a23
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: beflamm
 ms.author: beflamm
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.subservice: end-user
 ms.topic: end-user-help
-description: Get work or school apps on your iPhone or iPad. Find out how to install managed apps, identify protected apps, and request new ones through Company Portal.
-ms.date: 2026-11-03T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-11-03T00:00:00Z
 document_id: 1768a877-7806-dadf-4f05-7e88926a1491
 document_version_independent_id: 1768a877-7806-dadf-4f05-7e88926a1491
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/user-help/apps/managed-apps-ios.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: user-help/apps/managed-apps-ios
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/user-help/apps/managed-apps-ios.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: 1e19f78e-8c12-f6a5-4fdb-db967b495a23
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/user-help/apps/managed-apps-ios.md
 ---
 
-# Get Work or School Apps for iOS - Microsoft Intune | Microsoft Learn
+# Get Work or School Apps for iOS - Microsoft Intune
 
 Intune-managed apps (*managed* apps for short) are apps configured for you to securely use at work or school. They're specially configured to meet your organization's security requirements and protect internal data. For example, if you sign in to one of these apps with your work or school account, your org can restrict certain features, such as copy and paste. Or they could restrict you from saving work files to your device's local storage. These types of restrictions prevent proprietary information from being shared outside of the app or org.
 

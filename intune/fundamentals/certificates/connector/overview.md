@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Overview of Certificate Connector for Microsoft Intune - Microsoft Intune | Microsoft Learn
+description: Learn about the unified Certificate Connector for Microsoft Intune, which supports SCEP, PKCS, imported PKCS, and certificate revocation.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/fundamentals/certificates/connector/overview
+platformId: 1f57de64-3ab1-6519-597f-1cbf43686676
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: sdeines-msft
 ms.author: sdeines
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.collection:
@@ -13,34 +16,26 @@ ms.collection:
 - certificates
 - sub-certificates
 ms.subservice: fundamentals
-description: Learn about the unified Certificate Connector for Microsoft Intune, which supports SCEP, PKCS, imported PKCS, and certificate revocation.
-ms.date: 2026-09-08T00:00:00.0000000Z
+ms.date: 2026-09-08T00:00:00Z
 ms.topic: how-to
-locale: en-us
 document_id: f2bb5647-6494-cf20-1158-893cc0ca1c5e
 document_version_independent_id: f2bb5647-6494-cf20-1158-893cc0ca1c5e
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/fundamentals/certificates/connector/overview.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: fundamentals/certificates/connector/overview
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/fundamentals/certificates/connector/overview.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: 1f57de64-3ab1-6519-597f-1cbf43686676
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/fundamentals/certificates/connector/overview.md
 ---
 
-# Overview of Certificate Connector for Microsoft Intune - Microsoft Intune | Microsoft Learn
+# Overview of Certificate Connector for Microsoft Intune - Microsoft Intune
 
 For Microsoft Intune to support use of certificates for authentication and the signing and encryption of email using S/MIME, you can use the Certificate Connector for Microsoft Intune. The certificate connector is software you install on an on-premises server to help deliver and manage certificates for your Intune-managed devices.
 

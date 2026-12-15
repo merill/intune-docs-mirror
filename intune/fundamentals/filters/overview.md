@@ -1,45 +1,39 @@
 ---
-layout: Conceptual
 title: Create assignment filters in Microsoft Intune - Microsoft Intune | Microsoft Learn
+description: Create assignment filters in Microsoft Intune to target policies based on device properties like OS version or manufacturer. Learn to create, update, and delete filters for managed devices and apps.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/fundamentals/filters/overview
+platformId: efae12f1-b53a-c12b-1f84-4b720f44cae1
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: wicale
 ms.author: wicale
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
-ms.collection:
-- M365-identity-device-management
+ms.collection: M365-identity-device-management
 ms.subservice: fundamentals
-description: Create assignment filters in Microsoft Intune to target policies based on device properties like OS version or manufacturer. Learn to create, update, and delete filters for managed devices and apps.
-ms.date: 2026-05-19T00:00:00.0000000Z
+ms.date: 2026-05-19T00:00:00Z
 ms.topic: how-to
 ms.reviewer: mattcall
-locale: en-us
 document_id: 7d1cef77-ff8f-d886-77ca-fe4040b5cc35
 document_version_independent_id: 7d1cef77-ff8f-d886-77ca-fe4040b5cc35
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/fundamentals/filters/overview.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: fundamentals/filters/overview
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/fundamentals/filters/overview.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: efae12f1-b53a-c12b-1f84-4b720f44cae1
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/fundamentals/filters/overview.md
 ---
 
-# Create assignment filters in Microsoft Intune - Microsoft Intune | Microsoft Learn
+# Create assignment filters in Microsoft Intune - Microsoft Intune
 
 Assignment filters in Microsoft Intune let you assign policies based on rules you create. Use assignment filters to narrow policy scope by targeting devices with specific OS versions, manufacturers, or ownership types (personal vs. organization-owned). This targeting capability helps you apply the right policies to the right devices automatically.
 

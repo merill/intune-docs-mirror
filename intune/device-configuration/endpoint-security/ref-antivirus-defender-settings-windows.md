@@ -1,51 +1,41 @@
 ---
-layout: Conceptual
 title: Windows Antivirus policy settings for Microsoft Defender Antivirus for Intune - Microsoft Intune | Microsoft Learn
+description: See a list of the settings in the Microsoft Defender Antivirus profile for Windows devices. You can configure these settings as part of Endpoint security Antivirus policy in Microsoft Intune.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/device-configuration/endpoint-security/ref-antivirus-defender-settings-windows
+platformId: 1b5d1ea8-9742-452e-cb18-17cdbbb5ff17
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
-ms.collection:
-- M365-identity-device-management
+ms.collection: M365-identity-device-management
 ms.subservice: configuration
-description: See a list of the settings in the Microsoft Defender Antivirus profile for Windows devices. You can configure these settings as part of Endpoint security Antivirus policy in Microsoft Intune.
-ms.date: 2026-08-20T00:00:00.0000000Z
+ms.date: 2026-08-20T00:00:00Z
 ms.topic: reference
 ms.reviewer: laarrizz
 ms.custom: msecd-doc-authoring-1015
 ai-usage: ai-assisted
-locale: en-us
 document_id: 5338366e-8fab-d84c-9bb0-8ac666cce750
 document_version_independent_id: 5338366e-8fab-d84c-9bb0-8ac666cce750
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/device-configuration/endpoint-security/ref-antivirus-defender-settings-windows.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: device-configuration/endpoint-security/ref-antivirus-defender-settings-windows
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/device-configuration/endpoint-security/ref-antivirus-defender-settings-windows.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: 1b5d1ea8-9742-452e-cb18-17cdbbb5ff17
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/device-configuration/endpoint-security/ref-antivirus-defender-settings-windows.md
 ---
 
-# Windows Antivirus policy settings for Microsoft Defender Antivirus for Intune - Microsoft Intune | Microsoft Learn
+# Windows Antivirus policy settings for Microsoft Defender Antivirus for Intune - Microsoft Intune
 
 View details about the [endpoint security](manage-policies) antivirus policy settings you can configure for the Microsoft Defender Antivirus profile for Windows in Microsoft Intune.
 

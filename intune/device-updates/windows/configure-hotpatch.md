@@ -1,45 +1,38 @@
 ---
-layout: Conceptual
 title: Use Hotpatch With Windows Quality Updates - Microsoft Intune | Microsoft Learn
+description: Learn how hotpatch works with Windows quality update policies in Microsoft Intune to install eligible security updates without requiring an immediate device restart.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/device-updates/windows/configure-hotpatch
+platformId: 8ad44843-1034-f92c-4c45-61222d2f519e
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.subservice: protect
-description: Learn how hotpatch works with Windows quality update policies in Microsoft Intune to install eligible security updates without requiring an immediate device restart.
-ms.date: 2026-01-13T00:00:00.0000000Z
+ms.date: 2026-01-13T00:00:00Z
 ms.reviewer: mobattul
 ms.topic: how-to
-locale: en-us
 document_id: 23b84dec-6e4b-38c1-85d9-0d998f83b9f5
 document_version_independent_id: 23b84dec-6e4b-38c1-85d9-0d998f83b9f5
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/device-updates/windows/configure-hotpatch.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: device-updates/windows/configure-hotpatch
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/device-updates/windows/configure-hotpatch.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: 8ad44843-1034-f92c-4c45-61222d2f519e
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/device-updates/windows/configure-hotpatch.md
 ---
 
-# Use Hotpatch With Windows Quality Updates - Microsoft Intune | Microsoft Learn
+# Use Hotpatch With Windows Quality Updates - Microsoft Intune
 
 With hotpatch updates, you can quickly take measures to help protect your organization from the evolving landscape of cyberattacks, while minimizing user disruptions. Hotpatch updates are *Monthly B release* security updates that install and take effect without requiring you to restart the device. By minimizing the need to restart, these updates help ensure faster compliance, making it easier for organizations to maintain security while keeping workflows uninterrupted.
 

@@ -1,47 +1,38 @@
 ---
-layout: Conceptual
 title: Sync Enrolled Device for Windows - Microsoft Intune | Microsoft Learn
+description: Sync your enrolled Windows device to get the latest work apps, updates, and requirements. Learn how to sync from Company Portal, the taskbar, or Settings.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/user-help/device-actions/sync-device-windows
+platformId: 396b8d13-33fe-718f-1320-c9b21b49679b
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.subservice: end-user
 ms.topic: end-user-help
-description: Sync your enrolled Windows device to get the latest work apps, updates, and requirements. Learn how to sync from Company Portal, the taskbar, or Settings.
-ms.date: 2026-10-30T00:00:00.0000000Z
+ms.date: 2026-10-30T00:00:00Z
 ms.reviewer: priyar
-locale: en-us
 document_id: e9fabac8-49cd-cc71-9528-869e5c1fbe0c
 document_version_independent_id: e9fabac8-49cd-cc71-9528-869e5c1fbe0c
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/user-help/device-actions/sync-device-windows.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: user-help/device-actions/sync-device-windows
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/user-help/device-actions/sync-device-windows.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: 396b8d13-33fe-718f-1320-c9b21b49679b
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/user-help/device-actions/sync-device-windows.md
 ---
 
-# Sync Enrolled Device for Windows - Microsoft Intune | Microsoft Learn
+# Sync Enrolled Device for Windows - Microsoft Intune
 
 **Applies to**
 

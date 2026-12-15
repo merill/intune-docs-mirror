@@ -1,48 +1,41 @@
 ---
-layout: Conceptual
 title: Settings list for the Microsoft Edge security baseline in Intune - Microsoft Intune | Microsoft Learn
+description: View a list of the settings in the Microsoft Intune security baseline for Microsoft Edge browser. This list includes the default values for settings as found in the default configuration of the baseline.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/device-security/security-baselines/ref-edge-settings
+platformId: 18a134c5-50dd-b95a-566c-d607c15cae55
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.collection:
 - M365-identity-device-management
 - sub-secure-endpoints
 ms.subservice: protect
-description: View a list of the settings in the Microsoft Intune security baseline for Microsoft Edge browser. This list includes the default values for settings as found in the default configuration of the baseline.
-ms.date: 2025-01-09T00:00:00.0000000Z
+ms.date: 2025-01-09T00:00:00Z
 ms.topic: reference
 zone_pivot_groups: edge-baseline-versions
-locale: en-us
 document_id: f15af984-693c-1bf3-d502-ac76be984010
 document_version_independent_id: f15af984-693c-1bf3-d502-ac76be984010
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/device-security/security-baselines/ref-edge-settings.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: device-security/security-baselines/ref-edge-settings
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/device-security/security-baselines/ref-edge-settings.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5287f575-02f0-405f-92b7-800456526b0c
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/06e86142-34c2-4b94-ab9c-9477c21f7152
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: 18a134c5-50dd-b95a-566c-d607c15cae55
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/device-security/security-baselines/ref-edge-settings.md
 ---
 
-# Settings list for the Microsoft Edge security baseline in Intune - Microsoft Intune | Microsoft Learn
+# Settings list for the Microsoft Edge security baseline in Intune - Microsoft Intune
 
 This article is a reference for the settings that are available in the Microsoft Edge security baseline for Microsoft Intune.
 

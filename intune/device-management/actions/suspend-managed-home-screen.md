@@ -1,44 +1,38 @@
 ---
-layout: Conceptual
 title: 'Device Action: Suspend Managed Home Screen - Microsoft Intune | Microsoft Learn'
+description: Learn how to suspend the Managed Home Screen with Microsoft Intune.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/device-management/actions/suspend-managed-home-screen
+platformId: 23773c04-e4aa-358c-bc69-e32aee6fd8bf
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: MayurJadhav1802
 ms.author: mayurjadhav
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
-ms.collection:
-- M365-identity-device-management
+ms.collection: M365-identity-device-management
 ms.subservice: remote-actions
-description: Learn how to suspend the Managed Home Screen with Microsoft Intune.
-ms.date: 2026-04-21T00:00:00.0000000Z
+ms.date: 2026-04-21T00:00:00Z
 ms.topic: how-to
-locale: en-us
 document_id: b677575a-87f7-a764-5387-a8c52ec7ca24
 document_version_independent_id: b677575a-87f7-a764-5387-a8c52ec7ca24
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/device-management/actions/suspend-managed-home-screen.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: device-management/actions/suspend-managed-home-screen
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/device-management/actions/suspend-managed-home-screen.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: 23773c04-e4aa-358c-bc69-e32aee6fd8bf
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/device-management/actions/suspend-managed-home-screen.md
 ---
 
-# Device Action: Suspend Managed Home Screen - Microsoft Intune | Microsoft Learn
+# Device Action: Suspend Managed Home Screen - Microsoft Intune
 
 The *suspend Managed Home Screen* device action in Intune temporarily disables the Managed Home Screen on a device. When the Managed Home Screen is suspended, the device will no longer enforce the Managed Home Screen policies, and the user will have access to the standard home screen and apps.
 

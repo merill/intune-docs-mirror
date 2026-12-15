@@ -1,49 +1,39 @@
 ---
-layout: Conceptual
 title: Manage endpoint security policies in Microsoft Intune - Microsoft Intune | Microsoft Learn
+description: Security Administrators can use the Endpoint Security policies and profiles to focus on security configuration of devices in Microsoft Intune.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/device-configuration/endpoint-security/manage-policies
+platformId: 82a2f00a-2141-43a6-3c70-ba9bfa855228
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
-ms.collection:
-- M365-identity-device-management
+ms.collection: M365-identity-device-management
 ms.subservice: configuration
-description: Security Administrators can use the Endpoint Security policies and profiles to focus on security configuration of devices in Microsoft Intune.
-ms.date: 2025-12-04T00:00:00.0000000Z
+ms.date: 2025-12-04T00:00:00Z
 ms.topic: how-to
 ms.reviewer: laarrizz
-locale: en-us
 document_id: f4e7d14b-dc02-0dcb-b8dc-fc1aaa902c34
 document_version_independent_id: f4e7d14b-dc02-0dcb-b8dc-fc1aaa902c34
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/device-configuration/endpoint-security/manage-policies.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: device-configuration/endpoint-security/manage-policies
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/device-configuration/endpoint-security/manage-policies.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-platformId: 82a2f00a-2141-43a6-3c70-ba9bfa855228
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/device-configuration/endpoint-security/manage-policies.md
 ---
 
-# Manage endpoint security policies in Microsoft Intune - Microsoft Intune | Microsoft Learn
+# Manage endpoint security policies in Microsoft Intune - Microsoft Intune
 
 As a security administrator, use Intune endpoint security policies to configure and manage security settings on your managed devices. Endpoint security policies are purpose-built security profiles that focus on specific device security scenarios, providing a streamlined approach to implementing and managing security controls across your organization.
 

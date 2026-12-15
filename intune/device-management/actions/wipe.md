@@ -1,48 +1,42 @@
 ---
-layout: Conceptual
 title: Wipe devices with Microsoft Intune - Microsoft Intune | Microsoft Learn
+description: Learn how to wipe managed devices with Microsoft Intune, choose platform-specific reset options, and prepare devices for retirement, reuse, or recovery.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/device-management/actions/wipe
+platformId: ca4779f7-13b6-8af3-c28d-c4fc6b93b64e
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
-ms.collection:
-- M365-identity-device-management
+ms.collection: M365-identity-device-management
 ms.subservice: remote-actions
 zone_pivot_group_filename: device-management/actions/zone-pivot-groups.json
-description: Learn how to wipe managed devices with Microsoft Intune, choose platform-specific reset options, and prepare devices for retirement, reuse, or recovery.
-ms.date: 2026-09-16T00:00:00.0000000Z
+ms.date: 2026-09-16T00:00:00Z
 ms.topic: how-to
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1023
 zone_pivot_groups: c5fbc3ee-cfe5-494a-b441-d95cbed3128c
-locale: en-us
 document_id: 96caac9f-c89a-0447-4343-a82acb12a275
 document_version_independent_id: 96caac9f-c89a-0447-4343-a82acb12a275
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/device-management/actions/wipe.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: device-management/actions/wipe
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/device-management/actions/wipe.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: ca4779f7-13b6-8af3-c28d-c4fc6b93b64e
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/device-management/actions/wipe.md
 ---
 
-# Wipe devices with Microsoft Intune - Microsoft Intune | Microsoft Learn
+# Wipe devices with Microsoft Intune - Microsoft Intune
 
 Use the *Wipe* action in Intune to factory reset a device, restoring it to its default settings. This action removes all personal and organizational data, apps, and configurations. It's commonly used when a device needs to be retired, repurposed, reset for troubleshooting, or securely erased if lost or stolen.
 

@@ -1,45 +1,39 @@
 ---
-layout: Conceptual
 title: Use VPN settings for Android DA devices in Microsoft Intune - Microsoft Intune | Microsoft Learn
+description: See all the settings to create VPN connections on Android device administrator devices in Microsoft Intune. Enter the connection name, IP address, or FQDN of the VPN server. Choose how users authenticate, and choose Citrix, SonicWall, Check Point Capsule, and Pulse Secure connection types.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/device-configuration/templates/ref-vpn-settings-android
+platformId: f40016d2-0152-021c-6674-48b1606d6b75
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
-ms.collection:
-- M365-identity-device-management
+ms.collection: M365-identity-device-management
 ms.subservice: configuration
-description: See all the settings to create VPN connections on Android device administrator devices in Microsoft Intune. Enter the connection name, IP address, or FQDN of the VPN server. Choose how users authenticate, and choose Citrix, SonicWall, Check Point Capsule, and Pulse Secure connection types.
-ms.date: 2025-06-09T00:00:00.0000000Z
+ms.date: 2025-06-09T00:00:00Z
 ms.topic: reference
 ms.reviewer: abalwan
-locale: en-us
 document_id: 79c3a3ff-6766-78ac-7ca2-ae5dbacaf951
 document_version_independent_id: 79c3a3ff-6766-78ac-7ca2-ae5dbacaf951
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/device-configuration/templates/ref-vpn-settings-android.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: device-configuration/templates/ref-vpn-settings-android
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/device-configuration/templates/ref-vpn-settings-android.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: f40016d2-0152-021c-6674-48b1606d6b75
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/device-configuration/templates/ref-vpn-settings-android.md
 ---
 
-# Use VPN settings for Android DA devices in Microsoft Intune - Microsoft Intune | Microsoft Learn
+# Use VPN settings for Android DA devices in Microsoft Intune - Microsoft Intune
 
 This article describes the different VPN connection settings you can control on Android devices. As part of your mobile device management (MDM) solution, use these settings to create a VPN connection, choose how the VPN authenticates, select a VPN server type, and more.
 

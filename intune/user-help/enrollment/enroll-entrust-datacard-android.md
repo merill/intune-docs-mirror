@@ -1,46 +1,38 @@
 ---
-layout: Conceptual
 title: Enroll Android device with the Microsoft Intune app and Entrust - Microsoft Intune | Microsoft Learn
+description: Enroll an Android device and set up derived credential authentication with Entrust.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/user-help/enrollment/enroll-entrust-datacard-android
+platformId: 8665fcf2-8dfa-43ad-e462-dc6f3456c188
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: AnyaNovicheva1
 ms.author: annovich
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.subservice: end-user
 ms.topic: end-user-help
-description: Enroll an Android device and set up derived credential authentication with Entrust.
-ms.date: 2022-01-19T00:00:00.0000000Z
-ms.collection:
-- M365-identity-device-management
-locale: en-us
+ms.date: 2022-01-19T00:00:00Z
+ms.collection: M365-identity-device-management
 document_id: 2f2ebf57-8d07-958c-3d19-fa43bfce9904
 document_version_independent_id: 2f2ebf57-8d07-958c-3d19-fa43bfce9904
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/user-help/enrollment/enroll-entrust-datacard-android.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: user-help/enrollment/enroll-entrust-datacard-android
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/user-help/enrollment/enroll-entrust-datacard-android.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: 8665fcf2-8dfa-43ad-e462-dc6f3456c188
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/user-help/enrollment/enroll-entrust-datacard-android.md
 ---
 
-# Enroll Android device with the Microsoft Intune app and Entrust - Microsoft Intune | Microsoft Learn
+# Enroll Android device with the Microsoft Intune app and Entrust - Microsoft Intune
 
 Enroll your device with the Microsoft Intune app to gain secure, mobile access to your work or school mail, files, and apps. After your device is enrolled, it becomes *managed*, meaning your organization can assign policies and apps to the device through a mobile device management (MDM) provider, such as Microsoft Intune.
 

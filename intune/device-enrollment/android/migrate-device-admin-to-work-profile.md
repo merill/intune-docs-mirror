@@ -1,47 +1,39 @@
 ---
-layout: Conceptual
 title: Move Android devices from device administrator to personally owned work profile management - Microsoft Intune | Microsoft Learn
+description: Move Android devices from device administrator to personally owned work profile management in Intune.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/device-enrollment/android/migrate-device-admin-to-work-profile
+platformId: 835454a2-a6af-a15d-18a1-782250b2b342
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
-ms.collection:
-- M365-identity-device-management
+ms.collection: M365-identity-device-management
 ms.subservice: enrollment
-description: Move Android devices from device administrator to personally owned work profile management in Intune.
-ms.date: 2024-06-18T00:00:00.0000000Z
+ms.date: 2024-06-18T00:00:00Z
 ms.topic: how-to
 ms.reviewer: esalter
-locale: en-us
 document_id: 076380c3-4ba8-a626-c880-c43f76065c51
 document_version_independent_id: 076380c3-4ba8-a626-c880-c43f76065c51
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/device-enrollment/android/migrate-device-admin-to-work-profile.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: device-enrollment/android/migrate-device-admin-to-work-profile
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/device-enrollment/android/migrate-device-admin-to-work-profile.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1ae5c491-970a-4062-8301-6336e69f9026
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f2c3e52e-3667-4e8a-bf11-20b9eaccdc8c
-platformId: 835454a2-a6af-a15d-18a1-782250b2b342
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/device-enrollment/android/migrate-device-admin-to-work-profile.md
 ---
 
-# Move Android devices from device administrator to personally owned work profile management - Microsoft Intune | Microsoft Learn
+# Move Android devices from device administrator to personally owned work profile management - Microsoft Intune
 
 Important
 

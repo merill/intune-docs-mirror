@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Mobile Threat Defense with Microsoft Intune - Microsoft Intune | Microsoft Learn
+description: Use Intune Mobile Threat Defense (MTD) with your Mobile Threat Defense partner to protect access to company resources based on device risk.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/device-security/mobile-threat-defense/overview
+platformId: 90435ec9-a5db-6d24-956d-56cb03000b4b
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: ilwu-microsoft
 ms.author: ilwu
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.collection:
@@ -13,35 +16,27 @@ ms.collection:
 - sub-mtd-apps
 ms.reviewer: ilwu
 ms.subservice: protect
-description: Use Intune Mobile Threat Defense (MTD) with your Mobile Threat Defense partner to protect access to company resources based on device risk.
-ms.date: 2026-05-26T00:00:00.0000000Z
+ms.date: 2026-05-26T00:00:00Z
 ai-usage: ai-assisted
 ms.topic: overview
-locale: en-us
 document_id: ba398a57-3907-e646-88f8-01855f641006
 document_version_independent_id: ba398a57-3907-e646-88f8-01855f641006
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/device-security/mobile-threat-defense/overview.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: device-security/mobile-threat-defense/overview
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/device-security/mobile-threat-defense/overview.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: 90435ec9-a5db-6d24-956d-56cb03000b4b
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/device-security/mobile-threat-defense/overview.md
 ---
 
-# Mobile Threat Defense with Microsoft Intune - Microsoft Intune | Microsoft Learn
+# Mobile Threat Defense with Microsoft Intune - Microsoft Intune
 
 Note
 

@@ -1,49 +1,39 @@
 ---
-layout: Conceptual
 title: Reference for Policy Entities - Microsoft Intune | Microsoft Learn
+description: Reference topic for the Policy category of entity collections in the Intune Data Warehouse API.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/developer/data-warehouse/ref-policy
+platformId: f2286d4c-3c21-6bd0-4cdd-246d24f0b86e
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
-ms.collection:
-- M365-identity-device-management
+ms.collection: M365-identity-device-management
 ms.reviewer: jamiesil
 ms.subservice: developer
-description: Reference topic for the Policy category of entity collections in the Intune Data Warehouse API.
-ms.date: 2024-10-30T00:00:00.0000000Z
+ms.date: 2024-10-30T00:00:00Z
 ms.topic: reference
-locale: en-us
 document_id: 54bbba4c-8640-f37d-bf77-50afa616efe7
 document_version_independent_id: 54bbba4c-8640-f37d-bf77-50afa616efe7
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/developer/data-warehouse/ref-policy.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: developer/data-warehouse/ref-policy
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/developer/data-warehouse/ref-policy.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/80beb97b-18aa-44f8-9420-8f2a4cd448eb
-- https://authoring-docs-microsoft.poolparty.biz/devrel/e0ffb20c-01c6-407b-a9bd-29111652a1dc
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8c09e0ef-0fde-4b6d-bf1b-b517e4db7f80
-- https://authoring-docs-microsoft.poolparty.biz/devrel/3904bce4-d817-48cf-85fd-b6146fca83b7
-platformId: f2286d4c-3c21-6bd0-4cdd-246d24f0b86e
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/developer/data-warehouse/ref-policy.md
 ---
 
-# Reference for Policy Entities - Microsoft Intune | Microsoft Learn
+# Reference for Policy Entities - Microsoft Intune
 
 The **policies** category contains entities for mobile devices that track information such as:
 

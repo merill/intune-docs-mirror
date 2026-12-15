@@ -1,46 +1,40 @@
 ---
-layout: Conceptual
 title: Device Enrollment Guide for Microsoft Intune - Microsoft Intune | Microsoft Learn
+description: Enroll Android, Android Enterprise, iOS, iPadOS, Linux, macOS, and Windows devices in Intune. Decide which enrollment method to use.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/device-enrollment/guide
+platformId: be250584-0d70-d262-9a6d-4da1831038a1
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: AnyaNovicheva1
 ms.author: annovich
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
-ms.collection:
-- M365-identity-device-management
+ms.collection: M365-identity-device-management
 ms.subservice: enrollment
-description: Enroll Android, Android Enterprise, iOS, iPadOS, Linux, macOS, and Windows devices in Intune. Decide which enrollment method to use.
-ms.date: 2026-11-11T00:00:00.0000000Z
+ms.date: 2026-11-11T00:00:00Z
 ms.topic: article
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1030
-locale: en-us
 document_id: cdb05047-a308-c9d6-15a9-3846841a6d11
 document_version_independent_id: cdb05047-a308-c9d6-15a9-3846841a6d11
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/device-enrollment/guide.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: device-enrollment/guide
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/device-enrollment/guide.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: be250584-0d70-d262-9a6d-4da1831038a1
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/device-enrollment/guide.md
 ---
 
-# Device Enrollment Guide for Microsoft Intune - Microsoft Intune | Microsoft Learn
+# Device Enrollment Guide for Microsoft Intune - Microsoft Intune
 
 Microsoft Intune, together with Microsoft Entra ID, facilitates a secure, streamlined process for registering and enrolling devices that want access to your internal resources. After users and devices are registered in your Microsoft Entra ID (also called a *tenant*), you can use Intune for its endpoint management capabilities. The process that enables device management for a device is called *device enrollment*.
 

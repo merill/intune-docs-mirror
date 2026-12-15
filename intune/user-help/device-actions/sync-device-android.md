@@ -1,42 +1,37 @@
 ---
-layout: Conceptual
 title: Sync device in Company Portal for Android - Microsoft Intune | Microsoft Learn
+description: Sync a device in the Intune Company Portal app to get the latest updates and policies for work.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/user-help/device-actions/sync-device-android
+platformId: dcf7191c-929a-2373-c3c8-f282c0439b2d
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: abigail-stein2
 ms.author: abigailstein
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.subservice: end-user
 ms.topic: end-user-help
-description: Sync a device in the Intune Company Portal app to get the latest updates and policies for work.
-ms.date: 2025-02-06T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-02-06T00:00:00Z
 document_id: c1a9f60f-d5fc-ef44-6670-89d31f76a0a4
 document_version_independent_id: c1a9f60f-d5fc-ef44-6670-89d31f76a0a4
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/user-help/device-actions/sync-device-android.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: user-help/device-actions/sync-device-android
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/user-help/device-actions/sync-device-android.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: dcf7191c-929a-2373-c3c8-f282c0439b2d
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/user-help/device-actions/sync-device-android.md
 ---
 
-# Sync device in Company Portal for Android - Microsoft Intune | Microsoft Learn
+# Sync device in Company Portal for Android - Microsoft Intune
 
 A manual sync forces your device to connect with Intune to get the latest updates, requirements, and communications from your organization. Company Portal regularly syncs devices as long as you're connected to Wi-Fi. If you've been disconnected from Wi-Fi for an extended period of time, you can use the manual sync feature to get any policies and updates you missed.
 

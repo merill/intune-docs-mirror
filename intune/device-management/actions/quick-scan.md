@@ -1,46 +1,38 @@
 ---
-layout: Conceptual
 title: 'Device Action: Quick Scan - Microsoft Intune | Microsoft Learn'
+description: Learn how to initiate on demand Microsoft Defender quick scan with Microsoft Intune.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/device-management/actions/quick-scan
+platformId: 3da3737c-e8bd-ceab-c2a9-305d22c15dc3
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
-ms.collection:
-- M365-identity-device-management
+ms.collection: M365-identity-device-management
 ms.subservice: remote-actions
-description: Learn how to initiate on demand Microsoft Defender quick scan with Microsoft Intune.
-ms.date: 2025-10-27T00:00:00.0000000Z
+ms.date: 2025-10-27T00:00:00Z
 ms.topic: how-to
-locale: en-us
 document_id: 8ea2d10b-ab79-e182-6dc3-fe74ae7173f5
 document_version_independent_id: 8ea2d10b-ab79-e182-6dc3-fe74ae7173f5
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/device-management/actions/quick-scan.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: device-management/actions/quick-scan
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/device-management/actions/quick-scan.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-platformId: 3da3737c-e8bd-ceab-c2a9-305d22c15dc3
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/device-management/actions/quick-scan.md
 ---
 
-# Device Action: Quick Scan - Microsoft Intune | Microsoft Learn
+# Device Action: Quick Scan - Microsoft Intune
 
 The *quick scan* action in Microsoft Intune enables IT administrators to start a targeted malware scan on managed Windows devices by using Microsoft Defender Antivirus. This action scans key system areas where threats commonly appear—such as memory, startup folders, and running processes—without performing a full system sweep.
 

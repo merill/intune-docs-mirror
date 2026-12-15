@@ -1,46 +1,38 @@
 ---
-layout: Conceptual
 title: Get started with iOS/iPadOS frontline worker devices - Microsoft Intune | Microsoft Learn
+description: Learn how to manage frontline worker devices using iOS and iPadOS devices in Microsoft Intune. Select the best enrollment option, configure the home screen, and more.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/solutions/frontline-worker/ios-ipados
+platformId: 8a7ab696-3de8-006b-eff1-8a7b237f8bfb
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
-ms.collection:
-- M365-identity-device-management
-description: Learn how to manage frontline worker devices using iOS and iPadOS devices in Microsoft Intune. Select the best enrollment option, configure the home screen, and more.
-ms.date: 2024-03-28T00:00:00.0000000Z
+ms.collection: M365-identity-device-management
+ms.date: 2024-03-28T00:00:00Z
 ms.topic: how-to
 ms.reviewer: cbernier
-locale: en-us
 document_id: 2db06731-0053-4527-4c33-327e151c2998
 document_version_independent_id: 2db06731-0053-4527-4c33-327e151c2998
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/solutions/frontline-worker/ios-ipados.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: solutions/frontline-worker/ios-ipados
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/solutions/frontline-worker/ios-ipados.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: 8a7ab696-3de8-006b-eff1-8a7b237f8bfb
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/solutions/frontline-worker/ios-ipados.md
 ---
 
-# Get started with iOS/iPadOS frontline worker devices - Microsoft Intune | Microsoft Learn
+# Get started with iOS/iPadOS frontline worker devices - Microsoft Intune
 
 iPad devices are a popular device type for frontline workers (FLW). They're used in different scenarios and industries, including field operations, healthcare, aviation, warehouse, data entry, digital forms, and presentations.
 

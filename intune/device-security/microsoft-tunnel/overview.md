@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Learn about the Microsoft Tunnel VPN solution for Microsoft Intune - Microsoft Intune | Microsoft Learn
+description: Learn about the Microsoft Tunnel Gateway, a VPN server for Intune that runs on Linux. With Microsoft Tunnel, cloud-based devices you manage with Intune can reach your on-premises infrastructure.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/device-security/microsoft-tunnel/overview
+platformId: 95924224-c688-77a8-e5a8-95f345b08099
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: OluchiC
 ms.author: ochukwunyere
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.collection:
@@ -13,39 +16,27 @@ ms.collection:
 - sub-infrastructure
 ms.reviewer: ochukwunyere
 ms.subservice: protect
-description: Learn about the Microsoft Tunnel Gateway, a VPN server for Intune that runs on Linux. With Microsoft Tunnel, cloud-based devices you manage with Intune can reach your on-premises infrastructure.
-ms.date: 2026-05-26T00:00:00.0000000Z
+ms.date: 2026-05-26T00:00:00Z
 ms.topic: article
 ai-usage: ai-assisted
-locale: en-us
 document_id: ab576d05-717d-49ee-922e-d8a2da3d88cf
 document_version_independent_id: ab576d05-717d-49ee-922e-d8a2da3d88cf
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/device-security/microsoft-tunnel/overview.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: device-security/microsoft-tunnel/overview
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/device-security/microsoft-tunnel/overview.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-platformId: 95924224-c688-77a8-e5a8-95f345b08099
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/device-security/microsoft-tunnel/overview.md
 ---
 
-# Learn about the Microsoft Tunnel VPN solution for Microsoft Intune - Microsoft Intune | Microsoft Learn
+# Learn about the Microsoft Tunnel VPN solution for Microsoft Intune - Microsoft Intune
 
 Microsoft Tunnel is a VPN gateway solution for Microsoft Intune that runs in a container on Linux and allows access to on-premises resources from iOS/iPadOS and Android Enterprise devices using modern authentication and Conditional Access.
 

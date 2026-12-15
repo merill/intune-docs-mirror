@@ -1,46 +1,41 @@
 ---
-layout: Conceptual
 title: Data collection in Intune - Microsoft Intune | Microsoft Learn
+description: Learn about personal data collected in Intune.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/privacy/data-handling/data-collection
+platformId: 5dcee33e-f3c2-25c7-66ec-4c0091ce6217
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
-description: Learn about personal data collected in Intune.
-ms.date: 2025-06-25T00:00:00.0000000Z
+ms.date: 2025-06-25T00:00:00Z
 ms.topic: concept-article
 ms.reviewer: bradyw
 ms.collection:
 - M365-identity-device-management
 - privacy
 - sub-data-privacy
-locale: en-us
 document_id: e43cb96f-7e38-a951-6a21-e9a33cf162d2
 document_version_independent_id: e43cb96f-7e38-a951-6a21-e9a33cf162d2
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/privacy/data-handling/data-collection.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: privacy/data-handling/data-collection
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/privacy/data-handling/data-collection.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: 5dcee33e-f3c2-25c7-66ec-4c0091ce6217
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/privacy/data-handling/data-collection.md
 ---
 
-# Data collection in Intune - Microsoft Intune | Microsoft Learn
+# Data collection in Intune - Microsoft Intune
 
 When users enroll their corporate or personal devices with Intune, Intune collects, processes, and shares some personal data to support business operations, and customer service. Intune collects personal data from the following sources:
 

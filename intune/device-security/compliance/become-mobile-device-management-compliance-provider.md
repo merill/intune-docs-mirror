@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Become a Microsoft Intune Mobile Device Management Partner - Microsoft Intune | Microsoft Learn
+description: Learn the eligibility criteria and application process for becoming a Microsoft Intune mobile device management (MDM) compliance partner.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/device-security/compliance/become-mobile-device-management-compliance-provider
+platformId: 85b85062-d4b7-739a-1025-c25320ac4938
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: ilwu-microsoft
 ms.author: ilwu
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.collection:
@@ -13,38 +16,28 @@ ms.collection:
 - compliance
 - sub-device-compliance
 ms.subservice: protect
-description: Learn the eligibility criteria and application process for becoming a Microsoft Intune mobile device management (MDM) compliance partner.
-ms.date: 2026-11-03T00:00:00.0000000Z
+ms.date: 2026-11-03T00:00:00Z
 ms.topic: how-to
 ms.reviewer: ilwu-microsoft
 ai-usage: ai-assisted
-locale: en-us
 document_id: bb0a5a33-7c31-a13c-e573-da1e1e9e7013
 document_version_independent_id: bb0a5a33-7c31-a13c-e573-da1e1e9e7013
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/device-security/compliance/become-mobile-device-management-compliance-provider.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: device-security/compliance/become-mobile-device-management-compliance-provider
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/device-security/compliance/become-mobile-device-management-compliance-provider.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: 85b85062-d4b7-739a-1025-c25320ac4938
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/device-security/compliance/become-mobile-device-management-compliance-provider.md
 ---
 
-# Become a Microsoft Intune Mobile Device Management Partner - Microsoft Intune | Microsoft Learn
+# Become a Microsoft Intune Mobile Device Management Partner - Microsoft Intune
 
 The Third-Party Compliance MDM Partner Program is designed for mobile device management (MDM) solutions that determine and manage compliance for user-associated devices and use Microsoft Entra ID to communicate device compliance status to Microsoft services.
 

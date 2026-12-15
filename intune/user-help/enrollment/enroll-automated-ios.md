@@ -1,44 +1,37 @@
 ---
-layout: Conceptual
 title: Set up your iOS/iPadOS device at work or school - Microsoft Intune | Microsoft Learn
+description: Describes how to enroll a company or school-owned iOS/iPadOS device in Microsoft Intune so that you can access Wi-Fi, files, and apps for work.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/user-help/enrollment/enroll-automated-ios
+platformId: 6fa1c2c3-dfb2-526e-d023-7e5ab28eda70
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: beflamm
 ms.author: beflamm
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.subservice: end-user
 ms.topic: end-user-help
-description: Describes how to enroll a company or school-owned iOS/iPadOS device in Microsoft Intune so that you can access Wi-Fi, files, and apps for work.
-ms.date: 2023-11-21T00:00:00.0000000Z
-locale: en-us
+ms.date: 2023-11-21T00:00:00Z
 document_id: 4f0b3aed-c543-7669-5258-464f5af1d0a5
 document_version_independent_id: 4f0b3aed-c543-7669-5258-464f5af1d0a5
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/user-help/enrollment/enroll-automated-ios.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: user-help/enrollment/enroll-automated-ios
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/user-help/enrollment/enroll-automated-ios.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: 6fa1c2c3-dfb2-526e-d023-7e5ab28eda70
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/user-help/enrollment/enroll-automated-ios.md
 ---
 
-# Set up your iOS/iPadOS device at work or school - Microsoft Intune | Microsoft Learn
+# Set up your iOS/iPadOS device at work or school - Microsoft Intune
 
 **Applies to iOS/iPadOS**
 

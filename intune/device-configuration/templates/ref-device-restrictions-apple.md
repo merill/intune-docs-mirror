@@ -1,46 +1,40 @@
 ---
-layout: Conceptual
 title: Apple device restriction settings in Microsoft Intune - Microsoft Intune | Microsoft Learn
+description: Add, configure, or create settings on iOS, iPadOS, and macOS devices to restrict features in Microsoft Intune. Create password requirements, control the locked screen, use built-in apps, add restricted or approved apps, handle bluetooth devices, connect to the cloud for backup and storage, enable kiosk mode, add domains, and control how users interact with the Safari web browser.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/device-configuration/templates/ref-device-restrictions-apple
+platformId: f1264bc0-ef45-2a73-4d58-2ec63f48227b
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
-ms.collection:
-- M365-identity-device-management
+ms.collection: M365-identity-device-management
 ms.subservice: configuration
-description: Add, configure, or create settings on iOS, iPadOS, and macOS devices to restrict features in Microsoft Intune. Create password requirements, control the locked screen, use built-in apps, add restricted or approved apps, handle bluetooth devices, connect to the cloud for backup and storage, enable kiosk mode, add domains, and control how users interact with the Safari web browser.
-ms.date: 2026-05-14T00:00:00.0000000Z
+ms.date: 2026-05-14T00:00:00Z
 ms.topic: reference
 ms.reviewer: beflamm, jayeren
 zone_pivot_groups: platforms-apple
-locale: en-us
 document_id: cc1d2c7f-a4d7-1208-9081-681c268a4a1e
 document_version_independent_id: cc1d2c7f-a4d7-1208-9081-681c268a4a1e
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/device-configuration/templates/ref-device-restrictions-apple.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: device-configuration/templates/ref-device-restrictions-apple
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/device-configuration/templates/ref-device-restrictions-apple.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: f1264bc0-ef45-2a73-4d58-2ec63f48227b
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/device-configuration/templates/ref-device-restrictions-apple.md
 ---
 
-# Apple device restriction settings in Microsoft Intune - Microsoft Intune | Microsoft Learn
+# Apple device restriction settings in Microsoft Intune - Microsoft Intune
 
 Note
 

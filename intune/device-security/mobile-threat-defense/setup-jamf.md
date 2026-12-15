@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Set up Jamf Mobile Threat Protection integration with Microsoft Intune - Microsoft Intune | Microsoft Learn
+description: How to set up the Jamf Mobile Threat Protection solution with Microsoft Intune to control mobile device access to your corporate resources.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/device-security/mobile-threat-defense/setup-jamf
+platformId: cb85f397-03a5-6294-3180-9a2df1427cc6
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: ilwu-microsoft
 ms.author: ilwu
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.collection:
@@ -13,34 +16,26 @@ ms.collection:
 - sub-mtd-apps
 ms.reviewer: ilwu
 ms.subservice: protect
-description: How to set up the Jamf Mobile Threat Protection solution with Microsoft Intune to control mobile device access to your corporate resources.
-ms.date: 2025-06-30T00:00:00.0000000Z
+ms.date: 2025-06-30T00:00:00Z
 ms.topic: how-to
-locale: en-us
 document_id: bc200831-d9d3-49f8-f148-53b2bde7ee58
 document_version_independent_id: bc200831-d9d3-49f8-f148-53b2bde7ee58
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/device-security/mobile-threat-defense/setup-jamf.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: device-security/mobile-threat-defense/setup-jamf
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/device-security/mobile-threat-defense/setup-jamf.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: cb85f397-03a5-6294-3180-9a2df1427cc6
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/device-security/mobile-threat-defense/setup-jamf.md
 ---
 
-# Set up Jamf Mobile Threat Protection integration with Microsoft Intune - Microsoft Intune | Microsoft Learn
+# Set up Jamf Mobile Threat Protection integration with Microsoft Intune - Microsoft Intune
 
 Complete the following steps to integrate the Jamf Mobile Threat Defense solution with Intune.
 

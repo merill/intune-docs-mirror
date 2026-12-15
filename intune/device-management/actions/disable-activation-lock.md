@@ -1,46 +1,40 @@
 ---
-layout: Conceptual
 title: 'Device Action: Disable Activation Lock - Microsoft Intune | Microsoft Learn'
+description: Learn how to use Microsoft Intune to disable Activation Lock on Apple devices.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/device-management/actions/disable-activation-lock
+platformId: 29138806-7e5e-b0cf-8ae8-beac564325e6
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
-ms.collection:
-- M365-identity-device-management
+ms.collection: M365-identity-device-management
 ms.subservice: remote-actions
 zone_pivot_group_filename: device-management/actions/zone-pivot-groups.json
-description: Learn how to use Microsoft Intune to disable Activation Lock on Apple devices.
-ms.date: 2025-10-27T00:00:00.0000000Z
+ms.date: 2025-10-27T00:00:00Z
 ms.topic: how-to
 zone_pivot_groups: e5de148b-1c4f-40a3-8ecb-0f8a7724d927
-locale: en-us
 document_id: c1db7f23-14db-92ca-fbfa-f0d311c42842
 document_version_independent_id: c1db7f23-14db-92ca-fbfa-f0d311c42842
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/device-management/actions/disable-activation-lock.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: device-management/actions/disable-activation-lock
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/device-management/actions/disable-activation-lock.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: 29138806-7e5e-b0cf-8ae8-beac564325e6
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/device-management/actions/disable-activation-lock.md
 ---
 
-# Device Action: Disable Activation Lock - Microsoft Intune | Microsoft Learn
+# Device Action: Disable Activation Lock - Microsoft Intune
 
 Activation Lock is a security feature built into the *Find My* app on iOS/iPadOS and macOS devices. When enabled, it prevents unauthorized access by requiring the user's Apple ID and password to:
 

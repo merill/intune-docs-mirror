@@ -1,47 +1,39 @@
 ---
-layout: Conceptual
 title: Device restriction settings for Android DA in Microsoft Intune - Microsoft Intune | Microsoft Learn
+description: See a list of all the Android device administrator settings you can control and restrict in Microsoft Intune. Use these settings to control the password, access Google Play, allow or prohibit apps, control the browser settings, block apps, backup to the Google cloud, and control the message, voice, data roaming, Wi-Fi, and Bluetooth connection options.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/device-configuration/templates/ref-device-restrictions-android
+platformId: 05881d9a-2838-522a-e628-21c9ac3c1790
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
-ms.collection:
-- M365-identity-device-management
+ms.collection: M365-identity-device-management
 ms.subservice: configuration
-description: See a list of all the Android device administrator settings you can control and restrict in Microsoft Intune. Use these settings to control the password, access Google Play, allow or prohibit apps, control the browser settings, block apps, backup to the Google cloud, and control the message, voice, data roaming, Wi-Fi, and Bluetooth connection options.
-ms.date: 2025-06-09T00:00:00.0000000Z
+ms.date: 2025-06-09T00:00:00Z
 ms.topic: reference
 ms.reviewer: anuragjain
-locale: en-us
 document_id: 649c0f03-b46c-dec6-2f04-7cc0f86ffa21
 document_version_independent_id: 649c0f03-b46c-dec6-2f04-7cc0f86ffa21
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/device-configuration/templates/ref-device-restrictions-android.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: device-configuration/templates/ref-device-restrictions-android
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/device-configuration/templates/ref-device-restrictions-android.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: 05881d9a-2838-522a-e628-21c9ac3c1790
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/device-configuration/templates/ref-device-restrictions-android.md
 ---
 
-# Device restriction settings for Android DA in Microsoft Intune - Microsoft Intune | Microsoft Learn
+# Device restriction settings for Android DA in Microsoft Intune - Microsoft Intune
 
 This article shows you all the Microsoft Intune device restrictions settings that you can configure for devices running Android device administrator (DA). As part of your mobile device management (MDM) solution, use these settings to allow or disable features, set password requirements, control security, and more.
 

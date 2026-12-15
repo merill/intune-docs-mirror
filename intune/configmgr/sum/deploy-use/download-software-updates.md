@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Download software updates - Configuration Manager | Microsoft Learn
+description: Use the Download Software Updates Wizard to download software updates and distribute them to distribution points so they are ready to deploy to clients.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/sum/deploy-use/download-software-updates
+platformId: 5db79b56-669c-aea5-4f5e-bef5f56582a8
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -15,39 +18,27 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: Use the Download Software Updates Wizard to download software updates and distribute them to distribution points so they are ready to deploy to clients.
-ms.date: 2023-03-20T00:00:00.0000000Z
+ms.date: 2023-03-20T00:00:00Z
 ms.topic: how-to
 ms.subservice: software-updates
 ms.collection: tier3
-locale: en-us
 document_id: 542b47c2-652c-ac9e-5486-431fe1df775c
 document_version_independent_id: e957e8b7-2fc4-cb8d-58f9-000427a238e1
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/sum/deploy-use/download-software-updates.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/sum/deploy-use/download-software-updates
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/sum/deploy-use/download-software-updates.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4c50f262-d533-4ba4-9d4a-08899ec3a3d1
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/12ed19f9-ebdf-4c8a-8bcd-7a681836774d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a8c83be-f1de-4e90-bde0-bd097999a60c
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3a764584-4f97-452b-8f1d-36f19b12f6ae
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
-platformId: 5db79b56-669c-aea5-4f5e-bef5f56582a8
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/sum/deploy-use/download-software-updates.md
 ---
 
-# Download software updates - Configuration Manager | Microsoft Learn
+# Download software updates - Configuration Manager
 
 *Applies to: Configuration Manager (current branch)*
 

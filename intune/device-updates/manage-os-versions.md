@@ -1,47 +1,40 @@
 ---
-layout: Conceptual
 title: Manage device operating system versions with Intune - Microsoft Intune | Microsoft Learn
+description: Learn about the methods for managing device operating system versions supported by Microsoft Intune.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/device-updates/manage-os-versions
+platformId: 7d05ff2e-7f16-fc8d-ebf4-549c2907d3f2
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: MayurJadhav1802
 ms.author: mayurjadhav
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.subservice: protect
-description: Learn about the methods for managing device operating system versions supported by Microsoft Intune.
-ms.date: 2025-06-12T00:00:00.0000000Z
+ms.date: 2025-06-12T00:00:00Z
 ms.topic: concept-article
 ms.collection:
 - M365-identity-device-management
 - intune-scenario
-locale: en-us
 document_id: 1e493f31-aba5-2dd0-5b76-8653c7da3df6
 document_version_independent_id: 1e493f31-aba5-2dd0-5b76-8653c7da3df6
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/device-updates/manage-os-versions.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: device-updates/manage-os-versions
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/device-updates/manage-os-versions.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: 7d05ff2e-7f16-fc8d-ebf4-549c2907d3f2
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/device-updates/manage-os-versions.md
 ---
 
-# Manage device operating system versions with Intune - Microsoft Intune | Microsoft Learn
+# Manage device operating system versions with Intune - Microsoft Intune
 
 On modern mobile and desktop platforms, major updates, patches, and new versions release at a rapid pace. You have controls to fully manage updates and patches on Windows, but other platforms like iOS/iPadOS and Android require your end users to participate in the process. Microsoft Intune has the capabilities to help you structure your operating system version management across different platforms.
 

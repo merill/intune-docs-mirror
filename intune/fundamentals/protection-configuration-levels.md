@@ -1,46 +1,38 @@
 ---
-layout: Conceptual
 title: Protection and configuration levels overview in Microsoft Intune - Microsoft Intune | Microsoft Learn
+description: Learn about the different levels of protection and configuration in Microsoft Intune, including minimum, enhanced, and high levels. Understand the recommended policies for apps, compliance, and device configuration at each level to secure your organization's resources effectively.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/fundamentals/protection-configuration-levels
+platformId: 9cbeff64-06fb-df5a-1cc7-0947b32b03f4
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
-ms.collection:
-- M365-identity-device-management
+ms.collection: M365-identity-device-management
 ms.subservice: fundamentals
-description: Learn about the different levels of protection and configuration in Microsoft Intune, including minimum, enhanced, and high levels. Understand the recommended policies for apps, compliance, and device configuration at each level to secure your organization's resources effectively.
-ms.date: 2026-03-17T00:00:00.0000000Z
+ms.date: 2026-03-17T00:00:00Z
 ms.topic: concept-article
-locale: en-us
 document_id: be83c3ec-54c1-121d-995c-c0dd1d3096aa
 document_version_independent_id: be83c3ec-54c1-121d-995c-c0dd1d3096aa
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/fundamentals/protection-configuration-levels.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: fundamentals/protection-configuration-levels
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/fundamentals/protection-configuration-levels.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: 9cbeff64-06fb-df5a-1cc7-0947b32b03f4
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/fundamentals/protection-configuration-levels.md
 ---
 
-# Protection and configuration levels overview in Microsoft Intune - Microsoft Intune | Microsoft Learn
+# Protection and configuration levels overview in Microsoft Intune - Microsoft Intune
 
 Microsoft Intune gives admins the ability to [create policies that are applied to users, devices, and apps](what-is-intune). These policies can range from a minimum set to more secure or controlled policies. These policies depend on the organization's needs, the devices that are used, and what the devices will do.
 

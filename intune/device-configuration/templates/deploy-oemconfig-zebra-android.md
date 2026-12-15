@@ -1,44 +1,38 @@
 ---
-layout: Conceptual
 title: Deploy OEMConfig profiles to Zebra devices using Microsoft Intune - Microsoft Intune | Microsoft Learn
+description: Use Microsoft Intune to create and deploy multiple OEMConfig device configuration profiles on Zebra devices running Android Enterprise. Use Zebra actions and steps to order your profiles.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/device-configuration/templates/deploy-oemconfig-zebra-android
+platformId: bc06565d-7272-7848-70c1-140e6e7cd6a9
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: CharlotteChristenson-MSFT
 ms.author: cchristenson
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
-ms.collection:
-- M365-identity-device-management
+ms.collection: M365-identity-device-management
 ms.subservice: configuration
-description: Use Microsoft Intune to create and deploy multiple OEMConfig device configuration profiles on Zebra devices running Android Enterprise. Use Zebra actions and steps to order your profiles.
-ms.date: 2024-06-27T00:00:00.0000000Z
+ms.date: 2024-06-27T00:00:00Z
 ms.topic: how-to
-locale: en-us
 document_id: 085e4295-a39b-6bdc-61b9-541fa09f418d
 document_version_independent_id: 085e4295-a39b-6bdc-61b9-541fa09f418d
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/device-configuration/templates/deploy-oemconfig-zebra-android.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: device-configuration/templates/deploy-oemconfig-zebra-android
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/device-configuration/templates/deploy-oemconfig-zebra-android.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: bc06565d-7272-7848-70c1-140e6e7cd6a9
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/device-configuration/templates/deploy-oemconfig-zebra-android.md
 ---
 
-# Deploy OEMConfig profiles to Zebra devices using Microsoft Intune - Microsoft Intune | Microsoft Learn
+# Deploy OEMConfig profiles to Zebra devices using Microsoft Intune - Microsoft Intune
 
 In Microsoft Intune, use OEMConfig to customize OEM-specific settings for Android Enterprise devices. These settings are specific to the device manufacturer, and deployed using configuration profiles in Intune.
 

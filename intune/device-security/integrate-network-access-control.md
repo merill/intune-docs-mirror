@@ -1,48 +1,41 @@
 ---
-layout: Conceptual
 title: Network access control integration with Microsoft Intune - Microsoft Intune | Microsoft Learn
+description: Network access control (NAC) solutions check enrollment and compliance for devices with Intune. NAC includes certain behaviors and works with Conditional Access. See the steps to get onboarded, and get a list of partner solutions.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/device-security/integrate-network-access-control
+platformId: 085c9ac6-b286-a41a-d48d-c8a1e82908ea
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: sdeines-msft
 ms.author: sdeines
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.subservice: protect
-description: Network access control (NAC) solutions check enrollment and compliance for devices with Intune. NAC includes certain behaviors and works with Conditional Access. See the steps to get onboarded, and get a list of partner solutions.
-ms.date: 2024-08-21T00:00:00.0000000Z
+ms.date: 2024-08-21T00:00:00Z
 ms.topic: how-to
 ms.collection:
 - M365-identity-device-management
 - network-access-control
 - sub-infrastructure
-locale: en-us
 document_id: 96ff517e-c334-d1ec-14d1-631e4fd94681
 document_version_independent_id: 96ff517e-c334-d1ec-14d1-631e4fd94681
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/device-security/integrate-network-access-control.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: device-security/integrate-network-access-control
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/device-security/integrate-network-access-control.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: 085c9ac6-b286-a41a-d48d-c8a1e82908ea
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/device-security/integrate-network-access-control.md
 ---
 
-# Network access control integration with Microsoft Intune - Microsoft Intune | Microsoft Learn
+# Network access control integration with Microsoft Intune - Microsoft Intune
 
 Intune integrates with network access control (NAC) partners to help organizations secure corporate data when devices try to access on-premises resources.
 

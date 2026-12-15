@@ -1,49 +1,39 @@
 ---
-layout: Conceptual
 title: Step 3. Integrate Mobile Threat Defense for App Protection Policy - Microsoft Intune | Microsoft Learn
+description: Step 3. Integrate Mobile Threat Defense signals with Microsoft Edge for Business app protection policies in Microsoft Intune.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/solutions/edge-data-security/threat-defense-step-3
+platformId: f9f175b0-a5b2-9ec1-9896-43b4703d1ea4
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
-ms.collection:
-- FocusArea_Apps_AppManagement
+ms.collection: FocusArea_Apps_AppManagement
 ms.subservice: apps
-description: Step 3. Integrate Mobile Threat Defense signals with Microsoft Edge for Business app protection policies in Microsoft Intune.
-ms.date: 2026-04-30T00:00:00.0000000Z
+ms.date: 2026-04-30T00:00:00Z
 ms.topic: how-to
-ms.custom: 
-locale: en-us
+ms.custom: ''
 document_id: 4fc4bf3a-0c8e-4bb5-8b1a-6cafc6ac0787
 document_version_independent_id: 4fc4bf3a-0c8e-4bb5-8b1a-6cafc6ac0787
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/solutions/edge-data-security/threat-defense-step-3.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: solutions/edge-data-security/threat-defense-step-3
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/solutions/edge-data-security/threat-defense-step-3.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/691e3042-55ad-4ce1-b5e9-649b1cc47b5c
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/b7d11190-096c-4ddb-87db-63764f603aac
-platformId: f9f175b0-a5b2-9ec1-9896-43b4703d1ea4
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/solutions/edge-data-security/threat-defense-step-3.md
 ---
 
-# Step 3. Integrate Mobile Threat Defense for App Protection Policy - Microsoft Intune | Microsoft Learn
+# Step 3. Integrate Mobile Threat Defense for App Protection Policy - Microsoft Intune
 
 The Microsoft Mobile Threat Defense (MTD) connector is a feature in Microsoft Intune that creates a channel of communication between Intune and your chosen MTD vendor, regardless of the device’s operating system. There are many supported MTD partners for both Windows and mobile devices. Intune integrates data from an MTD vendor as an information source for device compliance policies, device Conditional Access rules can act on this information to protect corporate resources, such as Exchange and SharePoint online data, by blocking access from compromised devices.
 

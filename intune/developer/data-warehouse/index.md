@@ -1,45 +1,39 @@
 ---
-layout: Conceptual
 title: Intune Data Warehouse API - Microsoft Intune | Microsoft Learn
+description: You can use the Intune Data Warehouse API to build reports that provide insight into your enterprise mobile environment.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/developer/data-warehouse/
+platformId: 34392ff1-b9f5-0ee5-f904-d4c4f1b66e89
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
-ms.collection:
-- M365-identity-device-management
+ms.collection: M365-identity-device-management
 ms.reviewer: jamiesil
 ms.subservice: developer
-description: You can use the Intune Data Warehouse API to build reports that provide insight into your enterprise mobile environment.
-ms.date: 2024-10-30T00:00:00.0000000Z
+ms.date: 2024-10-30T00:00:00Z
 ms.topic: reference
-locale: en-us
 document_id: 284e7f28-7124-6fa8-4c2c-c6945f3945dd
 document_version_independent_id: 284e7f28-7124-6fa8-4c2c-c6945f3945dd
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/developer/data-warehouse/index.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: developer/data-warehouse/index
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/developer/data-warehouse/index.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: 34392ff1-b9f5-0ee5-f904-d4c4f1b66e89
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/developer/data-warehouse/index.md
 ---
 
-# Intune Data Warehouse API - Microsoft Intune | Microsoft Learn
+# Intune Data Warehouse API - Microsoft Intune
 
 The Intune Data Warehouse API lets you access your Intune data in a machine-readable format for use in your favorite analytics tool. You can use the API to build reports that provide insight into your enterprise mobile environment. The API uses the OData protocol, which follows standard patterns for:
 

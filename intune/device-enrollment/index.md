@@ -1,43 +1,35 @@
 ---
-layout: Landing
 title: Device enrollment - Microsoft Intune | Microsoft Learn
+description: Enroll devices in Microsoft Intune to manage and secure them with policies, profiles, and compliance settings across all major platforms.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/device-enrollment/
+platformId: 5b242ca2-9170-1f82-7bed-91d06cd98c0d
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: landing
 summary: Enroll devices in Microsoft Intune so they can receive the policies and profiles you configure. Learn about enrollment methods for each platform and how to configure enrollment settings.
+schema: Landing
 author: AnyaNovicheva1
 ms.author: annovich
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
-ms.collection:
-- M365-identity-device-management
+ms.collection: M365-identity-device-management
 ms.subservice: enrollment
-description: Enroll devices in Microsoft Intune to manage and secure them with policies, profiles, and compliance settings across all major platforms.
 ms.topic: landing-page
-ms.date: 2026-05-04T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-05-04T00:00:00Z
 document_id: f07584be-a9b0-164b-cdac-c6de00ac7da9
 document_version_independent_id: f07584be-a9b0-164b-cdac-c6de00ac7da9
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/device-enrollment/index.yml
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: landing
 toc_rel: ../toc.json
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: device-enrollment/index
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/device-enrollment/index.yml
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/a3955c7b-f5ee-420d-aff5-d7119738f38b
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b31948f4-2f38-404b-ac93-c3c8c5b3ae33
-platformId: 5b242ca2-9170-1f82-7bed-91d06cd98c0d
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/device-enrollment/index.yml
 ---
 
 # Device enrollment

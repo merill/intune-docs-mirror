@@ -1,44 +1,38 @@
 ---
-layout: Conceptual
 title: Restrict devices features using policy in Microsoft Intune - Microsoft Intune | Microsoft Learn
+description: Add a device configuration profile to restrict features on Android device administrator, Android Enterprise, AOSP, macOS, iOS, iPadOS, and Windows 10/11 client devices in Microsoft Intune.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/device-configuration/templates/configure-device-restrictions
+platformId: 611dfadb-02bc-6471-e36c-f443cb337a12
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: MayurJadhav1802
 ms.author: mayurjadhav
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
-ms.collection:
-- M365-identity-device-management
+ms.collection: M365-identity-device-management
 ms.subservice: configuration
-description: Add a device configuration profile to restrict features on Android device administrator, Android Enterprise, AOSP, macOS, iOS, iPadOS, and Windows 10/11 client devices in Microsoft Intune.
-ms.date: 2025-10-14T00:00:00.0000000Z
+ms.date: 2025-10-14T00:00:00Z
 ms.topic: how-to
-locale: en-us
 document_id: befeca58-7c49-0917-5a08-7bb3359166e6
 document_version_independent_id: befeca58-7c49-0917-5a08-7bb3359166e6
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/device-configuration/templates/configure-device-restrictions.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: device-configuration/templates/configure-device-restrictions
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/device-configuration/templates/configure-device-restrictions.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: 611dfadb-02bc-6471-e36c-f443cb337a12
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/device-configuration/templates/configure-device-restrictions.md
 ---
 
-# Restrict devices features using policy in Microsoft Intune - Microsoft Intune | Microsoft Learn
+# Restrict devices features using policy in Microsoft Intune - Microsoft Intune
 
 Important
 

@@ -1,45 +1,38 @@
 ---
-layout: Conceptual
 title: Reset and wipe Education devices - Microsoft Intune | Microsoft Learn
+description: Learn about the reset and wipe options for Windows devices using Intune for Education, including scenarios when to delete devices.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/solutions/education/tutorial-school-deployment/reset-devices
+platformId: 6d7c522d-ef24-508b-3e33-d8b81fffb043
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: nicolezhao-msftdocs
 ms.author: nicolezhao
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.subservice: education
-description: Learn about the reset and wipe options for Windows devices using Intune for Education, including scenarios when to delete devices.
-ms.date: 2024-05-02T00:00:00.0000000Z
+ms.date: 2024-05-02T00:00:00Z
 ms.topic: tutorial
 zone_pivot_groups: platforms-windows-ios
-locale: en-us
 document_id: b4588c16-1b28-7812-4a74-df579e4ded33
 document_version_independent_id: b4588c16-1b28-7812-4a74-df579e4ded33
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/solutions/education/tutorial-school-deployment/reset-devices.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: solutions/education/tutorial-school-deployment/reset-devices
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/solutions/education/tutorial-school-deployment/reset-devices.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4b132a0c-342a-42eb-91ff-8159e1ed413d
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f2b71146-ce8e-46a8-9965-8aa8b3aa8235
-platformId: 6d7c522d-ef24-508b-3e33-d8b81fffb043
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/solutions/education/tutorial-school-deployment/reset-devices.md
 ---
 
-# Reset and wipe Education devices - Microsoft Intune | Microsoft Learn
+# Reset and wipe Education devices - Microsoft Intune
 
 ## Device reset options
 

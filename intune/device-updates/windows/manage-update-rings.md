@@ -1,47 +1,40 @@
 ---
-layout: Conceptual
 title: Manage Windows Update Ring Policies - Microsoft Intune | Microsoft Learn
+description: Learn about Windows Update ring policies for Windows devices, how to create and manage them, and improve update deployment.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/device-updates/windows/manage-update-rings
+platformId: fdda9d22-dd5b-2918-64cb-fd033e6c7922
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.subservice: protect
-description: Learn about Windows Update ring policies for Windows devices, how to create and manage them, and improve update deployment.
-ms.date: 2026-11-11T00:00:00.0000000Z
+ms.date: 2026-11-11T00:00:00Z
 ms.topic: how-to
 ms.reviewer: davguy; davidmeb; bryanke
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1030
-locale: en-us
 document_id: 2bc3282d-c7f1-5b31-5647-ee19b821f5aa
 document_version_independent_id: 2bc3282d-c7f1-5b31-5647-ee19b821f5aa
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/device-updates/windows/manage-update-rings.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: device-updates/windows/manage-update-rings
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/device-updates/windows/manage-update-rings.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: fdda9d22-dd5b-2918-64cb-fd033e6c7922
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/device-updates/windows/manage-update-rings.md
 ---
 
-# Manage Windows Update Ring Policies - Microsoft Intune | Microsoft Learn
+# Manage Windows Update Ring Policies - Microsoft Intune
 
 Windows update rings define how and when Windows updates are installed on devices. They control client‑side update behavior such as deferral periods, restart settings, deadlines, active hours, and user notifications. Update rings apply broadly to Windows updates and are commonly used to create deployment stages—for example, test, pilot, and production—by assigning different settings to different device groups.
 

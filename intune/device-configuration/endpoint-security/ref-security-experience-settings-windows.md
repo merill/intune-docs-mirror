@@ -1,47 +1,39 @@
 ---
-layout: Conceptual
 title: Antivirus policy settings for Windows Security experience policy for Microsoft Intune - Microsoft Intune | Microsoft Learn
+description: Endpoint security Antivirus policy settings for the Windows Security app in Microsoft Intune
 canonicalUrl: https://learn.microsoft.com/en-us/intune/device-configuration/endpoint-security/ref-security-experience-settings-windows
+platformId: 8e1b4f48-86cd-4fdf-547d-a0dff619c095
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
-ms.collection:
-- M365-identity-device-management
+ms.collection: M365-identity-device-management
 ms.subservice: configuration
-description: Endpoint security Antivirus policy settings for the Windows Security app in Microsoft Intune
-ms.date: 2025-03-28T00:00:00.0000000Z
+ms.date: 2025-03-28T00:00:00Z
 ms.topic: reference
 ms.reviewer: mattcall
-locale: en-us
 document_id: 24749d15-6a9d-96e6-ad0f-6a0c2faf00a3
 document_version_independent_id: 24749d15-6a9d-96e6-ad0f-6a0c2faf00a3
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/device-configuration/endpoint-security/ref-security-experience-settings-windows.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: device-configuration/endpoint-security/ref-security-experience-settings-windows
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/device-configuration/endpoint-security/ref-security-experience-settings-windows.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/691e3042-55ad-4ce1-b5e9-649b1cc47b5c
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/b7d11190-096c-4ddb-87db-63764f603aac
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: 8e1b4f48-86cd-4fdf-547d-a0dff619c095
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/device-configuration/endpoint-security/ref-security-experience-settings-windows.md
 ---
 
-# Antivirus policy settings for Windows Security experience policy for Microsoft Intune - Microsoft Intune | Microsoft Learn
+# Antivirus policy settings for Windows Security experience policy for Microsoft Intune - Microsoft Intune
 
 Important
 

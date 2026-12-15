@@ -1,46 +1,40 @@
 ---
-layout: Conceptual
 title: 'Device Action: Remote Lock - Microsoft Intune | Microsoft Learn'
+description: Use the remote lock action in Microsoft Intune to lock a managed device that has a passcode or PIN.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/device-management/actions/remote-lock
+platformId: 5c69d5bf-3918-ea77-8c9f-27bf0f3a1956
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
-ms.collection:
-- M365-identity-device-management
+ms.collection: M365-identity-device-management
 ms.subservice: remote-actions
 zone_pivot_group_filename: device-management/actions/zone-pivot-groups.json
-description: Use the remote lock action in Microsoft Intune to lock a managed device that has a passcode or PIN.
-ms.date: 2025-10-27T00:00:00.0000000Z
+ms.date: 2025-10-27T00:00:00Z
 ms.topic: how-to
 zone_pivot_groups: bf632d5b-6209-46d2-8c9c-8d76b1f704cc
-locale: en-us
 document_id: c94a2da0-8040-b7e0-ce9a-6c3c155900db
 document_version_independent_id: c94a2da0-8040-b7e0-ce9a-6c3c155900db
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/device-management/actions/remote-lock.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: device-management/actions/remote-lock
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/device-management/actions/remote-lock.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: 5c69d5bf-3918-ea77-8c9f-27bf0f3a1956
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/device-management/actions/remote-lock.md
 ---
 
-# Device Action: Remote Lock - Microsoft Intune | Microsoft Learn
+# Device Action: Remote Lock - Microsoft Intune
 
 The *remote lock* device action locks a managed device so the user must enter the existing passcode or PIN to continue. Use this action when a device is misplaced, left unattended, or suspected of unauthorized use without wiping data or removing enrollment.
 

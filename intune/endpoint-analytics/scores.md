@@ -1,42 +1,37 @@
 ---
-layout: Conceptual
 title: Scores, Baselines, and Insights in Endpoint Analytics - Microsoft Intune | Microsoft Learn
+description: Understand endpoint analytics scores, baselines, and insights in Microsoft Intune to measure and improve device performance metrics.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/endpoint-analytics/scores
+platformId: 9e9eb7ab-e76b-3a79-e602-a22e8a869fb9
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: dagerrit
 ms.author: dagerrit
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.subservice: endpoint-analytics
-description: Understand endpoint analytics scores, baselines, and insights in Microsoft Intune to measure and improve device performance metrics.
-ms.date: 2025-10-09T00:00:00.0000000Z
+ms.date: 2025-10-09T00:00:00Z
 ms.topic: concept-article
-locale: en-us
 document_id: 012aab67-59b3-f3f9-ebc0-032a38a7e02c
 document_version_independent_id: 012aab67-59b3-f3f9-ebc0-032a38a7e02c
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/endpoint-analytics/scores.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: endpoint-analytics/scores
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/endpoint-analytics/scores.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: 9e9eb7ab-e76b-3a79-e602-a22e8a869fb9
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/endpoint-analytics/scores.md
 ---
 
-# Scores, Baselines, and Insights in Endpoint Analytics - Microsoft Intune | Microsoft Learn
+# Scores, Baselines, and Insights in Endpoint Analytics - Microsoft Intune
 
 Endpoint analytics exposes score charts which include information about what affects the scores and how to improve them, if needed. Understanding the following items are central to understanding each of the reports:
 

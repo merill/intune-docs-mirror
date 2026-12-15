@@ -1,43 +1,36 @@
 ---
-layout: Conceptual
 title: Security Copilot Agents in Intune - Microsoft Intune | Microsoft Learn
+description: Discover how Microsoft Security Copilot enhances Microsoft Intune through AI-powered security agents. Learn about available agents and explore their capabilities.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/copilot/agents/
+platformId: 6878c4e7-abf6-2563-be22-10f59de870d9
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: MikeDano
 ms.author: mikedano
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
-description: Discover how Microsoft Security Copilot enhances Microsoft Intune through AI-powered security agents. Learn about available agents and explore their capabilities.
-ms.date: 2026-11-16T00:00:00.0000000Z
+ms.date: 2026-11-16T00:00:00Z
 ms.topic: overview
-locale: en-us
 document_id: 175bb9ca-a8dc-88b0-7329-5229a81d0d7e
 document_version_independent_id: 175bb9ca-a8dc-88b0-7329-5229a81d0d7e
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/copilot/agents/index.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: copilot/agents/index
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/copilot/agents/index.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/03921bea-3752-4ddc-98c2-5aa70db91565
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/09911d3e-3eb9-4c8d-ab86-ce80d8d36bbd
-platformId: 6878c4e7-abf6-2563-be22-10f59de870d9
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/copilot/agents/index.md
 ---
 
-# Security Copilot Agents in Intune - Microsoft Intune | Microsoft Learn
+# Security Copilot Agents in Intune - Microsoft Intune
 
 Security Copilot agents in Intune are AI-powered assistants that enhance enterprise security. They automate tasks for endpoint protection, identity management, threat intelligence, and device configuration. They help IT teams quickly address vulnerabilities, policy gaps, and emerging threats.
 

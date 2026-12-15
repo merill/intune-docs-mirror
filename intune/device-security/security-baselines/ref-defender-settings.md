@@ -1,51 +1,42 @@
 ---
-layout: Conceptual
 title: Settings list for the Microsoft Intune security baseline for Microsoft Defender for Endpoint - Microsoft Intune | Microsoft Learn
+description: View the settings in the Microsoft Intune security baseline for Microsoft Defender for Endpoint and each settings default value.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/device-security/security-baselines/ref-defender-settings
+platformId: 14bf28e8-4e36-4d63-9acf-9795ac5dbca5
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.collection:
 - M365-identity-device-management
 - sub-secure-endpoints
 ms.subservice: protect
-description: View the settings in the Microsoft Intune security baseline for Microsoft Defender for Endpoint and each settings default value.
-ms.date: 2026-05-13T00:00:00.0000000Z
+ms.date: 2026-05-13T00:00:00Z
 ms.topic: reference
 ai-usage: ai-assisted
 zone_pivot_groups: atp-baseline-versions
-locale: en-us
 document_id: fa350e9a-6047-fdb2-a2fa-a441f986f2a4
 document_version_independent_id: fa350e9a-6047-fdb2-a2fa-a441f986f2a4
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/device-security/security-baselines/ref-defender-settings.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: device-security/security-baselines/ref-defender-settings
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/device-security/security-baselines/ref-defender-settings.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-platformId: 14bf28e8-4e36-4d63-9acf-9795ac5dbca5
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/device-security/security-baselines/ref-defender-settings.md
 ---
 
-# Settings list for the Microsoft Intune security baseline for Microsoft Defender for Endpoint - Microsoft Intune | Microsoft Learn
+# Settings list for the Microsoft Intune security baseline for Microsoft Defender for Endpoint - Microsoft Intune
 
 This article is a reference for the settings that are available in the Microsoft Defender for Endpoint security baseline for Microsoft Intune.
 

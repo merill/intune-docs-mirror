@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Available third-party software update catalogs - Configuration Manager | Microsoft Learn
+description: List of third-party update catalogs available for import into Configuration Manager
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/sum/deploy-use/third-party-software-update-catalogs
+platformId: 41b7faad-03ef-72bb-f9e8-0037e8b0f9c0
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -15,35 +18,27 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: List of third-party update catalogs available for import into Configuration Manager
-ms.date: 2024-04-18T00:00:00.0000000Z
+ms.date: 2024-04-18T00:00:00Z
 ms.subservice: software-updates
 ms.topic: reference
 ms.collection: tier3
-locale: en-us
 document_id: 675af475-6082-11d4-8540-daf0c6f1636e
 document_version_independent_id: 6b484365-3805-5c3f-cafb-7163066f1219
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/sum/deploy-use/third-party-software-update-catalogs.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/sum/deploy-use/third-party-software-update-catalogs
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/sum/deploy-use/third-party-software-update-catalogs.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4c50f262-d533-4ba4-9d4a-08899ec3a3d1
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a8c83be-f1de-4e90-bde0-bd097999a60c
-platformId: 41b7faad-03ef-72bb-f9e8-0037e8b0f9c0
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/sum/deploy-use/third-party-software-update-catalogs.md
 ---
 
-# Available third-party software update catalogs - Configuration Manager | Microsoft Learn
+# Available third-party software update catalogs - Configuration Manager
 
 *Applies to: Configuration Manager (current branch)*
 

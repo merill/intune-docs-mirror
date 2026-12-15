@@ -1,45 +1,39 @@
 ---
-layout: Conceptual
 title: Benefits of Intune App SDK - Microsoft Intune | Microsoft Learn
+description: The Intune App SDK is available for both the iOS and Android platforms, and enables mobile app management features with Microsoft Intune.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/developer/app-sdk/
+platformId: ae9a1cb7-2fa9-b5d7-8997-ed6b6cac7711
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
-ms.collection:
-- M365-identity-device-management
+ms.collection: M365-identity-device-management
 ms.reviewer: jamiesil
 ms.subservice: developer
-description: The Intune App SDK is available for both the iOS and Android platforms, and enables mobile app management features with Microsoft Intune.
-ms.date: 2026-03-04T00:00:00.0000000Z
+ms.date: 2026-03-04T00:00:00Z
 ms.topic: reference
-locale: en-us
 document_id: 7407071c-4ad9-2697-23f2-91dda92afa20
 document_version_independent_id: 7407071c-4ad9-2697-23f2-91dda92afa20
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/developer/app-sdk/index.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: developer/app-sdk/index
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/developer/app-sdk/index.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: ae9a1cb7-2fa9-b5d7-8997-ed6b6cac7711
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/developer/app-sdk/index.md
 ---
 
-# Benefits of Intune App SDK - Microsoft Intune | Microsoft Learn
+# Benefits of Intune App SDK - Microsoft Intune
 
 The Intune App SDK, available for both iOS and Android, enables your app to support Intune [app protection policies](../../app-management/protection/overview). When your app has app protection policies applied to it, it can be managed by Intune and is recognized by Intune as a managed app. The SDK strives to minimize the amount of code changes required from the app developer. You'll find that you can enable most of the SDK's features without changing your app's behavior. For enhanced end-user and IT administrator experience, you can utilize the SDK's APIs to customize your app behavior to support features that require your app participation.
 

@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Configure the Jamf Pro Cloud Connector to integrate Jamf Pro with Microsoft Intune - Microsoft Intune | Microsoft Learn
+description: Use the Jamf Cloud Connector to integrate Jamf Pro with Microsoft Intune.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/device-security/conditional-access-integration/configure-jamf-cloud-connector
+platformId: 49019d6f-ecef-78ee-b19e-f42b815b06d0
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.collection:
@@ -13,38 +16,26 @@ ms.collection:
 - conditional-access
 - sub-device-compliance
 ms.subservice: protect
-description: Use the Jamf Cloud Connector to integrate Jamf Pro with Microsoft Intune.
-ms.date: 2023-08-30T00:00:00.0000000Z
+ms.date: 2023-08-30T00:00:00Z
 ms.topic: integration
-locale: en-us
 document_id: 9940fb39-e72b-f288-b363-554720c5a171
 document_version_independent_id: 9940fb39-e72b-f288-b363-554720c5a171
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/device-security/conditional-access-integration/configure-jamf-cloud-connector.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: device-security/conditional-access-integration/configure-jamf-cloud-connector
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/device-security/conditional-access-integration/configure-jamf-cloud-connector.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-platformId: 49019d6f-ecef-78ee-b19e-f42b815b06d0
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/device-security/conditional-access-integration/configure-jamf-cloud-connector.md
 ---
 
-# Configure the Jamf Pro Cloud Connector to integrate Jamf Pro with Microsoft Intune - Microsoft Intune | Microsoft Learn
+# Configure the Jamf Pro Cloud Connector to integrate Jamf Pro with Microsoft Intune - Microsoft Intune
 
 Important
 

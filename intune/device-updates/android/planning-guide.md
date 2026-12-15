@@ -1,43 +1,38 @@
 ---
-layout: Conceptual
 title: Admin checklist for Android software updates in Microsoft Intune - Microsoft Intune | Microsoft Learn
+description: Guidance and advice for administrators that create and manage software updated for Android devices using Microsoft Intune. See tasks and settings that can manage updates on corporate owned Android Enterprise devices.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/device-updates/android/planning-guide
+platformId: f045fdff-d197-b304-f7be-b3bd051122c7
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: CharlotteChristenson-MSFT
 ms.author: cchristenson
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.subservice: protect
-description: Guidance and advice for administrators that create and manage software updated for Android devices using Microsoft Intune. See tasks and settings that can manage updates on corporate owned Android Enterprise devices.
-ms.date: 2024-05-29T00:00:00.0000000Z
+ms.date: 2024-05-29T00:00:00Z
 ms.topic: how-to
 ms.reviewer: ahamil, talima
-locale: en-us
 document_id: 891d1ca6-5c0f-8760-817b-3237ab93469e
 document_version_independent_id: 891d1ca6-5c0f-8760-817b-3237ab93469e
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/device-updates/android/planning-guide.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: device-updates/android/planning-guide
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/device-updates/android/planning-guide.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: f045fdff-d197-b304-f7be-b3bd051122c7
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/device-updates/android/planning-guide.md
 ---
 
-# Admin checklist for Android software updates in Microsoft Intune - Microsoft Intune | Microsoft Learn
+# Admin checklist for Android software updates in Microsoft Intune - Microsoft Intune
 
 Patches, major & minor updates, and new operating system versions are released frequently. Organizations must keep devices updated to get the latest security updates.
 

@@ -1,42 +1,37 @@
 ---
-layout: Conceptual
 title: Get Support for Endpoint Analytics - Microsoft Intune | Microsoft Learn
+description: Get support for Microsoft Intune endpoint analytics, including technical troubleshooting, online help, and product feedback options.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/endpoint-analytics/support
+platformId: 01a57928-1d5f-8111-1f99-2711eccb2527
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: dagerrit
 ms.author: dagerrit
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.subservice: endpoint-analytics
-description: Get support for Microsoft Intune endpoint analytics, including technical troubleshooting, online help, and product feedback options.
-ms.date: 2025-10-09T00:00:00.0000000Z
+ms.date: 2025-10-09T00:00:00Z
 ms.topic: how-to
-locale: en-us
 document_id: 1cc0f4fa-face-72a0-b1c5-545f3c205fe4
 document_version_independent_id: 1cc0f4fa-face-72a0-b1c5-545f3c205fe4
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/endpoint-analytics/support.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: endpoint-analytics/support
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/endpoint-analytics/support.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: 01a57928-1d5f-8111-1f99-2711eccb2527
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/endpoint-analytics/support.md
 ---
 
-# Get Support for Endpoint Analytics - Microsoft Intune | Microsoft Learn
+# Get Support for Endpoint Analytics - Microsoft Intune
 
 Microsoft provides global technical, pre-sales, billing, and subscription support for endpoint analytics. Support is available both online and by phone for paid and trial subscriptions. Online technical support is available in English and Japanese. Phone support and online billing support are available in other languages too.
 

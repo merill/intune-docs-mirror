@@ -1,49 +1,39 @@
 ---
-layout: Conceptual
 title: Update Microsoft 365 Apps With the Settings Catalog in Intune - Microsoft Intune | Microsoft Learn
+description: Use settings catalog in Microsoft Intune to update Microsoft 365 apps to the latest version, and choose how frequently Office checks for updates. See the device registry keys that are updated when an Intune policy to Office update is applied.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/device-configuration/settings-catalog/update-office
+platformId: 82c9a55a-785d-3758-ceae-ea19429609cc
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
-ms.collection:
-- M365-identity-device-management
+ms.collection: M365-identity-device-management
 ms.subservice: configuration
-description: Use settings catalog in Microsoft Intune to update Microsoft 365 apps to the latest version, and choose how frequently Office checks for updates. See the device registry keys that are updated when an Intune policy to Office update is applied.
-ms.date: 2026-04-30T00:00:00.0000000Z
+ms.date: 2026-04-30T00:00:00Z
 ms.topic: how-to
 ms.reviewer: mayurjadhav
-locale: en-us
 document_id: 971bfd63-fe19-cd67-0b9c-6f9da4753075
 document_version_independent_id: 971bfd63-fe19-cd67-0b9c-6f9da4753075
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/device-configuration/settings-catalog/update-office.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: device-configuration/settings-catalog/update-office
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/device-configuration/settings-catalog/update-office.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/e93f3d5f-c77d-4365-a7fb-c9f2234416c7
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e2c9f30c-00ec-44c0-846c-b20dbfb3283f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://authoring-docs-microsoft.poolparty.biz/devrel/62e8d07a-cc62-4934-b30b-e168a571e51d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/702271fe-87d7-4493-828b-2d6fde3de8ab
-platformId: 82c9a55a-785d-3758-ceae-ea19429609cc
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/device-configuration/settings-catalog/update-office.md
 ---
 
-# Update Microsoft 365 Apps With the Settings Catalog in Intune - Microsoft Intune | Microsoft Learn
+# Update Microsoft 365 Apps With the Settings Catalog in Intune - Microsoft Intune
 
 Admins must keep Microsoft 365 Apps up-to-date so users have access to the latest security updates and performance improvements. In Intune, use the [settings catalog](./) to update Microsoft 365 apps on your Windows devices, including setting the update channel.
 

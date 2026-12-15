@@ -1,43 +1,38 @@
 ---
-layout: Conceptual
 title: Sync AOSP device with Intune - Microsoft Intune | Microsoft Learn
+description: If you've been disconnected from Wi-Fi for an extended period of time, sync your device to get Intune policies and updates you may have missed.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/user-help/device-actions/sync-device-aosp
+platformId: d103739d-1ad9-35c3-5d0d-9132c86edf68
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.subservice: end-user
 ms.topic: end-user-help
-description: If you've been disconnected from Wi-Fi for an extended period of time, sync your device to get Intune policies and updates you may have missed.
-ms.date: 2024-11-07T00:00:00.0000000Z
-ms.reviewer: 
-locale: en-us
+ms.date: 2024-11-07T00:00:00Z
+ms.reviewer: ''
 document_id: 8675017d-ec83-1ff8-8bca-475854a5c8c9
 document_version_independent_id: 8675017d-ec83-1ff8-8bca-475854a5c8c9
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/user-help/device-actions/sync-device-aosp.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: user-help/device-actions/sync-device-aosp
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/user-help/device-actions/sync-device-aosp.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: d103739d-1ad9-35c3-5d0d-9132c86edf68
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/user-help/device-actions/sync-device-aosp.md
 ---
 
-# Sync AOSP device with Intune - Microsoft Intune | Microsoft Learn
+# Sync AOSP device with Intune - Microsoft Intune
 
 A manual sync forces your device to connect with Intune to get the latest updates, requirements, and communications from your organization. The Microsoft Intune app regularly syncs devices as long as you're connected to Wi-Fi. If you've been disconnected from Wi-Fi for an extended period of time, you can use the manual sync feature to get any policies and updates you missed.
 

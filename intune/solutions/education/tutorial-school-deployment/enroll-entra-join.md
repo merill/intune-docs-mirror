@@ -1,44 +1,37 @@
 ---
-layout: Conceptual
 title: Education device erollment with standard out-of-box experience (OOBE) and Intune - Microsoft Intune | Microsoft Learn
+description: Learn how to join devices to Microsoft Entra ID from OOBE and automatically get them enrolled in Intune.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/solutions/education/tutorial-school-deployment/enroll-entra-join
+platformId: b1a74348-8274-fd40-3388-769ce1e3494b
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: maholdaa
 ms.author: maholdaa
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.subservice: education
-description: Learn how to join devices to Microsoft Entra ID from OOBE and automatically get them enrolled in Intune.
-ms.date: 2024-05-02T00:00:00.0000000Z
+ms.date: 2024-05-02T00:00:00Z
 ms.topic: tutorial
-locale: en-us
 document_id: d14af554-26e0-0c92-5ea8-82c9547ada2d
 document_version_independent_id: d14af554-26e0-0c92-5ea8-82c9547ada2d
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/solutions/education/tutorial-school-deployment/enroll-entra-join.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: solutions/education/tutorial-school-deployment/enroll-entra-join
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/solutions/education/tutorial-school-deployment/enroll-entra-join.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: b1a74348-8274-fd40-3388-769ce1e3494b
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/solutions/education/tutorial-school-deployment/enroll-entra-join.md
 ---
 
-# Education device erollment with standard out-of-box experience (OOBE) and Intune - Microsoft Intune | Microsoft Learn
+# Education device erollment with standard out-of-box experience (OOBE) and Intune - Microsoft Intune
 
 If you're setting up a Windows device individually, you can use the out-of-box experience to join it to your school's Microsoft Entra tenant, and automatically enroll it in Intune. With this process, no advance preparation is needed:
 

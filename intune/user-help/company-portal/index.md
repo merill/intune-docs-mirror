@@ -1,46 +1,37 @@
 ---
-layout: Conceptual
 title: Get the Intune Company Portal App - Microsoft Intune | Microsoft Learn
+description: Intune Company Portal is available for Android, iOS, macOS, and Windows. Learn where to install the app and how to sign in to access your work resources.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/user-help/company-portal/
+platformId: e349b7f0-7ae1-8a3b-7337-9d9e4616f1af
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: rishitasarin-ms
 ms.author: rishitasarin
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.subservice: end-user
 ms.topic: end-user-help
-description: Intune Company Portal is available for Android, iOS, macOS, and Windows. Learn where to install the app and how to sign in to access your work resources.
-ms.date: 2026-11-03T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-11-03T00:00:00Z
 document_id: f0cd5875-7172-2544-24d6-495aff701d2d
 document_version_independent_id: 7c59e41f-8802-ed50-83e5-4cb21ddf593a
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/user-help/company-portal/index.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: user-help/company-portal/index
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/user-help/company-portal/index.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: e349b7f0-7ae1-8a3b-7337-9d9e4616f1af
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/user-help/company-portal/index.md
 ---
 
-# Get the Intune Company Portal App - Microsoft Intune | Microsoft Learn
+# Get the Intune Company Portal App - Microsoft Intune
 
 Microsoft Intune helps organizations manage access to their internal apps, data, and resources. Intune Company Portal is the app that lets you, as an employee or student in your organization, securely access those resources.
 

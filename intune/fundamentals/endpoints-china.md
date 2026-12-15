@@ -1,45 +1,39 @@
 ---
-layout: Conceptual
 title: Network endpoints for China deployments - Microsoft Intune | Microsoft Learn
+description: Review China endpoints for Intune.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/fundamentals/endpoints-china
+platformId: 4415531f-9d4f-2991-a7f1-60e9271b01ac
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
-ms.collection:
-- M365-identity-device-management
+ms.collection: M365-identity-device-management
 ms.subservice: fundamentals
-description: Review China endpoints for Intune.
-ms.date: 2025-06-09T00:00:00.0000000Z
+ms.date: 2025-06-09T00:00:00Z
 ms.topic: reference
 ms.reviewer: srink
-locale: en-us
 document_id: 2da01b22-18b0-4a11-a30a-1b9dc14e85b1
 document_version_independent_id: 2da01b22-18b0-4a11-a30a-1b9dc14e85b1
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/fundamentals/endpoints-china.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: fundamentals/endpoints-china
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/fundamentals/endpoints-china.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: 4415531f-9d4f-2991-a7f1-60e9271b01ac
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/fundamentals/endpoints-china.md
 ---
 
-# Network endpoints for China deployments - Microsoft Intune | Microsoft Learn
+# Network endpoints for China deployments - Microsoft Intune
 
 This page lists the China endpoints that are needed for proxy settings in your Intune deployments.
 

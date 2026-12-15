@@ -1,44 +1,38 @@
 ---
-layout: Conceptual
 title: Android device enrollment guide for Microsoft Intune - Microsoft Intune | Microsoft Learn
+description: Enroll Android and Android Enterprise corporate-owned work profile, personally owned devices with a work profile, fully managed, AOSP, and dedicated devices in Microsoft Intune. Decide which enrollment method to use, and get an overview of the administrator and end user tasks to enroll devices.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/device-enrollment/android/guide
+platformId: 6549a33d-1f68-371f-192c-af8a118e6afb
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: AnyaNovicheva1
 ms.author: annovich
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
-ms.collection:
-- M365-identity-device-management
+ms.collection: M365-identity-device-management
 ms.subservice: enrollment
-description: Enroll Android and Android Enterprise corporate-owned work profile, personally owned devices with a work profile, fully managed, AOSP, and dedicated devices in Microsoft Intune. Decide which enrollment method to use, and get an overview of the administrator and end user tasks to enroll devices.
-ms.date: 2026-06-16T00:00:00.0000000Z
+ms.date: 2026-06-16T00:00:00Z
 ms.topic: article
-locale: en-us
 document_id: aef78c25-ea70-7141-eb79-bc6744ae2f2b
 document_version_independent_id: aef78c25-ea70-7141-eb79-bc6744ae2f2b
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/device-enrollment/android/guide.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: device-enrollment/android/guide
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/device-enrollment/android/guide.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: 6549a33d-1f68-371f-192c-af8a118e6afb
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/device-enrollment/android/guide.md
 ---
 
-# Android device enrollment guide for Microsoft Intune - Microsoft Intune | Microsoft Learn
+# Android device enrollment guide for Microsoft Intune - Microsoft Intune
 
 Personal and organization-owned devices can be enrolled in Intune. Once enrolled, they receive the policies and profiles you create. You have the following options when enrolling Android devices:
 

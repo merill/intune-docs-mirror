@@ -1,44 +1,38 @@
 ---
-layout: Conceptual
 title: Manage Specialty devices with Microsoft Intune - Microsoft Intune | Microsoft Learn
+description: This article provides information about specialty devices and how can you manage them with Microsoft Intune
 canonicalUrl: https://learn.microsoft.com/en-us/intune/device-management/specialty-devices
+platformId: 369da1be-fdc4-d6e1-a809-b3e253009522
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
-ms.collection:
-- M365-identity-device-management
-description: This article provides information about specialty devices and how can you manage them with Microsoft Intune
-ms.date: 2026-05-12T00:00:00.0000000Z
+ms.collection: M365-identity-device-management
+ms.date: 2026-05-12T00:00:00Z
 ms.topic: article
 ms.subservice: suite
-locale: en-us
 document_id: bf9adb21-94a1-495f-73c9-6c4fb3781980
 document_version_independent_id: bf9adb21-94a1-495f-73c9-6c4fb3781980
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/device-management/specialty-devices.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: device-management/specialty-devices
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/device-management/specialty-devices.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: 369da1be-fdc4-d6e1-a809-b3e253009522
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/device-management/specialty-devices.md
 ---
 
-# Manage Specialty devices with Microsoft Intune - Microsoft Intune | Microsoft Learn
+# Manage Specialty devices with Microsoft Intune - Microsoft Intune
 
 Specialty device management provides a range of management, configuration, and protection capabilities for specialized devices, such as AR/VR headsets, large smart-screen devices, and select conference room meeting devices.
 

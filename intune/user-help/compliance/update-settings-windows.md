@@ -1,46 +1,37 @@
 ---
-layout: Conceptual
 title: Company Portal Device Setting Requirements for Windows - Microsoft Intune | Microsoft Learn
+description: Resolve Company Portal compliance issues on Windows devices. Follow these steps to enable anti-malware, update Windows, and connect to an approved network.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/user-help/compliance/update-settings-windows
+platformId: 4acc19c5-215e-fd22-fcb6-2438d85d4dd0
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: ilwu-microsoft
 ms.author: ilwu
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.subservice: end-user
 ms.topic: end-user-help
-description: Resolve Company Portal compliance issues on Windows devices. Follow these steps to enable anti-malware, update Windows, and connect to an approved network.
-ms.date: 2026-11-04T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-11-04T00:00:00Z
 document_id: ad076d60-97cf-f39c-ee2f-6b09f51e73aa
 document_version_independent_id: ad076d60-97cf-f39c-ee2f-6b09f51e73aa
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/user-help/compliance/update-settings-windows.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: user-help/compliance/update-settings-windows
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/user-help/compliance/update-settings-windows.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-platformId: 4acc19c5-215e-fd22-fcb6-2438d85d4dd0
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/user-help/compliance/update-settings-windows.md
 ---
 
-# Company Portal Device Setting Requirements for Windows - Microsoft Intune | Microsoft Learn
+# Company Portal Device Setting Requirements for Windows - Microsoft Intune
 
 This article describes the Windows device setting requirements in Intune Company Portal. Company Portal enforces these requirements on behalf of your workplace or school to ensure your device is secure while accessing their network. Requirements are specific to each organization. You only need to update the device settings that Company Portal flags.
 

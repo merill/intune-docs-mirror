@@ -1,44 +1,37 @@
 ---
-layout: Conceptual
 title: Remove Device from Intune Company Portal for Android - Microsoft Intune | Microsoft Learn
+description: Learn how to remove a device from Company Portal for Android and uninstall the Company Portal app.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/user-help/unenrollment/unenroll-android
+platformId: bd86f273-db86-37a9-daf7-29e389ad9e2d
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: abigail-stein2
 ms.author: abigailstein
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.subservice: end-user
 ms.topic: end-user-help
-description: Learn how to remove a device from Company Portal for Android and uninstall the Company Portal app.
-ms.date: 2026-11-05T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-11-05T00:00:00Z
 document_id: 5f36f418-0120-4e3b-208d-828870211b5d
 document_version_independent_id: 799ea618-f0b4-dc57-5efe-5081cb1f6701
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/user-help/unenrollment/unenroll-android.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: user-help/unenrollment/unenroll-android
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/user-help/unenrollment/unenroll-android.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: bd86f273-db86-37a9-daf7-29e389ad9e2d
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/user-help/unenrollment/unenroll-android.md
 ---
 
-# Remove Device from Intune Company Portal for Android - Microsoft Intune | Microsoft Learn
+# Remove Device from Intune Company Portal for Android - Microsoft Intune
 
 Remove an enrolled device so that your organization no longer manages it. After you remove the device from Company Portal:
 

@@ -1,45 +1,39 @@
 ---
-layout: Conceptual
 title: Assignment Filter Performance Tips for Intune - Microsoft Intune | Microsoft Learn
+description: Optimize Microsoft Intune performance with assignment filters. Learn to use virtual groups, reuse groups, and apply filters effectively. Improve policy deployment speed with incremental group changes, and use assignment filters to include and exclude.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/fundamentals/filters/performance-recommendations
+platformId: 5c4a49ce-3385-24e7-2ac1-64bf53b3fe48
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: wicale
 ms.author: wicale
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
-ms.collection:
-- M365-identity-device-management
+ms.collection: M365-identity-device-management
 ms.subservice: fundamentals
-description: Optimize Microsoft Intune performance with assignment filters. Learn to use virtual groups, reuse groups, and apply filters effectively. Improve policy deployment speed with incremental group changes, and use assignment filters to include and exclude.
-ms.date: 2026-06-30T00:00:00.0000000Z
+ms.date: 2026-06-30T00:00:00Z
 ms.topic: article
 ms.reviewer: mattcall
-locale: en-us
 document_id: b581ca5d-bc22-5020-3270-04fd1529b9e0
 document_version_independent_id: b581ca5d-bc22-5020-3270-04fd1529b9e0
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/fundamentals/filters/performance-recommendations.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: fundamentals/filters/performance-recommendations
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/fundamentals/filters/performance-recommendations.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: 5c4a49ce-3385-24e7-2ac1-64bf53b3fe48
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/fundamentals/filters/performance-recommendations.md
 ---
 
-# Assignment Filter Performance Tips for Intune - Microsoft Intune | Microsoft Learn
+# Assignment Filter Performance Tips for Intune - Microsoft Intune
 
 When you create a policy, you can use [assignment filters](overview) to assign a policy based on rules you create. You can apply assignment filters to Intune-enrolled devices and Intune-managed apps. For an overview of assignment filters, go to [Use filters when assigning your apps, policies, and profiles in Microsoft Intune](overview).
 

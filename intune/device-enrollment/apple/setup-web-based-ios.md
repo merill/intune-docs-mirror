@@ -1,56 +1,46 @@
 ---
-layout: Conceptual
-title: Set up web based device enrollment - Microsoft Intune | Microsoft Learn
+title: Set up Web Based Device Enrollment - Microsoft Intune | Microsoft Learn
+description: Web-based device enrollment simplifies BYOD for iOS/iPadOS in Microsoft Intune. Configure JIT registration, create an enrollment profile, and onboard users.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/device-enrollment/apple/setup-web-based-ios
+platformId: 89c08d17-5065-6b9b-6a9c-dc061858a370
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: rishitasarin-ms
 ms.author: rishitasarin
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
-ms.collection:
-- M365-identity-device-management
+ms.collection: M365-identity-device-management
 ms.subservice: enrollment
-description: Set up web-based device enrollment to manage user-owned iOS/iPadOS devices in Microsoft Intune.
-ms.date: 2024-09-23T00:00:00.0000000Z
+ms.date: 2026-11-20T00:00:00Z
 ms.topic: install-set-up-deploy
-locale: en-us
 document_id: 0ea48985-41db-a0fb-7841-c948f34d3fb7
 document_version_independent_id: 0ea48985-41db-a0fb-7841-c948f34d3fb7
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/device-enrollment/apple/setup-web-based-ios.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: device-enrollment/apple/setup-web-based-ios
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/device-enrollment/apple/setup-web-based-ios.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5686b492-7c45-4088-8291-ecc0458747d3
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://authoring-docs-microsoft.poolparty.biz/devrel/838f4f15-80c1-4d49-b873-501fe4ed2d28
-platformId: 89c08d17-5065-6b9b-6a9c-dc061858a370
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/device-enrollment/apple/setup-web-based-ios.md
 ---
 
-# Set up web based device enrollment - Microsoft Intune | Microsoft Learn
+# Set up Web Based Device Enrollment - Microsoft Intune
 
 **Applies to iOS/iPadOS**
 
-Set up web-based device enrollment in Microsoft Intune for iOS/iPadOS personal devices. This is one of two *Apple device enrollment* methods supported in Microsoft Intune, with the other being [device enrollment with the Company Portal app](personal-device-options-ios#app-or-web-based-enrollment). Both methods give you access to a limited but appropriate set of device management settings and actions for bring-your-own-device (BYOD) scenarios, so you can protect work data without affecting the device user's personal data or apps.
+Set up web-based device enrollment in Microsoft Intune for iOS/iPadOS personal devices. This method is one of two *Apple device enrollment* methods supported in Microsoft Intune. The other method is [device enrollment with the Company Portal app](personal-device-options-ios#app-or-web-based-enrollment). Both methods give you access to a limited but appropriate set of device management settings and actions for *bring-your-own-device* (BYOD) scenarios. By using these methods, you can protect work data without affecting the device user's personal data or apps.
 
-Web-based device enrollment provides a faster and more user-friendly enrollment experience. The Company Portal app isn't required because employees and students do everything in Safari and in their device settings. Additionally, web-based device enrollment works with JIT registration. When it's enabled, Intune uses JIT registration with the Microsoft Authenticator app for registration of the device and single sign-on (SSO) to reduce the number of times users have to sign in during enrollment and when accessing work apps.
+Web-based device enrollment provides a faster and more user-friendly enrollment experience. The Company Portal app isn't required because employees and students do everything in Safari and in their device settings. Web-based device enrollment also works with JIT registration. When you enable it, Intune uses *just-in-time* (JIT) registration with the Microsoft Authenticator app for registration of the device and single sign-on (SSO) to reduce the number of times users sign in during enrollment and when accessing work apps.
 
-This article describes how to set up web based device enrollment in Microsoft Intune. You will:
+This article describes how to set up web based device enrollment in Microsoft Intune.
 
 - Set up JIT registration.
 - Create an enrollment profile.
@@ -66,7 +56,7 @@ This article describes how to set up web based device enrollment in Microsoft In
 > - iOS/iPadOS 15 or later
 > 
 > 
-> If you assign a web-based enrollment profile to device users running iOS/iPadOS 14.9 or earlier, Microsoft Intune will automatically enroll them via app-based device enrollment. App-based device enrollment requires the Company Portal app for iOS/iPadOS.
+> If you assign a web-based enrollment profile to device users running iOS/iPadOS 14.9 or earlier, Microsoft Intune automatically enrolls them by using app-based device enrollment. App-based device enrollment requires the Company Portal app for iOS/iPadOS.
 
 ![](../../media/icons/16/tenant-administration.svg)**Tenant configuration requirements**
 
@@ -83,11 +73,11 @@ The Microsoft Authenticator app is required for work or school access. We recomm
 
 ## Step 1: Set up just in time registration
 
-Create a device configuration, single sign-on app extension policy to enable just-in-time (JIT) registration. For steps, see [Set up JIT registration in Intune](setup-just-in-time-registration). Return to this article when you're done so you can continue to the next step.
+Create a device configuration, single sign-on app extension policy to enable just-in-time registration. For steps, see [Set up JIT registration in Intune](setup-just-in-time-registration). Return to this article when you're done so you can continue to the next step.
 
 ## Step 2: Create enrollment profile
 
-Create an enrollment profile for devices enrolling via web-based device enrollment. The enrollment profile triggers the device user's enrollment experience, and enables them to initiate enrollment in Safari.
+Create an enrollment profile for devices enrolling by using web-based device enrollment. The enrollment profile triggers the device user's enrollment experience, and enables them to initiate enrollment in Safari.
 
 1. In the Microsoft Intune admin center, go to **Devices** &gt; **Enrollment**.
 2. Select the **Apple** tab.
@@ -101,28 +91,30 @@ Create an enrollment profile for devices enrolling via web-based device enrollme
 10. Select **Next**.
 11. On the **Review + create** page, review your choices, and then select **Create** to finish creating the profile.
 
-Return to **Enrollment types** to see a list of your enrollment profiles. Intune applies enrollment profiles in the order you prioritize them. If a conflict occurs because a user is assigned more than one profile, Intune applies the profile with the higher priority. Drag and drop the profiles in the list to reposition them and change the order in which they're applied.
+Return to **Enrollment types** to see a list of your enrollment profiles. Intune applies enrollment profiles in the order you prioritize them. If a conflict occurs because a user is assigned more than one profile, Intune applies the profile with the higher priority. Drag the profiles in the list to reposition them and change the order in which they're applied.
 
 ## Step 3: Prepare employees for enrollment
 
 When an employee attempts to sign in to a work app on their personal device, the app alerts them to the enrollment requirement and redirects them to the Company Portal website for enrollment.
 
-Alternatively, you can provide employees and students with a URL that opens the Company Portal website. If you aren't utilizing Conditional Access, it's important to share the enrollment link with device users so that they know how to initiate enrollment. The link to share is:
+Alternatively, you can provide employees and students with a URL that opens the Company Portal website. If you aren't using Conditional Access, it's important to share the enrollment link with device users so that they know how to initiate enrollment. The link to share is:
 
-`https://portal.manage.microsoft.com/enrollment/webenrollment/ios`
+```https
+https://portal.manage.microsoft.com/enrollment/webenrollment/ios
+```
 
-This section provides the high-level enrollment steps for device users. We recommend using this information in your organization's device onboarding documentation or for troubleshooting and support.
+This section provides the high-level enrollment steps for device users. Use this information in your organization's device onboarding documentation or for troubleshooting and support.
 
 Important
 
-Safari browser is the only supported browser for this type of enrollment, and is needed to download the management profile and complete enrollment. If a user's default browser is anything other than Safari, they will need to copy the enrollment link and paste it into a Safari browser to initiate enrollment. After they complete enrollment, users can return to their preferred browser.
+Safari browser is the only supported browser for this type of enrollment, and is needed to download the management profile and complete enrollment. If a user's default browser is anything other than Safari, they need to copy the enrollment link and paste it into a Safari browser to initiate enrollment. After they complete enrollment, users can return to their preferred browser.
 
 1. Open Safari and go to https://portal.manage.microsoft.com/enrollment/webenrollment/ios. Sign in with your work or school account.
 2. When prompted to, download the management profile. Wait in Safari while Company Portal downloads the management profile.
 3. Go to your device settings app to view and install the management profile.
-4. Wait until Microsoft Authenticator is installed on the device before signing in to a work or school app. The device won't be ready for work use until Authenticator is on the device, which can take a few minutes. To verify that Authenticator installed, open your device settings and go to **General** &gt; **VPN & Device Management** &gt; **Management Profile** &gt; **More Details**. Authenticator should be listed as the SSO extension.
+4. Wait until Microsoft Authenticator is installed on the device before signing in to a work or school app. The device isn't ready for work use until Authenticator is on the device, which can take a few minutes. To verify that Authenticator installed, open your device settings and go to **General** &gt; **VPN & Device Management** &gt; **Management Profile** &gt; **More Details**. Authenticator should be listed as the SSO extension.
 5. Sign in to a work app, such as Microsoft Teams, with your work account.
-6. Wait while the app identifies required setting updates. For example, you may be required to update your device's operating system before you can use the app. Check the app you're signed in to for pending action items. When you're done making changes, select **Recheck**.
+6. Wait while the app identifies required setting updates. For example, you might be required to update your device's operating system before you can use the app. Check the app you're signed in to for pending action items. When you're done making changes, select **Recheck**.
 
 After compliance checks are complete, users can access apps configured with the SSO app extension policy for the rest of their session without needing to sign in again.
 
@@ -132,7 +124,7 @@ The volume and cryptographic keys created to manage the work data on the device 
 
 ### Onboarding documentation resources
 
-For end user help and how-to guides, see [Microsoft Intune user help docs](../../user-help/). Feel free to use the articles in that doc set as templates for your organization's onboarding resources.
+For end user help and how-to guides, see [Microsoft Intune user help docs](../../user-help/). Use the articles in that doc set as templates for your organization's onboarding resources.
 
 For more details about Apple Device Enrollment features and functionality, see [Device Enrollment and MDM](https://support.apple.com/guide/deployment/device-enrollment-and-mdm-depd1c27dfe6/web) on the Apple support website.
 

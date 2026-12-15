@@ -1,42 +1,37 @@
 ---
-layout: Conceptual
 title: Get the Microsoft Intune app for Linux - Microsoft Intune | Microsoft Learn
+description: Describes how to install, update, and remove the Microsoft Intune app for Linux.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/user-help/company-portal/intune-app-linux
+platformId: 7bed8ad5-7a9f-289b-7ba5-3393c43b1590
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: arnabbiswas
 ms.author: arnab
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.subservice: end-user
 ms.topic: end-user-help
-description: Describes how to install, update, and remove the Microsoft Intune app for Linux.
-ms.date: 2026-03-31T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-03-31T00:00:00Z
 document_id: cd289f04-c40c-8c36-0d8c-03dddedc53b4
 document_version_independent_id: cd289f04-c40c-8c36-0d8c-03dddedc53b4
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/user-help/company-portal/intune-app-linux.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: user-help/company-portal/intune-app-linux
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/user-help/company-portal/intune-app-linux.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: 7bed8ad5-7a9f-289b-7ba5-3393c43b1590
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/user-help/company-portal/intune-app-linux.md
 ---
 
-# Get the Microsoft Intune app for Linux - Microsoft Intune | Microsoft Learn
+# Get the Microsoft Intune app for Linux - Microsoft Intune
 
 This article describes how to install, update, and remove the Microsoft Intune app for Linux on a personal device.
 

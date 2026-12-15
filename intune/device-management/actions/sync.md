@@ -1,47 +1,41 @@
 ---
-layout: Conceptual
 title: 'Device Action: Sync - Microsoft Intune | Microsoft Learn'
+description: Learn how to use the device sync action in Intune to apply policy, app, and configuration updates to managed devices.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/device-management/actions/sync
+platformId: f76dc147-9efb-f7f0-41cf-986b5742aa13
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
-ms.collection:
-- M365-identity-device-management
+ms.collection: M365-identity-device-management
 ms.subservice: remote-actions
 zone_pivot_group_filename: device-management/actions/zone-pivot-groups.json
-description: Learn how to use the device sync action in Intune to apply policy, app, and configuration updates to managed devices.
-ms.date: 2026-08-06T00:00:00.0000000Z
+ms.date: 2026-08-06T00:00:00Z
 ms.topic: how-to
 ai-usage: ai-assisted
 zone_pivot_groups: 51e33912-415a-402f-8201-8acebf3e4991
-locale: en-us
 document_id: ddbd81da-9553-80b5-c9c3-bb511af670e1
 document_version_independent_id: ddbd81da-9553-80b5-c9c3-bb511af670e1
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/device-management/actions/sync.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: device-management/actions/sync
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/device-management/actions/sync.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: f76dc147-9efb-f7f0-41cf-986b5742aa13
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/device-management/actions/sync.md
 ---
 
-# Device Action: Sync - Microsoft Intune | Microsoft Learn
+# Device Action: Sync - Microsoft Intune
 
 The *sync* device action forces a device to check in with Intune. When a device checks in, it receives any pending actions or policies assigned to it. This action is useful for validating and troubleshooting policy deployment without waiting for the next scheduled check-in.
 

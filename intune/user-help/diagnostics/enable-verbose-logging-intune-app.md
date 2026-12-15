@@ -1,42 +1,37 @@
 ---
-layout: Conceptual
 title: Turn on verbose logging in Microsoft Intune app - Microsoft Intune | Microsoft Learn
+description: Turn on verbose logging in the Microsoft Intune app to improve troubleshooting on Android devices.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/user-help/diagnostics/enable-verbose-logging-intune-app
+platformId: d2822690-047b-8337-4d2e-8fe650ac37e3
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: abigail-stein2
 ms.author: abigailstein
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.subservice: end-user
 ms.topic: end-user-help
-description: Turn on verbose logging in the Microsoft Intune app to improve troubleshooting on Android devices.
-ms.date: 2024-11-08T00:00:00.0000000Z
-locale: en-us
+ms.date: 2024-11-08T00:00:00Z
 document_id: 52ded274-fe10-5724-bb44-6f1157afb8e3
 document_version_independent_id: 52ded274-fe10-5724-bb44-6f1157afb8e3
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/user-help/diagnostics/enable-verbose-logging-intune-app.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: user-help/diagnostics/enable-verbose-logging-intune-app
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/user-help/diagnostics/enable-verbose-logging-intune-app.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: d2822690-047b-8337-4d2e-8fe650ac37e3
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/user-help/diagnostics/enable-verbose-logging-intune-app.md
 ---
 
-# Turn on verbose logging in Microsoft Intune app - Microsoft Intune | Microsoft Learn
+# Turn on verbose logging in Microsoft Intune app - Microsoft Intune
 
 **Applies to Microsoft Intune app for Android**
 

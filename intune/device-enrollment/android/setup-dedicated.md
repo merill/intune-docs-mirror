@@ -1,45 +1,39 @@
 ---
-layout: Conceptual
 title: Set up Intune Enrollment for Android Enterprise Dedicated Devices - Microsoft Intune | Microsoft Learn
+description: Set up Android Enterprise dedicated devices in Microsoft Intune for kiosk-style, single-use scenarios. Learn how to create enrollment profiles and tokens.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/device-enrollment/android/setup-dedicated
+platformId: cc771785-c44f-cd0f-d3bc-a74402fa6b9f
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
-ms.collection:
-- M365-identity-device-management
+ms.collection: M365-identity-device-management
 ms.subservice: enrollment
-description: Set up Android Enterprise dedicated devices in Microsoft Intune for kiosk-style, single-use scenarios. Learn how to create enrollment profiles and tokens.
-ms.date: 2026-11-05T00:00:00.0000000Z
+ms.date: 2026-11-05T00:00:00Z
 ms.topic: how-to
 ms.reviewer: grwilso
-locale: en-us
 document_id: 6d0395d4-4f72-5be8-34d4-718096fe4301
 document_version_independent_id: 6d0395d4-4f72-5be8-34d4-718096fe4301
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/device-enrollment/android/setup-dedicated.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: device-enrollment/android/setup-dedicated
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/device-enrollment/android/setup-dedicated.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: cc771785-c44f-cd0f-d3bc-a74402fa6b9f
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/device-enrollment/android/setup-dedicated.md
 ---
 
-# Set up Intune Enrollment for Android Enterprise Dedicated Devices - Microsoft Intune | Microsoft Learn
+# Set up Intune Enrollment for Android Enterprise Dedicated Devices - Microsoft Intune
 
 Use the Android Enterprise dedicated devices solution with Microsoft Intune to set up corporate-owned, single-use kiosk-style devices for frontline workers. These devices are used for a single purpose, such as digital signage, ticket printing, or inventory management. As an administrator, you can lock down the usage of a device to a single app, or a limited set of apps, inclusive of web apps. Users are prevented from adding other apps or taking actions on the device unless explicitly approved by you.
 

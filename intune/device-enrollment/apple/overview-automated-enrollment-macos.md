@@ -1,47 +1,39 @@
 ---
-layout: Conceptual
 title: Overview of Apple Automated Device Enrollment for macOS in Intune - Microsoft Intune | Microsoft Learn
+description: Learn about automated device enrollment (ADE) for Mac computers in Microsoft Intune, including supported scenarios, key features, and how to get started.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/device-enrollment/apple/overview-automated-enrollment-macos
+platformId: f751493d-eb66-9a01-e488-aa418fc017cb
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iye-ms
 ms.author: iye
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
-ms.collection:
-- M365-identity-device-management
+ms.collection: M365-identity-device-management
 ms.subservice: enrollment
-description: Learn about automated device enrollment (ADE) for Mac computers in Microsoft Intune, including supported scenarios, key features, and how to get started.
-ms.date: 2026-04-15T00:00:00.0000000Z
+ms.date: 2026-04-15T00:00:00Z
 ms.topic: concept-article
 ai-usage: ai-assisted
-locale: en-us
 document_id: 9cd77cc6-1cc1-4596-1c56-fe921d6357ff
 document_version_independent_id: 9cd77cc6-1cc1-4596-1c56-fe921d6357ff
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/device-enrollment/apple/overview-automated-enrollment-macos.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: device-enrollment/apple/overview-automated-enrollment-macos
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/device-enrollment/apple/overview-automated-enrollment-macos.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/837687b0-8846-4eb2-adb6-2b853e8c70c4
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8c797fa2-4419-46e7-a4e3-4c97d0a1f2a0
-platformId: f751493d-eb66-9a01-e488-aa418fc017cb
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/device-enrollment/apple/overview-automated-enrollment-macos.md
 ---
 
-# Overview of Apple Automated Device Enrollment for macOS in Intune - Microsoft Intune | Microsoft Learn
+# Overview of Apple Automated Device Enrollment for macOS in Intune - Microsoft Intune
 
 Automated device enrollment (ADE) is an Apple enrollment method for corporate-owned Mac computers purchased through Apple Business or Apple School Manager. With ADE, you configure and deploy enrollment policies to devices over the air — without touching the devices. When someone turns on a device for the first time, Apple Setup Assistant guides them through setup and enrollment automatically.
 

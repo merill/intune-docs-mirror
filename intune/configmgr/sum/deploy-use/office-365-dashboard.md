@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Office 365 Client Management dashboard - Configuration Manager | Microsoft Learn
+description: Review Microsoft 365 Apps client information from the Office 365 Client Management dashboard
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/sum/deploy-use/office-365-dashboard
+platformId: c683d033-7158-e01f-9735-3e20dd0e703c
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -15,40 +18,28 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: Review Microsoft 365 Apps client information from the Office 365 Client Management dashboard
-ms.date: 2024-04-05T00:00:00.0000000Z
+ms.date: 2024-04-05T00:00:00Z
 ms.topic: article
 ms.subservice: software-updates
 ms.collection: tier3
 ms.custom: sfi-image-nochange
-locale: en-us
 document_id: 0834b49d-5fb6-965f-2d93-4e4db4ea38bf
 document_version_independent_id: 371a610c-e4f3-e1ac-7b0a-456bf9794db3
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/sum/deploy-use/office-365-dashboard.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/sum/deploy-use/office-365-dashboard
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/sum/deploy-use/office-365-dashboard.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/6ab06385-661e-4214-8870-bbe4071c960d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e2c9f30c-00ec-44c0-846c-b20dbfb3283f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4c50f262-d533-4ba4-9d4a-08899ec3a3d1
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/131ba09e-4280-4ae7-8622-1f9f1c0daad1
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/702271fe-87d7-4493-828b-2d6fde3de8ab
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a8c83be-f1de-4e90-bde0-bd097999a60c
-platformId: c683d033-7158-e01f-9735-3e20dd0e703c
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/sum/deploy-use/office-365-dashboard.md
 ---
 
-# Office 365 Client Management dashboard - Configuration Manager | Microsoft Learn
+# Office 365 Client Management dashboard - Configuration Manager
 
 *Applies to: Configuration Manager (current branch)*
 

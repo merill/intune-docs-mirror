@@ -1,49 +1,39 @@
 ---
-layout: Conceptual
 title: Intune settings for the iOS/iPadOS Classroom app - Microsoft Intune | Microsoft Learn
+description: Learn the Intune settings you can use to control settings for the Classroom app on iOS/iPadOS devices.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/solutions/education/ref-classroom-settings-ios
+platformId: 4d06d5a6-ca02-4b67-e87e-145bdd51c42c
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: nicolezhao-msftdocs
 ms.author: nicolezhao
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
-ms.collection:
-- M365-identity-device-management
+ms.collection: M365-identity-device-management
 ms.subservice: education
-description: Learn the Intune settings you can use to control settings for the Classroom app on iOS/iPadOS devices.
-ms.date: 2019-11-14T00:00:00.0000000Z
+ms.date: 2019-11-14T00:00:00Z
 ms.topic: archived
 ms.reviewer: derriw
-locale: en-us
 document_id: 64ca7e54-21e3-e925-38e4-b48da910fe85
 document_version_independent_id: 64ca7e54-21e3-e925-38e4-b48da910fe85
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/solutions/education/ref-classroom-settings-ios.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: solutions/education/ref-classroom-settings-ios
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/solutions/education/ref-classroom-settings-ios.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-platformId: 4d06d5a6-ca02-4b67-e87e-145bdd51c42c
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/solutions/education/ref-classroom-settings-ios.md
 ---
 
-# Intune settings for the iOS/iPadOS Classroom app - Microsoft Intune | Microsoft Learn
+# Intune settings for the iOS/iPadOS Classroom app - Microsoft Intune
 
 Note
 

@@ -1,47 +1,40 @@
 ---
-layout: Conceptual
 title: Configure Apple account service access - Microsoft Intune | Microsoft Learn
+description: Use Apple access management settings to control how Apple accounts are used on organization‑owned devices managed by Microsoft Intune.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/device-enrollment/apple/setup-account-service-access
+platformId: cbac20c8-1acf-180e-3c92-19ec064c9818
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: beflamm
 ms.author: beflamm
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.collection:
 - M365-identity-device-management
 - highpri
 ms.subservice: enrollment
-description: Use Apple access management settings to control how Apple accounts are used on organization‑owned devices managed by Microsoft Intune.
-ms.date: 2026-06-01T00:00:00.0000000Z
+ms.date: 2026-06-01T00:00:00Z
 ms.topic: how-to
-locale: en-us
 document_id: 8a5a8a00-06cf-51e0-3d27-baecac577bce
 document_version_independent_id: 8a5a8a00-06cf-51e0-3d27-baecac577bce
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/device-enrollment/apple/setup-account-service-access.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: device-enrollment/apple/setup-account-service-access
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/device-enrollment/apple/setup-account-service-access.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: cbac20c8-1acf-180e-3c92-19ec064c9818
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/device-enrollment/apple/setup-account-service-access.md
 ---
 
-# Configure Apple account service access - Microsoft Intune | Microsoft Learn
+# Configure Apple account service access - Microsoft Intune
 
 You can use Apple access management settings in Apple Business or Apple School Manager to control how Apple accounts are used on organization-owned devices. These settings define which devices users can sign in to with Apple accounts and which Apple apps and services are available.
 

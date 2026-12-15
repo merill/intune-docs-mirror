@@ -1,45 +1,39 @@
 ---
-layout: Conceptual
 title: Configure Wi-Fi settings for Android DA devices in Microsoft Intune - Microsoft Intune | Microsoft Learn
+description: Create or add a WiFi device configuration profile for Android device administrator. See the different settings, including adding certificates, choosing an EAP type, and selecting an authentication method in Microsoft Intune.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/device-configuration/templates/ref-wifi-settings-android
+platformId: 01457059-7362-5e07-3090-518bdad9df04
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
-ms.collection:
-- M365-identity-device-management
+ms.collection: M365-identity-device-management
 ms.subservice: configuration
-description: Create or add a WiFi device configuration profile for Android device administrator. See the different settings, including adding certificates, choosing an EAP type, and selecting an authentication method in Microsoft Intune.
-ms.date: 2025-06-09T00:00:00.0000000Z
+ms.date: 2025-06-09T00:00:00Z
 ms.topic: reference
 ms.reviewer: abalwan
-locale: en-us
 document_id: f5e1750a-35df-e236-d34b-04b67b40911f
 document_version_independent_id: f5e1750a-35df-e236-d34b-04b67b40911f
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/device-configuration/templates/ref-wifi-settings-android.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: device-configuration/templates/ref-wifi-settings-android
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/device-configuration/templates/ref-wifi-settings-android.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: 01457059-7362-5e07-3090-518bdad9df04
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/device-configuration/templates/ref-wifi-settings-android.md
 ---
 
-# Configure Wi-Fi settings for Android DA devices in Microsoft Intune - Microsoft Intune | Microsoft Learn
+# Configure Wi-Fi settings for Android DA devices in Microsoft Intune - Microsoft Intune
 
 You can create a profile with specific WiFi settings, and then deploy this profile to your Android devices. Microsoft Intune offers many features, including authenticating to your network, adding a PKCS or SCEP certificate, and more.
 

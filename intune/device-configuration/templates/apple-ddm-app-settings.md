@@ -1,44 +1,38 @@
 ---
-layout: Conceptual
 title: App Settings Configuration for Apple Devices - Microsoft Intune - Microsoft Intune | Microsoft Learn
+description: Learn how to use the Microsoft Intune settings catalog to configure Apple's app settings declaration, including app launch controls and macOS binary execution controls.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/device-configuration/templates/apple-ddm-app-settings
+platformId: a95ac262-3422-63f0-badc-c6d505266e0c
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: beflamm
 ms.author: beflamm
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
-ms.collection:
-- M365-identity-device-management
+ms.collection: M365-identity-device-management
 ms.subservice: configuration
-description: Learn how to use the Microsoft Intune settings catalog to configure Apple's app settings declaration, including app launch controls and macOS binary execution controls.
 ms.topic: how-to
-ms.date: 2026-08-20T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-08-20T00:00:00Z
 document_id: dcdf925d-efff-a945-922c-b2f22609b421
 document_version_independent_id: dcdf925d-efff-a945-922c-b2f22609b421
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/device-configuration/templates/apple-ddm-app-settings.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: device-configuration/templates/apple-ddm-app-settings
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/device-configuration/templates/apple-ddm-app-settings.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: a95ac262-3422-63f0-badc-c6d505266e0c
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/device-configuration/templates/apple-ddm-app-settings.md
 ---
 
-# App Settings Configuration for Apple Devices - Microsoft Intune - Microsoft Intune | Microsoft Learn
+# App Settings Configuration for Apple Devices - Microsoft Intune - Microsoft Intune
 
 App settings is a declarative configuration in the Microsoft Intune settings catalog that lets you control which apps and binaries are allowed to launch or run on supervised Apple devices. The settings catalog exposes this configuration directly from Apple's declarative device management (DDM) `App Settings` declaration, so the settings you see in Intune match the keys Apple defines for the platform.
 

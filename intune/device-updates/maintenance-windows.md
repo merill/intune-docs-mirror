@@ -1,42 +1,37 @@
 ---
-layout: Conceptual
 title: Configure maintenance windows for Windows updates in Microsoft Intune - Microsoft Intune | Microsoft Learn
+description: Create maintenance window policies in Microsoft Intune to control when automatic Windows update downloads, installations, and restarts begin.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/device-updates/maintenance-windows
+platformId: dce417cb-e88e-49cb-4a44-211f958ff835
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: maholdaa
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.subservice: protect
-description: Create maintenance window policies in Microsoft Intune to control when automatic Windows update downloads, installations, and restarts begin.
-ms.date: 2026-11-05T00:00:00.0000000Z
+ms.date: 2026-11-05T00:00:00Z
 ms.topic: how-to
-locale: en-us
 document_id: abce2a56-1768-460e-d355-a50390bef02c
 document_version_independent_id: abce2a56-1768-460e-d355-a50390bef02c
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/device-updates/maintenance-windows.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: device-updates/maintenance-windows
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/device-updates/maintenance-windows.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: dce417cb-e88e-49cb-4a44-211f958ff835
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/device-updates/maintenance-windows.md
 ---
 
-# Configure maintenance windows for Windows updates in Microsoft Intune - Microsoft Intune | Microsoft Learn
+# Configure maintenance windows for Windows updates in Microsoft Intune - Microsoft Intune
 
 Use maintenance windows in Microsoft Intune to control when automatic Windows Update actions can begin on managed devices. You can restrict downloads, installations, and update-related restarts to a scheduled period.
 

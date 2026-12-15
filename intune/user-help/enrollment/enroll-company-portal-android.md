@@ -1,44 +1,37 @@
 ---
-layout: Conceptual
 title: Enroll Android device with Intune Company Portal - Microsoft Intune | Microsoft Learn
+description: Describes how to set up an Android device for work or school with the Company Portal app.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/user-help/enrollment/enroll-company-portal-android
+platformId: 5bd1358e-b2f3-c678-fdbd-6d6e4312dfe1
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: abigail-stein2
 ms.author: abigailstein
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.subservice: end-user
 ms.topic: end-user-help
-description: Describes how to set up an Android device for work or school with the Company Portal app.
-ms.date: 2025-09-30T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-09-30T00:00:00Z
 document_id: 60b4eb41-d66a-b1c3-b417-4946643ba3d6
 document_version_independent_id: 6f6e2af0-eb71-16e8-62d0-d86c73a56332
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/user-help/enrollment/enroll-company-portal-android.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: user-help/enrollment/enroll-company-portal-android
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/user-help/enrollment/enroll-company-portal-android.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: 5bd1358e-b2f3-c678-fdbd-6d6e4312dfe1
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/user-help/enrollment/enroll-company-portal-android.md
 ---
 
-# Enroll Android device with Intune Company Portal - Microsoft Intune | Microsoft Learn
+# Enroll Android device with Intune Company Portal - Microsoft Intune
 
 Enroll your personal or corporate-owned Android device with Intune Company Portal to get secure access to company email, apps, and data.
 

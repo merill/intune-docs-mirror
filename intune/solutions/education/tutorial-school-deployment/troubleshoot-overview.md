@@ -1,45 +1,38 @@
 ---
-layout: Conceptual
 title: Troubleshoot Windows devices - Microsoft Intune | Microsoft Learn
+description: Learn how to troubleshoot Windows devices from Intune and contact Microsoft Support for issues related to Intune and other services.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/solutions/education/tutorial-school-deployment/troubleshoot-overview
+platformId: 4023ea41-afb5-0bb9-4769-47cf72bf9a9b
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: nicolezhao-msftdocs
 ms.author: nicolezhao
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.subservice: education
-description: Learn how to troubleshoot Windows devices from Intune and contact Microsoft Support for issues related to Intune and other services.
-ms.date: 2024-05-02T00:00:00.0000000Z
+ms.date: 2024-05-02T00:00:00Z
 zone_pivot_groups: platforms-windows-ios
 ms.topic: tutorial
-locale: en-us
 document_id: 41f211be-11fe-254e-deff-9e9ccca0b6c9
 document_version_independent_id: 41f211be-11fe-254e-deff-9e9ccca0b6c9
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/solutions/education/tutorial-school-deployment/troubleshoot-overview.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: solutions/education/tutorial-school-deployment/troubleshoot-overview
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/solutions/education/tutorial-school-deployment/troubleshoot-overview.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: 4023ea41-afb5-0bb9-4769-47cf72bf9a9b
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/solutions/education/tutorial-school-deployment/troubleshoot-overview.md
 ---
 
-# Troubleshoot Windows devices - Microsoft Intune | Microsoft Learn
+# Troubleshoot Windows devices - Microsoft Intune
 
 Microsoft Intune provides many tools that can help you troubleshoot devices.
 

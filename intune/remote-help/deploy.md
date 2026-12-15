@@ -1,30 +1,31 @@
 ---
-layout: Conceptual
 title: Deploy Remote Help with Microsoft Intune - Microsoft Intune | Microsoft Learn
+description: Follow the steps to deploy Remote Help with Microsoft Intune on Windows, macOS, and Android Enterprise.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/remote-help/deploy
+platformId: b99e86bf-3483-1dbd-52c0-b552f5f09359
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: kara-wang
 ms.author: karawang
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.collection:
 - M365-identity-device-management
 - graph-interactive
 ms.subservice: suite
-description: Follow the steps to deploy Remote Help with Microsoft Intune on Windows, macOS, and Android Enterprise.
-ms.date: 2026-08-13T00:00:00.0000000Z
+ms.date: 2026-12-09T00:00:00Z
 ms.topic: how-to
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1023
 ms.reviewer: karawang
-locale: en-us
 document_id: 2ad724a0-9916-c751-5a1e-fca24656516e
 document_version_independent_id: 2ad724a0-9916-c751-5a1e-fca24656516e
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/remote-help/deploy.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 interactive_type: msgraph
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
@@ -32,22 +33,12 @@ feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: remote-help/deploy
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/remote-help/deploy.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/7814ca69-56be-4667-8a46-86327796c328
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f15dfcd0-2664-48ba-bb88-f1f86eadbfd1
-platformId: b99e86bf-3483-1dbd-52c0-b552f5f09359
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/remote-help/deploy.md
 ---
 
-# Deploy Remote Help with Microsoft Intune - Microsoft Intune | Microsoft Learn
+# Deploy Remote Help with Microsoft Intune - Microsoft Intune
 
 This article describes the steps to deploy Remote Help with Microsoft Intune.
 
@@ -101,7 +92,7 @@ Attended support refers to sessions in which an end user participates and grants
 
 Directly download the latest version of Remote Help from Microsoft at https://aka.ms/downloadremotehelp.
 
-The most recent version of Remote Help is **5.2.1037.0**.
+The most recent version of Remote Help for Windows attended support is **5.2.1284.0**.
 
 #### Unattended support
 

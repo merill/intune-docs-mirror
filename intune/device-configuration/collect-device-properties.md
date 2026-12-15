@@ -1,49 +1,41 @@
 ---
-layout: Conceptual
 title: Collect Device Properties With Intune Properties Catalog - Microsoft Intune | Microsoft Learn
+description: Use Microsoft Intune properties catalog to collect device properties—including hardware, registry values, and security signals—from Windows devices.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/device-configuration/collect-device-properties
+platformId: d0b82056-01bc-078d-d535-d927bad40028
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
-ms.collection:
-- M365-identity-device-management
+ms.collection: M365-identity-device-management
 ms.subservice: configuration
-description: Use Microsoft Intune properties catalog to collect device properties—including hardware, registry values, and security signals—from Windows devices.
-ms.date: 2026-07-01T00:00:00.0000000Z
+ms.date: 2026-07-01T00:00:00Z
 ms.topic: how-to
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1018
 ms.reviewer: abbystarr, madisoncooks
-locale: en-us
 document_id: ec88de52-6789-60f2-ebee-8569645d426b
 document_version_independent_id: ec88de52-6789-60f2-ebee-8569645d426b
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/device-configuration/collect-device-properties.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: device-configuration/collect-device-properties
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/device-configuration/collect-device-properties.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: d0b82056-01bc-078d-d535-d927bad40028
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/device-configuration/collect-device-properties.md
 ---
 
-# Collect Device Properties With Intune Properties Catalog - Microsoft Intune | Microsoft Learn
+# Collect Device Properties With Intune Properties Catalog - Microsoft Intune
 
 In Microsoft Intune, use the **properties catalog** to collect device properties—including hardware details, configuration data, and application signals—from managed Windows devices.
 

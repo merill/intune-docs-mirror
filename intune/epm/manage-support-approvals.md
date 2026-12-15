@@ -1,45 +1,39 @@
 ---
-layout: Conceptual
 title: Use EPM support approvals for file elevation requests with Intune - Microsoft Intune | Microsoft Learn
+description: Manage support approvals for elevation requests when you use Endpoint Privilege Management for Microsoft Intune.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/epm/manage-support-approvals
+platformId: ac83c45a-d734-0ef7-a1ee-f294d4605d39
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: MikeDano
 ms.author: mikedano
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
-ms.collection:
-- M365-identity-device-management
+ms.collection: M365-identity-device-management
 ms.reviewer: mikedano
 ms.subservice: suite
-description: Manage support approvals for elevation requests when you use Endpoint Privilege Management for Microsoft Intune.
-ms.date: 2026-04-27T00:00:00.0000000Z
+ms.date: 2026-04-27T00:00:00Z
 ms.topic: how-to
-locale: en-us
 document_id: 38990c8c-4c34-adf2-d000-fa4bb1becefb
 document_version_independent_id: 38990c8c-4c34-adf2-d000-fa4bb1becefb
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/epm/manage-support-approvals.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: epm/manage-support-approvals
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/epm/manage-support-approvals.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: ac83c45a-d734-0ef7-a1ee-f294d4605d39
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/epm/manage-support-approvals.md
 ---
 
-# Use EPM support approvals for file elevation requests with Intune - Microsoft Intune | Microsoft Learn
+# Use EPM support approvals for file elevation requests with Intune - Microsoft Intune
 
 This article explains how to use the **support approved** workflow with Endpoint Privilege Management.
 

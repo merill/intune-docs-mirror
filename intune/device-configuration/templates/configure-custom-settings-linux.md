@@ -1,44 +1,38 @@
 ---
-layout: Conceptual
 title: Add custom settings to Linux devices in Microsoft Intune - Microsoft Intune | Microsoft Learn
+description: Add Bash scripts to create a custom Linux profile in Microsoft Intune. Use the script to create, use, and control custom settings and features on Linux devices. This custom profile can then be assigned or distributed to Linux devices in your organization to create a baseline or standard.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/device-configuration/templates/configure-custom-settings-linux
+platformId: 1cd1ef3a-4c53-e7e7-bfaf-2c8c238b52f7
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: arnabbiswas
 ms.author: arnab
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
-ms.collection:
-- M365-identity-device-management
+ms.collection: M365-identity-device-management
 ms.subservice: configuration
-description: Add Bash scripts to create a custom Linux profile in Microsoft Intune. Use the script to create, use, and control custom settings and features on Linux devices. This custom profile can then be assigned or distributed to Linux devices in your organization to create a baseline or standard.
-ms.date: 2025-01-09T00:00:00.0000000Z
+ms.date: 2025-01-09T00:00:00Z
 ms.topic: how-to
-locale: en-us
 document_id: 913c3c0d-a01b-c4b9-7c98-2a8e03e8b2ce
 document_version_independent_id: 913c3c0d-a01b-c4b9-7c98-2a8e03e8b2ce
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/device-configuration/templates/configure-custom-settings-linux.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: device-configuration/templates/configure-custom-settings-linux
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/device-configuration/templates/configure-custom-settings-linux.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: 1cd1ef3a-4c53-e7e7-bfaf-2c8c238b52f7
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/device-configuration/templates/configure-custom-settings-linux.md
 ---
 
-# Add custom settings to Linux devices in Microsoft Intune - Microsoft Intune | Microsoft Learn
+# Add custom settings to Linux devices in Microsoft Intune - Microsoft Intune
 
 Important
 

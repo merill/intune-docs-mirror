@@ -1,45 +1,38 @@
 ---
-layout: Conceptual
 title: Upgrade Devices to Windows 11 Using Feature Updates - Microsoft Intune | Microsoft Learn
+description: Learn how to upgrade Windows 10 devices to Windows 11 using feature updates in Microsoft Intune.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/device-updates/windows/upgrade-to-windows-11
+platformId: 986dadf8-5d4c-b6c3-c42b-b39b32380d89
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.subservice: protect
-description: Learn how to upgrade Windows 10 devices to Windows 11 using feature updates in Microsoft Intune.
-ms.date: 2026-01-14T00:00:00.0000000Z
+ms.date: 2026-01-14T00:00:00Z
 ms.topic: how-to
-ms.reviewer: 
-locale: en-us
+ms.reviewer: ''
 document_id: 08f0a2b8-0197-1ee8-9952-a8e11e66f942
 document_version_independent_id: 08f0a2b8-0197-1ee8-9952-a8e11e66f942
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/device-updates/windows/upgrade-to-windows-11.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: device-updates/windows/upgrade-to-windows-11
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/device-updates/windows/upgrade-to-windows-11.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/19ec6774-09b8-473e-a17e-b17b518bbad7
-- https://authoring-docs-microsoft.poolparty.biz/devrel/e0ffb20c-01c6-407b-a9bd-29111652a1dc
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ade36b61-c646-4bd8-87ee-f3a843461962
-- https://authoring-docs-microsoft.poolparty.biz/devrel/3904bce4-d817-48cf-85fd-b6146fca83b7
-platformId: 986dadf8-5d4c-b6c3-c42b-b39b32380d89
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/device-updates/windows/upgrade-to-windows-11.md
 ---
 
-# Upgrade Devices to Windows 11 Using Feature Updates - Microsoft Intune | Microsoft Learn
+# Upgrade Devices to Windows 11 Using Feature Updates - Microsoft Intune
 
 You can use feature update policies to upgrade devices that run Windows 10 to Windows 11.
 

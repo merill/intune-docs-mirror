@@ -1,44 +1,37 @@
 ---
-layout: Conceptual
 title: Report Problems in Company Portal App for iOS - Microsoft Intune | Microsoft Learn
+description: Share app diagnostics with your support person to diagnose a problem with the Company Portal app for iOS.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/user-help/diagnostics/collect-logs-ios
+platformId: 51fd1503-4b85-8fa9-8864-903791a3e87f
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: rishitasarin-ms
 ms.author: rishitasarin
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.subservice: end-user
 ms.topic: end-user-help
-description: Share app diagnostics with your support person to diagnose a problem with the Company Portal app for iOS.
-ms.date: 2026-11-05T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-11-05T00:00:00Z
 document_id: 7f8d45f6-7c15-779f-eedc-fa06eb4b7186
 document_version_independent_id: dc6662b6-dab5-e57f-b38a-2afb1f5b1ca6
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/user-help/diagnostics/collect-logs-ios.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: user-help/diagnostics/collect-logs-ios
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/user-help/diagnostics/collect-logs-ios.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: 51fd1503-4b85-8fa9-8864-903791a3e87f
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/user-help/diagnostics/collect-logs-ios.md
 ---
 
-# Report Problems in Company Portal App for iOS - Microsoft Intune | Microsoft Learn
+# Report Problems in Company Portal App for iOS - Microsoft Intune
 
 *Applies to Intune Company Portal app for iOS/iPadOS*
 

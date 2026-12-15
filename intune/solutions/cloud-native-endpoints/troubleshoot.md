@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Common issues and resolutions with cloud-native endpoints - Microsoft Intune | Microsoft Learn
+description: Learn more about the known and resolutions when using cloud-native endpoints. Use user-based authentication; don't use machine authentication. Existing group policy objects might not apply.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/solutions/cloud-native-endpoints/troubleshoot
+platformId: 870de99e-345e-60c9-bdc9-d462585baa97
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: jasonsandys-microsoft
 ms.author: jasandys
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
-description: Learn more about the known and resolutions when using cloud-native endpoints. Use user-based authentication; don't use machine authentication. Existing group policy objects might not apply.
-ms.date: 2024-05-30T00:00:00.0000000Z
+ms.date: 2024-05-30T00:00:00Z
 ms.topic: troubleshooting
 ms.collection:
 - M365-identity-device-management
 - intune-scenario
-locale: en-us
 document_id: ae0f22db-3187-d90e-7c72-ff1a9403ece9
 document_version_independent_id: ae0f22db-3187-d90e-7c72-ff1a9403ece9
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/solutions/cloud-native-endpoints/troubleshoot.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: solutions/cloud-native-endpoints/troubleshoot
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/solutions/cloud-native-endpoints/troubleshoot.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/37da4cc9-0cfc-42a9-ba5e-805706b01ef8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3661fb96-d414-4a4e-b7ad-9370637790dd
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: 870de99e-345e-60c9-bdc9-d462585baa97
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/solutions/cloud-native-endpoints/troubleshoot.md
 ---
 
-# Common issues and resolutions with cloud-native endpoints - Microsoft Intune | Microsoft Learn
+# Common issues and resolutions with cloud-native endpoints - Microsoft Intune
 
 Tip
 

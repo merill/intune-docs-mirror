@@ -1,46 +1,40 @@
 ---
-layout: Conceptual
 title: 'Device Action: Send Custom Notification - Microsoft Intune | Microsoft Learn'
+description: Use Intune to create and send custom notifications to users of iOS/iPadOS and Android devices.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/device-management/actions/send-custom-notification
+platformId: 97c211b4-7072-2eda-e0b5-a368bdc42e23
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
-ms.collection:
-- M365-identity-device-management
+ms.collection: M365-identity-device-management
 ms.subservice: remote-actions
 zone_pivot_group_filename: device-management/actions/zone-pivot-groups.json
-description: Use Intune to create and send custom notifications to users of iOS/iPadOS and Android devices.
-ms.date: 2025-10-27T00:00:00.0000000Z
+ms.date: 2025-10-27T00:00:00Z
 ms.topic: how-to
 zone_pivot_groups: 22f7442d-9384-49c8-abff-aaa058b30589
-locale: en-us
 document_id: 897125f9-b527-62f2-f5f4-e0fb0f4090ba
 document_version_independent_id: 897125f9-b527-62f2-f5f4-e0fb0f4090ba
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/device-management/actions/send-custom-notification.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: device-management/actions/send-custom-notification
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/device-management/actions/send-custom-notification.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: 97c211b4-7072-2eda-e0b5-a368bdc42e23
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/device-management/actions/send-custom-notification.md
 ---
 
-# Device Action: Send Custom Notification - Microsoft Intune | Microsoft Learn
+# Device Action: Send Custom Notification - Microsoft Intune
 
 Use the *send custom notification* action in Intune to deliver short messages directly to users of managed devices. Notifications appear as standard push alerts from the Company Portal or Intune app, similar to messages from other mobile applications.
 

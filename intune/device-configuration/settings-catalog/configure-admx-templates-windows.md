@@ -1,49 +1,42 @@
 ---
-layout: Conceptual
 title: Use ADMX templates on Windows devices in Microsoft Intune - Microsoft Intune | Microsoft Learn
+description: Use the settings catalog to configure administrative templates (ADMX) in Microsoft Intune on Windows 10/11 client devices. You can configure some Control Panel features, Start menu and task bar notifications, event log service, prevent IIS installation, and more.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/device-configuration/settings-catalog/configure-admx-templates-windows
+platformId: df8e394a-4fa5-5f67-3a56-628d3379b6dd
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.collection:
 - M365-identity-device-management
 - msec-ai-copilot
 ms.subservice: configuration
-description: Use the settings catalog to configure administrative templates (ADMX) in Microsoft Intune on Windows 10/11 client devices. You can configure some Control Panel features, Start menu and task bar notifications, event log service, prevent IIS installation, and more.
-ms.date: 2025-09-25T00:00:00.0000000Z
+ms.date: 2025-09-25T00:00:00Z
 ms.update-cycle: 180-days
 ms.topic: how-to
 ms.reviewer: mikedano
-locale: en-us
 document_id: 37a226d8-0ecc-1140-3f76-f88ccf39e9c5
 document_version_independent_id: 37a226d8-0ecc-1140-3f76-f88ccf39e9c5
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/device-configuration/settings-catalog/configure-admx-templates-windows.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: device-configuration/settings-catalog/configure-admx-templates-windows
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/device-configuration/settings-catalog/configure-admx-templates-windows.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: df8e394a-4fa5-5f67-3a56-628d3379b6dd
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/device-configuration/settings-catalog/configure-admx-templates-windows.md
 ---
 
-# Use ADMX templates on Windows devices in Microsoft Intune - Microsoft Intune | Microsoft Learn
+# Use ADMX templates on Windows devices in Microsoft Intune - Microsoft Intune
 
 The [Intune settings catalog](./) includes **Administrative Templates** that you can use to help manage Windows client devices. These settings are built in to Intune (no downloading), and don't require any customizations, including using OMA-URI.
 

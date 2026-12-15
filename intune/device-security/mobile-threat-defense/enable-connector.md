@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Enable Mobile Threat Defense connector in Microsoft Intune - Microsoft Intune | Microsoft Learn
+description: Enable the connector between your Mobile Threat Defense (MTD) partner and Microsoft Intune.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/device-security/mobile-threat-defense/enable-connector
+platformId: 699b06f3-2d32-791c-9065-49065f053edd
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: ilwu-microsoft
 ms.author: ilwu
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.collection:
@@ -13,35 +16,27 @@ ms.collection:
 - sub-mtd-apps
 ms.reviewer: ilwu
 ms.subservice: protect
-description: Enable the connector between your Mobile Threat Defense (MTD) partner and Microsoft Intune.
-ms.date: 2026-09-04T00:00:00.0000000Z
+ms.date: 2026-09-04T00:00:00Z
 ai-usage: ai-assisted
 ms.topic: how-to
-locale: en-us
 document_id: 6cb6f0b1-9072-0922-9d7f-110795150646
 document_version_independent_id: 6cb6f0b1-9072-0922-9d7f-110795150646
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/device-security/mobile-threat-defense/enable-connector.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: device-security/mobile-threat-defense/enable-connector
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/device-security/mobile-threat-defense/enable-connector.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: 699b06f3-2d32-791c-9065-49065f053edd
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/device-security/mobile-threat-defense/enable-connector.md
 ---
 
-# Enable Mobile Threat Defense connector in Microsoft Intune - Microsoft Intune | Microsoft Learn
+# Enable Mobile Threat Defense connector in Microsoft Intune - Microsoft Intune
 
 Intune can integrate data from a Mobile Threat Defense (MTD) partner for use by device compliance policies and device Conditional Access rules. Use this information to help protect corporate resources like Exchange and SharePoint by blocking access from compromised mobile devices.
 

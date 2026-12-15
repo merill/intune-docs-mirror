@@ -1,44 +1,37 @@
 ---
-layout: Conceptual
 title: What is device enrollment - Microsoft Intune | Microsoft Learn
+description: Learn what it means to enroll your device with the Company Portal and Microsoft Intune app.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/user-help/enrollment/
+platformId: 190bd024-d694-077a-b20e-a90fbce63435
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: AnyaNovicheva1
 ms.author: annovich
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.subservice: end-user
 ms.topic: end-user-help
-description: Learn what it means to enroll your device with the Company Portal and Microsoft Intune app.
-ms.date: 2025-01-27T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-01-27T00:00:00Z
 document_id: bbc5d727-5148-b0f8-ce71-5106fc021126
 document_version_independent_id: 2329e747-6727-983e-bf7a-9001ab747c03
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/user-help/enrollment/index.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: user-help/enrollment/index
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/user-help/enrollment/index.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: 190bd024-d694-077a-b20e-a90fbce63435
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/user-help/enrollment/index.md
 ---
 
-# What is device enrollment - Microsoft Intune | Microsoft Learn
+# What is device enrollment - Microsoft Intune
 
 **Applies to**:
 

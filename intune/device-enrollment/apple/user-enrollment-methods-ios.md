@@ -1,46 +1,40 @@
 ---
-layout: Conceptual
 title: Overview of Apple User Enrollment in Microsoft Intune - Microsoft Intune | Microsoft Learn
+description: Utilize Apple User Enrollment to enroll and manage user-owned iOS/iPadOS devices in Microsoft Intune.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/device-enrollment/apple/user-enrollment-methods-ios
+platformId: eb326cab-7d3e-a67b-492c-73a6345afb71
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: rishitasarin-ms
 ms.author: rishitasarin
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
-ms.collection:
-- M365-identity-device-management
+ms.collection: M365-identity-device-management
 ms.subservice: enrollment
-description: Utilize Apple User Enrollment to enroll and manage user-owned iOS/iPadOS devices in Microsoft Intune.
-ms.date: 2024-08-19T00:00:00.0000000Z
+ms.date: 2026-12-04T00:00:00Z
 ms.topic: concept-article
-locale: en-us
 document_id: ed26d309-f146-e3da-decd-e461140016e9
 document_version_independent_id: ed26d309-f146-e3da-decd-e461140016e9
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/device-enrollment/apple/user-enrollment-methods-ios.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: device-enrollment/apple/user-enrollment-methods-ios
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/device-enrollment/apple/user-enrollment-methods-ios.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: eb326cab-7d3e-a67b-492c-73a6345afb71
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/device-enrollment/apple/user-enrollment-methods-ios.md
 ---
 
-# Overview of Apple User Enrollment in Microsoft Intune - Microsoft Intune | Microsoft Learn
+# Overview of Apple User Enrollment in Microsoft Intune - Microsoft Intune
 
-You can utilize Apple User Enrollment to enroll and manage user-owned iOS/iPadOS devices in Microsoft Intune. *Apple User Enrollment* is an enrollment solution specifically for bring-your-own-device (BYOD) scenarios. It sets up the personal device so that work data is stored on a separate volume and in managed apps, away from the user's personal data and apps. Supervised mode isn't available with this enrollment type. As the admin, you get access to a limited but appropriate subset of Intune management options and restrictions to ensure that your organization's data stays safe.
+Use Apple User Enrollment to enroll and manage user-owned iOS and iPadOS devices in Intune. *Apple User Enrollment* is an enrollment solution specifically for bring-your-own-device (BYOD) scenarios. It sets up the personal device so that work data is stored on a separate volume and in managed apps, away from the user's personal data and apps. Supervised mode isn't available with this enrollment type. As the admin, you get access to a limited but appropriate subset of Intune management options and restrictions to ensure that your organization's data stays safe.
 
 This article provides an overview of the Apple User Enrollment features and functionality supported by Microsoft Intune.
 
@@ -48,12 +42,12 @@ This article provides an overview of the Apple User Enrollment features and func
 
 Important
 
-Apple user enrollment with Company Portal has been deprecated as an enrollment option, and is no longer available for newly enrolled devices. Microsoft Intune product and technical support remains available to devices that already have the enrollment profile. For new enrollments, we recommend account-driven user enrollment.
+Apple user enrollment with Microsoft Intune Company Portal is deprecated as an enrollment option, and is no longer available for newly enrolled devices. Intune product and technical support remains available to devices that already have the enrollment profile. For new enrollments, use account-driven user enrollment.
 
 Microsoft Intune supports account driven Apple User Enrollment and profile based Apple User Enrollment with Company Portal.
 
-- Account driven user enrollment: Also referred to as *account-based enrollment*. The device user initiates enrollment by going to the **Settings** app &gt; **VPN & Device Management** and adding their work or school account. After the device user approves device management, the enrollment profile silently installs, and Intune policies are applied.
-- User enrollment with Company Portal: Also referred to as *profile based enrollment*. The device user initiates enrollment by signing in to the Intune Company Portal app and following a series of screens and prompts. They are redirected from the app to Safari to download a preconfigured enrollment profile, and then go to the **Settings** app to install the profile.
+- Account driven user enrollment, also referred to as *account-based enrollment*. The device user initiates enrollment by going to the **Settings**, selecting **VPN & Device Management**, and adding their work or school account. After the device user approves device management, the enrollment profile silently installs, and Intune policies are applied.
+- User enrollment with Company Portal, also referred to as *profile based enrollment*. The device user initiates enrollment by signing in to the Intune Company Portal app and following a series of screens and prompts. They are redirected from the app to Safari to download a preconfigured enrollment profile, and then go to the **Settings** app to install the profile.
 
 The following table provides a side-by-side comparison of each method.
 
@@ -63,20 +57,20 @@ The following table provides a side-by-side comparison of each method.
 | BYOD and personal devices | ✔️ | ✔️ |
 | Devices associated with single user | ✔️ | ✔️ |
 | Enrollment initiated by device user | ✔️ | ✔️ |
-| Enrollment location | User is prompted to enroll device when they sign in to an app with their work account. Enrollment takes place within a single screen in the device settings app. | User is prompted to enroll device when they sign in to an app with their work account. Enrollment takes place over a series of screens in the Company Portal app, Safari web browser, and device settings app. |
+| Enrollment location | User is prompted to enroll device when they sign in to an app with their work account. Enrollment takes place in a single screen in the device settings app. | User is prompted to enroll device when they sign in to an app with their work account. Enrollment takes place over a series of screens in the Company Portal app, Safari web browser, and device settings app. |
 | Supervision | ❌ | ❌ |
 | Version | iOS/iPadOS 15 or later | iOS 13 or later  iPadOS 13.1 or later |
 | Required apps | Microsoft Authenticator | Intune Company Portal app for iOS  Microsoft Authenticator |
 
 ## Supported settings
 
-Microsoft Intune supports a specific subset of device management options for devices enrolled via Apple User Enrollment. If a pre-existing configuration profile is applied to a device, only the settings supported by Apple User Enrollment take effect. This section lists the supported configurations and policies, and also includes limitations and nonsupported capabilities. This list is not exhaustive and will continue to be updated.
+Microsoft Intune supports a specific subset of device management options for devices enrolled by using Apple User Enrollment. If you apply a pre-existing configuration profile to a device, only the settings supported by Apple User Enrollment take effect. This section lists the supported configurations and policies, and also includes limitations and unsupported capabilities. This list isn't exhaustive and is updated as necessary.
 
 ### Device configuration and management
 
 Supported device configuration policies and management capabilities include:
 
-- VPN: User enrollment is limited to per-app VPN. For more information, see [Set up per-app Virtual Private Network (VPN) for iOS/iPadOS devices in Intune](../../device-configuration/templates/configure-per-app-vpn-ios). Safari domains are not supported.
+- VPN: User enrollment is limited to per-app VPN. For more information, see [Set up per-app Virtual Private Network (VPN) for iOS/iPadOS devices in Intune](../../device-configuration/templates/configure-per-app-vpn-ios). Safari domains aren't supported.
 - Wi-Fi: For more information, see [Add Wi-Fi settings for iOS and iPadOS devices in Microsoft Intune](../../device-configuration/templates/ref-wifi-settings-apple).
 - Device restrictions: For a list of supported device restrictions, see [iOS and iPadOS device settings to allow or restrict features using Intune](../../device-configuration/templates/ref-device-restrictions-apple).
 - Remote actions for admins: You can retire, delete, remote lock, and sync devices. For more information, see [Remote Device Actions In Microsoft Intune](../../device-management/actions/).
@@ -111,24 +105,26 @@ For more information about how employees and students can access these actions, 
 
 ### Limitations and capabilities not supported
 
-When using Apple User Enrollment to enroll devices, Intune doesn't collect:
+When you use Apple User Enrollment to enroll devices, Intune doesn't collect:
 
 - App inventory for apps outside of the managed Apple File System volume.
+
     - Certificate and provisioning profile inventory outside of the managed APFS volume.
     - UDID and other persistent device identifiers, such as phone number, serial number, and IMEI.
 
 Intune doesn't support:
 
 - SCEP user profiles with Subject Name Format of Serial Number.
+
     - Installation of Apple App Store apps as managed apps.
-    - MDM control of apps outside of the managed APFS volume. App protection policies still apply to these apps. However, you can't take over management or deploy a managed version of these apps unless the user deletes them from their device.
+    - MDM control of apps outside of the managed APFS volume. App protection policies still apply to these apps. You can't take over management or deploy a managed version of these apps unless the user deletes them from their device.
     - Custom privacy text in the Company Portal that's exclusively for user enrollment workflows. If you customize the text explaining what your organization can and can't see, users see the same text in the Company Portal during both Apple Device Enrollment and Apple User Enrollment.
     - Reporting for app types that aren't supported.
 
-Limitations include:
+Other limitations include:
 
 - User enrollment supports a unique enrollment ID for each device enrolled, but this ID doesn't persist after the user unenrolls the device.
-- Devices running iOS version 15.5 can't enroll with Apple User Enrollment if a multi-factor authentication text or call is needed on the same device during enrollment.
-- Devices running iOS versions 15.7 through iOS 16.3 can't enroll with Apple User Enrollment while utilizing multi-factor authentication (MFA) via text. The phone call option must be used to enroll if MFA is needed on the same device during enrollment.
+- Devices running iOS version 15.5 can't enroll with Apple User Enrollment if a multi-factor authentication (MFA) text or call is needed on the same device during enrollment.
+- Devices running iOS versions 15.7 through iOS 16.3 can't enroll with Apple User Enrollment while utilizing multi-factor authentication by text. The phone call option must be used to enroll if MFA is needed on the same device during enrollment.
 
-If these capabilities are important to you, we recommend using Apple Device Enrollment for BYOD scenarios or Apple Automated Device Enrollment for corporate-owned devices.
+If these capabilities are important to you, use Apple Device Enrollment for BYOD scenarios or Apple Automated Device Enrollment for corporate-owned devices.

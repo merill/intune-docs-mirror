@@ -1,48 +1,38 @@
 ---
-layout: Conceptual
 title: Platform SSO scenarios for macOS devices - Microsoft Intune | Microsoft Learn
+description: Use Microsoft Intune to configure common Platform SSO scenarios for macOS devices. You can enable Kerberos SSO to on-premises Active Directory and cloud-based Microsoft Entra ID, use Touch ID biometric policy with Secure Enclave authentication, and enable SSO on non-Microsoft apps. You can also configure end user experience settings.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/device-configuration/settings-catalog/configure-platform-sso-scenarios-macos
+platformId: a7783405-be59-fc9f-2164-60aa24047a7a
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iye-ms
 ms.author: iye
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
-ms.collection:
-- M365-identity-device-management
+ms.collection: M365-identity-device-management
 ms.subservice: configuration
-description: Use Microsoft Intune to configure common Platform SSO scenarios for macOS devices. You can enable Kerberos SSO to on-premises Active Directory and cloud-based Microsoft Entra ID, use Touch ID biometric policy with Secure Enclave authentication, and enable SSO on non-Microsoft apps. You can also configure end user experience settings.
-ms.date: 2026-05-11T00:00:00.0000000Z
+ms.date: 2026-05-11T00:00:00Z
 ms.topic: how-to
-locale: en-us
 document_id: 7de79036-cef5-e631-8dd1-70cd79c5261a
 document_version_independent_id: 7de79036-cef5-e631-8dd1-70cd79c5261a
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/device-configuration/settings-catalog/configure-platform-sso-scenarios-macos.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: device-configuration/settings-catalog/configure-platform-sso-scenarios-macos
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/device-configuration/settings-catalog/configure-platform-sso-scenarios-macos.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-platformId: a7783405-be59-fc9f-2164-60aa24047a7a
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/device-configuration/settings-catalog/configure-platform-sso-scenarios-macos.md
 ---
 
-# Platform SSO scenarios for macOS devices - Microsoft Intune | Microsoft Learn
+# Platform SSO scenarios for macOS devices - Microsoft Intune
 
 On macOS devices, you can configure [Platform SSO](configure-platform-sso-macos) to enable single sign-on (SSO) with your Microsoft Entra accounts. Platform SSO users can access resources on their macOS devices without needing to enter their credentials repeatedly.
 

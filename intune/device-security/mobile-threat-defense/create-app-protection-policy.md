@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Create Mobile Threat Defense (MTD) app protection policy with Intune - Microsoft Intune | Microsoft Learn
+description: Create Mobile Threat Defense (MTD) app protection policy with Microsoft Intune.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/device-security/mobile-threat-defense/create-app-protection-policy
+platformId: d60f2ac1-e739-257b-ee17-34ab7cd88a92
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: ilwu-microsoft
 ms.author: ilwu
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.collection:
@@ -13,38 +16,26 @@ ms.collection:
 - sub-mtd-apps
 ms.reviewer: ilwu
 ms.subservice: protect
-description: Create Mobile Threat Defense (MTD) app protection policy with Microsoft Intune.
-ms.date: 2024-08-20T00:00:00.0000000Z
+ms.date: 2024-08-20T00:00:00Z
 ms.topic: how-to
-locale: en-us
 document_id: cfcd2e9b-e3c7-ce1f-f878-78340f855c3b
 document_version_independent_id: cfcd2e9b-e3c7-ce1f-f878-78340f855c3b
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/device-security/mobile-threat-defense/create-app-protection-policy.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: device-security/mobile-threat-defense/create-app-protection-policy
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/device-security/mobile-threat-defense/create-app-protection-policy.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: d60f2ac1-e739-257b-ee17-34ab7cd88a92
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/device-security/mobile-threat-defense/create-app-protection-policy.md
 ---
 
-# Create Mobile Threat Defense (MTD) app protection policy with Intune - Microsoft Intune | Microsoft Learn
+# Create Mobile Threat Defense (MTD) app protection policy with Intune - Microsoft Intune
 
 Intune with Mobile Threat Defense (MTD) helps you detect threats and assess risk on mobile and Windows devices. You can create an Intune app protection policy that assesses risk to determine if the application is allowed to access corporate data or not.
 

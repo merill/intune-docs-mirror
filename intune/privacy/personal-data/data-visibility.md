@@ -1,45 +1,40 @@
 ---
-layout: Conceptual
 title: View and correct personal data collected by Intune - Microsoft Intune | Microsoft Learn
+description: Learn how to view and correct personal data that's been collected by Intune.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/privacy/personal-data/data-visibility
+platformId: 6e7e1e47-9c34-412f-e751-2b61bb978b65
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
-description: Learn how to view and correct personal data that's been collected by Intune.
-ms.date: 2022-04-08T00:00:00.0000000Z
+ms.date: 2022-04-08T00:00:00Z
 ms.topic: overview
 ms.collection:
 - M365-identity-device-management
 - privacy
 - sub-data-privacy
-locale: en-us
 document_id: 3ddb7f01-0d25-c923-24df-4eb0ac0aa23d
 document_version_independent_id: 3ddb7f01-0d25-c923-24df-4eb0ac0aa23d
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/privacy/personal-data/data-visibility.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: privacy/personal-data/data-visibility
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/privacy/personal-data/data-visibility.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: 6e7e1e47-9c34-412f-e751-2b61bb978b65
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/privacy/personal-data/data-visibility.md
 ---
 
-# View and correct personal data collected by Intune - Microsoft Intune | Microsoft Learn
+# View and correct personal data collected by Intune - Microsoft Intune
 
 Based on their access permissions, Intune admins can view some personal data that's been collected by Intune but can't change that data. Only end users can change their device's personal data that has been collected by Intune.
 

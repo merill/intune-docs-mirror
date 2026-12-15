@@ -1,45 +1,39 @@
 ---
-layout: Conceptual
 title: What is Intune for Education? - Microsoft Intune | Microsoft Learn
+description: Learn about Intune for Education and how it is different from the full Intune management experience.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/solutions/education/overview
+platformId: 51dc8b93-c304-642a-6bec-050cc0f86905
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: nicolezhao-msftdocs
 ms.author: nicolezhao
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
-ms.collection:
-- M365-identity-device-management
+ms.collection: M365-identity-device-management
 ms.subservice: education
-description: Learn about Intune for Education and how it is different from the full Intune management experience.
-ms.date: 2025-02-20T00:00:00.0000000Z
+ms.date: 2025-02-20T00:00:00Z
 ms.topic: overview
 ms.reviewer: nicolezhao
-locale: en-us
 document_id: d73e47d5-62af-759c-6065-436cb70b364a
 document_version_independent_id: d73e47d5-62af-759c-6065-436cb70b364a
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/solutions/education/overview.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: solutions/education/overview
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/solutions/education/overview.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: 51dc8b93-c304-642a-6bec-050cc0f86905
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/solutions/education/overview.md
 ---
 
-# What is Intune for Education? - Microsoft Intune | Microsoft Learn
+# What is Intune for Education? - Microsoft Intune
 
 **Applies to**:
 

@@ -1,44 +1,38 @@
 ---
-layout: Conceptual
 title: Get started with Android frontline worker devices - Microsoft Intune | Microsoft Learn
+description: Learn how to manage frontline worker devices using Android devices in Microsoft Intune. Select the best enrollment option, configure the home screen, and more.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/solutions/frontline-worker/android
+platformId: 97b25e82-7f88-2c51-8b9e-f4c138ab73bb
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
-ms.collection:
-- M365-identity-device-management
-description: Learn how to manage frontline worker devices using Android devices in Microsoft Intune. Select the best enrollment option, configure the home screen, and more.
-ms.date: 2025-02-19T00:00:00.0000000Z
+ms.collection: M365-identity-device-management
+ms.date: 2025-02-19T00:00:00Z
 ms.topic: how-to
 ms.reviewer: cbernier
-locale: en-us
 document_id: 2ad31765-e025-cb08-05af-dadd860b726d
 document_version_independent_id: 2ad31765-e025-cb08-05af-dadd860b726d
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/solutions/frontline-worker/android.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: solutions/frontline-worker/android
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/solutions/frontline-worker/android.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: 97b25e82-7f88-2c51-8b9e-f4c138ab73bb
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/solutions/frontline-worker/android.md
 ---
 
-# Get started with Android frontline worker devices - Microsoft Intune | Microsoft Learn
+# Get started with Android frontline worker devices - Microsoft Intune
 
 Android devices are in almost every industry across the globe, including healthcare, aviation, construction, manufacturing, logistics, and government. They're commonly used by frontline workers (FLW) in these industries and more.
 

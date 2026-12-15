@@ -1,46 +1,38 @@
 ---
-layout: Conceptual
 title: Add groups to organize users and devices for Microsoft Intune - Microsoft Intune | Microsoft Learn
+description: Create Microsoft Entra groups to organize users and devices for use with Microsoft Intune.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/fundamentals/tenant-administration/add-groups
+platformId: 80e5c005-1c6a-71de-4d7f-e47d9e580c01
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: wicale
 ms.author: wicale
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
-ms.collection:
-- M365-identity-device-management
+ms.collection: M365-identity-device-management
 ms.subservice: fundamentals
-description: Create Microsoft Entra groups to organize users and devices for use with Microsoft Intune.
-ms.date: 2026-05-19T00:00:00.0000000Z
+ms.date: 2026-05-19T00:00:00Z
 ms.topic: how-to
-locale: en-us
 document_id: 44c0b8bc-bf4c-1eec-79a2-6fecab79a984
 document_version_independent_id: 44c0b8bc-bf4c-1eec-79a2-6fecab79a984
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/fundamentals/tenant-administration/add-groups.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: fundamentals/tenant-administration/add-groups
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/fundamentals/tenant-administration/add-groups.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: 80e5c005-1c6a-71de-4d7f-e47d9e580c01
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/fundamentals/tenant-administration/add-groups.md
 ---
 
-# Add groups to organize users and devices for Microsoft Intune - Microsoft Intune | Microsoft Learn
+# Add groups to organize users and devices for Microsoft Intune - Microsoft Intune
 
 Microsoft Intune uses security groups from Microsoft Entra ID for various organizational needs. These needs include the grouping of users or devices by geographic location, department, hardware characteristics, and more. To support the use of Entra groups by Intune, the Intune admin center includes the Entra Groups user interface with all its functionality. Any groups that appear in Entra and new groups that an Intune admin might create are visible in Intune, Entra, and other products that share the Entra Groups user interface like Microsoft 365.
 

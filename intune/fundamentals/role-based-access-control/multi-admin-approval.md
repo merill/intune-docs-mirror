@@ -1,49 +1,42 @@
 ---
-layout: Conceptual
 title: Use Multi Admin Approval in Intune - Microsoft Intune | Microsoft Learn
+description: Configure Multi Admin Approval to protect your tenant against the use of compromised administrative accounts in Intune.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/fundamentals/role-based-access-control/multi-admin-approval
+platformId: e60a26bb-04a3-6aba-4ec7-cb5ca95f1a95
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: shmokash
 ms.author: shmokash
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.collection:
 - M365-identity-device-management
 - setup
 ms.subservice: fundamentals
-description: Configure Multi Admin Approval to protect your tenant against the use of compromised administrative accounts in Intune.
-ms.date: 2026-11-16T00:00:00.0000000Z
+ms.date: 2026-11-16T00:00:00Z
 ms.topic: how-to
 ai-usage: ai-assisted
 ms.reviewer: davidra
-locale: en-us
 document_id: d4342d05-a199-83c8-90d0-9835e0d6d794
 document_version_independent_id: d4342d05-a199-83c8-90d0-9835e0d6d794
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/fundamentals/role-based-access-control/multi-admin-approval.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: fundamentals/role-based-access-control/multi-admin-approval
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/fundamentals/role-based-access-control/multi-admin-approval.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: e60a26bb-04a3-6aba-4ec7-cb5ca95f1a95
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/fundamentals/role-based-access-control/multi-admin-approval.md
 ---
 
-# Use Multi Admin Approval in Intune - Microsoft Intune | Microsoft Learn
+# Use Multi Admin Approval in Intune - Microsoft Intune
 
 To help protect against a compromised administrative account, use Microsoft Intune Multi admin approval *access policies* to require that a second administrative account approves a change before the change is applied. This capability is known as Multi Admin Approval.
 

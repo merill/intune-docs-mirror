@@ -1,44 +1,39 @@
 ---
-layout: Conceptual
 title: Join Your Cloud-native Endpoints to Microsoft Entra - Microsoft Intune | Microsoft Learn
+description: When your endpoints are joined to Microsoft Entra, you can use Windows Autopilot to get devices ready for use. Learn about the benefits to admins and end-users.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/solutions/cloud-native-endpoints/entra-join-types
+platformId: 6d76dcd7-43b9-ec43-d0b5-a4b011fd3355
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: maholdaa
 ms.author: maholdaa
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
-description: When your endpoints are joined to Microsoft Entra, you can use Windows Autopilot to get devices ready for use. Learn about the benefits to admins and end-users.
-ms.date: 2026-11-19T00:00:00.0000000Z
+ms.date: 2026-11-19T00:00:00Z
 ms.topic: how-to
 ms.collection:
 - M365-identity-device-management
 - intune-scenario
-locale: en-us
 document_id: 6a09894d-7d7e-9a1a-5575-8eab97513971
 document_version_independent_id: 6a09894d-7d7e-9a1a-5575-8eab97513971
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/solutions/cloud-native-endpoints/entra-join-types.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: solutions/cloud-native-endpoints/entra-join-types
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/solutions/cloud-native-endpoints/entra-join-types.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: 6d76dcd7-43b9-ec43-d0b5-a4b011fd3355
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/solutions/cloud-native-endpoints/entra-join-types.md
 ---
 
-# Join Your Cloud-native Endpoints to Microsoft Entra - Microsoft Intune | Microsoft Learn
+# Join Your Cloud-native Endpoints to Microsoft Entra - Microsoft Intune
 
 Tip
 

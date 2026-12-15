@@ -1,45 +1,38 @@
 ---
-layout: Conceptual
 title: Troubleshoot Windows Device Access for School or Work - Microsoft Intune | Microsoft Learn
+description: Troubleshoot Windows device access for work or school. Learn how to fix Wi-Fi, account connection, and enrollment errors.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/user-help/troubleshooting/troubleshoot-device-access-windows
+platformId: 126b54c3-147b-96a2-9cd9-604c1bb723bb
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.subservice: end-user
 ms.topic: end-user-help
-description: Troubleshoot Windows device access for work or school. Learn how to fix Wi-Fi, account connection, and enrollment errors.
-ms.date: 2026-11-04T00:00:00.0000000Z
+ms.date: 2026-11-04T00:00:00Z
 ms.reviewer: amanh
-locale: en-us
 document_id: 612813e1-a6dd-5240-1c58-57ef6ea7b6ad
 document_version_independent_id: 612813e1-a6dd-5240-1c58-57ef6ea7b6ad
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/user-help/troubleshooting/troubleshoot-device-access-windows.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: user-help/troubleshooting/troubleshoot-device-access-windows
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/user-help/troubleshooting/troubleshoot-device-access-windows.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: 126b54c3-147b-96a2-9cd9-604c1bb723bb
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/user-help/troubleshooting/troubleshoot-device-access-windows.md
 ---
 
-# Troubleshoot Windows Device Access for School or Work - Microsoft Intune | Microsoft Learn
+# Troubleshoot Windows Device Access for School or Work - Microsoft Intune
 
 **Applies to**
 

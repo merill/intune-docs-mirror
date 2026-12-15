@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Certificate connectors for Microsoft Intune - Microsoft Intune | Microsoft Learn
+description: Learn about certificate connectors for Simple Certificate Enrollment Protocol (SCEP) or Public Key Cryptography Standards (PKCS) certificates and certificate profiles with Microsoft Intune.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/fundamentals/certificates/connector/certificate-connectors
+platformId: fb5e3c51-3b89-c53a-083e-10ecd5e929fa
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: sdeines-msft
 ms.author: sdeines
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.collection:
@@ -13,31 +16,27 @@ ms.collection:
 - certificates
 - sub-certificates
 ms.subservice: fundamentals
-description: Learn about certificate connectors for Simple Certificate Enrollment Protocol (SCEP) or Public Key Cryptography Standards (PKCS) certificates and certificate profiles with Microsoft Intune.
-ms.date: 2022-04-13T00:00:00.0000000Z
+ms.date: 2022-04-13T00:00:00Z
 ms.topic: how-to
 ROBOTS: NOINDEX
-locale: en-us
 document_id: 9acdf4cd-0fec-813a-a358-0372a202c6c9
 document_version_independent_id: 9acdf4cd-0fec-813a-a358-0372a202c6c9
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/fundamentals/certificates/connector/certificate-connectors.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: fundamentals/certificates/connector/certificate-connectors
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/fundamentals/certificates/connector/certificate-connectors.md
-platformId: fb5e3c51-3b89-c53a-083e-10ecd5e929fa
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/fundamentals/certificates/connector/certificate-connectors.md
 ---
 
-# Certificate connectors for Microsoft Intune - Microsoft Intune | Microsoft Learn
+# Certificate connectors for Microsoft Intune - Microsoft Intune
 
 Important
 

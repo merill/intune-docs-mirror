@@ -1,45 +1,37 @@
 ---
-layout: Conceptual
 title: Use Windows Holographic devices with Microsoft Intune - Microsoft Intune | Microsoft Learn
+description: Use Microsoft Intune to manage and complete different tasks on devices running Windows Holographic for Business and HoloLens. You can configure the Company Portal app, create a compliance policy, customize OMA-URI settings, deploy apps, categorize devices in groups, create profiles, restrict devices, enable software updates, set terms and conditions, configure VPN and Wi-Fi settings, and use Hello for Business.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/solutions/windows-holographic
+platformId: 9674171c-3b42-5610-016b-37126f38d414
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
-description: Use Microsoft Intune to manage and complete different tasks on devices running Windows Holographic for Business and HoloLens. You can configure the Company Portal app, create a compliance policy, customize OMA-URI settings, deploy apps, categorize devices in groups, create profiles, restrict devices, enable software updates, set terms and conditions, configure VPN and Wi-Fi settings, and use Hello for Business.
-ms.date: 2025-03-17T00:00:00.0000000Z
+ms.date: 2025-03-17T00:00:00Z
 ms.topic: how-to
-ms.collection:
-- M365-identity-device-management
-locale: en-us
+ms.collection: M365-identity-device-management
 document_id: 0ae34da0-5858-0681-37a2-1c74fbdfe711
 document_version_independent_id: 0ae34da0-5858-0681-37a2-1c74fbdfe711
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/solutions/windows-holographic.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: solutions/windows-holographic
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/solutions/windows-holographic.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/9caa9725-5b9f-4f97-acd0-f62cd841a1c0
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/51449df4-3ff8-482c-aaf5-d6fe9f7fdf1e
-platformId: 9674171c-3b42-5610-016b-37126f38d414
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/solutions/windows-holographic.md
 ---
 
-# Use Windows Holographic devices with Microsoft Intune - Microsoft Intune | Microsoft Learn
+# Use Windows Holographic devices with Microsoft Intune - Microsoft Intune
 
 Microsoft Intune includes many features to help manage devices that run Windows Holographic for Business, like the [Microsoft HoloLens](/en-us/hololens/). Using Intune, you can confirm that devices are compliant with your organization's rules, and you can customize the device by adding a VPN or WiFi profile. Another key feature is to use the device as a Kiosk, and run a specific app, or a specific set of apps.
 

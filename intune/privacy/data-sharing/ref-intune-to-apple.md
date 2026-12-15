@@ -1,46 +1,41 @@
 ---
-layout: Conceptual
 title: Data Intune sends to Apple - Microsoft Intune | Microsoft Learn
+description: List of data that Intune sends to Apple.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/privacy/data-sharing/ref-intune-to-apple
+platformId: 053d1927-e72d-73ee-d80e-a9f8c31c0504
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.collection:
 - M365-identity-device-management
 - privacy
 - sub-data-privacy
-description: List of data that Intune sends to Apple.
-ms.date: 2023-12-07T00:00:00.0000000Z
+ms.date: 2023-12-07T00:00:00Z
 ms.topic: reference
-ms.reviewer: 
-locale: en-us
+ms.reviewer: ''
 document_id: e4dc439b-93b2-3b25-c6d7-ae541d670d96
 document_version_independent_id: e4dc439b-93b2-3b25-c6d7-ae541d670d96
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/privacy/data-sharing/ref-intune-to-apple.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: privacy/data-sharing/ref-intune-to-apple
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/privacy/data-sharing/ref-intune-to-apple.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: 053d1927-e72d-73ee-d80e-a9f8c31c0504
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/privacy/data-sharing/ref-intune-to-apple.md
 ---
 
-# Data Intune sends to Apple - Microsoft Intune | Microsoft Learn
+# Data Intune sends to Apple - Microsoft Intune
 
 When any of the following Apple services are enabled on a device, Microsoft Intune establishes a connection with Apple and shares user and device information with Apple:
 

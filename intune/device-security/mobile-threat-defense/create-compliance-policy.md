@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Create Mobile Threat Defense compliance policies in Intune - Microsoft Intune | Microsoft Learn
+description: Create an Intune device compliance policy that uses your MTD partner threat levels to determine if a mobile device can access company resources.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/device-security/mobile-threat-defense/create-compliance-policy
+platformId: 757481f4-7603-d2da-6f56-6c43b0b06bb7
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: ilwu-microsoft
 ms.author: ilwu
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.collection:
@@ -13,34 +16,26 @@ ms.collection:
 - sub-mtd-apps
 ms.reviewer: ilwu
 ms.subservice: protect
-description: Create an Intune device compliance policy that uses your MTD partner threat levels to determine if a mobile device can access company resources.
-ms.date: 2024-09-30T00:00:00.0000000Z
+ms.date: 2024-09-30T00:00:00Z
 ms.topic: how-to
-locale: en-us
 document_id: f39e90b8-1d1b-4980-8e5a-1a201ce5b63a
 document_version_independent_id: f39e90b8-1d1b-4980-8e5a-1a201ce5b63a
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/device-security/mobile-threat-defense/create-compliance-policy.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: device-security/mobile-threat-defense/create-compliance-policy
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/device-security/mobile-threat-defense/create-compliance-policy.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: 757481f4-7603-d2da-6f56-6c43b0b06bb7
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/device-security/mobile-threat-defense/create-compliance-policy.md
 ---
 
-# Create Mobile Threat Defense compliance policies in Intune - Microsoft Intune | Microsoft Learn
+# Create Mobile Threat Defense compliance policies in Intune - Microsoft Intune
 
 Intune supports integrating a Mobile Threat Defense (MTD) partner to help you detect threats and assess risk on mobile devices. With MTD integration, your Intune device compliance policies can use rules to assess a devices risk based on the information from that MTD partner to determine if a device is compliant or not. With compliance policy risk assessed, you can then use [Conditional Access policy](/en-us/entra/identity/conditional-access/policy-all-users-device-compliance) to block access to services from devices that fail to meet the requirements of your device compliance policy.
 

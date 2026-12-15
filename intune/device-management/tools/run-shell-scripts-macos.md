@@ -1,45 +1,40 @@
 ---
-layout: Conceptual
 title: Use Shell Scripts on macOS Devices in Microsoft Intune - Microsoft Intune | Microsoft Learn
+description: Deploy shell scripts to macOS devices with Microsoft Intune. Configure run frequency, retries, and user context, then monitor results.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/device-management/tools/run-shell-scripts-macos
+platformId: 5e1d7d7b-c811-593f-1208-a7bbcfbb9153
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: arnabbiswas
 ms.author: arnab
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.collection:
 - M365-identity-device-management
 - macOS
 ms.subservice: apps
-description: Deploy shell scripts to macOS devices with Microsoft Intune. Configure run frequency, retries, and user context, then monitor results.
-ms.date: 2026-11-02T00:00:00.0000000Z
+ms.date: 2026-11-02T00:00:00Z
 ms.topic: how-to
-locale: en-us
 document_id: 663c3193-e2f8-a905-5acd-340538e37f51
 document_version_independent_id: 663c3193-e2f8-a905-5acd-340538e37f51
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/device-management/tools/run-shell-scripts-macos.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: device-management/tools/run-shell-scripts-macos
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/device-management/tools/run-shell-scripts-macos.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: 5e1d7d7b-c811-593f-1208-a7bbcfbb9153
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/device-management/tools/run-shell-scripts-macos.md
 ---
 
-# Use Shell Scripts on macOS Devices in Microsoft Intune - Microsoft Intune | Microsoft Learn
+# Use Shell Scripts on macOS Devices in Microsoft Intune - Microsoft Intune
 
 Use shell scripts to extend device management capabilities in Intune, beyond what the macOS operating system supports.
 

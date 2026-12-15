@@ -1,44 +1,38 @@
 ---
-layout: Conceptual
 title: Set terms and conditions in Microsoft Intune - Microsoft Intune | Microsoft Learn
+description: Set terms and conditions that users see in the Company Portal for Intune.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/device-enrollment/create-terms-and-conditions
+platformId: b36804a4-e619-884b-8db7-ad2536a8243d
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: rishitasarin-ms
 ms.author: rishitasarin
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
-ms.collection:
-- M365-identity-device-management
+ms.collection: M365-identity-device-management
 ms.subservice: enrollment
-description: Set terms and conditions that users see in the Company Portal for Intune.
-ms.date: 2025-01-27T00:00:00.0000000Z
+ms.date: 2025-01-27T00:00:00Z
 ms.topic: how-to
-locale: en-us
 document_id: 8b73bb7f-0b2d-27ef-bca0-8c7229b3b1cc
 document_version_independent_id: 8b73bb7f-0b2d-27ef-bca0-8c7229b3b1cc
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/device-enrollment/create-terms-and-conditions.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: device-enrollment/create-terms-and-conditions
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/device-enrollment/create-terms-and-conditions.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: b36804a4-e619-884b-8db7-ad2536a8243d
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/device-enrollment/create-terms-and-conditions.md
 ---
 
-# Set terms and conditions in Microsoft Intune - Microsoft Intune | Microsoft Learn
+# Set terms and conditions in Microsoft Intune - Microsoft Intune
 
 Use an Intune terms and conditions policy to present relevant disclaimers for legal or compliance requirements to device users. A terms and conditions policy requires targeted users to accept your terms in Company Portal before they can enroll devices or access protected resources.
 

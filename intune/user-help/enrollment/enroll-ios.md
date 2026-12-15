@@ -1,46 +1,37 @@
 ---
-layout: Conceptual
 title: Set up Personal Device for Work - Microsoft Intune | Microsoft Learn
+description: Describes how to enroll and register a personal iPhone or iPad for work or school using Intune Company Portal.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/user-help/enrollment/enroll-ios
+platformId: b7b222df-29a4-b5fd-ba85-2ddb1275fc53
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: rishitasarin-ms
 ms.author: rishitasarin
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.subservice: end-user
 ms.topic: end-user-help
-description: Describes how to enroll and register a personal iPhone or iPad for work or school using Intune Company Portal.
-ms.date: 2026-10-03T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-10-03T00:00:00Z
 document_id: 99a6423f-d6c8-0300-4155-0c42198d558c
 document_version_independent_id: 99a6423f-d6c8-0300-4155-0c42198d558c
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/user-help/enrollment/enroll-ios.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: user-help/enrollment/enroll-ios
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/user-help/enrollment/enroll-ios.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5686b492-7c45-4088-8291-ecc0458747d3
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://authoring-docs-microsoft.poolparty.biz/devrel/838f4f15-80c1-4d49-b873-501fe4ed2d28
-platformId: b7b222df-29a4-b5fd-ba85-2ddb1275fc53
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/user-help/enrollment/enroll-ios.md
 ---
 
-# Set up Personal Device for Work - Microsoft Intune | Microsoft Learn
+# Set up Personal Device for Work - Microsoft Intune
 
 **Applies to iOS/iPadOS**
 

@@ -1,44 +1,38 @@
 ---
-layout: Conceptual
 title: 'Device Action: Remove Passcode - Microsoft Intune | Microsoft Learn'
+description: Microsoft Intune remove passcode action helps you unlock devices remotely when users forget their passcodes. Discover how to use this feature.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/device-management/actions/remove-passcode
+platformId: ec2b07eb-6ef3-74b5-22bf-c094053c3e04
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
-ms.collection:
-- M365-identity-device-management
+ms.collection: M365-identity-device-management
 ms.subservice: remote-actions
-description: Microsoft Intune remove passcode action helps you unlock devices remotely when users forget their passcodes. Discover how to use this feature.
-ms.date: 2026-04-21T00:00:00.0000000Z
+ms.date: 2026-04-21T00:00:00Z
 ms.topic: how-to
-locale: en-us
 document_id: 9827d978-91d8-d0ef-e820-cf5c05aa9c67
 document_version_independent_id: 9827d978-91d8-d0ef-e820-cf5c05aa9c67
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/device-management/actions/remove-passcode.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: device-management/actions/remove-passcode
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/device-management/actions/remove-passcode.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: ec2b07eb-6ef3-74b5-22bf-c094053c3e04
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/device-management/actions/remove-passcode.md
 ---
 
-# Device Action: Remove Passcode - Microsoft Intune | Microsoft Learn
+# Device Action: Remove Passcode - Microsoft Intune
 
 By using the *remove passcode* action in Microsoft Intune, you can remotely remove a device passcode. This action helps users regain access to their devices without requiring a full device wipe. this action is especially useful when a user forgets their passcode or is locked out of their device.
 

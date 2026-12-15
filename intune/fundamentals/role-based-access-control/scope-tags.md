@@ -1,47 +1,39 @@
 ---
-layout: Conceptual
 title: Use role-based access control (RBAC) and scope tags for distributed IT - Microsoft Intune | Microsoft Learn
+description: Use role-based access control (RBAC) and scope tags to filter configuration profiles to specific roles.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/fundamentals/role-based-access-control/scope-tags
+platformId: ce407baf-170f-8a83-91c7-0dc95333531b
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: shmokash
 ms.author: shmokash
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
-ms.collection:
-- M365-identity-device-management
+ms.collection: M365-identity-device-management
 ms.subservice: fundamentals
-description: Use role-based access control (RBAC) and scope tags to filter configuration profiles to specific roles.
-ms.date: 2026-04-09T00:00:00.0000000Z
+ms.date: 2026-04-09T00:00:00Z
 ms.topic: how-to
 ai-usage: ai-assisted
-locale: en-us
 document_id: 5fa21c0b-96bc-2d26-436b-b4eaba075020
 document_version_independent_id: 5fa21c0b-96bc-2d26-436b-b4eaba075020
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/fundamentals/role-based-access-control/scope-tags.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: fundamentals/role-based-access-control/scope-tags
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/fundamentals/role-based-access-control/scope-tags.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: ce407baf-170f-8a83-91c7-0dc95333531b
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/fundamentals/role-based-access-control/scope-tags.md
 ---
 
-# Use role-based access control (RBAC) and scope tags for distributed IT - Microsoft Intune | Microsoft Learn
+# Use role-based access control (RBAC) and scope tags for distributed IT - Microsoft Intune
 
 You can use role-based access control and scope tags to make sure that your Intune admins have the correct access and visibility to the Intune objects you expect them to manage. Roles determine what access admins have to which objects. Scope tags determine which objects admins can see.
 

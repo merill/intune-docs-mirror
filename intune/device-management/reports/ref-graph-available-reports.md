@@ -1,49 +1,39 @@
 ---
-layout: Conceptual
 title: Intune Graph API - Reports and Properties - Microsoft Intune | Microsoft Learn
+description: Learn about Intune reports and properties provided via Graph API.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/device-management/reports/ref-graph-available-reports
+platformId: 69ff98d7-10d2-eab0-ba53-8f68284936cc
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
-ms.collection:
-- M365-identity-device-management
-description: Learn about Intune reports and properties provided via Graph API.
-ms.date: 2026-05-26T00:00:00.0000000Z
+ms.collection: M365-identity-device-management
+ms.date: 2026-05-26T00:00:00Z
 ms.topic: article
 ai-usage: ai-assisted
 ms.reviewer: davidra
-locale: en-us
 document_id: bf786932-8010-6982-4cb5-da57e2b8a999
 document_version_independent_id: bf786932-8010-6982-4cb5-da57e2b8a999
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/device-management/reports/ref-graph-available-reports.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: device-management/reports/ref-graph-available-reports
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/device-management/reports/ref-graph-available-reports.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: 69ff98d7-10d2-eab0-ba53-8f68284936cc
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/device-management/reports/ref-graph-available-reports.md
 ---
 
-# Intune Graph API - Reports and Properties - Microsoft Intune | Microsoft Learn
+# Intune Graph API - Reports and Properties - Microsoft Intune
 
 Microsoft Intune provides many reports in the Microsoft Intune admin center that can be exported using Graph APIs. Microsoft Graph is a RESTful web API that enables you to access Microsoft Cloud service resources. To export Intune reports, you must use the Microsoft Graph API to make a set of HTTP calls. For more information, see [Export Intune reports using Graph APIs](export-graph-apis).
 

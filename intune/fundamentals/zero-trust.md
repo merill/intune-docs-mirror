@@ -1,47 +1,40 @@
 ---
-layout: Conceptual
 title: Zero Trust with Microsoft Intune - Microsoft Intune | Microsoft Learn
+description: Microsoft Intune contributes to a strong Zero Trust strategy and architecture by managing and securing endpoints that access organizational resources.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/fundamentals/zero-trust
+platformId: a49f4527-deb4-6e6f-9b34-d5ca99447453
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.collection:
 - M365-identity-device-management
 - zerotrust-services
 ms.subservice: fundamentals
-description: Microsoft Intune contributes to a strong Zero Trust strategy and architecture by managing and securing endpoints that access organizational resources.
-ms.date: 2026-02-24T00:00:00.0000000Z
+ms.date: 2026-02-24T00:00:00Z
 ms.topic: article
-locale: en-us
 document_id: b07bd6b8-a1a4-3e4c-a514-5ac14f452802
 document_version_independent_id: b07bd6b8-a1a4-3e4c-a514-5ac14f452802
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/fundamentals/zero-trust.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: fundamentals/zero-trust
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/fundamentals/zero-trust.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: a49f4527-deb4-6e6f-9b34-d5ca99447453
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/fundamentals/zero-trust.md
 ---
 
-# Zero Trust with Microsoft Intune - Microsoft Intune | Microsoft Learn
+# Zero Trust with Microsoft Intune - Microsoft Intune
 
 Microsoft Intune is a mobile device management solution that supports your organization's Zero Trust journey by securing and managing endpoints that access organizational resources.
 

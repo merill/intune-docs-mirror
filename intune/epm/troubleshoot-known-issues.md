@@ -1,49 +1,39 @@
 ---
-layout: Conceptual
 title: Known Issues for Endpoint Privilege Management with Microsoft Intune - Microsoft Intune | Microsoft Learn
+description: Configure policies that define how Endpoint Privilege Management functions in your tenant, and behaviors when elevating files to run in administrative context.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/epm/troubleshoot-known-issues
+platformId: 0fdbea6d-59b0-5d51-3267-8d4c9a0dfffa
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: MikeDano
 ms.author: mikedano
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
-ms.collection:
-- M365-identity-device-management
+ms.collection: M365-identity-device-management
 ms.reviewer: mikedano
 ms.subservice: suite
-description: Configure policies that define how Endpoint Privilege Management functions in your tenant, and behaviors when elevating files to run in administrative context.
-ms.date: 2026-04-27T00:00:00.0000000Z
+ms.date: 2026-04-27T00:00:00Z
 ms.topic: how-to
-locale: en-us
 document_id: 951a9e42-4123-8813-ff0c-f80ba7e4debe
 document_version_independent_id: 951a9e42-4123-8813-ff0c-f80ba7e4debe
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/epm/troubleshoot-known-issues.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: epm/troubleshoot-known-issues
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/epm/troubleshoot-known-issues.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/49ede7b2-2f56-4945-b7e6-22fec420737b
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/540ac133-a371-4dbb-8f94-28d6cc77a70b
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/103d59ae-20d6-4a29-babb-43fe986b6c52
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/60bfc045-f127-4841-9d00-ea35495a5800
-platformId: 0fdbea6d-59b0-5d51-3267-8d4c9a0dfffa
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/epm/troubleshoot-known-issues.md
 ---
 
-# Known Issues for Endpoint Privilege Management with Microsoft Intune - Microsoft Intune | Microsoft Learn
+# Known Issues for Endpoint Privilege Management with Microsoft Intune - Microsoft Intune
 
 This article lists known issues with Endpoint Privilege Management.
 

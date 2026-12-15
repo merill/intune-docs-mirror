@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Set up Check Point Harmony integration with Intune - Microsoft Intune | Microsoft Learn
+description: How to set up CheckPoint Harmony Mobile Threat Defense (MTD) with Microsoft Intune to control mobile device access to your corporate resources.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/device-security/mobile-threat-defense/setup-checkpoint-harmony
+platformId: 34ced151-0e3c-ed7a-e6bf-db6c6d0c9410
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: ilwu-microsoft
 ms.author: ilwu
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.collection:
@@ -13,34 +16,26 @@ ms.collection:
 - sub-mtd-apps
 ms.reviewer: ilwu
 ms.subservice: protect
-description: How to set up CheckPoint Harmony Mobile Threat Defense (MTD) with Microsoft Intune to control mobile device access to your corporate resources.
-ms.date: 2024-08-27T00:00:00.0000000Z
+ms.date: 2024-08-27T00:00:00Z
 ms.topic: how-to
-locale: en-us
 document_id: 6cd16854-c98a-114e-1d76-937ff45325d6
 document_version_independent_id: 6cd16854-c98a-114e-1d76-937ff45325d6
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/device-security/mobile-threat-defense/setup-checkpoint-harmony.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: device-security/mobile-threat-defense/setup-checkpoint-harmony
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/device-security/mobile-threat-defense/setup-checkpoint-harmony.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: 34ced151-0e3c-ed7a-e6bf-db6c6d0c9410
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/device-security/mobile-threat-defense/setup-checkpoint-harmony.md
 ---
 
-# Set up Check Point Harmony integration with Intune - Microsoft Intune | Microsoft Learn
+# Set up Check Point Harmony integration with Intune - Microsoft Intune
 
 Complete the following steps to integrate the Check Point Harmony Mobile Threat Defense solution with Intune.
 

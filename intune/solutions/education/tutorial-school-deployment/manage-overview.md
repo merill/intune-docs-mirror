@@ -1,42 +1,37 @@
 ---
-layout: Conceptual
 title: Manage devices with Microsoft Intune - Microsoft Intune | Microsoft Learn
+description: Overview of device management capabilities in Intune for Education, including remote actions, remote assistance, and inventory/reporting.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/solutions/education/tutorial-school-deployment/manage-overview
+platformId: 2c14aea5-ada9-36bc-7ef1-a85e48668c18
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: nicolezhao-msftdocs
 ms.author: nicolezhao
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.subservice: education
-description: Overview of device management capabilities in Intune for Education, including remote actions, remote assistance, and inventory/reporting.
-ms.date: 2024-05-02T00:00:00.0000000Z
+ms.date: 2024-05-02T00:00:00Z
 ms.topic: tutorial
-locale: en-us
 document_id: 0c21b225-ec65-52b8-81d7-ca573496b2b1
 document_version_independent_id: 0c21b225-ec65-52b8-81d7-ca573496b2b1
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/solutions/education/tutorial-school-deployment/manage-overview.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: solutions/education/tutorial-school-deployment/manage-overview
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/solutions/education/tutorial-school-deployment/manage-overview.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: 2c14aea5-ada9-36bc-7ef1-a85e48668c18
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/solutions/education/tutorial-school-deployment/manage-overview.md
 ---
 
-# Manage devices with Microsoft Intune - Microsoft Intune | Microsoft Learn
+# Manage devices with Microsoft Intune - Microsoft Intune
 
 Microsoft Intune offers a streamlined remote device management experience throughout the school year. IT administrators can optimize device settings, deploy new applications, updates, ensuring that security and privacy are maintained.
 

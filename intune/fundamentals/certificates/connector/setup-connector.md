@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Install the Certificate Connector for Microsoft Intune - Microsoft Intune | Microsoft Learn
+description: Learn how to install and configure the unified Certificate Connector for Microsoft Intune, which supports SCEP, PKCS, imported PKCS, and certificate revocation.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/fundamentals/certificates/connector/setup-connector
+platformId: e5147d5a-e9d7-fbcb-7d75-9dc8a5f47217
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: sdeines-msft
 ms.author: sdeines
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.collection:
@@ -13,36 +16,28 @@ ms.collection:
 - certificates
 - sub-certificates
 ms.subservice: fundamentals
-description: Learn how to install and configure the unified Certificate Connector for Microsoft Intune, which supports SCEP, PKCS, imported PKCS, and certificate revocation.
-ms.date: 2026-11-20T00:00:00.0000000Z
+ms.date: 2026-11-20T00:00:00Z
 ms.topic: how-to
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1032
-locale: en-us
 document_id: 20653974-25d2-50fb-fe49-5ef2e7c04ecc
 document_version_independent_id: 20653974-25d2-50fb-fe49-5ef2e7c04ecc
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/fundamentals/certificates/connector/setup-connector.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: fundamentals/certificates/connector/setup-connector
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/fundamentals/certificates/connector/setup-connector.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: e5147d5a-e9d7-fbcb-7d75-9dc8a5f47217
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/fundamentals/certificates/connector/setup-connector.md
 ---
 
-# Install the Certificate Connector for Microsoft Intune - Microsoft Intune | Microsoft Learn
+# Install the Certificate Connector for Microsoft Intune - Microsoft Intune
 
 To support your use of certificates with Intune, install the Certificate Connector for Microsoft Intune on any Windows Server that meets the [connector prerequisites](prerequisites). The following sections help you install and then configure the connector. This article also explains how to modify a previously installed connector, and how to remove the connector from a server.
 

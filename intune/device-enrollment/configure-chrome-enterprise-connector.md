@@ -1,46 +1,38 @@
 ---
-layout: Conceptual
 title: Configure ChromeOS connector for Microsoft Intune - Microsoft Intune | Microsoft Learn
+description: Learn how to connect the Google Admin Console to Microsoft Intune so that you can view and take action on enrolled ChromeOS devices.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/device-enrollment/configure-chrome-enterprise-connector
+platformId: 660bfd82-8702-7d08-a54a-67b311daedff
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: ilwu-microsoft
 ms.author: ilwu
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
-ms.collection:
-- M365-identity-device-management
+ms.collection: M365-identity-device-management
 ms.subservice: enrollment
-description: Learn how to connect the Google Admin Console to Microsoft Intune so that you can view and take action on enrolled ChromeOS devices.
-ms.date: 2022-10-26T00:00:00.0000000Z
+ms.date: 2022-10-26T00:00:00Z
 ms.topic: how-to
-locale: en-us
 document_id: f2543475-67e6-6a2a-bcc5-0e739b4bbd29
 document_version_independent_id: f2543475-67e6-6a2a-bcc5-0e739b4bbd29
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/device-enrollment/configure-chrome-enterprise-connector.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: device-enrollment/configure-chrome-enterprise-connector
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/device-enrollment/configure-chrome-enterprise-connector.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68e4b2d8-b70c-4019-b49a-d1f8881e2aea
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/67b2ba1a-6f74-4044-a48a-f0f8ad076b8f
-platformId: 660bfd82-8702-7d08-a54a-67b311daedff
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/device-enrollment/configure-chrome-enterprise-connector.md
 ---
 
-# Configure ChromeOS connector for Microsoft Intune - Microsoft Intune | Microsoft Learn
+# Configure ChromeOS connector for Microsoft Intune - Microsoft Intune
 
 Set up the Chrome Enterprise connector with Microsoft Intune to view and take action on company and school-owned ChromeOS devices. This article describes how to create and monitor a connection between the Google Admin console and Microsoft Intune. After you establish a connection, you can:
 

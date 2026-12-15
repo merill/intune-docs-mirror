@@ -1,44 +1,38 @@
 ---
-layout: Conceptual
 title: Apple School Manager - sync and distribute devices - Microsoft Intune | Microsoft Learn
+description: Sync and distribute Apple School Manager devices enrolled in Microsoft Intune.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/device-enrollment/apple/school-manager-step-3
+platformId: 7fbed4ac-55af-0200-15e7-e4ed13497526
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: beflamm
 ms.author: beflamm
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
-ms.collection:
-- M365-identity-device-management
+ms.collection: M365-identity-device-management
 ms.subservice: enrollment
-description: Sync and distribute Apple School Manager devices enrolled in Microsoft Intune.
-ms.date: 2025-01-06T00:00:00.0000000Z
+ms.date: 2025-01-06T00:00:00Z
 ms.topic: how-to
-locale: en-us
 document_id: 7e19c71a-d4de-db7b-991e-ed6d3f1fac65
 document_version_independent_id: 7e19c71a-d4de-db7b-991e-ed6d3f1fac65
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/device-enrollment/apple/school-manager-step-3.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: device-enrollment/apple/school-manager-step-3
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/device-enrollment/apple/school-manager-step-3.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: 7fbed4ac-55af-0200-15e7-e4ed13497526
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/device-enrollment/apple/school-manager-step-3.md
 ---
 
-# Apple School Manager - sync and distribute devices - Microsoft Intune | Microsoft Learn
+# Apple School Manager - sync and distribute devices - Microsoft Intune
 
 After you assign Microsoft Intune permission to manage your Apple School Manager devices, sync Intune with the Apple service to see your managed devices in the admin center.
 

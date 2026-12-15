@@ -1,47 +1,39 @@
 ---
-layout: Conceptual
 title: Windows Delivery Optimization settings for Intune - Microsoft Intune | Microsoft Learn
+description: Delivery Optimization settings for Windows devices that you can deploy using Intune.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/device-configuration/templates/ref-delivery-optimization-settings-windows
+platformId: 46114907-4b89-c685-4836-14eff6881752
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
-ms.collection:
-- M365-identity-device-management
+ms.collection: M365-identity-device-management
 ms.subservice: configuration
-description: Delivery Optimization settings for Windows devices that you can deploy using Intune.
-ms.date: 2025-04-22T00:00:00.0000000Z
+ms.date: 2025-04-22T00:00:00Z
 ms.topic: reference
 ms.reviewer: davguy
-locale: en-us
 document_id: 3703d442-93e7-de37-2b6c-b50599654b0a
 document_version_independent_id: 3703d442-93e7-de37-2b6c-b50599654b0a
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/device-configuration/templates/ref-delivery-optimization-settings-windows.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: device-configuration/templates/ref-delivery-optimization-settings-windows
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/device-configuration/templates/ref-delivery-optimization-settings-windows.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: 46114907-4b89-c685-4836-14eff6881752
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/device-configuration/templates/ref-delivery-optimization-settings-windows.md
 ---
 
-# Windows Delivery Optimization settings for Intune - Microsoft Intune | Microsoft Learn
+# Windows Delivery Optimization settings for Intune - Microsoft Intune
 
 This feature applies to:
 

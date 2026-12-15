@@ -1,46 +1,38 @@
 ---
-layout: Conceptual
 title: 'Device Action: Rotate Recovery Lock Passcode - Microsoft Intune | Microsoft Learn'
+description: Learn how to rotate the macOS Recovery Lock passcode with Microsoft Intune.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/device-management/actions/rotate-recovery-lock-passcode
+platformId: bd982741-0878-8a29-df18-dc5161690116
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
-ms.collection:
-- M365-identity-device-management
+ms.collection: M365-identity-device-management
 ms.subservice: remote-actions
-description: Learn how to rotate the macOS Recovery Lock passcode with Microsoft Intune.
-ms.date: 2026-03-09T00:00:00.0000000Z
+ms.date: 2026-03-09T00:00:00Z
 ms.topic: how-to
-locale: en-us
 document_id: 9b27e4c7-27fb-0ba0-4834-d2257637d0a9
 document_version_independent_id: 9b27e4c7-27fb-0ba0-4834-d2257637d0a9
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/device-management/actions/rotate-recovery-lock-passcode.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: device-management/actions/rotate-recovery-lock-passcode
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/device-management/actions/rotate-recovery-lock-passcode.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: bd982741-0878-8a29-df18-dc5161690116
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/device-management/actions/rotate-recovery-lock-passcode.md
 ---
 
-# Device Action: Rotate Recovery Lock Passcode - Microsoft Intune | Microsoft Learn
+# Device Action: Rotate Recovery Lock Passcode - Microsoft Intune
 
 Note
 

@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Create Discovery Scripts for Custom Compliance Policy in Microsoft Intune - Microsoft Intune | Microsoft Learn
+description: Create scripts for Linux, macOS, or Windows devices to discover the settings you define as custom compliance settings for Microsoft Intune.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/device-security/compliance/create-custom-script
+platformId: 37a723c2-5b25-64af-cc30-3e45e43df0c7
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: ilwu-microsoft
 ms.author: ilwu
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.collection:
@@ -13,39 +16,27 @@ ms.collection:
 - compliance
 - sub-device-compliance
 ms.subservice: protect
-description: Create scripts for Linux, macOS, or Windows devices to discover the settings you define as custom compliance settings for Microsoft Intune.
-ms.date: 2026-11-11T00:00:00.0000000Z
+ms.date: 2026-11-11T00:00:00Z
 ms.topic: concept-article
 ms.reviewer: ilwu
-locale: en-us
 document_id: 0b107330-1d32-369d-d34a-7c6981a23052
 document_version_independent_id: 0b107330-1d32-369d-d34a-7c6981a23052
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/device-security/compliance/create-custom-script.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: device-security/compliance/create-custom-script
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/device-security/compliance/create-custom-script.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/5cf46315-b33f-4e99-8224-a1592697eff9
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/715d24c3-3683-4219-82c5-1e3c813fb7fc
-platformId: 37a723c2-5b25-64af-cc30-3e45e43df0c7
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/device-security/compliance/create-custom-script.md
 ---
 
-# Create Discovery Scripts for Custom Compliance Policy in Microsoft Intune - Microsoft Intune | Microsoft Learn
+# Create Discovery Scripts for Custom Compliance Policy in Microsoft Intune - Microsoft Intune
 
 Before you can use [custom settings for compliance](custom-settings) with Microsoft Intune, you must create a script that discovers custom compliance settings on devices. The script you use depends on the platform:
 

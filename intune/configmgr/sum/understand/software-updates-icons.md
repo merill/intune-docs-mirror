@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Icons used for software updates - Configuration Manager | Microsoft Learn
+description: The Configuration Manager console contains icons that indicate a state for the synchronized update or software update group.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/sum/understand/software-updates-icons
+platformId: 5e4ba244-6ba2-a401-06a0-92c6a054f6c6
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -15,35 +18,27 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: The Configuration Manager console contains icons that indicate a state for the synchronized update or software update group.
-ms.date: 2021-06-21T00:00:00.0000000Z
+ms.date: 2021-06-21T00:00:00Z
 ms.topic: article
 ms.subservice: software-updates
 ms.collection: tier3
-locale: en-us
 document_id: d81f39fe-02dd-6df3-f649-2389580d3fb8
 document_version_independent_id: 801a84d4-989d-56f1-572e-7e8a385e5d2d
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/sum/understand/software-updates-icons.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/sum/understand/software-updates-icons
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/sum/understand/software-updates-icons.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4c50f262-d533-4ba4-9d4a-08899ec3a3d1
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a8c83be-f1de-4e90-bde0-bd097999a60c
-platformId: 5e4ba244-6ba2-a401-06a0-92c6a054f6c6
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/sum/understand/software-updates-icons.md
 ---
 
-# Icons used for software updates - Configuration Manager | Microsoft Learn
+# Icons used for software updates - Configuration Manager
 
 *Applies to: Configuration Manager (current branch)*
 

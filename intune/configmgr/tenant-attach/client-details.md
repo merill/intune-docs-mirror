@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Tenant attach - ConfigMgr client details in the admin center - Configuration Manager | Microsoft Learn
+description: View client details for Configuration Manager devices from the admin center.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/tenant-attach/client-details
+platformId: 7876ab3b-357f-ab57-8149-8e888908cf42
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -15,39 +18,27 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: View client details for Configuration Manager devices from the admin center.
-ms.date: 2022-07-11T00:00:00.0000000Z
+ms.date: 2022-07-11T00:00:00Z
 ms.topic: how-to
 ms.subservice: core-infra
 ms.collection: tier3
-locale: en-us
 document_id: c28f9e07-1230-6b42-a2ca-f5fd6e0ed5ae
 document_version_independent_id: 2b8ba990-1e3e-733d-243e-8f5d8e3b0628
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/tenant-attach/client-details.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/tenant-attach/client-details
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/tenant-attach/client-details.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4c50f262-d533-4ba4-9d4a-08899ec3a3d1
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68e4b2d8-b70c-4019-b49a-d1f8881e2aea
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a8c83be-f1de-4e90-bde0-bd097999a60c
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/67b2ba1a-6f74-4044-a48a-f0f8ad076b8f
-platformId: 7876ab3b-357f-ab57-8149-8e888908cf42
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/tenant-attach/client-details.md
 ---
 
-# Tenant attach - ConfigMgr client details in the admin center - Configuration Manager | Microsoft Learn
+# Tenant attach - ConfigMgr client details in the admin center - Configuration Manager
 
 *Applies to: Configuration Manager (current branch)*
 

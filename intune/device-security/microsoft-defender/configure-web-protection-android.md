@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Configure Defender for Endpoint web protection on Android devices in Microsoft Intune - Microsoft Intune | Microsoft Learn
+description: Use Intune policy to manage Microsoft Defender for Endpoint web protection settings on Android devices managed by Microsoft Intune.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/device-security/microsoft-defender/configure-web-protection-android
+platformId: 22de7c90-4b46-0846-c897-508dca7fa9d1
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.collection:
@@ -13,39 +16,27 @@ ms.collection:
 - sub-secure-endpoints
 ms.reviewer: laarrizz
 ms.subservice: protect
-description: Use Intune policy to manage Microsoft Defender for Endpoint web protection settings on Android devices managed by Microsoft Intune.
-ms.date: 2026-05-22T00:00:00.0000000Z
+ms.date: 2026-05-22T00:00:00Z
 ms.topic: how-to
 ai-usage: ai-assisted
-locale: en-us
 document_id: a38a016f-39c5-d03c-410b-b724f7a13e8a
 document_version_independent_id: a38a016f-39c5-d03c-410b-b724f7a13e8a
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/device-security/microsoft-defender/configure-web-protection-android.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: device-security/microsoft-defender/configure-web-protection-android
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/device-security/microsoft-defender/configure-web-protection-android.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/80beb97b-18aa-44f8-9420-8f2a4cd448eb
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8c09e0ef-0fde-4b6d-bf1b-b517e4db7f80
-platformId: 22de7c90-4b46-0846-c897-508dca7fa9d1
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/device-security/microsoft-defender/configure-web-protection-android.md
 ---
 
-# Configure Defender for Endpoint web protection on Android devices in Microsoft Intune - Microsoft Intune | Microsoft Learn
+# Configure Defender for Endpoint web protection on Android devices in Microsoft Intune - Microsoft Intune
 
 When you integrate [Microsoft Defender for Endpoint](configure-integration) with Microsoft Intune, you can use device configuration profiles to modify some Defender for Endpoint settings on Android devices.
 

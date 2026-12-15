@@ -1,45 +1,38 @@
 ---
-layout: Conceptual
 title: Admin checklist for software updates on BYOD in Microsoft Intune - Microsoft Intune | Microsoft Learn
+description: Guidance and advice for administrators that create and manage software updated for BYOD and personally owned devices using Microsoft Intune. See tasks and settings that can manage updates on personal devices on Android and iOS/iPadOS platforms.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/device-updates/byod-planning-guide
+platformId: 971ee4ec-7f30-b260-0551-cf2817724fd9
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.subservice: protect
-description: Guidance and advice for administrators that create and manage software updated for BYOD and personally owned devices using Microsoft Intune. See tasks and settings that can manage updates on personal devices on Android and iOS/iPadOS platforms.
-ms.date: 2025-04-07T00:00:00.0000000Z
+ms.date: 2025-04-07T00:00:00Z
 ms.topic: how-to
 ms.reviewer: ahamil, talima
-locale: en-us
 document_id: 46aa1a5b-9713-b6e5-7f00-72748f34b9d5
 document_version_independent_id: 46aa1a5b-9713-b6e5-7f00-72748f34b9d5
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/device-updates/byod-planning-guide.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: device-updates/byod-planning-guide
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/device-updates/byod-planning-guide.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/a3955c7b-f5ee-420d-aff5-d7119738f38b
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b31948f4-2f38-404b-ac93-c3c8c5b3ae33
-platformId: 971ee4ec-7f30-b260-0551-cf2817724fd9
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/device-updates/byod-planning-guide.md
 ---
 
-# Admin checklist for software updates on BYOD in Microsoft Intune - Microsoft Intune | Microsoft Learn
+# Admin checklist for software updates on BYOD in Microsoft Intune - Microsoft Intune
 
 As organizations embrace a hybrid and remote workforce, admins are challenged with controlling and managing software updates on devices owned by users. These devices are often called BYOD (bring your own device) or personally owned devices. When devices are organization owned, IT admins manage software updates. On personal devices, IT admins typically don't have any control of software updates.
 

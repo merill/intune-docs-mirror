@@ -1,45 +1,39 @@
 ---
-layout: Conceptual
 title: Configure Universal Print Policy Using Settings Catalog - Microsoft Intune | Microsoft Learn
+description: Learn how to configure a Universal Print policy using the settings catalog in Microsoft Intune to automatically install printers on managed Windows devices.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/device-configuration/settings-catalog/configure-universal-print
+platformId: 378a0381-a9f4-7a6c-73cc-254048fc9056
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
-ms.collection:
-- M365-identity-device-management
+ms.collection: M365-identity-device-management
 ms.subservice: configuration
-description: Learn how to configure a Universal Print policy using the settings catalog in Microsoft Intune to automatically install printers on managed Windows devices.
-ms.date: 2026-05-13T00:00:00.0000000Z
+ms.date: 2026-05-13T00:00:00Z
 ms.topic: how-to
 ms.reviewer: laarrizz, mayurjadhav
-locale: en-us
 document_id: 76b07d40-c604-6ebf-487e-d6b0e4de7dfd
 document_version_independent_id: 76b07d40-c604-6ebf-487e-d6b0e4de7dfd
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/device-configuration/settings-catalog/configure-universal-print.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: device-configuration/settings-catalog/configure-universal-print
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/device-configuration/settings-catalog/configure-universal-print.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: 378a0381-a9f4-7a6c-73cc-254048fc9056
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/device-configuration/settings-catalog/configure-universal-print.md
 ---
 
-# Configure Universal Print Policy Using Settings Catalog - Microsoft Intune | Microsoft Learn
+# Configure Universal Print Policy Using Settings Catalog - Microsoft Intune
 
 Many organizations are moving their printer infrastructure to the cloud. [Universal Print](/en-us/universal-print/fundamentals/universal-print-whatis) is a cloud-based printing solution in Microsoft 365. It uses built-in cloud printers, built-in legacy printers, and runs entirely in Microsoft Azure.
 

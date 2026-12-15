@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Configure Compliance Policies with Actions for Noncompliance in Microsoft Intune - Microsoft Intune | Microsoft Learn
+description: Configure your compliance policies with one or more actions for noncompliance to protect devices and your organization from unprotected devices.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/device-security/compliance/configure-noncompliance-actions
+platformId: 4a7cf0f6-742c-7e45-4508-54e3bc85387c
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: ilwu-microsoft
 ms.author: ilwu
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.collection:
@@ -13,37 +16,27 @@ ms.collection:
 - compliance
 - sub-certificates
 ms.subservice: protect
-description: Configure your compliance policies with one or more actions for noncompliance to protect devices and your organization from unprotected devices.
-ms.date: 2026-11-11T00:00:00.0000000Z
+ms.date: 2026-11-11T00:00:00Z
 ms.topic: how-to
 ms.reviewer: ilwu
-locale: en-us
 document_id: 2882244c-7637-56ad-fc42-5df536e62f24
 document_version_independent_id: 2882244c-7637-56ad-fc42-5df536e62f24
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/device-security/compliance/configure-noncompliance-actions.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: device-security/compliance/configure-noncompliance-actions
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/device-security/compliance/configure-noncompliance-actions.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: 4a7cf0f6-742c-7e45-4508-54e3bc85387c
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/device-security/compliance/configure-noncompliance-actions.md
 ---
 
-# Configure Compliance Policies with Actions for Noncompliance in Microsoft Intune - Microsoft Intune | Microsoft Learn
+# Configure Compliance Policies with Actions for Noncompliance in Microsoft Intune - Microsoft Intune
 
 Compliance policies can include *actions for noncompliance*, which are steps the policy takes on a schedule when it detects a device isn't meeting your security requirements. For example, a policy can remotely lock a noncompliant device to help protect it, or send a notification to users so they can understand and resolve the issue.
 

@@ -1,46 +1,38 @@
 ---
-layout: Conceptual
 title: Automatically Hide Devices With Cleanup Rules - Microsoft Intune | Microsoft Learn
+description: Intune's device cleanup rules offer a simple, automated way to ensure that only actively managed devices remain visible in the admin center. Learn more about device cleanup rules and how to configure them.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/governance/configure-cleanup-rules
+platformId: ddfc8099-e1e0-1d9c-5bd1-a0c1f9e75fce
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
-ms.collection:
-- M365-identity-device-management
-description: Intune's device cleanup rules offer a simple, automated way to ensure that only actively managed devices remain visible in the admin center. Learn more about device cleanup rules and how to configure them.
-ms.date: 2025-10-08T00:00:00.0000000Z
+ms.collection: M365-identity-device-management
+ms.date: 2025-10-08T00:00:00Z
 ms.topic: how-to
 ms.reviewer: acabello
-locale: en-us
 document_id: b1cf93b7-3319-f128-30ff-42da529e9d66
 document_version_independent_id: b1cf93b7-3319-f128-30ff-42da529e9d66
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/governance/configure-cleanup-rules.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: governance/configure-cleanup-rules
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/governance/configure-cleanup-rules.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68e4b2d8-b70c-4019-b49a-d1f8881e2aea
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/67b2ba1a-6f74-4044-a48a-f0f8ad076b8f
-platformId: ddfc8099-e1e0-1d9c-5bd1-a0c1f9e75fce
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/governance/configure-cleanup-rules.md
 ---
 
-# Automatically Hide Devices With Cleanup Rules - Microsoft Intune | Microsoft Learn
+# Automatically Hide Devices With Cleanup Rules - Microsoft Intune
 
 Managing a dynamic device fleet means constantly tracking devices that come and go—due to upgrades, user turnover, or inactivity. Intune's device cleanup rules help keep the admin center clean by automatically hiding stale records.
 

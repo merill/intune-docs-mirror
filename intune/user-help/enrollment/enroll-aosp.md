@@ -1,43 +1,38 @@
 ---
-layout: Conceptual
 title: Enroll AOSP device with Microsoft Intune app - Microsoft Intune | Microsoft Learn
+description: Describes how to enroll a corporate-owned AOSP device in Intune.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/user-help/enrollment/enroll-aosp
+platformId: 81e83f8d-7b03-0f57-5377-6e3a3e663ce8
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.subservice: end-user
 ms.topic: end-user-help
-description: Describes how to enroll a corporate-owned AOSP device in Intune.
-ms.date: 2024-09-24T00:00:00.0000000Z
+ms.date: 2024-09-24T00:00:00Z
 ms.reviewer: jieyang
-locale: en-us
 document_id: 3d9253db-0005-54d6-77b9-ffb40c9c0da9
 document_version_independent_id: 3d9253db-0005-54d6-77b9-ffb40c9c0da9
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/user-help/enrollment/enroll-aosp.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: user-help/enrollment/enroll-aosp
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/user-help/enrollment/enroll-aosp.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: 81e83f8d-7b03-0f57-5377-6e3a3e663ce8
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/user-help/enrollment/enroll-aosp.md
 ---
 
-# Enroll AOSP device with Microsoft Intune app - Microsoft Intune | Microsoft Learn
+# Enroll AOSP device with Microsoft Intune app - Microsoft Intune
 
 Enroll your corporate-owned AOSP device to get secure, mobile access to your organization's internal resources. This article describes the enrollment requirements and steps for AOSP devices.
 

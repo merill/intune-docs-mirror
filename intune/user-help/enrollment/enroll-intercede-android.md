@@ -1,48 +1,40 @@
 ---
-layout: Conceptual
 title: Enroll Android device with Intune Company Portal and Intercede - Microsoft Intune | Microsoft Learn
+description: Enroll an Android device and set up derived credential authentication with Intercede.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/user-help/enrollment/enroll-intercede-android
+platformId: f2fa09b3-4e9c-0340-74e5-c88f53d567ee
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: AnyaNovicheva1
 ms.author: annovich
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.subservice: end-user
 ms.topic: end-user-help
-description: Enroll an Android device and set up derived credential authentication with Intercede.
-ms.date: 2026-09-09T00:00:00.0000000Z
+ms.date: 2026-09-09T00:00:00Z
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1023
-ms.collection:
-- M365-identity-device-management
-locale: en-us
+ms.collection: M365-identity-device-management
 document_id: fa98eb0c-1368-b6bd-88fc-c6d8045a8cbb
 document_version_independent_id: fa98eb0c-1368-b6bd-88fc-c6d8045a8cbb
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/user-help/enrollment/enroll-intercede-android.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: user-help/enrollment/enroll-intercede-android
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/user-help/enrollment/enroll-intercede-android.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: f2fa09b3-4e9c-0340-74e5-c88f53d567ee
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/user-help/enrollment/enroll-intercede-android.md
 ---
 
-# Enroll Android device with Intune Company Portal and Intercede - Microsoft Intune | Microsoft Learn
+# Enroll Android device with Intune Company Portal and Intercede - Microsoft Intune
 
 Enroll your device with the Intune Company Portal app to gain secure, mobile access to your work email, files, and apps. After your device is enrolled, it becomes *managed*, which means your organization can assign policies and apps to the device through a mobile device management (MDM) provider, such as Microsoft Intune.
 

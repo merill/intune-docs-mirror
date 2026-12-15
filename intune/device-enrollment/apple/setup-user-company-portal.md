@@ -1,44 +1,38 @@
 ---
-layout: Conceptual
 title: Set up user enrollment with Company Portal for iOS - Microsoft Intune | Microsoft Learn
+description: Set up the profile based Apple User Enrollment option for personal devices enrolling in Microsoft Intune.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/device-enrollment/apple/setup-user-company-portal
+platformId: 1d0d28f0-c1f1-7563-cde0-cd78c518d2f8
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: rishitasarin-ms
 ms.author: rishitasarin
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
-ms.collection:
-- M365-identity-device-management
+ms.collection: M365-identity-device-management
 ms.subservice: enrollment
-description: Set up the profile based Apple User Enrollment option for personal devices enrolling in Microsoft Intune.
-ms.date: 2024-12-06T00:00:00.0000000Z
+ms.date: 2024-12-06T00:00:00Z
 ms.topic: how-to
-locale: en-us
 document_id: ae0c7e20-eee7-10d5-cd7a-2b7f141f3fc3
 document_version_independent_id: ae0c7e20-eee7-10d5-cd7a-2b7f141f3fc3
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/device-enrollment/apple/setup-user-company-portal.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: device-enrollment/apple/setup-user-company-portal
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/device-enrollment/apple/setup-user-company-portal.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: 1d0d28f0-c1f1-7563-cde0-cd78c518d2f8
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/device-enrollment/apple/setup-user-company-portal.md
 ---
 
-# Set up user enrollment with Company Portal for iOS - Microsoft Intune | Microsoft Learn
+# Set up user enrollment with Company Portal for iOS - Microsoft Intune
 
 Note
 

@@ -1,47 +1,39 @@
 ---
-layout: Conceptual
 title: Android Open Source Project Supported Devices - Microsoft Intune | Microsoft Learn
+description: Lists Android open source project devices (AOSP) supported devices
 canonicalUrl: https://learn.microsoft.com/en-us/intune/fundamentals/aosp-supported-devices
+platformId: 4d5275e5-ac2a-7b89-a617-452c54f2b466
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
-ms.collection:
-- M365-identity-device-management
+ms.collection: M365-identity-device-management
 ms.subservice: fundamentals
-description: Lists Android open source project devices (AOSP) supported devices
-ms.date: 2026-05-13T00:00:00.0000000Z
+ms.date: 2026-05-13T00:00:00Z
 ms.topic: reference
 ms.reviewer: Priyar
-locale: en-us
 document_id: 5e1dba53-bef2-89cd-2850-046ff0adbc2a
 document_version_independent_id: 5e1dba53-bef2-89cd-2850-046ff0adbc2a
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/fundamentals/aosp-supported-devices.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: fundamentals/aosp-supported-devices
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/fundamentals/aosp-supported-devices.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/64b65f6c-101f-411a-9b83-9f577fab52d0
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1a667fd1-8145-4b11-af0f-9f5de205a6e5
-platformId: 4d5275e5-ac2a-7b89-a617-452c54f2b466
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/fundamentals/aosp-supported-devices.md
 ---
 
-# Android Open Source Project Supported Devices - Microsoft Intune | Microsoft Learn
+# Android Open Source Project Supported Devices - Microsoft Intune
 
 Before setting up Microsoft Intune for Android Open Source Project devices, ensure you're using a supported device.
 

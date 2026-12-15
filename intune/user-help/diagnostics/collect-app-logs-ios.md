@@ -1,42 +1,37 @@
 ---
-layout: Conceptual
 title: Retrieve iOS app logs - Microsoft Intune | Microsoft Learn
+description: Learn how to retrieve Intune Company Portal app logs off your device for troubleshooting purposes.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/user-help/diagnostics/collect-app-logs-ios
+platformId: 0f05f8c9-54b0-4747-7114-3956b429b009
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: c-demello
 ms.author: cdemello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.subservice: end-user
 ms.topic: end-user-help
-description: Learn how to retrieve Intune Company Portal app logs off your device for troubleshooting purposes.
-ms.date: 2025-03-05T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-03-05T00:00:00Z
 document_id: 031ee845-6884-f9d6-9bfa-7a0dbb430f05
 document_version_independent_id: 031ee845-6884-f9d6-9bfa-7a0dbb430f05
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/user-help/diagnostics/collect-app-logs-ios.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: user-help/diagnostics/collect-app-logs-ios
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/user-help/diagnostics/collect-app-logs-ios.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: 0f05f8c9-54b0-4747-7114-3956b429b009
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/user-help/diagnostics/collect-app-logs-ios.md
 ---
 
-# Retrieve iOS app logs - Microsoft Intune | Microsoft Learn
+# Retrieve iOS app logs - Microsoft Intune
 
 Whenever you experience a problem in Company Portal, the details of that problem are recorded and stored on your device in a *diagnostic log*. This article describes how to upload those logs from your device to your computer. This process is useful for when you need to troubleshoot, because you can save the logs in a file and email it to your IT support person.
 

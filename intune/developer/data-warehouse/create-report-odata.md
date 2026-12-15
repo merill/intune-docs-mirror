@@ -1,48 +1,40 @@
 ---
-layout: Conceptual
 title: Create an Intune Report From the OData Feed With Power BI - Microsoft Intune | Microsoft Learn
+description: Create a treemap visualization using Power BI Desktop with an interactive filter from the Intune Data Warehouse API.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/developer/data-warehouse/create-report-odata
+platformId: 1cf7849c-7050-d1e7-c93d-0b5e0bc5b7ce
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
-ms.collection:
-- M365-identity-device-management
+ms.collection: M365-identity-device-management
 ms.reviewer: jamiesil
 ms.subservice: developer
-description: Create a treemap visualization using Power BI Desktop with an interactive filter from the Intune Data Warehouse API.
-ms.date: 2026-03-31T00:00:00.0000000Z
+ms.date: 2026-03-31T00:00:00Z
 ms.topic: reference
 ai-usage: ai-assisted
-locale: en-us
 document_id: a743a288-fd82-6bda-8cee-ba004637ba88
 document_version_independent_id: a743a288-fd82-6bda-8cee-ba004637ba88
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/developer/data-warehouse/create-report-odata.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: developer/data-warehouse/create-report-odata
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/developer/data-warehouse/create-report-odata.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d3197845-b4ce-44c6-a237-cd4be160e76c
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/aea905fb-0a9d-4d46-b30f-e9cbaf772d1b
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: 1cf7849c-7050-d1e7-c93d-0b5e0bc5b7ce
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/developer/data-warehouse/create-report-odata.md
 ---
 
-# Create an Intune Report From the OData Feed With Power BI - Microsoft Intune | Microsoft Learn
+# Create an Intune Report From the OData Feed With Power BI - Microsoft Intune
 
 Tip
 

@@ -1,45 +1,38 @@
 ---
-layout: Conceptual
 title: Manage Windows Driver Updates - Microsoft Intune | Microsoft Learn
+description: Learn how to manage Windows driver updates using Intune driver update policies to keep Windows devices current and stable.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/device-updates/windows/manage-driver-updates
+platformId: fa542627-7f9d-64c3-bcf4-34795eba140f
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.subservice: protect
-description: Learn how to manage Windows driver updates using Intune driver update policies to keep Windows devices current and stable.
-ms.date: 2026-01-14T00:00:00.0000000Z
+ms.date: 2026-01-14T00:00:00Z
 ms.topic: how-to
 ms.reviewer: davguy; davidmeb; bryanke
-locale: en-us
 document_id: 1120ccbf-5371-1fe7-f4df-90331abb6cf1
 document_version_independent_id: 1120ccbf-5371-1fe7-f4df-90331abb6cf1
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/device-updates/windows/manage-driver-updates.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: device-updates/windows/manage-driver-updates
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/device-updates/windows/manage-driver-updates.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: fa542627-7f9d-64c3-bcf4-34795eba140f
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/device-updates/windows/manage-driver-updates.md
 ---
 
-# Manage Windows Driver Updates - Microsoft Intune | Microsoft Learn
+# Manage Windows Driver Updates - Microsoft Intune
 
 Windows driver updates provide updated device drivers and firmware that help ensure hardware compatibility, stability, and performance. These updates are released by device manufacturers and can include fixes for reliability issues, security vulnerabilities, and support for new hardware capabilities. Because driver updates can vary by device model and hardware configuration, organizations often prefer a more controlled approval process.
 

@@ -1,44 +1,37 @@
 ---
-layout: Conceptual
 title: Overview of device enrollment for Android - Microsoft Intune | Microsoft Learn
+description: Learn about device enrollment for Android devices, including the benefits and why workplaces and schools require it.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/user-help/enrollment/benefits-android
+platformId: a75cec46-d9d7-9afc-fa6a-f7e96f362666
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: AnyaNovicheva1
 ms.author: annovich
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.subservice: end-user
 ms.topic: end-user-help
-description: Learn about device enrollment for Android devices, including the benefits and why workplaces and schools require it.
-ms.date: 2026-11-18T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-11-18T00:00:00Z
 document_id: e64be501-f98c-57ee-4a0f-9480b7da5e55
 document_version_independent_id: e64be501-f98c-57ee-4a0f-9480b7da5e55
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/user-help/enrollment/benefits-android.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: user-help/enrollment/benefits-android
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/user-help/enrollment/benefits-android.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: a75cec46-d9d7-9afc-fa6a-f7e96f362666
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/user-help/enrollment/benefits-android.md
 ---
 
-# Overview of device enrollment for Android - Microsoft Intune | Microsoft Learn
+# Overview of device enrollment for Android - Microsoft Intune
 
 By enrolling your device in Intune, you get secure access to work or school apps on your Android device, and access to apps in Intune Company Portal and the Microsoft Intune app. The Company Portal app and Intune app also monitor your device settings to make sure they meet your organization's requirements and syncs things, like apps, policies, and updates, from your organization to your device.
 

@@ -1,46 +1,38 @@
 ---
-layout: Conceptual
 title: Create an Email Device Profile for iOS/iPadOS Devices - Microsoft Intune | Microsoft Learn
+description: Learn how to create an email device profile in Microsoft Intune for iOS/iPadOS devices. Configure email settings to help users securely access organization email.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/device-configuration/templates/quickstart-email-profile
+platformId: f49a5507-1a31-0f6d-32cb-b2e65faa18d9
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: sdeines-msft
 ms.author: sdeines
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
-ms.collection:
-- M365-identity-device-management
+ms.collection: M365-identity-device-management
 ms.subservice: configuration
-description: Learn how to create an email device profile in Microsoft Intune for iOS/iPadOS devices. Configure email settings to help users securely access organization email.
-ms.date: 2026-01-20T00:00:00.0000000Z
+ms.date: 2026-01-20T00:00:00Z
 ms.topic: how-to
-locale: en-us
 document_id: 97eedd8b-aa6e-3089-5c06-8ca6e103af0c
 document_version_independent_id: 97eedd8b-aa6e-3089-5c06-8ca6e103af0c
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/device-configuration/templates/quickstart-email-profile.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: device-configuration/templates/quickstart-email-profile
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/device-configuration/templates/quickstart-email-profile.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: f49a5507-1a31-0f6d-32cb-b2e65faa18d9
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/device-configuration/templates/quickstart-email-profile.md
 ---
 
-# Create an Email Device Profile for iOS/iPadOS Devices - Microsoft Intune | Microsoft Learn
+# Create an Email Device Profile for iOS/iPadOS Devices - Microsoft Intune
 
 In this article, you create an email profile for iOS/iPadOS devices. Email device profiles help standardize settings across your devices. By using these profiles, end users can access organization email on their personal devices without any confusing setup.
 

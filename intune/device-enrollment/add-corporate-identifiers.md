@@ -1,46 +1,38 @@
 ---
-layout: Conceptual
 title: Add Corporate Identifiers to Intune - Microsoft Intune | Microsoft Learn
+description: Use corporate identifiers in Microsoft Intune to unlock full device management capabilities. Learn how to add IMEI, serial numbers, and Windows device details.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/device-enrollment/add-corporate-identifiers
+platformId: 2ca9732f-4620-d5c5-c2f6-f2fa5172847c
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: maholdaa
 ms.author: maholdaa
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
-ms.collection:
-- M365-identity-device-management
+ms.collection: M365-identity-device-management
 ms.subservice: enrollment
-description: Use corporate identifiers in Microsoft Intune to unlock full device management capabilities. Learn how to add IMEI, serial numbers, and Windows device details.
-ms.date: 2026-11-05T00:00:00.0000000Z
+ms.date: 2026-11-05T00:00:00Z
 ms.topic: how-to
-locale: en-us
 document_id: 0e76864b-4dc2-e74c-fa87-ce5ec4522fba
 document_version_independent_id: 0e76864b-4dc2-e74c-fa87-ce5ec4522fba
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/device-enrollment/add-corporate-identifiers.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: device-enrollment/add-corporate-identifiers
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/device-enrollment/add-corporate-identifiers.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: 2ca9732f-4620-d5c5-c2f6-f2fa5172847c
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/device-enrollment/add-corporate-identifiers.md
 ---
 
-# Add Corporate Identifiers to Intune - Microsoft Intune | Microsoft Learn
+# Add Corporate Identifiers to Intune - Microsoft Intune
 
 Ensure that corporate devices are marked as *corporate-owned* as soon as they enroll by adding their corporate identifiers ahead of time in the Microsoft Intune admin center. The benefit of managing corporate devices is that they enable more device management capabilities than personal devices.
 

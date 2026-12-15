@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Microsoft Intune App SDK for iOS Developer Guide - Appendix - Microsoft Intune | Microsoft Learn
+description: The Microsoft Intune App SDK for iOS lets you incorporate Intune app protection policies (also known as MAM policies) into your native iOS app. Appendix
 canonicalUrl: https://learn.microsoft.com/en-us/intune/developer/app-sdk/ios-appendix
+platformId: 588cf047-1c3a-30ff-b3bd-d3cf0eba4bbd
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.collection:
@@ -13,34 +16,26 @@ ms.collection:
 - iOS/iPadOS
 ms.reviewer: jamiesil
 ms.subservice: developer
-description: The Microsoft Intune App SDK for iOS lets you incorporate Intune app protection policies (also known as MAM policies) into your native iOS app. Appendix
-ms.date: 2025-06-12T00:00:00.0000000Z
+ms.date: 2025-06-12T00:00:00Z
 ms.topic: reference
-locale: en-us
 document_id: 42fe0e5f-3152-681f-88f0-d6b469c0ffc9
 document_version_independent_id: 42fe0e5f-3152-681f-88f0-d6b469c0ffc9
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/developer/app-sdk/ios-appendix.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: developer/app-sdk/ios-appendix
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/developer/app-sdk/ios-appendix.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: 588cf047-1c3a-30ff-b3bd-d3cf0eba4bbd
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/developer/app-sdk/ios-appendix.md
 ---
 
-# Microsoft Intune App SDK for iOS Developer Guide - Appendix - Microsoft Intune | Microsoft Learn
+# Microsoft Intune App SDK for iOS Developer Guide - Appendix - Microsoft Intune
 
 ## Stage Goals
 

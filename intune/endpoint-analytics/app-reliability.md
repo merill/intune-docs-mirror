@@ -1,45 +1,38 @@
 ---
-layout: Conceptual
 title: Application Reliability Report in Endpoint Analytics - Microsoft Intune | Microsoft Learn
+description: Explore application reliability in Microsoft Intune endpoint analytics to analyze app crashes, improve user productivity, and enhance device performance.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/endpoint-analytics/app-reliability
+platformId: ea1d7c4d-c80b-98e2-1621-c538ef3ca99d
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: dagerrit
 ms.author: dagerrit
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.subservice: endpoint-analytics
-description: Explore application reliability in Microsoft Intune endpoint analytics to analyze app crashes, improve user productivity, and enhance device performance.
-ms.date: 2025-12-03T00:00:00.0000000Z
+ms.date: 2025-12-03T00:00:00Z
 ms.topic: concept-article
 zone_pivot_groups: manage-intune-cm
-locale: en-us
 document_id: 72b0030b-f279-cdf0-0a01-3ce05f0282e0
 document_version_independent_id: 72b0030b-f279-cdf0-0a01-3ce05f0282e0
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/endpoint-analytics/app-reliability.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: endpoint-analytics/app-reliability
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/endpoint-analytics/app-reliability.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d56bfe0c-ecd5-4d90-854f-35482bbb1314
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://authoring-docs-microsoft.poolparty.biz/devrel/02e99b71-5808-477b-9387-4c6efa24e46b
-platformId: ea1d7c4d-c80b-98e2-1621-c538ef3ca99d
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/endpoint-analytics/app-reliability.md
 ---
 
-# Application Reliability Report in Endpoint Analytics - Microsoft Intune | Microsoft Learn
+# Application Reliability Report in Endpoint Analytics - Microsoft Intune
 
 The application reliability report provides insight into potential issues for desktop applications on managed devices. You can quickly identify the top applications that are impacting end-user productivity, and see aggregate app usage along with app failure metrics for these applications. From the report, drill into specific device data and view a timeline of app reliability events to troubleshoot end-user impacting issues.
 

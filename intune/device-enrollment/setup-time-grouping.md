@@ -1,46 +1,38 @@
 ---
-layout: Conceptual
 title: Set up enrollment time grouping - Microsoft Intune | Microsoft Learn
+description: Overview and setup of the enrollment time grouping feature in Microsoft Intune.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/device-enrollment/setup-time-grouping
+platformId: 631c0e20-2ce6-2686-7730-b9091aa97f47
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: AnyaNovicheva1
 ms.author: annovich
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
-ms.collection:
-- M365-identity-device-management
+ms.collection: M365-identity-device-management
 ms.subservice: enrollment
-description: Overview and setup of the enrollment time grouping feature in Microsoft Intune.
-ms.date: 2026-06-24T00:00:00.0000000Z
+ms.date: 2026-06-24T00:00:00Z
 ms.topic: how-to
-locale: en-us
 document_id: cac8f722-3289-c844-8eb6-d7eedc357ff9
 document_version_independent_id: cac8f722-3289-c844-8eb6-d7eedc357ff9
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/device-enrollment/setup-time-grouping.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: device-enrollment/setup-time-grouping
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/device-enrollment/setup-time-grouping.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: 631c0e20-2ce6-2686-7730-b9091aa97f47
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/device-enrollment/setup-time-grouping.md
 ---
 
-# Set up enrollment time grouping - Microsoft Intune | Microsoft Learn
+# Set up enrollment time grouping - Microsoft Intune
 
 Note
 

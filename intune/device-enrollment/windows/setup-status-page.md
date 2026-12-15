@@ -1,50 +1,40 @@
 ---
-layout: Conceptual
 title: Set up the Enrollment Status Page in the admin center copy - Microsoft Intune | Microsoft Learn
+description: Set up a greeting page for users signing in and enrolling Windows devices copy.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/device-enrollment/windows/setup-status-page
+platformId: 30a37099-e783-7cda-3633-4f9ef84d8193
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: madakeva
 ms.author: madakeva
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
-ms.collection:
-- M365-identity-device-management
+ms.collection: M365-identity-device-management
 ms.subservice: enrollment
-description: Set up a greeting page for users signing in and enrolling Windows devices copy.
-ms.date: 2026-11-10T00:00:00.0000000Z
+ms.date: 2026-11-10T00:00:00Z
 ms.topic: how-to
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1031
-locale: en-us
 document_id: 3f24a768-d015-d8d1-2204-33bc94631031
 document_version_independent_id: 3f24a768-d015-d8d1-2204-33bc94631031
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/device-enrollment/windows/setup-status-page.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: device-enrollment/windows/setup-status-page
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/device-enrollment/windows/setup-status-page.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4b132a0c-342a-42eb-91ff-8159e1ed413d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f2b71146-ce8e-46a8-9965-8aa8b3aa8235
-platformId: 30a37099-e783-7cda-3633-4f9ef84d8193
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/device-enrollment/windows/setup-status-page.md
 ---
 
-# Set up the Enrollment Status Page in the admin center copy - Microsoft Intune | Microsoft Learn
+# Set up the Enrollment Status Page in the admin center copy - Microsoft Intune
 
 The enrollment status page (ESP) shows the provisioning status to people enrolling Windows devices and signing in for the first time. You can configure the ESP to block device use until all required policies and applications are installed. Device users can look at the ESP to track the setup progress on their device.
 

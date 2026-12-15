@@ -1,12 +1,16 @@
 ---
-layout: Landing
 title: Tenant attach documentation - Configuration Manager | Microsoft Learn
+description: Upload your Configuration Manager devices to the cloud service and take actions on them.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/tenant-attach/
+platformId: c51c10fe-fd6a-0387-0d8f-776132b79eb6
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: landing
 summary: Upload your Configuration Manager devices to the cloud service and take actions on them.
+schema: Landing
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -16,35 +20,22 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: Upload your Configuration Manager devices to the cloud service and take actions on them.
 ms.subservice: core-infra
 ms.topic: landing-page
-ms.date: 2022-02-08T00:00:00.0000000Z
+ms.date: 2022-02-08T00:00:00Z
 ms.collection: tier3
-locale: en-us
 document_id: 647f3e4d-83ed-d6a4-e75f-dac25f4318cf
 document_version_independent_id: da58bc21-c823-aac4-3dc7-a7b0f79bd257
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/tenant-attach/index.yml
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: landing
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/tenant-attach/index
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/tenant-attach/index.yml
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4c50f262-d533-4ba4-9d4a-08899ec3a3d1
-- https://authoring-docs-microsoft.poolparty.biz/devrel/486161dc-fa28-4625-9b1c-1a21d690bc8d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a8c83be-f1de-4e90-bde0-bd097999a60c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5dd28c86-729c-4723-ab5a-57e26fcec2a8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: c51c10fe-fd6a-0387-0d8f-776132b79eb6
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/tenant-attach/index.yml
 ---
 
 # Tenant attach documentation

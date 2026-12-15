@@ -1,46 +1,40 @@
 ---
-layout: Conceptual
 title: Enable eSIM data connections in Microsoft Intune - Microsoft Intune | Microsoft Learn
+description: Add or use eSIM to get internet and data access using different data plans. In Intune, add or import activation codes, and then assign these activation codes using a configuration profile. You can also monitor the eSIM profiles and check the status of the eSIM-enabled devices.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/device-configuration/templates/enable-esim
+platformId: fba6badc-0ab4-5014-1541-1d0e72e9d498
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
-ms.collection:
-- M365-identity-device-management
+ms.collection: M365-identity-device-management
 ms.subservice: configuration
-description: Add or use eSIM to get internet and data access using different data plans. In Intune, add or import activation codes, and then assign these activation codes using a configuration profile. You can also monitor the eSIM profiles and check the status of the eSIM-enabled devices.
-keywords: 
-ms.date: 2024-06-25T00:00:00.0000000Z
+keywords: ''
+ms.date: 2024-06-25T00:00:00Z
 ms.topic: how-to
 ms.reviewer: nicolezhao, hejimenez
-locale: en-us
 document_id: 1b9d04ef-38d9-cd9b-b9b9-6ed108af313a
 document_version_independent_id: 1b9d04ef-38d9-cd9b-b9b9-6ed108af313a
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/device-configuration/templates/enable-esim.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: device-configuration/templates/enable-esim
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/device-configuration/templates/enable-esim.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: fba6badc-0ab4-5014-1541-1d0e72e9d498
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/device-configuration/templates/enable-esim.md
 ---
 
-# Enable eSIM data connections in Microsoft Intune - Microsoft Intune | Microsoft Learn
+# Enable eSIM data connections in Microsoft Intune - Microsoft Intune
 
 eSIM is an embedded SIM chip, and lets you connect to the Internet over a cellular data connection on an eSIM-capable device, such as the [Surface LTE Pro](https://www.microsoft.com/surface/business/surface-pro). With an eSIM, you don't need to get a SIM card from your mobile operator. As a global traveler, you can also switch between mobile operators and data plans to always stay connected.
 

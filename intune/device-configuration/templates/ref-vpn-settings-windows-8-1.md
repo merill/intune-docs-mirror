@@ -1,47 +1,39 @@
 ---
-layout: Conceptual
 title: Configure VPN settings on Windows 8.1 devices in Microsoft Intune - Microsoft Intune | Microsoft Learn
+description: Add or create a VPN configuration profile using virtual private network (VPN) configuration settings, including the connection details, and the proxy settings to include IP or FQDN address, and TCP port in Microsoft Intune on devices running Windows 8.1.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/device-configuration/templates/ref-vpn-settings-windows-8-1
+platformId: b7cb6423-03ce-16c1-969a-21b82be8222b
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
-ms.collection:
-- M365-identity-device-management
+ms.collection: M365-identity-device-management
 ms.subservice: configuration
-description: Add or create a VPN configuration profile using virtual private network (VPN) configuration settings, including the connection details, and the proxy settings to include IP or FQDN address, and TCP port in Microsoft Intune on devices running Windows 8.1.
-ms.date: 2024-04-16T00:00:00.0000000Z
+ms.date: 2024-04-16T00:00:00Z
 ms.topic: reference
 ms.reviewer: abalwan
-locale: en-us
 document_id: 06aaec90-2f46-5fcf-b102-c00954558088
 document_version_independent_id: 06aaec90-2f46-5fcf-b102-c00954558088
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/device-configuration/templates/ref-vpn-settings-windows-8-1.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: device-configuration/templates/ref-vpn-settings-windows-8-1
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/device-configuration/templates/ref-vpn-settings-windows-8-1.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-platformId: b7cb6423-03ce-16c1-969a-21b82be8222b
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/device-configuration/templates/ref-vpn-settings-windows-8-1.md
 ---
 
-# Configure VPN settings on Windows 8.1 devices in Microsoft Intune - Microsoft Intune | Microsoft Learn
+# Configure VPN settings on Windows 8.1 devices in Microsoft Intune - Microsoft Intune
 
 Important
 

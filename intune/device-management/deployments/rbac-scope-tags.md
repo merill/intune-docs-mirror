@@ -1,44 +1,38 @@
 ---
-layout: Conceptual
 title: Permissions, scope tags, and approvals for deployments in Microsoft Intune - Microsoft Intune | Microsoft Learn
+description: Learn about RBAC permissions, scope tag behavior, and Multi Admin Approval for deployment plans and deployments in Microsoft Intune.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/device-management/deployments/rbac-scope-tags
+platformId: 1346938f-7b95-8984-67bc-59389b73b79c
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: wicale
 ms.author: wicale
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
-ms.collection:
-- M365-identity-device-management
-description: Learn about RBAC permissions, scope tag behavior, and Multi Admin Approval for deployment plans and deployments in Microsoft Intune.
-ms.date: 2026-08-26T00:00:00.0000000Z
+ms.collection: M365-identity-device-management
+ms.date: 2026-08-26T00:00:00Z
 ms.topic: reference
 ms.reviewer: wicale
-locale: en-us
 document_id: 99d167b3-03f9-98a7-0faf-4d0fbcae3094
 document_version_independent_id: 99d167b3-03f9-98a7-0faf-4d0fbcae3094
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/device-management/deployments/rbac-scope-tags.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: device-management/deployments/rbac-scope-tags
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/device-management/deployments/rbac-scope-tags.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: 1346938f-7b95-8984-67bc-59389b73b79c
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/device-management/deployments/rbac-scope-tags.md
 ---
 
-# Permissions, scope tags, and approvals for deployments in Microsoft Intune - Microsoft Intune | Microsoft Learn
+# Permissions, scope tags, and approvals for deployments in Microsoft Intune - Microsoft Intune
 
 Note
 

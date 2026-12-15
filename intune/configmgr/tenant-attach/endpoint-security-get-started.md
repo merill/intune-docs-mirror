@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Get started - Create and deploy endpoint security policies from the admin center - Configuration Manager | Microsoft Learn
+description: Create and deploy endpoint security policies from the Microsoft Intune admin center and for Configuration Manager collections.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/tenant-attach/endpoint-security-get-started
+platformId: f3f9a907-9ed6-f4a6-93b2-4189f20473e3
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -15,39 +18,27 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: Create and deploy endpoint security policies from the Microsoft Intune admin center and for Configuration Manager collections.
-ms.date: 2022-03-21T00:00:00.0000000Z
+ms.date: 2022-03-21T00:00:00Z
 ms.topic: get-started
 ms.subservice: core-infra
 ms.collection: tier3
-locale: en-us
 document_id: 0253fa20-e8ac-36c7-badc-d1c6ae3cfaf2
 document_version_independent_id: c87ccbee-d68e-fc31-85fa-0c9da39d72f0
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/tenant-attach/endpoint-security-get-started.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/tenant-attach/endpoint-security-get-started
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/tenant-attach/endpoint-security-get-started.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4c50f262-d533-4ba4-9d4a-08899ec3a3d1
-- https://authoring-docs-microsoft.poolparty.biz/devrel/e0ffb20c-01c6-407b-a9bd-29111652a1dc
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a8c83be-f1de-4e90-bde0-bd097999a60c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/3904bce4-d817-48cf-85fd-b6146fca83b7
-platformId: f3f9a907-9ed6-f4a6-93b2-4189f20473e3
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/tenant-attach/endpoint-security-get-started.md
 ---
 
-# Get started - Create and deploy endpoint security policies from the admin center - Configuration Manager | Microsoft Learn
+# Get started - Create and deploy endpoint security policies from the admin center - Configuration Manager
 
 *Applies to: Configuration Manager (current branch)*
 

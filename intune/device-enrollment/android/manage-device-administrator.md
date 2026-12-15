@@ -1,45 +1,39 @@
 ---
-layout: Conceptual
 title: Manage Intune devices with Android device administrator - Microsoft Intune | Microsoft Learn
+description: Use Android device administrator with Intune to manage devices.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/device-enrollment/android/manage-device-administrator
+platformId: e70ed99f-e944-04e6-5dd9-3d1bb1985921
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
-ms.collection:
-- M365-identity-device-management
+ms.collection: M365-identity-device-management
 ms.subservice: enrollment
-description: Use Android device administrator with Intune to manage devices.
-ms.date: 2024-10-28T00:00:00.0000000Z
+ms.date: 2024-10-28T00:00:00Z
 ms.topic: how-to
 ms.reviewer: esalter
-locale: en-us
 document_id: c8f50fca-4768-a407-0b41-a0f7db01dd16
 document_version_independent_id: c8f50fca-4768-a407-0b41-a0f7db01dd16
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/device-enrollment/android/manage-device-administrator.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: device-enrollment/android/manage-device-administrator
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/device-enrollment/android/manage-device-administrator.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: e70ed99f-e944-04e6-5dd9-3d1bb1985921
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/device-enrollment/android/manage-device-administrator.md
 ---
 
-# Manage Intune devices with Android device administrator - Microsoft Intune | Microsoft Learn
+# Manage Intune devices with Android device administrator - Microsoft Intune
 
 Important
 

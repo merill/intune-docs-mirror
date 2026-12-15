@@ -1,42 +1,37 @@
 ---
-layout: Conceptual
 title: Installing the Company Portal app for macOS - Microsoft Intune | Microsoft Learn
+description: What happens if you install the Company Portal app and enroll your macOS device in Intune.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/user-help/enrollment/effects-macos
+platformId: d08ff466-dbb8-efe2-946f-83d7fe054b95
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iye-ms
 ms.author: iye
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.subservice: end-user
 ms.topic: end-user-help
-description: What happens if you install the Company Portal app and enroll your macOS device in Intune.
-ms.date: 2024-11-09T00:00:00.0000000Z
-locale: en-us
+ms.date: 2024-11-09T00:00:00Z
 document_id: 2c620aab-2078-04c4-07a0-c21e8c81b8cc
 document_version_independent_id: 2c620aab-2078-04c4-07a0-c21e8c81b8cc
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/user-help/enrollment/effects-macos.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: user-help/enrollment/effects-macos
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/user-help/enrollment/effects-macos.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: d08ff466-dbb8-efe2-946f-83d7fe054b95
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/user-help/enrollment/effects-macos.md
 ---
 
-# Installing the Company Portal app for macOS - Microsoft Intune | Microsoft Learn
+# Installing the Company Portal app for macOS - Microsoft Intune
 
 The Company Portal app gives you access to:
 

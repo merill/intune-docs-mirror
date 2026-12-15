@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Compliance for Windows Subsystem for Linux - Microsoft Intune | Microsoft Learn
+description: Evaluate WSL attributes on a host device for compliance.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/device-security/compliance/configure-wsl
+platformId: 710dca32-cbe1-1a0d-7ff8-92b577e01a37
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: ilwu-microsoft
 ms.author: ilwu
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.collection:
@@ -13,39 +16,27 @@ ms.collection:
 - compliance
 - sub-device-compliance
 ms.subservice: protect
-description: Evaluate WSL attributes on a host device for compliance.
-ms.date: 2024-11-19T00:00:00.0000000Z
+ms.date: 2024-11-19T00:00:00Z
 ms.topic: how-to
 ms.reviewer: arnab
-locale: en-us
 document_id: 1957bf91-b714-1ff1-8c6c-8762016e271d
 document_version_independent_id: 1957bf91-b714-1ff1-8c6c-8762016e271d
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/device-security/compliance/configure-wsl.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: device-security/compliance/configure-wsl
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/device-security/compliance/configure-wsl.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/caec7b7f-4941-4578-b79f-c63b1c1f5af4
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/754dea88-f800-4835-b6b5-280cb5d81e88
-platformId: 710dca32-cbe1-1a0d-7ff8-92b577e01a37
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/device-security/compliance/configure-wsl.md
 ---
 
-# Compliance for Windows Subsystem for Linux - Microsoft Intune | Microsoft Learn
+# Compliance for Windows Subsystem for Linux - Microsoft Intune
 
 Create a Microsoft Intune policy that checks the compliance of devices running Windows Subsystem for Linux (WSL). Microsoft Intune incorporates the WSL compliance results into the overall compliance state of the host device so you can see the whole health of the device.
 

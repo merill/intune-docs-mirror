@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Remove SCEP or PKCS certificates in Microsoft Intune - Microsoft Intune | Microsoft Learn
+description: Learn about the actions that can remove, revoke, or leave untouched the certificates on a device that were provisioned by Intune certificate profiles. Actions include tasks to wipe or retire a managed device, to unenroll a device, manage the certificate profile assignment, and more.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/device-configuration/certificates/remove-profiles
+platformId: 4be9c704-e11e-31f9-a9cd-ea31745624cd
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: sdeines-msft
 ms.author: sdeines
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.collection:
@@ -14,38 +17,26 @@ ms.collection:
 - sub-certificates
 ms.reviewer: wicale
 ms.subservice: configuration
-description: Learn about the actions that can remove, revoke, or leave untouched the certificates on a device that were provisioned by Intune certificate profiles. Actions include tasks to wipe or retire a managed device, to unenroll a device, manage the certificate profile assignment, and more.
-ms.date: 2024-04-08T00:00:00.0000000Z
+ms.date: 2024-04-08T00:00:00Z
 ms.topic: how-to
-locale: en-us
 document_id: 71064188-d66c-1bfd-e097-c27ed0adada1
 document_version_independent_id: 71064188-d66c-1bfd-e097-c27ed0adada1
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/device-configuration/certificates/remove-profiles.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: device-configuration/certificates/remove-profiles
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/device-configuration/certificates/remove-profiles.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-platformId: 4be9c704-e11e-31f9-a9cd-ea31745624cd
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/device-configuration/certificates/remove-profiles.md
 ---
 
-# Remove SCEP or PKCS certificates in Microsoft Intune - Microsoft Intune | Microsoft Learn
+# Remove SCEP or PKCS certificates in Microsoft Intune - Microsoft Intune
 
 In Microsoft Intune, you can use Simple Certificate Enrollment Protocol (SCEP) and Public Key Cryptography Standards (PKCS) certificate profiles to add certificates to devices.
 

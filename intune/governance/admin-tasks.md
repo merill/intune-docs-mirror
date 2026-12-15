@@ -1,48 +1,38 @@
 ---
-layout: Conceptual
 title: Centrally manage Admin Tasks - Microsoft Intune | Microsoft Learn
+description: Centrally manage admin tasks in Microsoft Intune. Use the unified Admin tasks view to organize and act on administrative tasks from Endpoint Privilege Management, Microsoft Defender, and Multi Admin Approval.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/governance/admin-tasks
+platformId: e2479895-6462-9770-bfd0-5fb2410ecd82
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
-ms.collection:
-- M365-identity-device-management
-description: Centrally manage admin tasks in Microsoft Intune. Use the unified Admin tasks view to organize and act on administrative tasks from Endpoint Privilege Management, Microsoft Defender, and Multi Admin Approval.
-ms.date: 2026-11-16T00:00:00.0000000Z
+ms.collection: M365-identity-device-management
+ms.date: 2026-11-16T00:00:00Z
 ms.topic: article
 ms.reviewer: davidra
-locale: en-us
 document_id: 9843ba70-d5e0-7cff-b00d-e668986ec4e1
 document_version_independent_id: 9843ba70-d5e0-7cff-b00d-e668986ec4e1
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/governance/admin-tasks.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: governance/admin-tasks
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/governance/admin-tasks.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68e4b2d8-b70c-4019-b49a-d1f8881e2aea
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/67b2ba1a-6f74-4044-a48a-f0f8ad076b8f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-platformId: e2479895-6462-9770-bfd0-5fb2410ecd82
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/governance/admin-tasks.md
 ---
 
-# Centrally manage Admin Tasks - Microsoft Intune | Microsoft Learn
+# Centrally manage Admin Tasks - Microsoft Intune
 
 In the Microsoft Intune admin center, the **admin tasks** node provides a centralized view to discover, organize, and act on administrative tasks and user elevation requests. This unified experience helps you focus on what matters most without navigating across multiple nodes.
 

@@ -1,44 +1,38 @@
 ---
-layout: Conceptual
 title: 'Device Action: Rotate FileVault Recovery Key - Microsoft Intune | Microsoft Learn'
+description: Learn how to rotate the FileVault recovery key with Microsoft Intune.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/device-management/actions/rotate-filevault-recovery-key
+platformId: 49105b35-6236-e036-0c10-41bf2643496f
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
-ms.collection:
-- M365-identity-device-management
+ms.collection: M365-identity-device-management
 ms.subservice: remote-actions
-description: Learn how to rotate the FileVault recovery key with Microsoft Intune.
-ms.date: 2025-10-27T00:00:00.0000000Z
+ms.date: 2025-10-27T00:00:00Z
 ms.topic: how-to
-locale: en-us
 document_id: a0e2f9d8-a6f7-60a4-78d8-a1ff6b62da04
 document_version_independent_id: a0e2f9d8-a6f7-60a4-78d8-a1ff6b62da04
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/device-management/actions/rotate-filevault-recovery-key.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: device-management/actions/rotate-filevault-recovery-key
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/device-management/actions/rotate-filevault-recovery-key.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: 49105b35-6236-e036-0c10-41bf2643496f
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/device-management/actions/rotate-filevault-recovery-key.md
 ---
 
-# Device Action: Rotate FileVault Recovery Key - Microsoft Intune | Microsoft Learn
+# Device Action: Rotate FileVault Recovery Key - Microsoft Intune
 
 The *rotate FileVault recovery key* action in Microsoft Intune allows IT admins to manually generate a new personal recovery key for a macOS device encrypted with FileVault.
 

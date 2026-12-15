@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Microsoft Intune App SDK for iOS Developer Guide - App Protection CA Support (Optional) - Microsoft Intune | Microsoft Learn
+description: The Microsoft Intune App SDK for iOS lets you incorporate Intune app protection policies (also known as MAM policies) into your native iOS app. App Protection CA support (optional)
 canonicalUrl: https://learn.microsoft.com/en-us/intune/developer/app-sdk/ios-phase-6
+platformId: 1f28d7a1-4552-d6a2-b3da-dedb586e2c31
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.collection:
@@ -13,38 +16,26 @@ ms.collection:
 - iOS/iPadOS
 ms.reviewer: jamiesil
 ms.subservice: developer
-description: The Microsoft Intune App SDK for iOS lets you incorporate Intune app protection policies (also known as MAM policies) into your native iOS app. App Protection CA support (optional)
-ms.date: 2025-06-12T00:00:00.0000000Z
+ms.date: 2025-06-12T00:00:00Z
 ms.topic: reference
-locale: en-us
 document_id: b1a1a8b5-f68f-abc4-bf57-693d8cff0c41
 document_version_independent_id: b1a1a8b5-f68f-abc4-bf57-693d8cff0c41
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/developer/app-sdk/ios-phase-6.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: developer/app-sdk/ios-phase-6
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/developer/app-sdk/ios-phase-6.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1ae5c491-970a-4062-8301-6336e69f9026
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f2c3e52e-3667-4e8a-bf11-20b9eaccdc8c
-platformId: 1f28d7a1-4552-d6a2-b3da-dedb586e2c31
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/developer/app-sdk/ios-phase-6.md
 ---
 
-# Microsoft Intune App SDK for iOS Developer Guide - App Protection CA Support (Optional) - Microsoft Intune | Microsoft Learn
+# Microsoft Intune App SDK for iOS Developer Guide - App Protection CA Support (Optional) - Microsoft Intune
 
 App Protection Conditional Access blocks access to server tokens until Intune has confirmed app protection policy has been applied. This feature requires changes to your add user flows. Once a customer enables App Protection CA, applications in that customer's tenant that access protected resources won't be able to acquire an access token unless they support this feature.
 

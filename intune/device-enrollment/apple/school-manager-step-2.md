@@ -1,46 +1,38 @@
 ---
-layout: Conceptual
 title: Apple School Manager - create enrollment policy - Microsoft Intune | Microsoft Learn
+description: Learn how to create the enrollment policy in Intune for Apple School Manager enrollment.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/device-enrollment/apple/school-manager-step-2
+platformId: be3ecd6a-3178-2dd0-25e1-6e37f2280f8a
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: beflamm
 ms.author: beflamm
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
-ms.collection:
-- M365-identity-device-management
+ms.collection: M365-identity-device-management
 ms.subservice: enrollment
-description: Learn how to create the enrollment policy in Intune for Apple School Manager enrollment.
-ms.date: 2026-10-28T00:00:00.0000000Z
+ms.date: 2026-10-28T00:00:00Z
 ms.topic: how-to
-locale: en-us
 document_id: af614a4c-797f-5880-c486-2c349a39c0c1
 document_version_independent_id: af614a4c-797f-5880-c486-2c349a39c0c1
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/device-enrollment/apple/school-manager-step-2.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: device-enrollment/apple/school-manager-step-2
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/device-enrollment/apple/school-manager-step-2.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68cb9039-df60-49b0-8ef8-89ad96497f63
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://authoring-docs-microsoft.poolparty.biz/devrel/725b6df3-93e8-472d-834e-e7e0d2953d35
-platformId: be3ecd6a-3178-2dd0-25e1-6e37f2280f8a
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/device-enrollment/apple/school-manager-step-2.md
 ---
 
-# Apple School Manager - create enrollment policy - Microsoft Intune | Microsoft Learn
+# Apple School Manager - create enrollment policy - Microsoft Intune
 
 After you get your Apple token, you can create an enrollment policy for school devices. An essential part of setup is creating enrollment policies. The policies contain the settings that apply to devices during device enrollment.
 

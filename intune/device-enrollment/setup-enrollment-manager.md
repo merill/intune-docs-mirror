@@ -1,44 +1,38 @@
 ---
-layout: Conceptual
 title: Enroll Devices Using a Device Enrollment Manager Account - Microsoft Intune | Microsoft Learn
+description: Enroll devices at scale with an Intune device enrollment manager account. Discover supported enrollment methods, required permissions, and setup steps.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/device-enrollment/setup-enrollment-manager
+platformId: 088fcfbe-fe94-0dd6-ab73-a94aca0c7dab
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: AnyaNovicheva1
 ms.author: annovich
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
-ms.collection:
-- M365-identity-device-management
+ms.collection: M365-identity-device-management
 ms.subservice: enrollment
-description: Enroll devices at scale with an Intune device enrollment manager account. Discover supported enrollment methods, required permissions, and setup steps.
-ms.date: 2026-11-04T00:00:00.0000000Z
+ms.date: 2026-11-04T00:00:00Z
 ms.topic: how-to
-locale: en-us
 document_id: ea838bda-5684-3588-5680-e60d24eeb92e
 document_version_independent_id: ea838bda-5684-3588-5680-e60d24eeb92e
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/device-enrollment/setup-enrollment-manager.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: device-enrollment/setup-enrollment-manager
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/device-enrollment/setup-enrollment-manager.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: 088fcfbe-fe94-0dd6-ab73-a94aca0c7dab
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/device-enrollment/setup-enrollment-manager.md
 ---
 
-# Enroll Devices Using a Device Enrollment Manager Account - Microsoft Intune | Microsoft Learn
+# Enroll Devices Using a Device Enrollment Manager Account - Microsoft Intune
 
 A device enrollment manager (DEM) is a nonadministrator user who can enroll devices in Intune. Device enrollment managers are useful when you need to enroll and prepare many devices for distribution. People signed in to a DEM account can enroll and manage up to 1,000 devices, while a standard nonadmin account can only enroll 15.
 

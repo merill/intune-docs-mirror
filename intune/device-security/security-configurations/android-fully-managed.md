@@ -1,47 +1,39 @@
 ---
-layout: Conceptual
 title: Android Enterprise security configurations for corporate-owned fully managed profiles - Microsoft Intune | Microsoft Learn
+description: Review example configurations of basic, enhanced, and high security for devices with Android Enterprise corporate-owned fully managed profiles.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/device-security/security-configurations/android-fully-managed
+platformId: 13cf42a0-fcd8-7cff-51bf-50c64d42ed92
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
-ms.collection:
-- M365-identity-device-management
+ms.collection: M365-identity-device-management
 ms.subservice: protect
-description: Review example configurations of basic, enhanced, and high security for devices with Android Enterprise corporate-owned fully managed profiles.
-ms.date: 2025-03-26T00:00:00.0000000Z
+ms.date: 2025-03-26T00:00:00Z
 ms.topic: reference
-ms.reviewer: 
-locale: en-us
+ms.reviewer: ''
 document_id: 211121d5-81fb-a341-8d37-8f6465ed1eff
 document_version_independent_id: 211121d5-81fb-a341-8d37-8f6465ed1eff
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/device-security/security-configurations/android-fully-managed.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: device-security/security-configurations/android-fully-managed
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/device-security/security-configurations/android-fully-managed.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: 13cf42a0-fcd8-7cff-51bf-50c64d42ed92
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/device-security/security-configurations/android-fully-managed.md
 ---
 
-# Android Enterprise security configurations for corporate-owned fully managed profiles - Microsoft Intune | Microsoft Learn
+# Android Enterprise security configurations for corporate-owned fully managed profiles - Microsoft Intune
 
 In support of the [Microsoft Zero Trust security model](/en-us/security/zero-trust/zero-trust-identity-device-access-policies-common), this article provides example configurations to use with Microsoft Intune to configure both device compliance policy and device restriction policy for Android Enterprise fully managed mobile users. These examples include levels of device security configuration that align with Zero Trust principles.
 

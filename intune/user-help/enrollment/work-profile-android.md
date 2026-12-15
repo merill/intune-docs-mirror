@@ -1,44 +1,37 @@
 ---
-layout: Conceptual
 title: Introduction to Android Work Profile - Microsoft Intune | Microsoft Learn
+description: Android work profile basics for Intune-enrolled devices. Learn to spot work apps by the briefcase badge, find your work profile, and pause it after hours.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/user-help/enrollment/work-profile-android
+platformId: e20dbe1e-9136-d299-6165-30c16a61b19f
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: abigail-stein2
 ms.author: abigailstein
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.subservice: end-user
 ms.topic: end-user-help
-description: Android work profile basics for Intune-enrolled devices. Learn to spot work apps by the briefcase badge, find your work profile, and pause it after hours.
-ms.date: 2026-10-30T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-10-30T00:00:00Z
 document_id: a810e17e-a74e-785d-ddd6-9276f827d7f8
 document_version_independent_id: a810e17e-a74e-785d-ddd6-9276f827d7f8
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/user-help/enrollment/work-profile-android.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: user-help/enrollment/work-profile-android
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/user-help/enrollment/work-profile-android.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: e20dbe1e-9136-d299-6165-30c16a61b19f
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/user-help/enrollment/work-profile-android.md
 ---
 
-# Introduction to Android Work Profile - Microsoft Intune | Microsoft Learn
+# Introduction to Android Work Profile - Microsoft Intune
 
 A work profile separates the work-related data from the personal data on your enrolled device. The work profile lives on a separate part of the device so that your personal things stay private and unaffected by work. In this article, you learn how to:
 

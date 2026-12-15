@@ -1,49 +1,42 @@
 ---
-layout: Conceptual
 title: Role-based access control (RBAC) with Microsoft Intune - Microsoft Intune | Microsoft Learn
+description: Learn how RBAC lets you control who can perform actions and make changes in Microsoft Intune.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/fundamentals/role-based-access-control/overview
+platformId: 551c393a-4f82-e611-f894-4fca5a3895f1
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: shmokash
 ms.author: shmokash
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.collection:
 - M365-identity-device-management
 - essentials-security
 ms.subservice: fundamentals
-description: Learn how RBAC lets you control who can perform actions and make changes in Microsoft Intune.
-ms.date: 2026-03-24T00:00:00.0000000Z
+ms.date: 2026-03-24T00:00:00Z
 ms.topic: article
 ai-assisted: true
 ms.reviewer: davidra
-locale: en-us
 document_id: 092700ae-c966-3b6b-445a-f77ac50b18b9
 document_version_independent_id: 092700ae-c966-3b6b-445a-f77ac50b18b9
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/fundamentals/role-based-access-control/overview.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: fundamentals/role-based-access-control/overview
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/fundamentals/role-based-access-control/overview.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: 551c393a-4f82-e611-f894-4fca5a3895f1
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/fundamentals/role-based-access-control/overview.md
 ---
 
-# Role-based access control (RBAC) with Microsoft Intune - Microsoft Intune | Microsoft Learn
+# Role-based access control (RBAC) with Microsoft Intune - Microsoft Intune
 
 Securing access to your organization is an essential security step. This article introduces foundational details for using Microsoft Intune role-based access controls (RBAC), which are an extension of Microsoft Entra ID RBAC controls. Subsequent articles can help you deploy Intune RBAC in your organization.
 

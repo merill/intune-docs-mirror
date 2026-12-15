@@ -1,51 +1,41 @@
 ---
-layout: Conceptual
 title: Plan for Remote Help with Microsoft Intune - Microsoft Intune | Microsoft Learn
+description: Learn about the requirements and capabilities of Remote Help with Microsoft Intune on Windows, macOS, and Android Enterprise.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/remote-help/plan
+platformId: a6664acb-2df2-bcf7-53da-17d256fdc3e2
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: kara-wang
 ms.author: karawang
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
-ms.collection:
-- M365-identity-device-management
+ms.collection: M365-identity-device-management
 ms.subservice: suite
-description: Learn about the requirements and capabilities of Remote Help with Microsoft Intune on Windows, macOS, and Android Enterprise.
-ms.date: 2026-09-08T00:00:00.0000000Z
+ms.date: 2026-12-03T00:00:00Z
 ms.topic: how-to
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1023
 ms.reviewer: karawang
-locale: en-us
 document_id: 3cd85eb8-d04b-d716-5c85-7786b88c1593
 document_version_independent_id: 3cd85eb8-d04b-d716-5c85-7786b88c1593
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/remote-help/plan.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: remote-help/plan
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/remote-help/plan.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: a6664acb-2df2-bcf7-53da-17d256fdc3e2
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/remote-help/plan.md
 ---
 
-# Plan for Remote Help with Microsoft Intune - Microsoft Intune | Microsoft Learn
+# Plan for Remote Help with Microsoft Intune - Microsoft Intune
 
 In this article, users who provide help are referred to as *helpers*, and users that receive help are referred to as *sharers*, as they share their session with the helper. Both helpers and sharers sign in to your organization to use the app. It's through your Microsoft Entra ID that the proper trusts are established for the Remote Help sessions.
 
@@ -172,6 +162,7 @@ Remote Help has the following limitations:
 
 - You can't establish a Remote Help session from one tenant to a different tenant.
 - Remote Help might not be available in all markets or localizations.
+- Remote Help isn't supported on Windows Server.
 - Windows unattended remote sign-in isn't available for tenants in the Switzerland North datacenter region.
 - Remote Help is supported in Government Community Cloud (GCC) and GCC High environments on the following platforms:
     - Windows
@@ -193,7 +184,7 @@ For attended control, Remote Help supports:
 - Windows 365
 - Azure Virtual Desktop (desktop and RemoteApp sessions)
 
-For unattended control, additional requirements apply. The target device must be a physical, Intune-managed, corporate-owned Windows device running an x64-based operating system and be Microsoft Entra joined or Microsoft Entra hybrid joined. Virtual devices, including Windows 365 and Azure Virtual Desktop, as well as unenrolled and personally owned (BYOD) devices, aren't supported for unattended control. Devices that don't meet these requirements can still receive attended support.
+For unattended control, additional requirements apply. The target device must be a physical, Intune-managed, corporate-owned Windows device running an x64-based operating system and be Microsoft Entra joined or Microsoft Entra hybrid joined. Windows Education and Windows Pro Education editions aren't supported for unattended control. Virtual devices, including Windows 365 and Azure Virtual Desktop, as well as unenrolled and personally owned (BYOD) devices, aren't supported for unattended control. Devices that don't meet the unattended control requirements can still receive attended support if they meet the requirements for attended control.
 
 To receive Remote Help notifications and unattended support requests, ensure that the target device has the Intune Management Extension (IME) installed. We also recommend keeping Windows and the Intune Management Extension up to date to ensure the most reliable experience. For more information, see [Intune management extension](../device-management/tools/management-extension-windows).
 

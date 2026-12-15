@@ -1,40 +1,33 @@
 ---
-layout: Landing
 title: Device management - Microsoft Intune | Microsoft Learn
+description: Run remote actions, manage scripts and remediations, view device inventory, and export reports in Microsoft Intune.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/device-management/
+platformId: d9727cf6-dc68-e694-dd06-affe02ad8529
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: landing
 summary: Perform operational actions on managed devices, run scripts and remediations, view device inventory, and generate reports in Microsoft Intune.
+schema: Landing
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
-description: Run remote actions, manage scripts and remediations, view device inventory, and export reports in Microsoft Intune.
 ms.topic: landing-page
-ms.date: 2026-05-04T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-05-04T00:00:00Z
 document_id: 9f5f6047-408e-4808-f908-a6b7760e5b2c
 document_version_independent_id: 9f5f6047-408e-4808-f908-a6b7760e5b2c
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/device-management/index.yml
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: landing
 toc_rel: ../toc.json
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: device-management/index
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/device-management/index.yml
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/a3955c7b-f5ee-420d-aff5-d7119738f38b
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b31948f4-2f38-404b-ac93-c3c8c5b3ae33
-platformId: d9727cf6-dc68-e694-dd06-affe02ad8529
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/device-management/index.yml
 ---
 
 # Device management

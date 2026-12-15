@@ -1,47 +1,40 @@
 ---
-layout: Conceptual
 title: Get Started with Microsoft Intune - Microsoft Intune | Microsoft Learn
+description: See an overview of the steps to start using Microsoft Intune. Plan your move and deployment of Intune, determine your licensing needs and platform requirements.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/fundamentals/get-started
+platformId: c3d78121-773d-551e-d5b8-26784bba90b8
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.collection:
 - M365-identity-device-management
 - essentials-get-started
 ms.subservice: fundamentals
-description: See an overview of the steps to start using Microsoft Intune. Plan your move and deployment of Intune, determine your licensing needs and platform requirements.
-ms.date: 2026-11-12T00:00:00.0000000Z
+ms.date: 2026-11-12T00:00:00Z
 ms.topic: overview
-locale: en-us
 document_id: 59abb248-66d1-4892-48f4-2373a2e9bb56
 document_version_independent_id: 59abb248-66d1-4892-48f4-2373a2e9bb56
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/fundamentals/get-started.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: fundamentals/get-started
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/fundamentals/get-started.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/a3955c7b-f5ee-420d-aff5-d7119738f38b
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b31948f4-2f38-404b-ac93-c3c8c5b3ae33
-platformId: c3d78121-773d-551e-d5b8-26784bba90b8
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/fundamentals/get-started.md
 ---
 
-# Get Started with Microsoft Intune - Microsoft Intune | Microsoft Learn
+# Get Started with Microsoft Intune - Microsoft Intune
 
 Microsoft Intune is a cloud-based service that helps you manage your devices and apps. For more information about what Microsoft Intune can do for your organization, see [What is Microsoft Intune](what-is-intune).
 

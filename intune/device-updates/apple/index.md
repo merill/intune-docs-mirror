@@ -1,42 +1,37 @@
 ---
-layout: Conceptual
 title: Configure Update Policies for Apple Devices - Microsoft Intune | Microsoft Learn
+description: Learn how to configure software update policies for Apple devices using Apple's Declarative Device Management (DDM) model. Improve security, reduce user disruption, and ensure compliance with reliable, automated updates across your organization.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/device-updates/apple/
+platformId: 52a66b6e-b8eb-c97c-8207-1179a0104660
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: beflamm
 ms.author: beflamm
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.subservice: protect
-description: Learn how to configure software update policies for Apple devices using Apple's Declarative Device Management (DDM) model. Improve security, reduce user disruption, and ensure compliance with reliable, automated updates across your organization.
-ms.date: 2026-02-24T00:00:00.0000000Z
+ms.date: 2026-02-24T00:00:00Z
 ms.topic: how-to
-locale: en-us
 document_id: 1af334a6-16d9-206f-8332-d5b291c178b2
 document_version_independent_id: 1af334a6-16d9-206f-8332-d5b291c178b2
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/device-updates/apple/index.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: device-updates/apple/index
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/device-updates/apple/index.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: 52a66b6e-b8eb-c97c-8207-1179a0104660
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/device-updates/apple/index.md
 ---
 
-# Configure Update Policies for Apple Devices - Microsoft Intune | Microsoft Learn
+# Configure Update Policies for Apple Devices - Microsoft Intune
 
 Keeping devices updated is critical for enterprise security, performance, and compliance. Updates deliver essential patches, bug fixes, and new features. Without a consistent strategy, organizations risk exposing endpoints to vulnerabilities and compatibility issues.
 

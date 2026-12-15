@@ -1,44 +1,37 @@
 ---
-layout: Conceptual
 title: Avoid policy conflicts - Microsoft Intune | Microsoft Learn
+description: Learn how to avoid policy conflicts when creating and deploying new policies.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/solutions/education/tutorial-school-deployment/policy-conflicts
+platformId: 4181b90e-7be8-fcbc-514d-9042ba4d0833
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: nicolezhao-msftdocs
 ms.author: nicolezhao
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.subservice: education
-description: Learn how to avoid policy conflicts when creating and deploying new policies.
-ms.date: 2024-07-11T00:00:00.0000000Z
+ms.date: 2024-07-11T00:00:00Z
 ms.topic: tutorial
-locale: en-us
 document_id: 1a92dd42-8e55-53da-4bf4-a6e25c63de68
 document_version_independent_id: 1a92dd42-8e55-53da-4bf4-a6e25c63de68
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/solutions/education/tutorial-school-deployment/policy-conflicts.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: solutions/education/tutorial-school-deployment/policy-conflicts
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/solutions/education/tutorial-school-deployment/policy-conflicts.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: 4181b90e-7be8-fcbc-514d-9042ba4d0833
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/solutions/education/tutorial-school-deployment/policy-conflicts.md
 ---
 
-# Avoid policy conflicts - Microsoft Intune | Microsoft Learn
+# Avoid policy conflicts - Microsoft Intune
 
 ![](../../../media/icons/16/check.svg) Ensure policies apply effectively to devices
 

@@ -1,49 +1,42 @@
 ---
-layout: Conceptual
 title: Audit CIS Benchmarks with Microsoft Intune - Microsoft Intune | Microsoft Learn
+description: Create a CIS audit profile in Microsoft Intune, assign it to Windows devices, review per-setting results, and export audit findings.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/device-security/security-baselines/cis-audit-baseline
+platformId: ad37a02f-e016-c7e5-a07e-7fc1d86342dc
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: aanavath
 ms.author: aanavath
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.collection:
 - M365-identity-device-management
 - sub-secure-endpoints
 ms.subservice: protect
-description: Create a CIS audit profile in Microsoft Intune, assign it to Windows devices, review per-setting results, and export audit findings.
-ms.date: 2026-12-03T00:00:00.0000000Z
+ms.date: 2026-12-03T00:00:00Z
 ms.topic: how-to
 ai-usage: ai-generated
 ms.custom: msecd-doc-authoring-1032
-locale: en-us
 document_id: b567b858-600e-5157-5865-eb38cd6600ac
 document_version_independent_id: b567b858-600e-5157-5865-eb38cd6600ac
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/device-security/security-baselines/cis-audit-baseline.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: device-security/security-baselines/cis-audit-baseline
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/device-security/security-baselines/cis-audit-baseline.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/19ec6774-09b8-473e-a17e-b17b518bbad7
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ade36b61-c646-4bd8-87ee-f3a843461962
-platformId: ad37a02f-e016-c7e5-a07e-7fc1d86342dc
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/device-security/security-baselines/cis-audit-baseline.md
 ---
 
-# Audit CIS Benchmarks with Microsoft Intune - Microsoft Intune | Microsoft Learn
+# Audit CIS Benchmarks with Microsoft Intune - Microsoft Intune
 
 Use the Center for Internet Security (CIS) audit baseline in Microsoft Intune to assess Windows 11 devices against the CIS Microsoft Intune for Windows 11 Benchmark. Create an audit profile, assign it to device groups, and review the results to identify configuration gaps.
 

@@ -1,42 +1,40 @@
 ---
-layout: Conceptual
 title: Surface Hub Windows 10 Team device restrictions in Microsoft Intune - Microsoft Intune | Microsoft Learn
+description: Add or configure Surface Hub devices settings running Windows 10 Team. Add a wake-up screen, create a maintenance window, use Miracast, and more in Microsoft Intune.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/device-configuration/templates/ref-device-restrictions-surface-hub
+platformId: e80faa8f-77a0-836a-0375-9219ee6b7041
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
-ms.collection:
-- M365-identity-device-management
+ms.collection: M365-identity-device-management
 ms.subservice: configuration
-description: Add or configure Surface Hub devices settings running Windows 10 Team. Add a wake-up screen, create a maintenance window, use Miracast, and more in Microsoft Intune.
-ms.date: 2025-10-14T00:00:00.0000000Z
+ms.date: 2025-10-14T00:00:00Z
 ms.topic: reference
 ms.reviewer: mikedano
 ROBOTS: NOINDEX, NOFOLLOW
-locale: en-us
 document_id: 8c1ad43d-8223-11f6-c682-1abd0e206d52
 document_version_independent_id: 8c1ad43d-8223-11f6-c682-1abd0e206d52
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/device-configuration/templates/ref-device-restrictions-surface-hub.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: device-configuration/templates/ref-device-restrictions-surface-hub
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/device-configuration/templates/ref-device-restrictions-surface-hub.md
-platformId: e80faa8f-77a0-836a-0375-9219ee6b7041
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/device-configuration/templates/ref-device-restrictions-surface-hub.md
 ---
 
-# Surface Hub Windows 10 Team device restrictions in Microsoft Intune - Microsoft Intune | Microsoft Learn
+# Surface Hub Windows 10 Team device restrictions in Microsoft Intune - Microsoft Intune
 
 Important
 

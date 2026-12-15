@@ -1,44 +1,37 @@
 ---
-layout: Conceptual
 title: Install work apps from Intune Company Portal app for Windows - Microsoft Intune | Microsoft Learn
+description: Sign in to the Company Portal app for Windows to browse and install work or school-related apps on your enrolled device.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/user-help/apps/install-apps-windows
+platformId: 0732514d-ccb8-d3d6-f1c5-ae3d927725ca
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: nicolezhao-msftdocs
 ms.author: nicolezhao
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.subservice: end-user
 ms.topic: end-user-help
-description: Sign in to the Company Portal app for Windows to browse and install work or school-related apps on your enrolled device.
-ms.date: 2026-10-03T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-10-03T00:00:00Z
 document_id: b910273e-7a39-f974-909c-95cbb6884914
 document_version_independent_id: 929c216b-6b45-313c-4d7a-3b9125483608
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/user-help/apps/install-apps-windows.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: user-help/apps/install-apps-windows
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/user-help/apps/install-apps-windows.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: 0732514d-ccb8-d3d6-f1c5-ae3d927725ca
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/user-help/apps/install-apps-windows.md
 ---
 
-# Install work apps from Intune Company Portal app for Windows - Microsoft Intune | Microsoft Learn
+# Install work apps from Intune Company Portal app for Windows - Microsoft Intune
 
 **Applies to**
 

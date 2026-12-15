@@ -1,44 +1,38 @@
 ---
-layout: Conceptual
 title: Shared or Multi-user Windows Device Settings in Microsoft Intune - Microsoft Intune | Microsoft Learn
+description: Add and use Windows 10/11 and Windows Holographic for Business devices that are shared, or used by multiple users in Microsoft Intune.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/device-configuration/templates/configure-shared-device
+platformId: d57ff2d6-5189-a855-a35e-1ae3ddf19688
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: MayurJadhav1802
 ms.author: mayurjadhav
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
-ms.collection:
-- M365-identity-device-management
+ms.collection: M365-identity-device-management
 ms.subservice: configuration
-description: Add and use Windows 10/11 and Windows Holographic for Business devices that are shared, or used by multiple users in Microsoft Intune.
-ms.date: 2026-11-10T00:00:00.0000000Z
+ms.date: 2026-11-10T00:00:00Z
 ms.topic: how-to
-locale: en-us
 document_id: dbd7274c-3c61-ebb0-0d49-7300a3c0718c
 document_version_independent_id: dbd7274c-3c61-ebb0-0d49-7300a3c0718c
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/device-configuration/templates/configure-shared-device.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: device-configuration/templates/configure-shared-device
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/device-configuration/templates/configure-shared-device.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: d57ff2d6-5189-a855-a35e-1ae3ddf19688
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/device-configuration/templates/configure-shared-device.md
 ---
 
-# Shared or Multi-user Windows Device Settings in Microsoft Intune - Microsoft Intune | Microsoft Learn
+# Shared or Multi-user Windows Device Settings in Microsoft Intune - Microsoft Intune
 
 Devices that have multiple users are called *shared devices*, and are a common part of mobile device management (MDM) solutions. Using Microsoft Intune, you can create and configure shared devices.
 

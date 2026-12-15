@@ -1,42 +1,37 @@
 ---
-layout: Conceptual
 title: View Software Update Reports for Apple Devices - Microsoft Intune | Microsoft Learn
+description: Track Apple device update status in real time with Intune's declarative software update reporting. Learn how Microsoft Intune surfaces update changes directly from managed Apple devices.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/device-updates/apple/monitor-reports
+platformId: 70f3efbf-00a9-274a-686b-60a2bf58b498
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: beflamm
 ms.author: beflamm
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.subservice: protect
-description: Track Apple device update status in real time with Intune's declarative software update reporting. Learn how Microsoft Intune surfaces update changes directly from managed Apple devices.
-ms.date: 2025-10-14T00:00:00.0000000Z
+ms.date: 2025-10-14T00:00:00Z
 ms.topic: how-to
-locale: en-us
 document_id: cd9d85c7-d752-2ad3-2761-cb660ba181d3
 document_version_independent_id: cd9d85c7-d752-2ad3-2761-cb660ba181d3
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/device-updates/apple/monitor-reports.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: device-updates/apple/monitor-reports
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/device-updates/apple/monitor-reports.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: 70f3efbf-00a9-274a-686b-60a2bf58b498
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/device-updates/apple/monitor-reports.md
 ---
 
-# View Software Update Reports for Apple Devices - Microsoft Intune | Microsoft Learn
+# View Software Update Reports for Apple Devices - Microsoft Intune
 
 Microsoft Intune uses Apple's declarative software update reporting model to provide near real-time status updates for managed Apple devices. This model enables Intune to surface update status directly from each device whenever its software update status changes.
 

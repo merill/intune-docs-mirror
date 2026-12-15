@@ -1,45 +1,39 @@
 ---
-layout: Conceptual
 title: Step 1. Create Microsoft Entra Conditional Access with Microsoft Edge for Business - Microsoft Intune | Microsoft Learn
+description: Step 1. Create Microsoft Entra Conditional Access with Microsoft Edge for Business.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/solutions/edge-data-security/conditional-access-step-1
+platformId: b684639e-385a-2b08-5542-0ad9acfc8578
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: CharlotteChristenson-MSFT
 ms.author: cchristenson
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
-ms.collection:
-- FocusArea_Apps_AppManagement
+ms.collection: FocusArea_Apps_AppManagement
 ms.subservice: apps
-description: Step 1. Create Microsoft Entra Conditional Access with Microsoft Edge for Business.
-ms.date: 2026-01-23T00:00:00.0000000Z
+ms.date: 2026-01-23T00:00:00Z
 ms.topic: how-to
-ms.custom: 
-locale: en-us
+ms.custom: ''
 document_id: 0ad5bd9d-6ace-9e88-e620-25734ea453d7
 document_version_independent_id: 0ad5bd9d-6ace-9e88-e620-25734ea453d7
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/solutions/edge-data-security/conditional-access-step-1.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: solutions/edge-data-security/conditional-access-step-1
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/solutions/edge-data-security/conditional-access-step-1.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: b684639e-385a-2b08-5542-0ad9acfc8578
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/solutions/edge-data-security/conditional-access-step-1.md
 ---
 
-# Step 1. Create Microsoft Entra Conditional Access with Microsoft Edge for Business - Microsoft Intune | Microsoft Learn
+# Step 1. Create Microsoft Entra Conditional Access with Microsoft Edge for Business - Microsoft Intune
 
 The modern security perimeter extends beyond an organization's network boundary to include user and device identity. Conditional Access brings identity-driven signals together to enforce organizational policies as part of a Zero Trust security model. It evaluates signals such as user risk, device compliance, and application context to determine whether access should be granted.
 

@@ -1,46 +1,41 @@
 ---
-layout: Conceptual
 title: Data Intune sends to Google - Microsoft Intune | Microsoft Learn
+description: List of data that Intune sends to Google when Android enterprise device management is enabled with Intune.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/privacy/data-sharing/ref-intune-to-google
+platformId: a6d903d7-2e65-531b-598e-4b87a234c930
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.collection:
 - M365-identity-device-management
 - privacy
 - sub-data-privacy
-description: List of data that Intune sends to Google when Android enterprise device management is enabled with Intune.
-ms.date: 2025-06-26T00:00:00.0000000Z
+ms.date: 2025-06-26T00:00:00Z
 ms.topic: reference
-ms.reviewer: 
-locale: en-us
+ms.reviewer: ''
 document_id: c02a5301-30ae-9ac1-290b-3eede181079b
 document_version_independent_id: c02a5301-30ae-9ac1-290b-3eede181079b
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/privacy/data-sharing/ref-intune-to-google.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: privacy/data-sharing/ref-intune-to-google
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/privacy/data-sharing/ref-intune-to-google.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: a6d903d7-2e65-531b-598e-4b87a234c930
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/privacy/data-sharing/ref-intune-to-google.md
 ---
 
-# Data Intune sends to Google - Microsoft Intune | Microsoft Learn
+# Data Intune sends to Google - Microsoft Intune
 
 When Android enterprise device management is enabled on a device, Microsoft Intune establishes a connection with Google and shares user and device information with Google. Before Microsoft Intune can establish a connection, you must create a Google account.
 

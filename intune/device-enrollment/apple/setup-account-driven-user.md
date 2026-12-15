@@ -1,44 +1,38 @@
 ---
-layout: Conceptual
 title: Set up Account Driven Apple User Enrollment - Microsoft Intune | Microsoft Learn
+description: Set up account driven Apple User Enrollment for personal devices enrolling in Microsoft Intune. A user initiates enrollment by signing in to their work account.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/device-enrollment/apple/setup-account-driven-user
+platformId: 925725f0-f333-2712-abde-419226e46547
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: rishitasarin-ms
 ms.author: rishitasarin
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
-ms.collection:
-- M365-identity-device-management
+ms.collection: M365-identity-device-management
 ms.subservice: enrollment
-description: Set up account driven Apple User Enrollment for personal devices enrolling in Microsoft Intune. A user initiates enrollment by signing in to their work account.
-ms.date: 2026-10-27T00:00:00.0000000Z
+ms.date: 2026-10-27T00:00:00Z
 ms.topic: how-to
-locale: en-us
 document_id: 1f8b72f3-eaa9-89fb-d7af-4abc41da0e21
 document_version_independent_id: 1f8b72f3-eaa9-89fb-d7af-4abc41da0e21
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/device-enrollment/apple/setup-account-driven-user.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: device-enrollment/apple/setup-account-driven-user
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/device-enrollment/apple/setup-account-driven-user.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: 925725f0-f333-2712-abde-419226e46547
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/device-enrollment/apple/setup-account-driven-user.md
 ---
 
-# Set up Account Driven Apple User Enrollment - Microsoft Intune | Microsoft Learn
+# Set up Account Driven Apple User Enrollment - Microsoft Intune
 
 Set up account driven Apple User Enrollment for personal devices enrolling in Microsoft Intune. Account driven user enrollment provides a faster and more user-friendly enrollment experience than [user enrollment with Company Portal](setup-user-company-portal).
 

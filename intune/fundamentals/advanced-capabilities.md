@@ -1,43 +1,38 @@
 ---
-layout: Conceptual
 title: Microsoft Intune advanced capabilities - Microsoft Intune | Microsoft Learn
+description: Microsoft Intune advanced capabilities deliver advanced endpoint management and security. Learn what they are, which licenses include them, and how to get them.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/fundamentals/advanced-capabilities
+platformId: 3e5d71e4-1b4c-4b72-9e27-765c4fbb1f51
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.collection: M365-identity-device-management
 ms.subservice: suite
-description: Microsoft Intune advanced capabilities deliver advanced endpoint management and security. Learn what they are, which licenses include them, and how to get them.
-ms.date: 2026-05-20T00:00:00.0000000Z
+ms.date: 2026-05-20T00:00:00Z
 ms.topic: overview
-locale: en-us
 document_id: acddbebe-044e-184e-cbcc-00ca3aaf5ad3
 document_version_independent_id: acddbebe-044e-184e-cbcc-00ca3aaf5ad3
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/fundamentals/advanced-capabilities.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: fundamentals/advanced-capabilities
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/fundamentals/advanced-capabilities.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: 3e5d71e4-1b4c-4b72-9e27-765c4fbb1f51
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/fundamentals/advanced-capabilities.md
 ---
 
-# Microsoft Intune advanced capabilities - Microsoft Intune | Microsoft Learn
+# Microsoft Intune advanced capabilities - Microsoft Intune
 
 Intune includes capabilities that extend endpoint management and security across Microsoft 365 and Microsoft Security. This article describes each capability, shows which licenses include them, and explains how to try them.
 

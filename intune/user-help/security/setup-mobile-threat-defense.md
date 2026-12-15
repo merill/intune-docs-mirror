@@ -1,47 +1,38 @@
 ---
-layout: Conceptual
 title: Install Mobile Threat Defense App on Your Mobile Device - Microsoft Intune | Microsoft Learn
+description: Find out what mobile threat defense apps are and how to set one up to meet work or school requirements.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/user-help/security/setup-mobile-threat-defense
+platformId: b8be005b-e66c-d01b-9113-d01730c2b3bb
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: ilwu-microsoft
 ms.author: ilwu
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.subservice: end-user
 ms.topic: end-user-help
-description: Find out what mobile threat defense apps are and how to set one up to meet work or school requirements.
 ms.reviewer: ilwu
-ms.date: 2026-10-03T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-10-03T00:00:00Z
 document_id: 15a2c16e-975e-cdee-226f-4f305f67401e
 document_version_independent_id: 2355e80f-0abd-dff8-642d-bc2e982147b9
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/user-help/security/setup-mobile-threat-defense.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: user-help/security/setup-mobile-threat-defense
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/user-help/security/setup-mobile-threat-defense.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-platformId: b8be005b-e66c-d01b-9113-d01730c2b3bb
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/user-help/security/setup-mobile-threat-defense.md
 ---
 
-# Install Mobile Threat Defense App on Your Mobile Device - Microsoft Intune | Microsoft Learn
+# Install Mobile Threat Defense App on Your Mobile Device - Microsoft Intune
 
 **Applies to:**
 

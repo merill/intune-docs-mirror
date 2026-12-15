@@ -1,49 +1,42 @@
 ---
-layout: Conceptual
 title: Configure a Tenant-wide Windows Hello for Business Policy with Microsoft Intune - Microsoft Intune | Microsoft Learn
+description: Apply policy for Windows Hello for Business on devices at the time they enroll with Microsoft Intune.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/device-security/identity-protection/configure-tenant-wide-policy
+platformId: 93cede39-21d5-c4d0-a99e-5bc2c958b569
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: maholdaa
 ms.author: maholdaa
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.subservice: protect
-description: Apply policy for Windows Hello for Business on devices at the time they enroll with Microsoft Intune.
-ms.date: 2026-11-11T00:00:00.0000000Z
+ms.date: 2026-11-11T00:00:00Z
 ms.topic: how-to
 ms.collection:
 - M365-identity-device-management
 - identity-protection
 - sub-secure-endpoints
 ms.reviewer: shpate
-locale: en-us
 document_id: cf130ab2-219f-2253-72a2-cc4d7ed749ab
 document_version_independent_id: cf130ab2-219f-2253-72a2-cc4d7ed749ab
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/device-security/identity-protection/configure-tenant-wide-policy.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: device-security/identity-protection/configure-tenant-wide-policy
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/device-security/identity-protection/configure-tenant-wide-policy.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/798bd9d1-9cc5-4fc7-b0e5-8699d1f6ce2a
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/b5dc5f65-34a8-4bfc-9917-97d1e20c88b2
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: 93cede39-21d5-c4d0-a99e-5bc2c958b569
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/device-security/identity-protection/configure-tenant-wide-policy.md
 ---
 
-# Configure a Tenant-wide Windows Hello for Business Policy with Microsoft Intune - Microsoft Intune | Microsoft Learn
+# Configure a Tenant-wide Windows Hello for Business Policy with Microsoft Intune - Microsoft Intune
 
 By using Microsoft Intune, you can create a tenant-wide policy that configures use of Windows Hello for Business on devices at the time those devices enroll with Intune. This policy targets your entire organization and supports the Windows Autopilot out-of-box-experience (OOBE).
 

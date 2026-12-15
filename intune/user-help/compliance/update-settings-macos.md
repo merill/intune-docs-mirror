@@ -1,44 +1,37 @@
 ---
-layout: Conceptual
 title: Company Portal device setting requirements for Mac - Microsoft Intune | Microsoft Learn
+description: Learn more about Intune Company Portal device setting requirements for Macs.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/user-help/compliance/update-settings-macos
+platformId: f803b6af-03b2-320d-02ef-0d2893e729e9
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: rishitasarin-ms
 ms.author: rishitasarin
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.subservice: end-user
 ms.topic: end-user-help
-description: Learn more about Intune Company Portal device setting requirements for Macs.
-ms.date: 2024-03-04T00:00:00.0000000Z
-locale: en-us
+ms.date: 2024-03-04T00:00:00Z
 document_id: 7572d7b7-5b58-c4e3-ac0e-be3eeef64fd6
 document_version_independent_id: 7572d7b7-5b58-c4e3-ac0e-be3eeef64fd6
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/user-help/compliance/update-settings-macos.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: user-help/compliance/update-settings-macos
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/user-help/compliance/update-settings-macos.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: f803b6af-03b2-320d-02ef-0d2893e729e9
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/user-help/compliance/update-settings-macos.md
 ---
 
-# Company Portal device setting requirements for Mac - Microsoft Intune | Microsoft Learn
+# Company Portal device setting requirements for Mac - Microsoft Intune
 
 This article describes the macOS device setting requirements that the Intune Company Portal can enforce on behalf of your workplace or school. Company Portal enforces these requirements on behalf of your workplace or school to ensure your device is secure while accessing their network. Requirements are specific to each organization. You only need to update the device settings that Company Portal flags.
 

@@ -1,48 +1,38 @@
 ---
-layout: Conceptual
 title: Change a device's primary user in Microsoft Intune - Microsoft Intune | Microsoft Learn
+description: Change or reassign the primary user (device affinity) of a managed device in the Microsoft Intune admin center, and learn how the primary user is assigned.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/device-management/inventory-and-status/find-primary-user
+platformId: 93d462bd-dc0b-67c1-9015-ab26c5173265
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
-ms.collection:
-- M365-identity-device-management
-description: Change or reassign the primary user (device affinity) of a managed device in the Microsoft Intune admin center, and learn how the primary user is assigned.
-ms.date: 2026-07-05T00:00:00.0000000Z
+ms.collection: M365-identity-device-management
+ms.date: 2026-07-05T00:00:00Z
 ms.topic: how-to
 ms.reviewer: davguy
-locale: en-us
 document_id: 5cadefe7-0baf-c2f7-adb4-346b7e2595ad
 document_version_independent_id: 5cadefe7-0baf-c2f7-adb4-346b7e2595ad
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/device-management/inventory-and-status/find-primary-user.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: device-management/inventory-and-status/find-primary-user
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/device-management/inventory-and-status/find-primary-user.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: 93d462bd-dc0b-67c1-9015-ab26c5173265
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/device-management/inventory-and-status/find-primary-user.md
 ---
 
-# Change a device's primary user in Microsoft Intune - Microsoft Intune | Microsoft Learn
+# Change a device's primary user in Microsoft Intune - Microsoft Intune
 
 A primary user is the user who is primarily associated with a specific Intune device. When a device enrolls in Intune, the signed-in user typically becomes the primary user. The primary user also shows as a device property that you can view and update.
 
@@ -113,6 +103,10 @@ For Windows devices that are Microsoft Entra joined or Microsoft Entra hybrid jo
 3. Select a new user and choose **Select**.
 
 After the primary user is updated, it will also be updated in Intune and Microsoft Entra device blades.
+
+Note
+
+Changes to a device's primary user might not immediately appear across all Intune experiences. The updated primary user might appear on the device details page before being reflected in the **All devices** list or Microsoft Graph results. If you notice inconsistent information, allow time for the changes to propagate and check again.
 
 ### What you need to know
 

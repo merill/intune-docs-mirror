@@ -1,51 +1,42 @@
 ---
-layout: Conceptual
 title: Protect data and devices with Microsoft Intune - Microsoft Intune | Microsoft Learn
+description: Learn about the Intune capabilities that can help you protect your devices and data against unauthorized access and other threats.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/device-security/overview
+platformId: 6daa2dc9-6cef-b934-340a-bc19e8e1c186
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.subservice: protect
-description: Learn about the Intune capabilities that can help you protect your devices and data against unauthorized access and other threats.
-ms.date: 2026-02-17T00:00:00.0000000Z
+ms.date: 2026-02-17T00:00:00Z
 ms.topic: overview
 ai-usage: ai-assisted
 ms.reviewer: davidra
 ms.collection:
 - M365-identity-device-management
 - sub-secure-endpoints
-locale: en-us
 document_id: 33a9cec3-9b55-4214-e56a-2ef7e89c77fe
 document_version_independent_id: 33a9cec3-9b55-4214-e56a-2ef7e89c77fe
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/device-security/overview.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: device-security/overview
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/device-security/overview.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: 6daa2dc9-6cef-b934-340a-bc19e8e1c186
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/device-security/overview.md
 ---
 
-# Protect data and devices with Microsoft Intune - Microsoft Intune | Microsoft Learn
+# Protect data and devices with Microsoft Intune - Microsoft Intune
 
 Microsoft Intune helps you keep managed devices secure and up to date while protecting your organization's data from compromised devices. Control what users do with organizational data on both managed and unmanaged devices, and block access to data from potentially compromised devices.
 

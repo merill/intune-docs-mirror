@@ -1,45 +1,39 @@
 ---
-layout: Conceptual
 title: Settings insight - Microsoft Intune | Microsoft Learn
+description: Settings insight provides peer benchmarking information during security baseline configuration, showing when organizations similar to yours use Microsoft's recommended default values.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/device-configuration/settings-insight
+platformId: a8443173-daa8-38ac-a2da-735f5579fef3
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
-ms.collection:
-- M365-identity-device-management
+ms.collection: M365-identity-device-management
 ms.subservice: configuration
-description: Settings insight provides peer benchmarking information during security baseline configuration, showing when organizations similar to yours use Microsoft's recommended default values.
-ms.date: 2026-02-10T00:00:00.0000000Z
+ms.date: 2026-02-10T00:00:00Z
 ms.topic: overview
 ms.reviewer: Lavanya.lakshman
-locale: en-us
 document_id: 8be3c1af-8baf-f46d-e3ad-6494f2fcaf2c
 document_version_independent_id: 8be3c1af-8baf-f46d-e3ad-6494f2fcaf2c
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/device-configuration/settings-insight.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: device-configuration/settings-insight
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/device-configuration/settings-insight.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: a8443173-daa8-38ac-a2da-735f5579fef3
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/device-configuration/settings-insight.md
 ---
 
-# Settings insight - Microsoft Intune | Microsoft Learn
+# Settings insight - Microsoft Intune
 
 Settings insight provides peer benchmarking information during security baseline configuration. When you configure specific security baselines in Intune, you might see light bulb icons next to certain settings. These icons indicate that organizations with similar characteristics to yours, like industry type and organization size, commonly use Microsoft's recommended default value for that setting.
 

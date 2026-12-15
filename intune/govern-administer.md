@@ -1,40 +1,33 @@
 ---
-layout: Landing
 title: Govern and administer - Microsoft Intune | Microsoft Learn
+description: Configure role-based access control, scope tags, audit logs, and privacy settings to govern and administer Microsoft Intune at scale.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/govern-administer
+platformId: 87aed6ad-f134-5cc6-ed7d-5a1ac44bbe8a
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: landing
 summary: Control access with role-based permissions, audit tenant activity, and manage data privacy and compliance for your Intune environment.
+schema: Landing
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
-description: Configure role-based access control, scope tags, audit logs, and privacy settings to govern and administer Microsoft Intune at scale.
 ms.topic: landing-page
-ms.date: 2026-04-27T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-04-27T00:00:00Z
 document_id: c0c28ca6-71bf-3fef-8346-0339b58991dd
 document_version_independent_id: c0c28ca6-71bf-3fef-8346-0339b58991dd
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/govern-administer.yml
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: landing
 toc_rel: toc.json
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: govern-administer
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/govern-administer.yml
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: 87aed6ad-f134-5cc6-ed7d-5a1ac44bbe8a
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/govern-administer.yml
 ---
 
 # Govern and administer

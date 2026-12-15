@@ -1,50 +1,40 @@
 ---
-layout: Conceptual
 title: Step 4. Create App Configuration Policies for Microsoft Edge for Business - Microsoft Intune | Microsoft Learn
+description: Step 4. Create app configuration policies for Microsoft Edge for Business across Windows, Android, and iOS platforms.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/solutions/edge-data-security/app-configuration-step-4
+platformId: d57e6130-6726-4cca-16b9-73c8b97b9c14
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: CharlotteChristenson-MSFT
 ms.author: cchristenson
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
-ms.collection:
-- FocusArea_Apps_AppManagement
+ms.collection: FocusArea_Apps_AppManagement
 ms.subservice: apps
-description: Step 4. Create app configuration policies for Microsoft Edge for Business across Windows, Android, and iOS platforms.
-ms.date: 2026-01-23T00:00:00.0000000Z
+ms.date: 2026-01-23T00:00:00Z
 ms.topic: how-to
-ms.custom: 
+ms.custom: ''
 zone_pivot_groups: app-protection-platforms
-locale: en-us
 document_id: 1dd232d9-a6ae-1f59-3d2a-3786eac693bc
 document_version_independent_id: 1dd232d9-a6ae-1f59-3d2a-3786eac693bc
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/solutions/edge-data-security/app-configuration-step-4.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: solutions/edge-data-security/app-configuration-step-4
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/solutions/edge-data-security/app-configuration-step-4.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5287f575-02f0-405f-92b7-800456526b0c
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/12ed19f9-ebdf-4c8a-8bcd-7a681836774d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/06e86142-34c2-4b94-ab9c-9477c21f7152
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3a764584-4f97-452b-8f1d-36f19b12f6ae
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: d57e6130-6726-4cca-16b9-73c8b97b9c14
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/solutions/edge-data-security/app-configuration-step-4.md
 ---
 
-# Step 4. Create App Configuration Policies for Microsoft Edge for Business - Microsoft Intune | Microsoft Learn
+# Step 4. Create App Configuration Policies for Microsoft Edge for Business - Microsoft Intune
 
 App configuration policies (ACP) customize Microsoft Edge for Business behavior and features on each platform. In the Secure Enterprise Browser plan, ACPs work alongside App Protection Policies (Step 2) and Conditional Access (Step 1) to deliver a layered, Zero Trust browser experience on managed and BYOD devices.
 

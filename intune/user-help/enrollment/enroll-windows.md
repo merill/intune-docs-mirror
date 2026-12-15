@@ -1,46 +1,37 @@
 ---
-layout: Conceptual
 title: Enroll Windows devices in Intune - Microsoft Intune | Microsoft Learn
+description: Set up your Windows device in Intune Company Portal to get remote access to work or school.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/user-help/enrollment/enroll-windows
+platformId: 5c65c665-8bd9-42e0-7288-613112a8677c
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: maholdaa
 ms.author: maholdaa
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.subservice: end-user
 ms.topic: end-user-help
-description: Set up your Windows device in Intune Company Portal to get remote access to work or school.
-ms.date: 2025-10-14T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-10-14T00:00:00Z
 document_id: d0befe65-64a5-0740-943c-94659227aa43
 document_version_independent_id: dc8d4d82-5503-1e60-11c3-a6dce251a771
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/user-help/enrollment/enroll-windows.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: user-help/enrollment/enroll-windows
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/user-help/enrollment/enroll-windows.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: 5c65c665-8bd9-42e0-7288-613112a8677c
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/user-help/enrollment/enroll-windows.md
 ---
 
-# Enroll Windows devices in Intune - Microsoft Intune | Microsoft Learn
+# Enroll Windows devices in Intune - Microsoft Intune
 
 **Applies to**
 

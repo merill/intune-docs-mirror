@@ -1,49 +1,42 @@
 ---
-layout: Conceptual
 title: Android settings catalog in Microsoft Intune - Microsoft Intune | Microsoft Learn
+description: Review Android settings available in the Microsoft Intune settings catalog, including supported enrollment types, values, defaults, and requirements.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/device-configuration/settings-catalog/ref-android-settings
+platformId: 8459ee4e-73aa-2adb-3039-a5df5f7e5033
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
-ms.collection:
-- M365-identity-device-management
+ms.collection: M365-identity-device-management
 ms.subservice: configuration
-description: Review Android settings available in the Microsoft Intune settings catalog, including supported enrollment types, values, defaults, and requirements.
-ms.date: 2026-11-12T00:00:00.0000000Z
+ms.date: 2026-11-12T00:00:00Z
 ms.topic: reference
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1032
+params: "[object Object]"
 ms.reviewer: cchristenson
-locale: en-us
 document_id: 91b0371f-b57d-a7e0-9ad5-bd34bef62821
 document_version_independent_id: 91b0371f-b57d-a7e0-9ad5-bd34bef62821
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/device-configuration/settings-catalog/ref-android-settings.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: device-configuration/settings-catalog/ref-android-settings
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/device-configuration/settings-catalog/ref-android-settings.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: 8459ee4e-73aa-2adb-3039-a5df5f7e5033
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/device-configuration/settings-catalog/ref-android-settings.md
 ---
 
-# Android settings catalog in Microsoft Intune - Microsoft Intune | Microsoft Learn
+# Android settings catalog in Microsoft Intune - Microsoft Intune
 
 This article lists and describes the Android Enterprise and AOSP settings you can configure in a settings catalog policy in Microsoft Intune. When you create the settings catalog profile, use the settings described in this article as a reference.
 

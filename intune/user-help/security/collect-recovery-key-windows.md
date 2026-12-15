@@ -1,42 +1,37 @@
 ---
-layout: Conceptual
 title: Get BitLocker recovery key for enrolled device - Microsoft Intune | Microsoft Learn
+description: Get a BitLocker recovery key for your work or school device from the Company portal website or apps.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/user-help/security/collect-recovery-key-windows
+platformId: a67bd0a8-ced0-6862-d6f2-c4c4003ce02f
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: aanavath
 ms.author: aanavath
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.subservice: end-user
 ms.topic: end-user-help
-description: Get a BitLocker recovery key for your work or school device from the Company portal website or apps.
-ms.date: 2026-11-18T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-11-18T00:00:00Z
 document_id: 5a2e3468-b8c3-d997-0513-5278e10d1f46
 document_version_independent_id: 5a2e3468-b8c3-d997-0513-5278e10d1f46
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/user-help/security/collect-recovery-key-windows.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: user-help/security/collect-recovery-key-windows
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/user-help/security/collect-recovery-key-windows.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: a67bd0a8-ced0-6862-d6f2-c4c4003ce02f
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/user-help/security/collect-recovery-key-windows.md
 ---
 
-# Get BitLocker recovery key for enrolled device - Microsoft Intune | Microsoft Learn
+# Get BitLocker recovery key for enrolled device - Microsoft Intune
 
 Access the BitLocker recovery key for a work or school device on the Intune Company Portal website or in the Intune Company Portal app. If you forget the sign-in password and get locked out of an Intune-enrolled PC, you can unlock it with a stored recovery key. This article describes how to retrieve the key from Company Portal.
 

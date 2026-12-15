@@ -1,46 +1,38 @@
 ---
-layout: Conceptual
 title: Deployment Guide to Manage macOS Devices in Microsoft Intune - Microsoft Intune | Microsoft Learn
+description: Deploy and manage macOS devices with Microsoft Intune. Follow recommended steps for enrollment, compliance, endpoint security, and app deployment.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/fundamentals/platform-guide-macos
+platformId: 1b01a23e-d1ca-6083-fc51-864faec8cfe1
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iye-ms
 ms.author: iye
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
-ms.collection:
-- M365-identity-device-management
+ms.collection: M365-identity-device-management
 ms.subservice: fundamentals
-description: Deploy and manage macOS devices with Microsoft Intune. Follow recommended steps for enrollment, compliance, endpoint security, and app deployment.
-ms.date: 2026-11-20T00:00:00.0000000Z
+ms.date: 2026-11-20T00:00:00Z
 ms.topic: install-set-up-deploy
-locale: en-us
 document_id: 7cf9b8e9-2e2b-123e-4531-6b6bf6fcc722
 document_version_independent_id: 7cf9b8e9-2e2b-123e-4531-6b6bf6fcc722
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/fundamentals/platform-guide-macos.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: fundamentals/platform-guide-macos
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/fundamentals/platform-guide-macos.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: 1b01a23e-d1ca-6083-fc51-864faec8cfe1
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/fundamentals/platform-guide-macos.md
 ---
 
-# Deployment Guide to Manage macOS Devices in Microsoft Intune - Microsoft Intune | Microsoft Learn
+# Deployment Guide to Manage macOS Devices in Microsoft Intune - Microsoft Intune
 
 Secure access to work email, data, and apps on macOS devices. This article guides you through macOS-specific tasks to help you enable Intune mobile device management for macOS, configure policies, and deploy apps.
 

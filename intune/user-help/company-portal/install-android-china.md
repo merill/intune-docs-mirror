@@ -1,42 +1,37 @@
 ---
-layout: Conceptual
 title: Install Intune Company Portal app in People's Republic of China - Microsoft Intune | Microsoft Learn
+description: Lists the app stores where you can install Company Portal in the People's Republic of China.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/user-help/company-portal/install-android-china
+platformId: 39bc970c-e2b6-ae69-1397-12d5b47fb529
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: abigail-stein2
 ms.author: abigailstein
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.subservice: end-user
 ms.topic: end-user-help
-description: Lists the app stores where you can install Company Portal in the People's Republic of China.
-ms.date: 2024-07-01T00:00:00.0000000Z
-locale: en-us
+ms.date: 2024-07-01T00:00:00Z
 document_id: 4c4af3e4-a75b-c325-f61b-d893b9d28500
 document_version_independent_id: 4c4af3e4-a75b-c325-f61b-d893b9d28500
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/user-help/company-portal/install-android-china.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: user-help/company-portal/install-android-china
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/user-help/company-portal/install-android-china.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: 39bc970c-e2b6-ae69-1397-12d5b47fb529
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/user-help/company-portal/install-android-china.md
 ---
 
-# Install Intune Company Portal app in People's Republic of China - Microsoft Intune | Microsoft Learn
+# Install Intune Company Portal app in People's Republic of China - Microsoft Intune
 
 Install the Intune Company Portal app to access school or work resources from your Android device. The app is available in the People's Republic of China and can be installed from the following app stores:
 

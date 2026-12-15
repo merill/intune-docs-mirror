@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Microsoft Intune App SDK for Android Developer Integration and Testing Guide - Multi-Identity - Microsoft Intune | Microsoft Learn
+description: Understand Multi-Identity when incorporating Intune mobile app management (MAM) into your Android app.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/developer/app-sdk/android-phase-5
+platformId: ad16e01d-927c-fabf-5fea-f410eaa43dfd
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.collection:
@@ -13,34 +16,26 @@ ms.collection:
 - Android
 ms.reviewer: jamiesil
 ms.subservice: developer
-description: Understand Multi-Identity when incorporating Intune mobile app management (MAM) into your Android app.
-ms.date: 2025-06-12T00:00:00.0000000Z
+ms.date: 2025-06-12T00:00:00Z
 ms.topic: reference
-locale: en-us
 document_id: 4deff103-22de-3895-02da-b99120908b73
 document_version_independent_id: 4deff103-22de-3895-02da-b99120908b73
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/developer/app-sdk/android-phase-5.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: developer/app-sdk/android-phase-5
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/developer/app-sdk/android-phase-5.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: ad16e01d-927c-fabf-5fea-f410eaa43dfd
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/developer/app-sdk/android-phase-5.md
 ---
 
-# Microsoft Intune App SDK for Android Developer Integration and Testing Guide - Multi-Identity - Microsoft Intune | Microsoft Learn
+# Microsoft Intune App SDK for Android Developer Integration and Testing Guide - Multi-Identity - Microsoft Intune
 
 The Microsoft Intune App SDK for Android lets you incorporate Intune app protection policies (also known as MAM policies) into your native Java/Kotlin Android app. An Intune-managed application is one that is integrated with the Intune App SDK. Intune administrators can easily deploy app protection policies to your Intune-managed app when Intune actively manages the app.
 

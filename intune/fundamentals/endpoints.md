@@ -1,45 +1,39 @@
 ---
-layout: Conceptual
 title: Network endpoints for Microsoft Intune - Microsoft Intune | Microsoft Learn
+description: Review endpoints for Intune. This page lists IP addresses and port settings needed for proxy settings in your Intune deployments.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/fundamentals/endpoints
+platformId: 4f9c67f4-21b3-74ab-65b4-b8e344c6077b
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: sdeines-msft
 ms.author: sdeines
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
-ms.collection:
-- M365-identity-device-management
+ms.collection: M365-identity-device-management
 ms.subservice: fundamentals
-description: Review endpoints for Intune. This page lists IP addresses and port settings needed for proxy settings in your Intune deployments.
-ms.date: 2026-08-21T00:00:00.0000000Z
+ms.date: 2026-08-21T00:00:00Z
 ms.topic: reference
 ms.reviewer: acabello
-locale: en-us
 document_id: 7892580a-742b-ca19-0498-687d8a3de67d
 document_version_independent_id: 7892580a-742b-ca19-0498-687d8a3de67d
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/fundamentals/endpoints.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: fundamentals/endpoints
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/fundamentals/endpoints.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: 4f9c67f4-21b3-74ab-65b4-b8e344c6077b
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/fundamentals/endpoints.md
 ---
 
-# Network endpoints for Microsoft Intune - Microsoft Intune | Microsoft Learn
+# Network endpoints for Microsoft Intune - Microsoft Intune
 
 This article lists IP addresses and port settings needed for proxy settings in your Microsoft Intune deployments. A consolidated list is at the end of this page. Consolidated endpoint list
 

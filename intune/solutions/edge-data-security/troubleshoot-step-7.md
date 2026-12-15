@@ -1,47 +1,39 @@
 ---
-layout: Conceptual
 title: Step 7. Troubleshoot Microsoft Edge for Business Data Security - Microsoft Intune | Microsoft Learn
+description: Step 7. Troubleshoot Microsoft Edge for Business corporate data security in Microsoft Intune.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/solutions/edge-data-security/troubleshoot-step-7
+platformId: 3969b419-1fc0-cf7b-8fef-7b4051591a02
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: CharlotteChristenson-MSFT
 ms.author: cchristenson
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
-ms.collection:
-- FocusArea_Apps_AppManagement
+ms.collection: FocusArea_Apps_AppManagement
 ms.subservice: apps
-description: Step 7. Troubleshoot Microsoft Edge for Business corporate data security in Microsoft Intune.
-ms.date: 2026-01-23T00:00:00.0000000Z
+ms.date: 2026-01-23T00:00:00Z
 ms.topic: troubleshooting
-ms.custom: 
-locale: en-us
+ms.custom: ''
 document_id: fc6909cb-17be-cc9e-ea64-2281f4431547
 document_version_independent_id: fc6909cb-17be-cc9e-ea64-2281f4431547
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/solutions/edge-data-security/troubleshoot-step-7.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: solutions/edge-data-security/troubleshoot-step-7
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/solutions/edge-data-security/troubleshoot-step-7.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5287f575-02f0-405f-92b7-800456526b0c
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/06e86142-34c2-4b94-ab9c-9477c21f7152
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: 3969b419-1fc0-cf7b-8fef-7b4051591a02
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/solutions/edge-data-security/troubleshoot-step-7.md
 ---
 
-# Step 7. Troubleshoot Microsoft Edge for Business Data Security - Microsoft Intune | Microsoft Learn
+# Step 7. Troubleshoot Microsoft Edge for Business Data Security - Microsoft Intune
 
 Troubleshooting app protection policies and app configuration policies (ACP) in Microsoft Intune can involve several different checks. This section consolidates the most common issues and resolutions so that you can quickly diagnose problems and restore your secure enterprise browser experience.
 

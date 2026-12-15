@@ -1,45 +1,39 @@
 ---
-layout: Conceptual
 title: Network endpoints for US government deployments - Microsoft Intune | Microsoft Learn
+description: See the list of US government endpoint URLs that Intune needs and requires. Allow the ports, IP addresses, and endpoint URLs in your proxy server configuration.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/fundamentals/endpoints-us-government
+platformId: e6ddd0b4-d162-c138-0c1f-b3aeb19d249c
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
-ms.collection:
-- M365-identity-device-management
+ms.collection: M365-identity-device-management
 ms.subservice: fundamentals
-description: See the list of US government endpoint URLs that Intune needs and requires. Allow the ports, IP addresses, and endpoint URLs in your proxy server configuration.
-ms.date: 2025-12-15T00:00:00.0000000Z
+ms.date: 2025-12-15T00:00:00Z
 ms.topic: reference
 ms.reviewer: srink, davidra
-locale: en-us
 document_id: 3365a730-be2d-c928-aa98-1d0f3e0a4154
 document_version_independent_id: 3365a730-be2d-c928-aa98-1d0f3e0a4154
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/fundamentals/endpoints-us-government.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: fundamentals/endpoints-us-government
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/fundamentals/endpoints-us-government.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: e6ddd0b4-d162-c138-0c1f-b3aeb19d249c
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/fundamentals/endpoints-us-government.md
 ---
 
-# Network endpoints for US government deployments - Microsoft Intune | Microsoft Learn
+# Network endpoints for US government deployments - Microsoft Intune
 
 This article lists the US Government, US Government Community (GCC) High, and Department of Defense (DoD) endpoints needed for proxy settings in your Intune deployments.
 

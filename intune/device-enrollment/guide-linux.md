@@ -1,44 +1,38 @@
 ---
-layout: Conceptual
 title: Linux device enrollment guide for Microsoft Intune - Microsoft Intune | Microsoft Learn
+description: Enroll Linux devices in Intune using the Intune app. Set an overview of the administrator and end user tasks to enroll devices.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/device-enrollment/guide-linux
+platformId: 0eae5012-6bf7-1742-1b08-9ad2d2cc8bf2
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: arnabbiswas
 ms.author: arnab
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
-ms.collection:
-- M365-identity-device-management
+ms.collection: M365-identity-device-management
 ms.subservice: enrollment
-description: Enroll Linux devices in Intune using the Intune app. Set an overview of the administrator and end user tasks to enroll devices.
-ms.date: 2026-03-31T00:00:00.0000000Z
+ms.date: 2026-03-31T00:00:00Z
 ms.topic: article
-locale: en-us
 document_id: 690c7db4-4afc-52c1-3aca-5f8afc42e96a
 document_version_independent_id: 690c7db4-4afc-52c1-3aca-5f8afc42e96a
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/device-enrollment/guide-linux.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: device-enrollment/guide-linux
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/device-enrollment/guide-linux.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: 0eae5012-6bf7-1742-1b08-9ad2d2cc8bf2
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/device-enrollment/guide-linux.md
 ---
 
-# Linux device enrollment guide for Microsoft Intune - Microsoft Intune | Microsoft Learn
+# Linux device enrollment guide for Microsoft Intune - Microsoft Intune
 
 Linux devices can be enrolled in Intune. Once they're enrolled, they receive the policies you create. Users can use the Microsoft Edge browser to access organization resources.
 

@@ -1,45 +1,39 @@
 ---
-layout: Conceptual
 title: Create a user in Intune and assign a license - Microsoft Intune | Microsoft Learn
+description: Learn how to create a user in Microsoft Intune and assign an Intune license to this user.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/fundamentals/tenant-administration/quickstart-create-user
+platformId: dc84751b-bfb2-f4ec-0fbc-957696037c57
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
-ms.collection:
-- M365-identity-device-management
+ms.collection: M365-identity-device-management
 ms.subservice: fundamentals
-description: Learn how to create a user in Microsoft Intune and assign an Intune license to this user.
 services: microsoft-intune
 ms.topic: how-to
-ms.date: 2026-01-20T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-01-20T00:00:00Z
 document_id: a5046119-bb2b-5ac5-09a4-3c200cd569ad
 document_version_independent_id: a5046119-bb2b-5ac5-09a4-3c200cd569ad
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/fundamentals/tenant-administration/quickstart-create-user.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: fundamentals/tenant-administration/quickstart-create-user
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/fundamentals/tenant-administration/quickstart-create-user.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: dc84751b-bfb2-f4ec-0fbc-957696037c57
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/fundamentals/tenant-administration/quickstart-create-user.md
 ---
 
-# Create a user in Intune and assign a license - Microsoft Intune | Microsoft Learn
+# Create a user in Intune and assign a license - Microsoft Intune
 
 In this article, you create a user and then assign the user an Intune license. When you use Intune, each person you want to have access to company data must have their own user account. To manage access control, Intune admins can configure users at any time.
 

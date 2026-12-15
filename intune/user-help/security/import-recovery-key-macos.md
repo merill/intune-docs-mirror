@@ -1,44 +1,37 @@
 ---
-layout: Conceptual
 title: Store a recovery key in Intune through the Company Portal website - Microsoft Intune | Microsoft Learn
+description: Upload and store your device recovery key from the Company Portal website.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/user-help/security/import-recovery-key-macos
+platformId: 2ea88b5b-7d8c-2462-c4fa-cfa9fc69b332
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iye-ms
 ms.author: iye
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.subservice: end-user
 ms.topic: end-user-help
-description: Upload and store your device recovery key from the Company Portal website.
-ms.date: 2024-11-18T00:00:00.0000000Z
-locale: en-us
+ms.date: 2024-11-18T00:00:00Z
 document_id: d800e99f-05e3-b0d0-9aff-7d9b0df6bbc1
 document_version_independent_id: d800e99f-05e3-b0d0-9aff-7d9b0df6bbc1
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/user-help/security/import-recovery-key-macos.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: user-help/security/import-recovery-key-macos
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/user-help/security/import-recovery-key-macos.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: 2ea88b5b-7d8c-2462-c4fa-cfa9fc69b332
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/user-help/security/import-recovery-key-macos.md
 ---
 
-# Store a recovery key in Intune through the Company Portal website - Microsoft Intune | Microsoft Learn
+# Store a recovery key in Intune through the Company Portal website - Microsoft Intune
 
 *Applies to macOS*
 

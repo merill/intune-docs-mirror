@@ -1,39 +1,34 @@
 ---
-layout: Landing
 title: Developer resources - Microsoft Intune | Microsoft Learn
+description: Access Intune APIs, protect apps with the Intune App SDK, and report on device data with the Intune Data Warehouse.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/developer/
+platformId: 69a8572d-da43-8248-e6ff-9889d4a79c1a
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: landing
 summary: Use APIs, SDKs, and the Data Warehouse to extend and integrate with Microsoft Intune programmatically.
+schema: Landing
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.subservice: developer
-description: Access Intune APIs, protect apps with the Intune App SDK, and report on device data with the Intune Data Warehouse.
 ms.topic: landing-page
-ms.date: 2026-05-04T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-05-04T00:00:00Z
 document_id: 480b51b1-ff3d-66f9-99d2-9dfc9f74fa6c
 document_version_independent_id: 480b51b1-ff3d-66f9-99d2-9dfc9f74fa6c
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/developer/index.yml
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: landing
 toc_rel: ../toc.json
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: developer/index
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/developer/index.yml
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: 69a8572d-da43-8248-e6ff-9889d4a79c1a
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/developer/index.yml
 ---
 
 # Developer resources

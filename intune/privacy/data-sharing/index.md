@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Data security and sharing in Intune - Microsoft Intune | Microsoft Learn
+description: Learn how personal data is secured and shared in Intune.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/privacy/data-sharing/
+platformId: 63de067d-7ab0-69ba-57bf-fa799d97fb4d
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.collection:
@@ -13,35 +16,27 @@ ms.collection:
 - privacy
 - essentials-privacy
 - sub-data-privacy
-description: Learn how personal data is secured and shared in Intune.
-ms.date: 2023-12-07T00:00:00.0000000Z
+ms.date: 2023-12-07T00:00:00Z
 ms.topic: overview
 ms.reviewer: angerobe
-locale: en-us
 document_id: be3eabc7-f4ae-5416-1e25-b0c2f00da739
 document_version_independent_id: be3eabc7-f4ae-5416-1e25-b0c2f00da739
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/privacy/data-sharing/index.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: privacy/data-sharing/index
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/privacy/data-sharing/index.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: 63de067d-7ab0-69ba-57bf-fa799d97fb4d
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/privacy/data-sharing/index.md
 ---
 
-# Data security and sharing in Intune - Microsoft Intune | Microsoft Learn
+# Data security and sharing in Intune - Microsoft Intune
 
 ## Data security
 

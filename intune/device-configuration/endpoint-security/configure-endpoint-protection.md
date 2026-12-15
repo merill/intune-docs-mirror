@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Configure Endpoint protection settings in Microsoft Intune - Microsoft Intune | Microsoft Learn
+description: Create Endpoint protection settings when you create a macOS or Windows device profile in Microsoft Intune.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/device-configuration/endpoint-security/configure-endpoint-protection
+platformId: 64ef8446-5d92-ef59-7bd3-6916280d98de
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.collection:
@@ -13,37 +16,27 @@ ms.collection:
 - endpoint-protection
 - sub-secure-endpoints
 ms.subservice: configuration
-description: Create Endpoint protection settings when you create a macOS or Windows device profile in Microsoft Intune.
-ms.date: 2024-09-19T00:00:00.0000000Z
+ms.date: 2024-09-19T00:00:00Z
 ms.topic: how-to
 ms.reviewer: mattcall
-locale: en-us
 document_id: dd23d4af-c246-0db8-131a-4a1300b6d30d
 document_version_independent_id: dd23d4af-c246-0db8-131a-4a1300b6d30d
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/device-configuration/endpoint-security/configure-endpoint-protection.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: device-configuration/endpoint-security/configure-endpoint-protection
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/device-configuration/endpoint-security/configure-endpoint-protection.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: 64ef8446-5d92-ef59-7bd3-6916280d98de
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/device-configuration/endpoint-security/configure-endpoint-protection.md
 ---
 
-# Configure Endpoint protection settings in Microsoft Intune - Microsoft Intune | Microsoft Learn
+# Configure Endpoint protection settings in Microsoft Intune - Microsoft Intune
 
 With Intune, you can use device configuration profiles to manage common Endpoint protection security features on devices, including:
 

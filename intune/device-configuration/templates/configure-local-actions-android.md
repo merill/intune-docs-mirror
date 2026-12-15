@@ -1,46 +1,40 @@
 ---
-layout: Conceptual
 title: Configure local actions for Android devices in Microsoft Intune - Microsoft Intune | Microsoft Learn
+description: Configure local actions in Microsoft Intune to run actions when supported events occur on managed Android devices.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/device-configuration/templates/configure-local-actions-android
+platformId: 4c29a00a-b544-b964-8144-16c560fc0272
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: abigail-stein2
 ms.author: abigailstein
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
-ms.collection:
-- M365-identity-device-management
+ms.collection: M365-identity-device-management
 ms.subservice: configuration
-description: Configure local actions in Microsoft Intune to run actions when supported events occur on managed Android devices.
 ms.topic: how-to
 ai-usage: ai-generated
 ms.custom: msecd-doc-authoring-1030
-ms.date: 2026-10-21T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-10-21T00:00:00Z
 document_id: 19816bc5-5b8b-0b6e-835f-775f5c4b088a
 document_version_independent_id: 19816bc5-5b8b-0b6e-835f-775f5c4b088a
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/device-configuration/templates/configure-local-actions-android.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: device-configuration/templates/configure-local-actions-android
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/device-configuration/templates/configure-local-actions-android.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: 4c29a00a-b544-b964-8144-16c560fc0272
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/device-configuration/templates/configure-local-actions-android.md
 ---
 
-# Configure local actions for Android devices in Microsoft Intune - Microsoft Intune | Microsoft Learn
+# Configure local actions for Android devices in Microsoft Intune - Microsoft Intune
 
 Note
 

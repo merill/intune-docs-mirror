@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Use on-premises services with cloud-native endpoints - Microsoft Intune | Microsoft Learn
+description: For cloud-native endpoints to access on-premises resources, such as file servers, printers, and web servers, use Windows integrated authentication (WIA) and Microsoft Entra Connect.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/solutions/cloud-native-endpoints/on-premises-resources
+platformId: aacd88ca-6170-a205-2b62-b5f4787bf201
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: jasonsandys-microsoft
 ms.author: jasandys
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
-description: For cloud-native endpoints to access on-premises resources, such as file servers, printers, and web servers, use Windows integrated authentication (WIA) and Microsoft Entra Connect.
-ms.date: 2025-02-20T00:00:00.0000000Z
+ms.date: 2025-02-20T00:00:00Z
 ms.topic: how-to
 ms.collection:
 - M365-identity-device-management
 - intune-scenario
-locale: en-us
 document_id: de3f7db1-db33-d285-7899-c4c69e1c5452
 document_version_independent_id: de3f7db1-db33-d285-7899-c4c69e1c5452
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/solutions/cloud-native-endpoints/on-premises-resources.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: solutions/cloud-native-endpoints/on-premises-resources
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/solutions/cloud-native-endpoints/on-premises-resources.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: aacd88ca-6170-a205-2b62-b5f4787bf201
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/solutions/cloud-native-endpoints/on-premises-resources.md
 ---
 
-# Use on-premises services with cloud-native endpoints - Microsoft Intune | Microsoft Learn
+# Use on-premises services with cloud-native endpoints - Microsoft Intune
 
 Cloud-native endpoints can access on-premises resources. This article goes into more detail, and answers some common questions.
 

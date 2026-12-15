@@ -1,42 +1,37 @@
 ---
-layout: Conceptual
 title: Check compliance in Microsoft Intune app for AOSP - Microsoft Intune | Microsoft Learn
+description: Use the Intune app to confirm that the settings on your device meet your organization's requirements.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/user-help/compliance/validate-compliance-aosp
+platformId: 74708b87-3616-00ce-0af6-be447486b4d5
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: ilwu-microsoft
 ms.author: ilwu
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.subservice: end-user
 ms.topic: end-user-help
-description: Use the Intune app to confirm that the settings on your device meet your organization's requirements.
-ms.date: 2024-11-07T00:00:00.0000000Z
-locale: en-us
+ms.date: 2024-11-07T00:00:00Z
 document_id: e5314bde-1191-dc59-10ef-8a3d5d494067
 document_version_independent_id: e5314bde-1191-dc59-10ef-8a3d5d494067
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/user-help/compliance/validate-compliance-aosp.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: user-help/compliance/validate-compliance-aosp
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/user-help/compliance/validate-compliance-aosp.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: 74708b87-3616-00ce-0af6-be447486b4d5
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/user-help/compliance/validate-compliance-aosp.md
 ---
 
-# Check compliance in Microsoft Intune app for AOSP - Microsoft Intune | Microsoft Learn
+# Check compliance in Microsoft Intune app for AOSP - Microsoft Intune
 
 *Applies to Microsoft Intune app for AOSP*
 

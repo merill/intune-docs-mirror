@@ -1,48 +1,38 @@
 ---
-layout: Conceptual
 title: Create a custom role in Intune - Microsoft Intune | Microsoft Learn
+description: Learn how to create a custom role in Microsoft Intune.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/fundamentals/role-based-access-control/create-custom-role
+platformId: 8f4ddd77-d46c-bfb3-e808-a57156869f91
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
-ms.collection:
-- M365-identity-device-management
+ms.collection: M365-identity-device-management
 ms.subservice: fundamentals
-description: Learn how to create a custom role in Microsoft Intune.
-ms.date: 2026-08-21T00:00:00.0000000Z
+ms.date: 2026-08-21T00:00:00Z
 ms.topic: article
-locale: en-us
 document_id: 019cbf54-4dd5-3318-1c3c-5eda4a0ff9c1
 document_version_independent_id: 019cbf54-4dd5-3318-1c3c-5eda4a0ff9c1
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/fundamentals/role-based-access-control/create-custom-role.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: fundamentals/role-based-access-control/create-custom-role
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/fundamentals/role-based-access-control/create-custom-role.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/062d60c9-ee0f-402e-a046-b4e67c3572d6
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://authoring-docs-microsoft.poolparty.biz/devrel/17d3b3f6-a66e-4c69-9774-14a73c38e669
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: 8f4ddd77-d46c-bfb3-e808-a57156869f91
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/fundamentals/role-based-access-control/create-custom-role.md
 ---
 
-# Create a custom role in Intune - Microsoft Intune | Microsoft Learn
+# Create a custom role in Intune - Microsoft Intune
 
 You can create a custom Intune role that includes any permissions required for a specific job function. For example, if an IT department group manages applications, policies, and configuration profiles, you can add all those permissions together in one custom role. After creating a custom role, you can [assign](assign-role) it to any users that need those permissions.
 

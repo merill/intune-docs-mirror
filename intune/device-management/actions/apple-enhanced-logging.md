@@ -1,45 +1,39 @@
 ---
-layout: Conceptual
 title: 'Device Action: Enhanced Log Collection - Microsoft Intune - Microsoft Intune | Microsoft Learn'
+description: Triggering and cancelling enhanced logging on Apple devices
 canonicalUrl: https://learn.microsoft.com/en-us/intune/device-management/actions/apple-enhanced-logging
+platformId: 605fed2a-3256-13c1-f0b3-7842d3e8e8a3
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: beflamm
 ms.author: beflamm
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
-ms.collection:
-- M365-identity-device-management
+ms.collection: M365-identity-device-management
 ms.subservice: remote-actions
-description: Triggering and cancelling enhanced logging on Apple devices
 ms.topic: how-to
-ms.date: 2026-08-20T00:00:00.0000000Z
+ms.date: 2026-08-20T00:00:00Z
 ms.reviewer: beflamm
-locale: en-us
 document_id: 68b2a969-e499-2e8e-926f-a1d46d325eaf
 document_version_independent_id: 68b2a969-e499-2e8e-926f-a1d46d325eaf
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/device-management/actions/apple-enhanced-logging.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: device-management/actions/apple-enhanced-logging
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/device-management/actions/apple-enhanced-logging.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: 605fed2a-3256-13c1-f0b3-7842d3e8e8a3
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/device-management/actions/apple-enhanced-logging.md
 ---
 
-# Device Action: Enhanced Log Collection - Microsoft Intune - Microsoft Intune | Microsoft Learn
+# Device Action: Enhanced Log Collection - Microsoft Intune - Microsoft Intune
 
 Enhanced log collection is a remote device action in Microsoft Intune that lets you trigger a deep diagnostic log capture on a supervised Apple device without physically accessing it or asking the user to manually capture logs. Intune sends the request to the device by using Apple's `Trigger Enhanced Log Collection Command`, the device gathers a detailed log bundle in the background, and the logs are uploaded directly to the corresponding AppleCare case. Intune tracks and reports the status of the collection so you always know whether it's pending, in progress, or complete.
 

@@ -1,42 +1,37 @@
 ---
-layout: Conceptual
 title: Configure logging settings for AOSP - Microsoft Intune | Microsoft Learn
+description: Learn how to adjust app logging levels in the Microsoft Intune app.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/user-help/diagnostics/collect-logs-aosp
+platformId: 7b8bf6d6-df7d-17f5-cf80-8c96af5c190c
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: abigail-stein2
 ms.author: abigailstein
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.subservice: end-user
 ms.topic: end-user-help
-description: Learn how to adjust app logging levels in the Microsoft Intune app.
-ms.date: 2024-10-08T00:00:00.0000000Z
-locale: en-us
+ms.date: 2024-10-08T00:00:00Z
 document_id: de1a9434-42c9-41e6-d635-96102753b754
 document_version_independent_id: de1a9434-42c9-41e6-d635-96102753b754
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/user-help/diagnostics/collect-logs-aosp.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: user-help/diagnostics/collect-logs-aosp
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/user-help/diagnostics/collect-logs-aosp.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: 7b8bf6d6-df7d-17f5-cf80-8c96af5c190c
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/user-help/diagnostics/collect-logs-aosp.md
 ---
 
-# Configure logging settings for AOSP - Microsoft Intune | Microsoft Learn
+# Configure logging settings for AOSP - Microsoft Intune
 
 **Applies to Microsoft Intune app for AOSP**
 

@@ -1,44 +1,37 @@
 ---
-layout: Conceptual
 title: Report problems in Company Portal app for Windows - Microsoft Intune | Microsoft Learn
+description: Share app diagnostics with your support person to diagnose a problem with the Company Portal app for Windows.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/user-help/diagnostics/collect-logs-company-portal-windows
+platformId: d6dd6e98-185f-20e3-e2ea-8972b731af3b
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: madakeva
 ms.author: madakeva
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.subservice: end-user
 ms.topic: end-user-help
-description: Share app diagnostics with your support person to diagnose a problem with the Company Portal app for Windows.
-ms.date: 2025-12-02T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-12-02T00:00:00Z
 document_id: 3b41d899-4acd-19e9-760f-d7a7446d13fc
 document_version_independent_id: 3b41d899-4acd-19e9-760f-d7a7446d13fc
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/user-help/diagnostics/collect-logs-company-portal-windows.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: user-help/diagnostics/collect-logs-company-portal-windows
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/user-help/diagnostics/collect-logs-company-portal-windows.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: d6dd6e98-185f-20e3-e2ea-8972b731af3b
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/user-help/diagnostics/collect-logs-company-portal-windows.md
 ---
 
-# Report problems in Company Portal app for Windows - Microsoft Intune | Microsoft Learn
+# Report problems in Company Portal app for Windows - Microsoft Intune
 
 **Applies to Intune Company Portal for Windows**
 

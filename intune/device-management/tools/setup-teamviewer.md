@@ -1,44 +1,38 @@
 ---
-layout: Conceptual
 title: Use the latest TeamViewer integration in Microsoft Intune - Microsoft Intune | Microsoft Learn
+description: Learn how to use the latest TeamViewer integration in Microsoft Intune to initiate remote assistance sessions for managed devices.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/device-management/tools/setup-teamviewer
+platformId: e6c562a8-cafa-43e9-19a3-da8ebaa47037
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: kara-wang
 ms.author: karawang
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
-ms.collection:
-- M365-identity-device-management
+ms.collection: M365-identity-device-management
 ms.subservice: apps
-description: Learn how to use the latest TeamViewer integration in Microsoft Intune to initiate remote assistance sessions for managed devices.
-ms.date: 2026-04-07T00:00:00.0000000Z
+ms.date: 2026-04-07T00:00:00Z
 ms.topic: how-to
-locale: en-us
 document_id: 78aa8637-4ce6-814b-7750-4499712e0df7
 document_version_independent_id: 78aa8637-4ce6-814b-7750-4499712e0df7
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/device-management/tools/setup-teamviewer.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: device-management/tools/setup-teamviewer
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/device-management/tools/setup-teamviewer.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: e6c562a8-cafa-43e9-19a3-da8ebaa47037
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/device-management/tools/setup-teamviewer.md
 ---
 
-# Use the latest TeamViewer integration in Microsoft Intune - Microsoft Intune | Microsoft Learn
+# Use the latest TeamViewer integration in Microsoft Intune - Microsoft Intune
 
 Important
 

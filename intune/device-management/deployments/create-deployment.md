@@ -1,44 +1,38 @@
 ---
-layout: Conceptual
 title: Create and manage a deployment in Microsoft Intune - Microsoft Intune | Microsoft Learn
+description: Create, pause, resume, and cancel ring-based deployments of Intune apps and policies, and understand deleted-group behavior.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/device-management/deployments/create-deployment
+platformId: b4f17ec7-d159-3c5d-1872-e5b0ec51f653
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: wicale
 ms.author: wicale
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
-ms.collection:
-- M365-identity-device-management
-description: Create, pause, resume, and cancel ring-based deployments of Intune apps and policies, and understand deleted-group behavior.
-ms.date: 2026-08-26T00:00:00.0000000Z
+ms.collection: M365-identity-device-management
+ms.date: 2026-08-26T00:00:00Z
 ms.topic: how-to
 ms.reviewer: wicale
-locale: en-us
 document_id: 6bd131bc-aa48-4a2d-55ea-fc1cdbce001a
 document_version_independent_id: 6bd131bc-aa48-4a2d-55ea-fc1cdbce001a
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/device-management/deployments/create-deployment.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: device-management/deployments/create-deployment
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/device-management/deployments/create-deployment.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: b4f17ec7-d159-3c5d-1872-e5b0ec51f653
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/device-management/deployments/create-deployment.md
 ---
 
-# Create and manage a deployment in Microsoft Intune - Microsoft Intune | Microsoft Learn
+# Create and manage a deployment in Microsoft Intune - Microsoft Intune
 
 Note
 

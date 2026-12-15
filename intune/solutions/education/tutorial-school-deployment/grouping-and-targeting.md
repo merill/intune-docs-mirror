@@ -1,47 +1,38 @@
 ---
-layout: Conceptual
 title: Plan Education device grouping and targeting - Microsoft Intune | Microsoft Learn
+description: Plan how you'll group devices and users and target policies and applications.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/solutions/education/tutorial-school-deployment/grouping-and-targeting
+platformId: 06c254d1-2372-b71d-8e47-69628e572497
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: nicolezhao-msftdocs
 ms.author: nicolezhao
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.subservice: education
-description: Plan how you'll group devices and users and target policies and applications.
-ms.date: 2026-05-19T00:00:00.0000000Z
+ms.date: 2026-05-19T00:00:00Z
 ms.topic: tutorial
 zone_pivot_groups: platforms-windows-ios
-locale: en-us
 document_id: 072e07bd-5f50-b6d3-ed8e-1e70918ff339
 document_version_independent_id: 072e07bd-5f50-b6d3-ed8e-1e70918ff339
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/solutions/education/tutorial-school-deployment/grouping-and-targeting.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: solutions/education/tutorial-school-deployment/grouping-and-targeting
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/solutions/education/tutorial-school-deployment/grouping-and-targeting.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68cb9039-df60-49b0-8ef8-89ad96497f63
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4b132a0c-342a-42eb-91ff-8159e1ed413d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/725b6df3-93e8-472d-834e-e7e0d2953d35
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f2b71146-ce8e-46a8-9965-8aa8b3aa8235
-platformId: 06c254d1-2372-b71d-8e47-69628e572497
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/solutions/education/tutorial-school-deployment/grouping-and-targeting.md
 ---
 
-# Plan Education device grouping and targeting - Microsoft Intune | Microsoft Learn
+# Plan Education device grouping and targeting - Microsoft Intune
 
 ![](../../../media/icons/16/check.svg) Organize devices and users
 

@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Tenant attach - Create and deploy Antivirus policies from the admin center - Configuration Manager | Microsoft Learn
+description: Create and deploy Antivirus policies from the Microsoft Intune admin center and for Configuration Manager collections.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/tenant-attach/deploy-antivirus-policy
+platformId: 0c0ac548-6ed9-4bd1-7691-050b658c9d54
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -15,40 +18,28 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: Create and deploy Antivirus policies from the Microsoft Intune admin center and for Configuration Manager collections.
-ms.date: 2023-03-28T00:00:00.0000000Z
+ms.date: 2023-03-28T00:00:00Z
 ms.topic: install-set-up-deploy
 ms.subservice: core-infra
 ms.collection: tier3
 ms.custom: sfi-image-nochange
-locale: en-us
 document_id: f910bbc4-4987-7f08-f57e-7e9b4ac323fd
 document_version_independent_id: 31c34fdc-55b1-6286-944b-2030f8f84398
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/tenant-attach/deploy-antivirus-policy.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/tenant-attach/deploy-antivirus-policy
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/tenant-attach/deploy-antivirus-policy.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4c50f262-d533-4ba4-9d4a-08899ec3a3d1
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68e4b2d8-b70c-4019-b49a-d1f8881e2aea
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a8c83be-f1de-4e90-bde0-bd097999a60c
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/67b2ba1a-6f74-4044-a48a-f0f8ad076b8f
-platformId: 0c0ac548-6ed9-4bd1-7691-050b658c9d54
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/tenant-attach/deploy-antivirus-policy.md
 ---
 
-# Tenant attach - Create and deploy Antivirus policies from the admin center - Configuration Manager | Microsoft Learn
+# Tenant attach - Create and deploy Antivirus policies from the admin center - Configuration Manager
 
 *Applies to: Configuration Manager (current branch)*
 

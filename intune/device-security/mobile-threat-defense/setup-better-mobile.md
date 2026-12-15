@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Set up Better Mobile integration with Intune - Microsoft Intune | Microsoft Learn
+description: Integrate the third-party mobile threat defense solution of Better Mobile with Microsoft Intune.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/device-security/mobile-threat-defense/setup-better-mobile
+platformId: fc464974-6a2d-dbb6-1eb3-925ba182f6c6
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: ilwu-microsoft
 ms.author: ilwu
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.collection:
@@ -13,34 +16,26 @@ ms.collection:
 - sub-mtd-apps
 ms.reviewer: ilwu
 ms.subservice: protect
-description: Integrate the third-party mobile threat defense solution of Better Mobile with Microsoft Intune.
-ms.date: 2024-07-19T00:00:00.0000000Z
+ms.date: 2024-07-19T00:00:00Z
 ms.topic: how-to
-locale: en-us
 document_id: 018ea7c8-012a-cfd6-9de4-e12a7302284c
 document_version_independent_id: 018ea7c8-012a-cfd6-9de4-e12a7302284c
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/device-security/mobile-threat-defense/setup-better-mobile.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: device-security/mobile-threat-defense/setup-better-mobile
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/device-security/mobile-threat-defense/setup-better-mobile.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: fc464974-6a2d-dbb6-1eb3-925ba182f6c6
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/device-security/mobile-threat-defense/setup-better-mobile.md
 ---
 
-# Set up Better Mobile integration with Intune - Microsoft Intune | Microsoft Learn
+# Set up Better Mobile integration with Intune - Microsoft Intune
 
 Complete the following steps to integrate the Better Mobile Threat Defense solution with Intune.
 

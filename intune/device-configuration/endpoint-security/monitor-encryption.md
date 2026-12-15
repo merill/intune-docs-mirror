@@ -1,48 +1,41 @@
 ---
-layout: Conceptual
 title: View report details for encryption status of devices managed with Microsoft Intune - Microsoft Intune | Microsoft Learn
+description: Use the Microsoft Intune admin center to view reports for device encryption status across macOS FileVault and Windows BitLocker encrypted devices that you manage with Microsoft Intune.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/device-configuration/endpoint-security/monitor-encryption
+platformId: 3ac6d6fa-fff6-994e-c83f-44c7b65717b0
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: aanavath
 ms.author: aanavath
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.collection:
 - M365-identity-device-management
 - sub-secure-endpoints
 ms.subservice: configuration
-description: Use the Microsoft Intune admin center to view reports for device encryption status across macOS FileVault and Windows BitLocker encrypted devices that you manage with Microsoft Intune.
-ms.date: 2024-10-14T00:00:00.0000000Z
+ms.date: 2024-10-14T00:00:00Z
 ms.topic: how-to
 ms.reviewer: aanavath
-locale: en-us
 document_id: 0b646a43-fea7-f2e4-e8fc-65d8c92dc158
 document_version_independent_id: 0b646a43-fea7-f2e4-e8fc-65d8c92dc158
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/device-configuration/endpoint-security/monitor-encryption.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: device-configuration/endpoint-security/monitor-encryption
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/device-configuration/endpoint-security/monitor-encryption.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: 3ac6d6fa-fff6-994e-c83f-44c7b65717b0
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/device-configuration/endpoint-security/monitor-encryption.md
 ---
 
-# View report details for encryption status of devices managed with Microsoft Intune - Microsoft Intune | Microsoft Learn
+# View report details for encryption status of devices managed with Microsoft Intune - Microsoft Intune
 
 The Microsoft Intune encryption report is a centralized location to view details about a device's encryption status and find options to manage device recovery keys. The recovery key options that are available depend on the type of device you're viewing.
 

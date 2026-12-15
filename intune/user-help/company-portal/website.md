@@ -1,44 +1,37 @@
 ---
-layout: Conceptual
 title: Using the Intune Company Portal Website - Microsoft Intune | Microsoft Learn
+description: Describes the Company Portal website and the actions you can take on your enrolled personal devices.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/user-help/company-portal/website
+platformId: b2c68910-4499-272e-fa00-7d508956061f
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: rishitasarin
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.subservice: end-user
 ms.topic: end-user-help
-description: Describes the Company Portal website and the actions you can take on your enrolled personal devices.
-ms.date: 2026-11-05T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-11-05T00:00:00Z
 document_id: bbd56a12-74cb-f8a7-47aa-90950a71cb63
 document_version_independent_id: bbd56a12-74cb-f8a7-47aa-90950a71cb63
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/user-help/company-portal/website.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: user-help/company-portal/website
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/user-help/company-portal/website.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: b2c68910-4499-272e-fa00-7d508956061f
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/user-help/company-portal/website.md
 ---
 
-# Using the Intune Company Portal Website - Microsoft Intune | Microsoft Learn
+# Using the Intune Company Portal Website - Microsoft Intune
 
 Use the Intune Company Portal website to remotely manage your work apps and enrolled personal devices. To access the Company Portal website, see [https://portal.manage.microsoft.com/](https://go.microsoft.com/fwlink/?linkid=2010980) on any device and sign in with your work or school account. The device doesn't have to be enrolled.
 

@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Use Intune to remediate vulnerabilities found by Microsoft Defender for Endpoint - Microsoft Intune | Microsoft Learn
+description: Integrate Microsoft Defender Vulnerability Management with Intune to create security tasks, track remediation, and reduce vulnerability exposure across managed devices.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/device-security/microsoft-defender/remediate-vulnerabilities
+platformId: bb80a178-65e8-f1c0-5acc-5cb44eae2882
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.collection:
@@ -13,38 +16,26 @@ ms.collection:
 - sub-secure-endpoints
 ms.reviewer: laarrizz
 ms.subservice: protect
-description: Integrate Microsoft Defender Vulnerability Management with Intune to create security tasks, track remediation, and reduce vulnerability exposure across managed devices.
-ms.date: 2026-04-08T00:00:00.0000000Z
+ms.date: 2026-04-08T00:00:00Z
 ms.topic: how-to
-locale: en-us
 document_id: 1a36b687-9606-f75e-723c-4802ad1e255a
 document_version_independent_id: 1a36b687-9606-f75e-723c-4802ad1e255a
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/device-security/microsoft-defender/remediate-vulnerabilities.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: device-security/microsoft-defender/remediate-vulnerabilities
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/device-security/microsoft-defender/remediate-vulnerabilities.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-platformId: bb80a178-65e8-f1c0-5acc-5cb44eae2882
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/device-security/microsoft-defender/remediate-vulnerabilities.md
 ---
 
-# Use Intune to remediate vulnerabilities found by Microsoft Defender for Endpoint - Microsoft Intune | Microsoft Learn
+# Use Intune to remediate vulnerabilities found by Microsoft Defender for Endpoint - Microsoft Intune
 
 When you [integrate Microsoft Defender for Endpoint with Microsoft Intune](configure-integration#connect-defender-for-endpoint-to-intune), you can use Microsoft Defender Vulnerability Management through Intune security tasks. These tasks help Intune admins understand and address current vulnerabilities based on guidance from Defender for Endpoint. This integration enhances the discovery and prioritization of vulnerabilities, improving remediation response times across your environment.
 

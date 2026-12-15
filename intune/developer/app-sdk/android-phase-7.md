@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Microsoft Intune App SDK for Android Developer Integration and Testing Guide - App Participation Features - Microsoft Intune | Microsoft Learn
+description: Understand App participation features when incorporating Intune mobile app management (MAM) into your Android app.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/developer/app-sdk/android-phase-7
+platformId: 6a4b59dc-43bb-e8bb-2517-5206ba04cf1b
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.collection:
@@ -13,38 +16,26 @@ ms.collection:
 - Android
 ms.reviewer: jamiesil
 ms.subservice: developer
-description: Understand App participation features when incorporating Intune mobile app management (MAM) into your Android app.
-ms.date: 2026-03-27T00:00:00.0000000Z
+ms.date: 2026-03-27T00:00:00Z
 ms.topic: reference
-locale: en-us
 document_id: bcebf180-36c2-423d-77cb-4c8fa79e1eb2
 document_version_independent_id: bcebf180-36c2-423d-77cb-4c8fa79e1eb2
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/developer/app-sdk/android-phase-7.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: developer/app-sdk/android-phase-7
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/developer/app-sdk/android-phase-7.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/aebdc4a3-c54b-4eea-94e3-663d5e166f57
-- https://authoring-docs-microsoft.poolparty.biz/devrel/486161dc-fa28-4625-9b1c-1a21d690bc8d
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1baec8e6-ab38-4b56-bb59-f6282d94f311
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5dd28c86-729c-4723-ab5a-57e26fcec2a8
-platformId: 6a4b59dc-43bb-e8bb-2517-5206ba04cf1b
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/developer/app-sdk/android-phase-7.md
 ---
 
-# Microsoft Intune App SDK for Android Developer Integration and Testing Guide - App Participation Features - Microsoft Intune | Microsoft Learn
+# Microsoft Intune App SDK for Android Developer Integration and Testing Guide - App Participation Features - Microsoft Intune
 
 The Microsoft Intune App SDK for Android lets you incorporate Intune app protection policies (also known as MAM policies) into your native Java/Kotlin Android app. An Intune-managed application integrates with the Intune App SDK. Intune administrators can easily deploy app protection policies to your Intune-managed app when Intune actively manages the app.
 

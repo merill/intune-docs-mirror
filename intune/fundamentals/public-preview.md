@@ -1,44 +1,38 @@
 ---
-layout: Conceptual
 title: Public preview overview in Microsoft Intune - Microsoft Intune | Microsoft Learn
+description: Learn about public preview features in Microsoft Intune, and see an example. See a list of limitations, restrictions, and more in the Microsoft Intune admin center.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/fundamentals/public-preview
+platformId: 1f14aee6-67fe-5bcd-c7a7-0777b1faaa60
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
-ms.collection:
-- M365-identity-device-management
+ms.collection: M365-identity-device-management
 ms.subservice: fundamentals
-description: Learn about public preview features in Microsoft Intune, and see an example. See a list of limitations, restrictions, and more in the Microsoft Intune admin center.
-ms.date: 2025-02-20T00:00:00.0000000Z
+ms.date: 2025-02-20T00:00:00Z
 ms.topic: concept-article
-locale: en-us
 document_id: 9c92bc2a-201e-ecf0-e654-c17e21ad74df
 document_version_independent_id: 9c92bc2a-201e-ecf0-e654-c17e21ad74df
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/fundamentals/public-preview.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: fundamentals/public-preview
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/fundamentals/public-preview.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: 1f14aee6-67fe-5bcd-c7a7-0777b1faaa60
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/fundamentals/public-preview.md
 ---
 
-# Public preview overview in Microsoft Intune - Microsoft Intune | Microsoft Learn
+# Public preview overview in Microsoft Intune - Microsoft Intune
 
 Microsoft Intune releases features in **public preview**. These features are being actively developed, and might not be complete. They're made available on a "Preview" basis. You can test and use these features in production environments and scenarios, and provide feedback.
 

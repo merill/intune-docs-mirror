@@ -1,50 +1,40 @@
 ---
-layout: Conceptual
 title: Step 2. Create App Protection Policies for Microsoft Edge for Business - Microsoft Intune | Microsoft Learn
+description: Step 2. Create app protection policies for Microsoft Edge for Business across Windows, Android, and iOS platforms.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/solutions/edge-data-security/protection-policies-step-2
+platformId: d65179ad-d808-065e-c727-fb66c6e9e57d
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: CharlotteChristenson-MSFT
 ms.author: cchristenson
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
-ms.collection:
-- FocusArea_Apps_AppManagement
+ms.collection: FocusArea_Apps_AppManagement
 ms.subservice: apps
-description: Step 2. Create app protection policies for Microsoft Edge for Business across Windows, Android, and iOS platforms.
-ms.date: 2026-04-23T00:00:00.0000000Z
+ms.date: 2026-04-23T00:00:00Z
 ms.topic: how-to
-ms.custom: 
+ms.custom: ''
 zone_pivot_groups: app-protection-platforms
-locale: en-us
 document_id: 2e7cc8ac-17ea-9f07-1dea-13ba8f3874d8
 document_version_independent_id: 2e7cc8ac-17ea-9f07-1dea-13ba8f3874d8
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/solutions/edge-data-security/protection-policies-step-2.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: solutions/edge-data-security/protection-policies-step-2
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/solutions/edge-data-security/protection-policies-step-2.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5287f575-02f0-405f-92b7-800456526b0c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://authoring-docs-microsoft.poolparty.biz/devrel/06e86142-34c2-4b94-ab9c-9477c21f7152
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: d65179ad-d808-065e-c727-fb66c6e9e57d
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/solutions/edge-data-security/protection-policies-step-2.md
 ---
 
-# Step 2. Create App Protection Policies for Microsoft Edge for Business - Microsoft Intune | Microsoft Learn
+# Step 2. Create App Protection Policies for Microsoft Edge for Business - Microsoft Intune
 
 This guide organizes app protection policy creation by platform to help you implement the appropriate security level for each device type. The following sections provide detailed configuration steps for Windows, Android, and iOS/iPadOS platforms.
 

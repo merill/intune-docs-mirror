@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Troubleshoot scripts for devices uploaded to the admin center - Configuration Manager | Microsoft Learn
+description: Troubleshooting scripts for Intune tenant attach
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/tenant-attach/troubleshoot-scripts
+platformId: 7b9eb727-9d59-804a-7575-ba25669048e4
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -15,39 +18,27 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: Troubleshooting scripts for Intune tenant attach
-ms.date: 2022-07-11T00:00:00.0000000Z
+ms.date: 2022-07-11T00:00:00Z
 ms.topic: troubleshooting
 ms.subservice: core-infra
 ms.collection: tier3
-locale: en-us
 document_id: 0e8a4b10-f7b8-595b-5d7e-99b940bfb50e
 document_version_independent_id: c505628b-50ac-469f-5913-8fb39e406f52
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/tenant-attach/troubleshoot-scripts.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/tenant-attach/troubleshoot-scripts
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/tenant-attach/troubleshoot-scripts.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4c50f262-d533-4ba4-9d4a-08899ec3a3d1
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a8c83be-f1de-4e90-bde0-bd097999a60c
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-platformId: 7b9eb727-9d59-804a-7575-ba25669048e4
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/tenant-attach/troubleshoot-scripts.md
 ---
 
-# Troubleshoot scripts for devices uploaded to the admin center - Configuration Manager | Microsoft Learn
+# Troubleshoot scripts for devices uploaded to the admin center - Configuration Manager
 
 *Applies to: Configuration Manager (current branch)*
 

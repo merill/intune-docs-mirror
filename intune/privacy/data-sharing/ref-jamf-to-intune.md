@@ -1,46 +1,41 @@
 ---
-layout: Conceptual
 title: Data JAMF Pro sends to Intune - Microsoft Intune | Microsoft Learn
+description: Review the list of data that Jamf Pro sends to Microsoft Intune when you integrate Jamf Pro to manage Macs with Intune.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/privacy/data-sharing/ref-jamf-to-intune
+platformId: 36978d2a-164d-4e30-fd35-871e7d40a8bd
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.collection:
 - M365-identity-device-management
 - privacy
 - sub-data-privacy
-description: Review the list of data that Jamf Pro sends to Microsoft Intune when you integrate Jamf Pro to manage Macs with Intune.
-ms.date: 2023-12-07T00:00:00.0000000Z
+ms.date: 2023-12-07T00:00:00Z
 ms.topic: reference
 ms.reviewer: elocholi
-locale: en-us
 document_id: 2ff718c1-2b4d-5fdc-dc24-b09e765d8187
 document_version_independent_id: 2ff718c1-2b4d-5fdc-dc24-b09e765d8187
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/privacy/data-sharing/ref-jamf-to-intune.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: privacy/data-sharing/ref-jamf-to-intune
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/privacy/data-sharing/ref-jamf-to-intune.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: 36978d2a-164d-4e30-fd35-871e7d40a8bd
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/privacy/data-sharing/ref-jamf-to-intune.md
 ---
 
-# Data JAMF Pro sends to Intune - Microsoft Intune | Microsoft Learn
+# Data JAMF Pro sends to Intune - Microsoft Intune
 
 When you use [Jamf Pro](https://www.jamf.com) to manage your end-users Macs with Intune, Jamf Pro captures inventory information about managed macOS devices.
 

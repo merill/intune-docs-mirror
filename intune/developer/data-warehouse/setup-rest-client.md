@@ -1,49 +1,39 @@
 ---
-layout: Conceptual
 title: Get Data From the Data Warehouse API With a REST Client - Microsoft Intune | Microsoft Learn
+description: This topic describes how to retrieve data from the Microsoft Intune Data Warehouse using a RESTful API.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/developer/data-warehouse/setup-rest-client
+platformId: 3c99a64a-8992-8ea3-6d50-ba877047e60d
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
-ms.collection:
-- M365-identity-device-management
+ms.collection: M365-identity-device-management
 ms.reviewer: jamiesil
 ms.subservice: developer
-description: This topic describes how to retrieve data from the Microsoft Intune Data Warehouse using a RESTful API.
-ms.date: 2024-04-23T00:00:00.0000000Z
+ms.date: 2024-04-23T00:00:00Z
 ms.topic: reference
-locale: en-us
 document_id: 4b6a9495-a697-e292-3156-b6bc27a543c1
 document_version_independent_id: 4b6a9495-a697-e292-3156-b6bc27a543c1
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/developer/data-warehouse/setup-rest-client.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: developer/data-warehouse/setup-rest-client
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/developer/data-warehouse/setup-rest-client.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-platformId: 3c99a64a-8992-8ea3-6d50-ba877047e60d
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/developer/data-warehouse/setup-rest-client.md
 ---
 
-# Get Data From the Data Warehouse API With a REST Client - Microsoft Intune | Microsoft Learn
+# Get Data From the Data Warehouse API With a REST Client - Microsoft Intune
 
 You can access the Intune Data Warehouse data model through RESTful endpoints. To gain access to your data, your client must authorize with Microsoft Entra ID using OAuth 2.0. To enable access, first set up a native app in Azure and grant permissions to the Microsoft Intune API. Your local client gets authorization, and then the client can communicate with the Data Warehouse endpoints through the native app.
 

@@ -1,45 +1,38 @@
 ---
-layout: Conceptual
 title: Using Windows Virtual Machines with Microsoft Intune - Microsoft Intune | Microsoft Learn
+description: This article describes the general guidelines for using Windows virtual machines with Microsoft Intune.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/solutions/windows-virtual-machines
+platformId: 25b332b2-2d2d-ca6b-0f86-207b08306b3f
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
-description: This article describes the general guidelines for using Windows virtual machines with Microsoft Intune.
-ms.date: 2026-11-19T00:00:00.0000000Z
+ms.date: 2026-11-19T00:00:00Z
 ms.topic: article
 ms.reviewer: priyar
 ms.collection: M365-identity-device-management
-locale: en-us
 document_id: 5fce6601-3a0f-eb01-fec0-49331605a6af
 document_version_independent_id: 5fce6601-3a0f-eb01-fec0-49331605a6af
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/solutions/windows-virtual-machines.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: solutions/windows-virtual-machines
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/solutions/windows-virtual-machines.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2ed91286-6cf7-4b83-810d-75d0ee3b09dd
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://authoring-docs-microsoft.poolparty.biz/devrel/6735bd7e-4f7b-457d-b58c-29e6f0198677
-platformId: 25b332b2-2d2d-ca6b-0f86-207b08306b3f
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/solutions/windows-virtual-machines.md
 ---
 
-# Using Windows Virtual Machines with Microsoft Intune - Microsoft Intune | Microsoft Learn
+# Using Windows Virtual Machines with Microsoft Intune - Microsoft Intune
 
 Intune supports managing virtual machines (VMs) that run Windows Enterprise with certain limitations. Intune management doesn't depend on or interfere with Azure Virtual Desktop management of the same virtual machine.
 

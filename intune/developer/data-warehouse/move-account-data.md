@@ -1,47 +1,39 @@
 ---
-layout: Conceptual
 title: Move Your Intune Data Warehouse Account Data - Microsoft Intune | Microsoft Learn
+description: Understand how to back up your Intune Data Warehouse data when moving your account.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/developer/data-warehouse/move-account-data
+platformId: d7a0080c-2873-b902-3ccc-5aecc6f423a5
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
-ms.collection:
-- M365-identity-device-management
+ms.collection: M365-identity-device-management
 ms.reviewer: jamiesil
 ms.subservice: developer
-description: Understand how to back up your Intune Data Warehouse data when moving your account.
-ms.date: 2025-06-09T00:00:00.0000000Z
+ms.date: 2025-06-09T00:00:00Z
 ms.topic: reference
-locale: en-us
 document_id: 2547d94d-a3af-8c1c-6dc9-5c35d428d357
 document_version_independent_id: 2547d94d-a3af-8c1c-6dc9-5c35d428d357
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/developer/data-warehouse/move-account-data.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: developer/data-warehouse/move-account-data
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/developer/data-warehouse/move-account-data.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68e4b2d8-b70c-4019-b49a-d1f8881e2aea
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/67b2ba1a-6f74-4044-a48a-f0f8ad076b8f
-platformId: d7a0080c-2873-b902-3ccc-5aecc6f423a5
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/developer/data-warehouse/move-account-data.md
 ---
 
-# Move Your Intune Data Warehouse Account Data - Microsoft Intune | Microsoft Learn
+# Move Your Intune Data Warehouse Account Data - Microsoft Intune
 
 By requesting an account move, you're requesting that your data center is changed to another location. After the move, your Data Warehouse will reset and begin recording data at the new location based on the specified day your move begins. To back up your previous Data Warehouse data, complete the following steps **prior** to your account move. Most Data Warehouse tables retain data for 30 days, so any data gap in these tables will no longer be available 30 days after your account move. To learn more about the retention periods for specific tables, see [Data Warehouse data model](ref-data-model).
 

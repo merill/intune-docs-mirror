@@ -1,50 +1,41 @@
 ---
-layout: Conceptual
 title: FAQ for Microsoft Copilot in Intune - Microsoft Intune | Microsoft Learn
+description: Get answers to common questions when using Copilot in Microsoft Intune, including accessing Copilot, licensing, and more.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/copilot/faq
+platformId: 9f8e8522-4bf0-05c4-2bf4-78802dcf9ab8
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.update-cycle: 180-days
-description: Get answers to common questions when using Copilot in Microsoft Intune, including accessing Copilot, licensing, and more.
-ms.date: 2026-05-26T00:00:00.0000000Z
+ms.date: 2026-05-26T00:00:00Z
 ms.topic: how-to
 ms.reviewer: ankurgoyal, rashok
 ms.collection:
 - M365-identity-device-management
 - msec-ai-copilot
-locale: en-us
 document_id: 334e06df-f1be-8777-4793-cd649a3874fe
 document_version_independent_id: 334e06df-f1be-8777-4793-cd649a3874fe
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/copilot/faq.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: copilot/faq
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/copilot/faq.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/46e3c7c4-fe77-4a6e-b40a-44c569819fa5
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/03921bea-3752-4ddc-98c2-5aa70db91565
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/d0c6fab8-2d7d-4bb0-bf40-589e08d7c132
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/09911d3e-3eb9-4c8d-ab86-ce80d8d36bbd
-platformId: 9f8e8522-4bf0-05c4-2bf4-78802dcf9ab8
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/copilot/faq.md
 ---
 
-# FAQ for Microsoft Copilot in Intune - Microsoft Intune | Microsoft Learn
+# FAQ for Microsoft Copilot in Intune - Microsoft Intune
 
 This article answers common questions about using Microsoft Copilot in Intune. To learn more about Copilot in Intune and to get started, see [Microsoft Copilot in Intune overview](./).
 

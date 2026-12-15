@@ -1,46 +1,38 @@
 ---
-layout: Conceptual
 title: Apple configuration list for Intune settings catalog - Microsoft Intune | Microsoft Learn
+description: Use the Microsoft Intune settings catalog to add, configure, or restrict features on Apple devices. This article lists and describes the settings you can configure.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/device-configuration/settings-catalog/ref-apple-settings
+platformId: ea2321c3-909b-394f-6380-992182661550
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: beflamm
 ms.author: beflamm
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
-ms.collection:
-- M365-identity-device-management
+ms.collection: M365-identity-device-management
 ms.subservice: configuration
-description: Use the Microsoft Intune settings catalog to add, configure, or restrict features on Apple devices. This article lists and describes the settings you can configure.
 ms.topic: reference
-ms.date: 2024-11-13T00:00:00.0000000Z
-locale: en-us
+ms.date: 2024-11-13T00:00:00Z
 document_id: d7953ef1-5451-944d-b861-3cef4c4529db
 document_version_independent_id: d7953ef1-5451-944d-b861-3cef4c4529db
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/device-configuration/settings-catalog/ref-apple-settings.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: device-configuration/settings-catalog/ref-apple-settings
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/device-configuration/settings-catalog/ref-apple-settings.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/a3955c7b-f5ee-420d-aff5-d7119738f38b
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b31948f4-2f38-404b-ac93-c3c8c5b3ae33
-platformId: ea2321c3-909b-394f-6380-992182661550
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/device-configuration/settings-catalog/ref-apple-settings.md
 ---
 
-# Apple configuration list for Intune settings catalog - Microsoft Intune | Microsoft Learn
+# Apple configuration list for Intune settings catalog - Microsoft Intune
 
 This article lists and describes the Apple configurations you can manage using a settings catalog policy in Microsoft Intune.
 

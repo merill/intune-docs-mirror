@@ -1,50 +1,40 @@
 ---
-layout: Conceptual
 title: Monitor your Endpoint Privilege Management policies for Microsoft Intune - Microsoft Intune | Microsoft Learn
+description: View reports for managed and unmanaged file elevations when you use Endpoint Privilege Management for Microsoft Intune.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/epm/monitor-reports
+platformId: 63ee7017-df94-3bc2-9d8b-621f6fa297a1
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: MikeDano
 ms.author: mikedano
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
-ms.collection:
-- M365-identity-device-management
+ms.collection: M365-identity-device-management
 ms.reviewer: mikedano
 ms.subservice: suite
-description: View reports for managed and unmanaged file elevations when you use Endpoint Privilege Management for Microsoft Intune.
-ms.date: 2026-05-26T00:00:00.0000000Z
+ms.date: 2026-05-26T00:00:00Z
 ms.topic: how-to
 ai-usage: ai-assisted
-locale: en-us
 document_id: a3ddfec8-9cb5-1e4b-644f-5b47e27c47ef
 document_version_independent_id: a3ddfec8-9cb5-1e4b-644f-5b47e27c47ef
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/epm/monitor-reports.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: epm/monitor-reports
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/epm/monitor-reports.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/49ede7b2-2f56-4945-b7e6-22fec420737b
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/103d59ae-20d6-4a29-babb-43fe986b6c52
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
-platformId: 63ee7017-df94-3bc2-9d8b-621f6fa297a1
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/epm/monitor-reports.md
 ---
 
-# Monitor your Endpoint Privilege Management policies for Microsoft Intune - Microsoft Intune | Microsoft Learn
+# Monitor your Endpoint Privilege Management policies for Microsoft Intune - Microsoft Intune
 
 This feature requires a subscription in addition to Microsoft Intune Plan 1 or Plan 2. For licensing options, see [Microsoft Intune plans and pricing](https://aka.ms/MicrosoftIntunePricing) and [Microsoft 365 Security Enterprise Plans](https://www.microsoft.com/security/pricing/enterprise-plans).
 

@@ -1,51 +1,41 @@
 ---
-layout: Conceptual
 title: Use Remote Help to Assist Users Authenticated by your Organization - Microsoft Intune | Microsoft Learn
+description: With the Remote Help app, provide remote assistance to authenticated users who also run the Remote Help app.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/remote-help/
+platformId: 52f30159-ec75-87c3-dbca-7f9c3d2c8eee
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: kara-wang
 ms.author: karawang
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
-ms.collection:
-- M365-identity-device-management
+ms.collection: M365-identity-device-management
 ms.subservice: suite
-description: With the Remote Help app, provide remote assistance to authenticated users who also run the Remote Help app.
-ms.date: 2026-11-11T00:00:00.0000000Z
+ms.date: 2026-11-11T00:00:00Z
 ms.topic: how-to
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1032
 ms.reviewer: karawang
-locale: en-us
 document_id: a6e6fd3a-a10b-9cb7-bc63-6ec1e28ec718
 document_version_independent_id: a6e6fd3a-a10b-9cb7-bc63-6ec1e28ec718
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/remote-help/index.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: remote-help/index
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/remote-help/index.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: 52f30159-ec75-87c3-dbca-7f9c3d2c8eee
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/remote-help/index.md
 ---
 
-# Use Remote Help to Assist Users Authenticated by your Organization - Microsoft Intune | Microsoft Learn
+# Use Remote Help to Assist Users Authenticated by your Organization - Microsoft Intune
 
 Microsoft Intune Remote Help is a cloud-based remote support solution that allows IT support teams to connect securely to an end-user's device for real-time assistance. It enables organizations to provide remote troubleshooting and guidance with enterprise security controls in place. Remote Help distinguishes between helpers (support personnel) and sharers (end users sharing their screen), both of whom must sign in with corporate Entra ID accounts for each session. This requirement means Remote Help only works within your organization's tenant – helpers can't assist users in another tenant or external organization.
 

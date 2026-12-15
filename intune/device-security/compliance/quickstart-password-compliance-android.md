@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Create a Password Compliance Policy for Android Enterprise - Microsoft Intune | Microsoft Learn
+description: Create a password compliance policy in Microsoft Intune for Android Enterprise devices. Learn to require specific password lengths to meet your organization's security requirements.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/device-security/compliance/quickstart-password-compliance-android
+platformId: c6c1ea09-085d-26f1-a1c8-5615e60e92cb
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: ilwu-microsoft
 ms.author: ilwu
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.collection:
@@ -13,35 +16,27 @@ ms.collection:
 - Android
 - sub-device-compliance
 ms.subservice: protect
-description: Create a password compliance policy in Microsoft Intune for Android Enterprise devices. Learn to require specific password lengths to meet your organization's security requirements.
-ms.date: 2026-01-15T00:00:00.0000000Z
+ms.date: 2026-01-15T00:00:00Z
 ms.topic: article
 ms.reviewer: andreibiswas
-locale: en-us
 document_id: f09efcca-dd5a-fe6b-7802-f1a2b034bef3
 document_version_independent_id: f09efcca-dd5a-fe6b-7802-f1a2b034bef3
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/device-security/compliance/quickstart-password-compliance-android.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: device-security/compliance/quickstart-password-compliance-android
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/device-security/compliance/quickstart-password-compliance-android.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: c6c1ea09-085d-26f1-a1c8-5615e60e92cb
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/device-security/compliance/quickstart-password-compliance-android.md
 ---
 
-# Create a Password Compliance Policy for Android Enterprise - Microsoft Intune | Microsoft Learn
+# Create a Password Compliance Policy for Android Enterprise - Microsoft Intune
 
 In this article, you use Microsoft Intune to create a password compliance policy for Android Enterprise devices. This policy requires your Android users to enter a password of a specific length to be compliant with your organization's security requirements. You can create a password compliance policy for any device platform that Intune supports. This example uses Android Enterprise.
 

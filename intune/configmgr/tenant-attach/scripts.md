@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Tenant attach - Run Scripts from the admin center - Configuration Manager | Microsoft Learn
+description: Run scripts for Configuration Manager devices from the admin center.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/tenant-attach/scripts
+platformId: 5582b41c-6c2d-fd2f-f43f-13d89e4b1431
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -15,40 +18,28 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: Run scripts for Configuration Manager devices from the admin center.
-ms.date: 2022-07-11T00:00:00.0000000Z
+ms.date: 2022-07-11T00:00:00Z
 ms.topic: how-to
 ms.subservice: core-infra
 ms.collection: tier3
 ms.custom: sfi-image-nochange
-locale: en-us
 document_id: 01404d47-4083-b2ef-cfe6-20d6243a0cf2
 document_version_independent_id: 98f48d8a-3f74-b35c-f851-56bef7c41a09
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/tenant-attach/scripts.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/tenant-attach/scripts
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/tenant-attach/scripts.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4c50f262-d533-4ba4-9d4a-08899ec3a3d1
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68e4b2d8-b70c-4019-b49a-d1f8881e2aea
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/5cf46315-b33f-4e99-8224-a1592697eff9
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a8c83be-f1de-4e90-bde0-bd097999a60c
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/67b2ba1a-6f74-4044-a48a-f0f8ad076b8f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/715d24c3-3683-4219-82c5-1e3c813fb7fc
-platformId: 5582b41c-6c2d-fd2f-f43f-13d89e4b1431
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/tenant-attach/scripts.md
 ---
 
-# Tenant attach - Run Scripts from the admin center - Configuration Manager | Microsoft Learn
+# Tenant attach - Run Scripts from the admin center - Configuration Manager
 
 *Applies to: Configuration Manager (current branch)*
 

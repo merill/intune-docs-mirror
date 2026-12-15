@@ -1,46 +1,38 @@
 ---
-layout: Conceptual
 title: eSIM configuration of a download server - Microsoft Intune | Microsoft Learn
+description: Learn about configuration of an eSIM Download Server from Microsoft Intune.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/device-configuration/templates/configure-esim-download-server
+platformId: 82a70e90-1adf-dea4-f4bd-70dd4ba4dbd1
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: MayurJadhav1802
 ms.author: mayurjadhav
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
-ms.collection:
-- M365-identity-device-management
+ms.collection: M365-identity-device-management
 ms.subservice: configuration
-description: Learn about configuration of an eSIM Download Server from Microsoft Intune.
-ms.date: 2024-06-25T00:00:00.0000000Z
+ms.date: 2024-06-25T00:00:00Z
 ms.topic: how-to
-locale: en-us
 document_id: 8219acca-485d-0dc3-dd7e-9fdc9a109687
 document_version_independent_id: 8219acca-485d-0dc3-dd7e-9fdc9a109687
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/device-configuration/templates/configure-esim-download-server.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: device-configuration/templates/configure-esim-download-server
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/device-configuration/templates/configure-esim-download-server.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: 82a70e90-1adf-dea4-f4bd-70dd4ba4dbd1
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/device-configuration/templates/configure-esim-download-server.md
 ---
 
-# eSIM configuration of a download server - Microsoft Intune | Microsoft Learn
+# eSIM configuration of a download server - Microsoft Intune
 
 The identity of a cellular-enabled device, such as a Windows Connected PC, is typically encapsulated in a device called SIM (Subscriber Identity Module), and packaged as a discrete SIM card. Management of SIM cards for many devices can be costly and time-consuming. Therefore, Windows supports eSIM (embedded Subscriber Identity Module) technology as a digital alternative to discrete SIM cards.
 

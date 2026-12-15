@@ -1,48 +1,38 @@
 ---
-layout: Conceptual
 title: Bulk Enrollment for Windows Devices - Microsoft Intune | Microsoft Learn
+description: Windows bulk enrollment lets you join corporate devices to Microsoft Entra ID and Intune at scale. Create a provisioning package and start enrolling.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/device-enrollment/windows/create-bulk-package
+platformId: adde4fd5-06b5-6111-25e2-96c97fe00ce4
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: maholdaa
 ms.author: maholdaa
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
-ms.collection:
-- M365-identity-device-management
+ms.collection: M365-identity-device-management
 ms.subservice: enrollment
-description: Windows bulk enrollment lets you join corporate devices to Microsoft Entra ID and Intune at scale. Create a provisioning package and start enrolling.
-ms.date: 2026-11-05T00:00:00.0000000Z
+ms.date: 2026-11-05T00:00:00Z
 ms.topic: how-to
-locale: en-us
 document_id: 2f7a3d73-6b8d-29dd-6ead-2f658936709a
 document_version_independent_id: 2f7a3d73-6b8d-29dd-6ead-2f658936709a
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/device-enrollment/windows/create-bulk-package.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: device-enrollment/windows/create-bulk-package
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/device-enrollment/windows/create-bulk-package.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: adde4fd5-06b5-6111-25e2-96c97fe00ce4
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/device-enrollment/windows/create-bulk-package.md
 ---
 
-# Bulk Enrollment for Windows Devices - Microsoft Intune | Microsoft Learn
+# Bulk Enrollment for Windows Devices - Microsoft Intune
 
 Join new Windows devices to Microsoft Entra ID and Intune. To bulk enroll devices for your Microsoft Entra tenant, create a provisioning package by using the Windows Configuration Designer (WCD) app. When you apply the provisioning package to corporate-owned devices, you join the devices to your Microsoft Entra tenant and enroll them for Intune management. After you apply the package, the devices are ready for your Microsoft Entra users to sign in.
 

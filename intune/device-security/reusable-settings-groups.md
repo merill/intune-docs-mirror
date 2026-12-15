@@ -1,48 +1,41 @@
 ---
-layout: Conceptual
 title: Use reusable groups of settings policies in Microsoft Intune - Microsoft Intune | Microsoft Learn
+description: Manage groups of settings for Intune profiles as a single object and then add that settings group object to multiple profile instances. Later changes you make to the settings groups  automatically apply to each profile that includes the reusable settings group.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/device-security/reusable-settings-groups
+platformId: b0f2d6a3-1fda-f8c4-d8dc-2a75e04eadf3
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.subservice: protect
-description: Manage groups of settings for Intune profiles as a single object and then add that settings group object to multiple profile instances. Later changes you make to the settings groups  automatically apply to each profile that includes the reusable settings group.
-ms.date: 2024-09-18T00:00:00.0000000Z
+ms.date: 2024-09-18T00:00:00Z
 ms.topic: how-to
 ms.collection:
 - M365-identity-device-management
 - sub-secure-endpoints
 ms.reviewer: laarrizz
-locale: en-us
 document_id: 7c974000-6cb8-8d2c-7645-860320d7eac8
 document_version_independent_id: 7c974000-6cb8-8d2c-7645-860320d7eac8
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/device-security/reusable-settings-groups.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: device-security/reusable-settings-groups
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/device-security/reusable-settings-groups.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: b0f2d6a3-1fda-f8c4-d8dc-2a75e04eadf3
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/device-security/reusable-settings-groups.md
 ---
 
-# Use reusable groups of settings policies in Microsoft Intune - Microsoft Intune | Microsoft Learn
+# Use reusable groups of settings policies in Microsoft Intune - Microsoft Intune
 
 *This feature is in public preview*.
 

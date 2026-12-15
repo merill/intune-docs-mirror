@@ -1,43 +1,34 @@
 ---
-layout: Landing
 title: Device configuration - Microsoft Intune | Microsoft Learn
+description: Configure device settings, SSO, endpoint security, and certificates in Microsoft Intune using the settings catalog and templates.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/device-configuration/
+platformId: 9a577e35-1c5d-0d6e-8f63-390e1e94103f
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: landing
 summary: Configure device settings and features in Microsoft Intune. Use the settings catalog, templates, single sign-on, endpoint security profiles, and certificates to manage your device fleet.
+schema: Landing
 author: MayurJadhav1802
 ms.author: mayurjadhav
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.subservice: configuration
-description: Configure device settings, SSO, endpoint security, and certificates in Microsoft Intune using the settings catalog and templates.
 ms.topic: landing-page
-ms.date: 2026-05-04T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-05-04T00:00:00Z
 document_id: 73345a77-8262-dbd8-d009-257cbd7cc935
 document_version_independent_id: 73345a77-8262-dbd8-d009-257cbd7cc935
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/device-configuration/index.yml
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: landing
 toc_rel: ../toc.json
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: device-configuration/index
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/device-configuration/index.yml
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/a3955c7b-f5ee-420d-aff5-d7119738f38b
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b31948f4-2f38-404b-ac93-c3c8c5b3ae33
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: 9a577e35-1c5d-0d6e-8f63-390e1e94103f
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/device-configuration/index.yml
 ---
 
 # Device configuration

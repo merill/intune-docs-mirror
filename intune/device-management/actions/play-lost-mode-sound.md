@@ -1,46 +1,40 @@
 ---
-layout: Conceptual
 title: 'Device Action: Play Lost Mode Sound - Microsoft Intune | Microsoft Learn'
+description: Learn how to use the Play lost device sound action in Microsoft Intune to trigger an audible alert on a lost, stolen, or misplaced device—helping users locate it quickly and securely.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/device-management/actions/play-lost-mode-sound
+platformId: 15776cde-8626-f805-cda8-63424c2a3a37
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
-ms.collection:
-- M365-identity-device-management
+ms.collection: M365-identity-device-management
 ms.subservice: remote-actions
 zone_pivot_group_filename: device-management/actions/zone-pivot-groups.json
-description: Learn how to use the Play lost device sound action in Microsoft Intune to trigger an audible alert on a lost, stolen, or misplaced device—helping users locate it quickly and securely.
-ms.date: 2025-10-27T00:00:00.0000000Z
+ms.date: 2025-10-27T00:00:00Z
 ms.topic: how-to
 zone_pivot_groups: 22f7442d-9384-49c8-abff-aaa058b30589
-locale: en-us
 document_id: df54e0b3-a2e0-8d60-94e8-225e00da3f78
 document_version_independent_id: df54e0b3-a2e0-8d60-94e8-225e00da3f78
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/device-management/actions/play-lost-mode-sound.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: device-management/actions/play-lost-mode-sound
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/device-management/actions/play-lost-mode-sound.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: 15776cde-8626-f805-cda8-63424c2a3a37
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/device-management/actions/play-lost-mode-sound.md
 ---
 
-# Device Action: Play Lost Mode Sound - Microsoft Intune | Microsoft Learn
+# Device Action: Play Lost Mode Sound - Microsoft Intune
 
 Microsoft Intune provides platform-specific device actions to help locate a lost or misplaced device by triggering an audible alert—even if the device is locked or silenced.
 

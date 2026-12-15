@@ -1,46 +1,40 @@
 ---
-layout: Conceptual
 title: Google Workspace Sign-in with Microsoft Intune - Microsoft Intune | Microsoft Learn
+description: Require Google Workspace authentication on supported corporate-owned and personally owned Android Enterprise devices with Microsoft Intune policies.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/device-configuration/settings-catalog/require-google-workspace-authentication-android
+platformId: c106a6ac-53a1-1e2f-ed5d-224e5240c195
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
-ms.collection:
-- M365-identity-device-management
+ms.collection: M365-identity-device-management
 ms.subservice: configuration
-description: Require Google Workspace authentication on supported corporate-owned and personally owned Android Enterprise devices with Microsoft Intune policies.
 ms.topic: how-to
-ms.date: 2026-11-12T00:00:00.0000000Z
+ms.date: 2026-11-12T00:00:00Z
 ai-usage: ai-generated
 ms.custom: msecd-doc-authoring-1032
-locale: en-us
 document_id: 9ba2d20c-4d2e-d646-ad88-cd38ebd0f0da
 document_version_independent_id: 9ba2d20c-4d2e-d646-ad88-cd38ebd0f0da
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/device-configuration/settings-catalog/require-google-workspace-authentication-android.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: device-configuration/settings-catalog/require-google-workspace-authentication-android
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/device-configuration/settings-catalog/require-google-workspace-authentication-android.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: c106a6ac-53a1-1e2f-ed5d-224e5240c195
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/device-configuration/settings-catalog/require-google-workspace-authentication-android.md
 ---
 
-# Google Workspace Sign-in with Microsoft Intune - Microsoft Intune | Microsoft Learn
+# Google Workspace Sign-in with Microsoft Intune - Microsoft Intune
 
 Use a Microsoft Intune device configuration policy to require users to authenticate with a managed Google Account from your organization's Google Workspace domain. This policy gives users access to the Google apps and services assigned to their organizational account.
 

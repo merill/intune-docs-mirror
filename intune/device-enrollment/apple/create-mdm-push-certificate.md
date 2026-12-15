@@ -1,44 +1,38 @@
 ---
-layout: Conceptual
 title: Get an Apple MDM Push Certificate for Intune - Microsoft Intune | Microsoft Learn
+description: Apple MDM push certificate setup in Intune is required to manage iOS/iPadOS and macOS devices. Learn how to create, upload, and renew a certificate.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/device-enrollment/apple/create-mdm-push-certificate
+platformId: 92385a1f-4b9d-4fb0-638f-c73f26cc1642
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: AnyaNovicheva1
 ms.author: annovich
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
-ms.collection:
-- M365-identity-device-management
+ms.collection: M365-identity-device-management
 ms.subservice: enrollment
-description: Apple MDM push certificate setup in Intune is required to manage iOS/iPadOS and macOS devices. Learn how to create, upload, and renew a certificate.
-ms.date: 2026-11-04T00:00:00.0000000Z
+ms.date: 2026-11-04T00:00:00Z
 ms.topic: how-to
-locale: en-us
 document_id: 54cb288f-9f34-16b1-c480-524d5dfb25fa
 document_version_independent_id: 54cb288f-9f34-16b1-c480-524d5dfb25fa
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/device-enrollment/apple/create-mdm-push-certificate.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: device-enrollment/apple/create-mdm-push-certificate
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/device-enrollment/apple/create-mdm-push-certificate.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: 92385a1f-4b9d-4fb0-638f-c73f26cc1642
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/device-enrollment/apple/create-mdm-push-certificate.md
 ---
 
-# Get an Apple MDM Push Certificate for Intune - Microsoft Intune | Microsoft Learn
+# Get an Apple MDM Push Certificate for Intune - Microsoft Intune
 
 Upload and renew your Apple MDM push certificates in Microsoft Intune. You need an Apple MDM Push certificate to manage iOS/iPadOS and macOS devices in Microsoft Intune. The certificate enables devices to enroll by using:
 

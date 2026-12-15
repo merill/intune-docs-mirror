@@ -1,46 +1,37 @@
 ---
-layout: Conceptual
 title: Using Azure Virtual Desktop Multi-session with Microsoft Intune - Microsoft Intune | Microsoft Learn
+description: Secure Azure Virtual Desktop multi-session VMs with Intune compliance and Conditional Access policies. Learn which settings are supported and how to apply them.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/solutions/azure-virtual-desktop-multi-session
+platformId: e500f8db-f1d6-661f-f5e1-3817667ff207
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: madakeva
 ms.author: madakeva
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
-description: Secure Azure Virtual Desktop multi-session VMs with Intune compliance and Conditional Access policies. Learn which settings are supported and how to apply them.
-ms.date: 2026-11-19T00:00:00.0000000Z
+ms.date: 2026-11-19T00:00:00Z
 ms.topic: article
 ms.collection: M365-identity-device-management
-locale: en-us
 document_id: 53c6ebc0-5850-6907-0bd1-77516ac574df
 document_version_independent_id: 53c6ebc0-5850-6907-0bd1-77516ac574df
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/solutions/azure-virtual-desktop-multi-session.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: solutions/azure-virtual-desktop-multi-session
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/solutions/azure-virtual-desktop-multi-session.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/7814ca69-56be-4667-8a46-86327796c328
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f15dfcd0-2664-48ba-bb88-f1f86eadbfd1
-platformId: e500f8db-f1d6-661f-f5e1-3817667ff207
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/solutions/azure-virtual-desktop-multi-session.md
 ---
 
-# Using Azure Virtual Desktop Multi-session with Microsoft Intune - Microsoft Intune | Microsoft Learn
+# Using Azure Virtual Desktop Multi-session with Microsoft Intune - Microsoft Intune
 
 Azure Virtual Desktop multi-session with Microsoft Intune is now generally available.
 

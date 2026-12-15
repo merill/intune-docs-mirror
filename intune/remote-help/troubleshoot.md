@@ -1,51 +1,41 @@
 ---
-layout: Conceptual
 title: Troubleshoot and monitor Remote Help for Microsoft Intune. - Microsoft Intune | Microsoft Learn
+description: Use the troubleshooting and monitoring information for Remote Help with Microsoft Intune to ensure healthy and successful deployment.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/remote-help/troubleshoot
+platformId: da3e38d7-4305-0980-bf38-adf1bc99a944
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: kara-wang
 ms.author: karawang
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
-ms.collection:
-- M365-identity-device-management
+ms.collection: M365-identity-device-management
 ms.subservice: suite
-description: Use the troubleshooting and monitoring information for Remote Help with Microsoft Intune to ensure healthy and successful deployment.
-ms.date: 2026-08-13T00:00:00.0000000Z
+ms.date: 2026-08-13T00:00:00Z
 ms.topic: how-to
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1023
 ms.reviewer: Karawang
-locale: en-us
 document_id: 4acc7992-38b2-9d95-f87d-cbd42b0602a4
 document_version_independent_id: 4acc7992-38b2-9d95-f87d-cbd42b0602a4
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/remote-help/troubleshoot.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: remote-help/troubleshoot
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/remote-help/troubleshoot.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5287f575-02f0-405f-92b7-800456526b0c
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
-- https://authoring-docs-microsoft.poolparty.biz/devrel/06e86142-34c2-4b94-ab9c-9477c21f7152
-platformId: da3e38d7-4305-0980-bf38-adf1bc99a944
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/remote-help/troubleshoot.md
 ---
 
-# Troubleshoot and monitor Remote Help for Microsoft Intune. - Microsoft Intune | Microsoft Learn
+# Troubleshoot and monitor Remote Help for Microsoft Intune. - Microsoft Intune
 
 ## Monitoring and reports
 

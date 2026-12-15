@@ -1,46 +1,40 @@
 ---
-layout: Conceptual
 title: Configure wired network settings for Apple devices in Microsoft Intune - Microsoft Intune | Microsoft Learn
+description: Create or add a wired network device configuration profile for Apple devices. See the different settings, add certificates, choose an EAP type, and select an authentication method in Microsoft Intune.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/device-configuration/templates/ref-wired-network-settings-macos
+platformId: d846119e-9420-4137-bf72-48297f8603a6
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
-ms.collection:
-- M365-identity-device-management
+ms.collection: M365-identity-device-management
 ms.subservice: configuration
-description: Create or add a wired network device configuration profile for Apple devices. See the different settings, add certificates, choose an EAP type, and select an authentication method in Microsoft Intune.
-ms.date: 2026-06-04T00:00:00.0000000Z
+ms.date: 2026-06-04T00:00:00Z
 ms.topic: reference
 ms.reviewer: wicale
 zone_pivot_groups: platforms-apple
-locale: en-us
 document_id: 5712d0eb-99ee-41d9-5286-060c4d1bc2f6
 document_version_independent_id: 5712d0eb-99ee-41d9-5286-060c4d1bc2f6
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/device-configuration/templates/ref-wired-network-settings-macos.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: device-configuration/templates/ref-wired-network-settings-macos
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/device-configuration/templates/ref-wired-network-settings-macos.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: d846119e-9420-4137-bf72-48297f8603a6
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/device-configuration/templates/ref-wired-network-settings-macos.md
 ---
 
-# Configure wired network settings for Apple devices in Microsoft Intune - Microsoft Intune | Microsoft Learn
+# Configure wired network settings for Apple devices in Microsoft Intune - Microsoft Intune
 
 Note
 

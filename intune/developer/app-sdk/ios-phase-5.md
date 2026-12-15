@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Microsoft Intune App SDK for iOS Developer Guide - Multi-Identity - Microsoft Intune | Microsoft Learn
+description: The Microsoft Intune App SDK for iOS lets you incorporate Intune app protection policies (also known as MAM policies) into your native iOS app. Multi-Identity
 canonicalUrl: https://learn.microsoft.com/en-us/intune/developer/app-sdk/ios-phase-5
+platformId: 4e8ca701-461b-7342-29cb-77fce8537f76
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.collection:
@@ -13,36 +16,26 @@ ms.collection:
 - iOS/iPadOS
 ms.reviewer: jamiesil
 ms.subservice: developer
-description: The Microsoft Intune App SDK for iOS lets you incorporate Intune app protection policies (also known as MAM policies) into your native iOS app. Multi-Identity
-ms.date: 2025-06-12T00:00:00.0000000Z
+ms.date: 2025-06-12T00:00:00Z
 ms.topic: reference
-locale: en-us
 document_id: a6f03007-e60b-7e57-1662-b3f885e5a9c5
 document_version_independent_id: a6f03007-e60b-7e57-1662-b3f885e5a9c5
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/developer/app-sdk/ios-phase-5.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: developer/app-sdk/ios-phase-5
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/developer/app-sdk/ios-phase-5.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/a3955c7b-f5ee-420d-aff5-d7119738f38b
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b31948f4-2f38-404b-ac93-c3c8c5b3ae33
-platformId: 4e8ca701-461b-7342-29cb-77fce8537f76
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/developer/app-sdk/ios-phase-5.md
 ---
 
-# Microsoft Intune App SDK for iOS Developer Guide - Multi-Identity - Microsoft Intune | Microsoft Learn
+# Microsoft Intune App SDK for iOS Developer Guide - Multi-Identity - Microsoft Intune
 
 Note
 

@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Understand Microsoft Intune Management Extension - Microsoft Intune | Microsoft Learn
+description: Understand Microsoft Intune management extension for Windows.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/device-management/tools/management-extension-windows
+platformId: 58fe8f12-f34f-ad60-3058-dd0496462555
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.collection:
@@ -13,39 +16,29 @@ ms.collection:
 - Windows
 - FocusArea_Apps_Win32
 ms.subservice: apps
-description: Understand Microsoft Intune management extension for Windows.
-ms.date: 2026-11-11T00:00:00.0000000Z
+ms.date: 2026-11-11T00:00:00Z
 ms.topic: how-to
 ms.reviewer: bryanke
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1030
-locale: en-us
 document_id: 3a8259eb-b8f1-1e3d-4468-9b398e41f55f
 document_version_independent_id: 3a8259eb-b8f1-1e3d-4468-9b398e41f55f
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/device-management/tools/management-extension-windows.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: device-management/tools/management-extension-windows
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/device-management/tools/management-extension-windows.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: 58fe8f12-f34f-ad60-3058-dd0496462555
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/device-management/tools/management-extension-windows.md
 ---
 
-# Understand Microsoft Intune Management Extension - Microsoft Intune | Microsoft Learn
+# Understand Microsoft Intune Management Extension - Microsoft Intune
 
 The Intune Management Extension (IME) is an installer agent that enhances Windows device management (MDM). It supplements the standard Windows MDM feature by enabling advanced device management capabilities.
 

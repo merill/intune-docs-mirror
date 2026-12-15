@@ -1,45 +1,39 @@
 ---
-layout: Conceptual
 title: Get Started With the Microsoft Intune App SDK - Microsoft Intune | Microsoft Learn
+description: Quickly enable your mobile app for mobile application management (MAM) with Microsoft Intune.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/developer/app-sdk/quickstart-integration
+platformId: 036e588e-2101-89b1-f61d-2b4beed33eb2
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
-ms.collection:
-- M365-identity-device-management
+ms.collection: M365-identity-device-management
 ms.reviewer: jamiesil
 ms.subservice: developer
-description: Quickly enable your mobile app for mobile application management (MAM) with Microsoft Intune.
-ms.date: 2025-04-01T00:00:00.0000000Z
+ms.date: 2025-04-01T00:00:00Z
 ms.topic: reference
-locale: en-us
 document_id: c3c143b7-9750-0292-3a99-2f502c0ceea7
 document_version_independent_id: c3c143b7-9750-0292-3a99-2f502c0ceea7
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/developer/app-sdk/quickstart-integration.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: developer/app-sdk/quickstart-integration
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/developer/app-sdk/quickstart-integration.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: 036e588e-2101-89b1-f61d-2b4beed33eb2
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/developer/app-sdk/quickstart-integration.md
 ---
 
-# Get Started With the Microsoft Intune App SDK - Microsoft Intune | Microsoft Learn
+# Get Started With the Microsoft Intune App SDK - Microsoft Intune
 
 Important
 

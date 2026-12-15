@@ -1,48 +1,40 @@
 ---
-layout: Conceptual
 title: Learn about using Endpoint Privilege Management with Microsoft Intune - Microsoft Intune | Microsoft Learn
+description: To enhance the security of your organization, set your users to run with standard permissions while Endpoint Privilege Management ensures those users can seamlessly run specified files with elevated rights.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/epm/overview
+platformId: 596ce8df-4117-e04b-ace6-37ba5f23bc8c
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: MikeDano
 ms.author: mikedano
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
-ms.collection:
-- M365-identity-device-management
+ms.collection: M365-identity-device-management
 ms.reviewer: mikedano
 ms.subservice: suite
-description: To enhance the security of your organization, set your users to run with standard permissions while Endpoint Privilege Management ensures those users can seamlessly run specified files with elevated rights.
-ms.date: 2026-06-23T00:00:00.0000000Z
+ms.date: 2026-06-23T00:00:00Z
 ms.topic: how-to
 ai-usage: ai-assisted
-locale: en-us
 document_id: 6b134145-8b5b-c1a2-10e7-901014a46c9f
 document_version_independent_id: 6b134145-8b5b-c1a2-10e7-901014a46c9f
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/epm/overview.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: epm/overview
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/epm/overview.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/49ede7b2-2f56-4945-b7e6-22fec420737b
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/103d59ae-20d6-4a29-babb-43fe986b6c52
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: 596ce8df-4117-e04b-ace6-37ba5f23bc8c
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/epm/overview.md
 ---
 
-# Learn about using Endpoint Privilege Management with Microsoft Intune - Microsoft Intune | Microsoft Learn
+# Learn about using Endpoint Privilege Management with Microsoft Intune - Microsoft Intune
 
 With Microsoft Intune **Endpoint Privilege Management (EPM)** your organization's users can run as a standard user (without administrator rights) and complete tasks that require elevated privileges. Tasks that commonly require administrative privileges are application installs (like Microsoft 365 Applications), updating device drivers, and running certain Windows diagnostics.
 

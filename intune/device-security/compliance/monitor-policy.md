@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Monitor results of your device compliance policies in Microsoft Intune - Microsoft Intune | Microsoft Learn
+description: Use the device compliance dashboard to understand overall device compliance the per policy and per setting device compliance results.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/device-security/compliance/monitor-policy
+platformId: 43e33f7c-375d-1e98-9e5d-22c68018b742
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: ilwu-microsoft
 ms.author: ilwu
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.collection:
@@ -13,38 +16,28 @@ ms.collection:
 - compliance
 - sub-device-compliance
 ms.subservice: protect
-description: Use the device compliance dashboard to understand overall device compliance the per policy and per setting device compliance results.
-ms.date: 2026-07-02T00:00:00.0000000Z
+ms.date: 2026-07-02T00:00:00Z
 ms.topic: how-to
 ms.reviewer: ilwu
 ai-usage: ai-assisted
-locale: en-us
 document_id: 57bc8899-b4a1-35b8-cee5-acf40c21782a
 document_version_independent_id: 57bc8899-b4a1-35b8-cee5-acf40c21782a
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/device-security/compliance/monitor-policy.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: device-security/compliance/monitor-policy
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/device-security/compliance/monitor-policy.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: 43e33f7c-375d-1e98-9e5d-22c68018b742
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/device-security/compliance/monitor-policy.md
 ---
 
-# Monitor results of your device compliance policies in Microsoft Intune - Microsoft Intune | Microsoft Learn
+# Monitor results of your device compliance policies in Microsoft Intune - Microsoft Intune
 
 Compliance reports help you understand when devices fail to meet your [compliance policies](overview) and can help you identify compliance-related issues in your organization. By using these reports, you can view information on:
 

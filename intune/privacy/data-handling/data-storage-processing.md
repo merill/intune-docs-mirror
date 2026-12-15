@@ -1,46 +1,41 @@
 ---
-layout: Conceptual
 title: Intune Data Storage and Processing Overview - Microsoft Intune | Microsoft Learn
+description: Learn how Microsoft Intune stores and processes personal data, including storage locations, data residency, and retention policies.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/privacy/data-handling/data-storage-processing
+platformId: 9e384885-6b0f-a3e3-da8e-393aaa8da188
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
-description: Learn how Microsoft Intune stores and processes personal data, including storage locations, data residency, and retention policies.
-ms.date: 2026-05-05T00:00:00.0000000Z
+ms.date: 2026-05-05T00:00:00Z
 ms.topic: overview
 ms.reviewer: bradyw
 ms.collection:
 - M365-identity-device-management
 - privacy
 - sub-data-privacy
-locale: en-us
 document_id: 4e0b3b91-2841-84a1-4afa-319c73018261
 document_version_independent_id: 4e0b3b91-2841-84a1-4afa-319c73018261
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/privacy/data-handling/data-storage-processing.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: privacy/data-handling/data-storage-processing
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/privacy/data-handling/data-storage-processing.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: 9e384885-6b0f-a3e3-da8e-393aaa8da188
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/privacy/data-handling/data-storage-processing.md
 ---
 
-# Intune Data Storage and Processing Overview - Microsoft Intune | Microsoft Learn
+# Intune Data Storage and Processing Overview - Microsoft Intune
 
 This article describes how Microsoft Intune stores and processes personal data. It includes information about storage locations, data residency options, retention policies, and processing practices.
 

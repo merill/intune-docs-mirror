@@ -1,49 +1,39 @@
 ---
-layout: Conceptual
 title: iOS/iPadOS personal device security configurations - Microsoft Intune | Microsoft Learn
+description: Review example personal device security configurations of basic, enhanced, and high security for iOS devices.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/device-security/security-configurations/ios-ipados-personal
+platformId: 3bdc122c-ed62-621f-99dd-307d63182bfe
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
-ms.collection:
-- M365-identity-device-management
+ms.collection: M365-identity-device-management
 ms.subservice: protect
-description: Review example personal device security configurations of basic, enhanced, and high security for iOS devices.
-ms.date: 2025-03-20T00:00:00.0000000Z
+ms.date: 2025-03-20T00:00:00Z
 ms.topic: reference
-ms.reviewer: 
-locale: en-us
+ms.reviewer: ''
 document_id: 703be67a-7387-b5d8-bbb4-346f1c841b4f
 document_version_independent_id: 703be67a-7387-b5d8-bbb4-346f1c841b4f
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/device-security/security-configurations/ios-ipados-personal.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: device-security/security-configurations/ios-ipados-personal
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/device-security/security-configurations/ios-ipados-personal.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/3e34b70d-bca0-4369-a01b-71d1edfd427b
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8ca32b3f-fa14-46df-b09a-9c4a591d6396
-platformId: 3bdc122c-ed62-621f-99dd-307d63182bfe
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/device-security/security-configurations/ios-ipados-personal.md
 ---
 
-# iOS/iPadOS personal device security configurations - Microsoft Intune | Microsoft Learn
+# iOS/iPadOS personal device security configurations - Microsoft Intune
 
 In support of the [Microsoft Zero Trust security model](/en-us/security/zero-trust/zero-trust-identity-device-access-policies-common), this article provides example configurations you can use with Microsoft Intune to configure iOS/iPad device compliance settings for mobile users using personal devices. These examples include three levels of device security configuration that align with Zero Trust principles.
 

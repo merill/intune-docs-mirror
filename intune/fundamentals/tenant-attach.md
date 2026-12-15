@@ -1,48 +1,41 @@
 ---
-layout: Conceptual
 title: Use Microsoft Intune policies with tenant attached Configuration Manager devices - Microsoft Intune | Microsoft Learn
+description: Use tenant attach to add Configuration Manager devices to Microsoft Intune and then deploy Intune policies to those devices.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/fundamentals/tenant-attach
+platformId: e68e2d9a-8978-7b81-8b49-cec8a0046d1e
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.collection:
 - M365-identity-device-management
 - sub-infrastructure
 ms.subservice: fundamentals
-description: Use tenant attach to add Configuration Manager devices to Microsoft Intune and then deploy Intune policies to those devices.
-ms.date: 2024-10-10T00:00:00.0000000Z
+ms.date: 2024-10-10T00:00:00Z
 ms.topic: how-to
 ms.reviewer: mattsha
-locale: en-us
 document_id: ca6a7992-2a8a-4827-4a83-82af76675b0c
 document_version_independent_id: ca6a7992-2a8a-4827-4a83-82af76675b0c
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/fundamentals/tenant-attach.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: fundamentals/tenant-attach
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/fundamentals/tenant-attach.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4c50f262-d533-4ba4-9d4a-08899ec3a3d1
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a8c83be-f1de-4e90-bde0-bd097999a60c
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: e68e2d9a-8978-7b81-8b49-cec8a0046d1e
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/fundamentals/tenant-attach.md
 ---
 
-# Use Microsoft Intune policies with tenant attached Configuration Manager devices - Microsoft Intune | Microsoft Learn
+# Use Microsoft Intune policies with tenant attached Configuration Manager devices - Microsoft Intune
 
 When you use the Configuration Manager [tenant attach scenario](/en-us/configmgr/tenant-attach), you can deploy endpoint security policies from Intune to devices you manage with Configuration Manager. To use this scenario, you must first configure tenant attach for Configuration Manager and enable collections of devices from Configuration Manager for use with Intune. After collections are enabled for use, you use the Microsoft Intune admin center to create and deploy policies.
 

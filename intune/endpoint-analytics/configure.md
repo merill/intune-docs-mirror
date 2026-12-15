@@ -1,45 +1,38 @@
 ---
-layout: Conceptual
 title: Configure Endpoint Analytics - Microsoft Intune | Microsoft Learn
+description: Step-by-step guide to configure endpoint analytics in Microsoft Intune, enroll devices, and manage data collection policies for device insights.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/endpoint-analytics/configure
+platformId: 77b5cf9d-3f60-a29a-73ac-14d4a4d71bdf
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: dagerrit
 ms.author: dagerrit
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.subservice: endpoint-analytics
-description: Step-by-step guide to configure endpoint analytics in Microsoft Intune, enroll devices, and manage data collection policies for device insights.
-ms.date: 2025-10-09T00:00:00.0000000Z
+ms.date: 2025-10-09T00:00:00Z
 ms.topic: how-to
 zone_pivot_groups: manage-intune-cm
-locale: en-us
 document_id: b4b631eb-b686-02b9-433f-5a337043ae14
 document_version_independent_id: b4b631eb-b686-02b9-433f-5a337043ae14
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/endpoint-analytics/configure.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: endpoint-analytics/configure
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/endpoint-analytics/configure.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4c50f262-d533-4ba4-9d4a-08899ec3a3d1
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a8c83be-f1de-4e90-bde0-bd097999a60c
-platformId: 77b5cf9d-3f60-a29a-73ac-14d4a4d71bdf
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/endpoint-analytics/configure.md
 ---
 
-# Configure Endpoint Analytics - Microsoft Intune | Microsoft Learn
+# Configure Endpoint Analytics - Microsoft Intune
 
 ::: zone pivot="intune"
 

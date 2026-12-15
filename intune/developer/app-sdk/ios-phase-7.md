@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Microsoft Intune App SDK for iOS Developer Guide - Web-View Features - Microsoft Intune | Microsoft Learn
+description: The Microsoft Intune App SDK for iOS lets you incorporate Intune app protection policies (also known as MAM policies) into your native iOS app. Web-view features
 canonicalUrl: https://learn.microsoft.com/en-us/intune/developer/app-sdk/ios-phase-7
+platformId: 9b4deb96-a35f-546c-0dfd-a059769c1950
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.collection:
@@ -13,38 +16,26 @@ ms.collection:
 - iOS/iPadOS
 ms.reviewer: jamiesil
 ms.subservice: developer
-description: The Microsoft Intune App SDK for iOS lets you incorporate Intune app protection policies (also known as MAM policies) into your native iOS app. Web-view features
-ms.date: 2025-11-18T00:00:00.0000000Z
+ms.date: 2025-11-18T00:00:00Z
 ms.topic: reference
-locale: en-us
 document_id: acfaba27-9f79-cc3e-05bd-df081fc13d05
 document_version_independent_id: acfaba27-9f79-cc3e-05bd-df081fc13d05
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/developer/app-sdk/ios-phase-7.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: developer/app-sdk/ios-phase-7
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/developer/app-sdk/ios-phase-7.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/062d60c9-ee0f-402e-a046-b4e67c3572d6
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f3e14dd4-3b72-445a-a3c6-dc32ea965a1a
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://authoring-docs-microsoft.poolparty.biz/devrel/17d3b3f6-a66e-4c69-9774-14a73c38e669
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/2263a632-bbca-49e8-acf1-589e723ad155
-platformId: 9b4deb96-a35f-546c-0dfd-a059769c1950
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/developer/app-sdk/ios-phase-7.md
 ---
 
-# Microsoft Intune App SDK for iOS Developer Guide - Web-View Features - Microsoft Intune | Microsoft Learn
+# Microsoft Intune App SDK for iOS Developer Guide - Web-View Features - Microsoft Intune
 
 ## Displaying web content within an application
 

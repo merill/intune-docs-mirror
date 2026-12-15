@@ -1,42 +1,37 @@
 ---
-layout: Conceptual
 title: Report a problem in Company Portal for macOS - Microsoft Intune | Microsoft Learn
+description: Report an enrollment or app problem in the Intune Company Portal app for Mac devices.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/user-help/diagnostics/collect-errors-macos
+platformId: 811d8f4e-3146-6fd3-7ccb-e64c3388e3e1
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: rishitasarin-ms
 ms.author: rishitasarin
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.subservice: end-user
 ms.topic: end-user-help
-description: Report an enrollment or app problem in the Intune Company Portal app for Mac devices.
-ms.date: 2025-02-04T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-02-04T00:00:00Z
 document_id: 625b644a-74ca-4da7-167d-01d59a1136a3
 document_version_independent_id: a791f224-c88d-bd03-bfc5-9fd84a4e90f4
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/user-help/diagnostics/collect-errors-macos.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: user-help/diagnostics/collect-errors-macos
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/user-help/diagnostics/collect-errors-macos.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: 811d8f4e-3146-6fd3-7ccb-e64c3388e3e1
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/user-help/diagnostics/collect-errors-macos.md
 ---
 
-# Report a problem in Company Portal for macOS - Microsoft Intune | Microsoft Learn
+# Report a problem in Company Portal for macOS - Microsoft Intune
 
 Report a problem or error that occurs in the Intune Company Portal app for macOS. This article describes how to share app diagnostic logs with your support person, and how to send a diagnostic report to Microsoft.
 

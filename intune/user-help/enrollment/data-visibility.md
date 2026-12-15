@@ -1,45 +1,38 @@
 ---
-layout: Conceptual
 title: What Info Can Your Organization See When You Enroll Your Device? - Microsoft Intune | Microsoft Learn
+description: Microsoft Intune enrollment shares only specific device information with your organization. Review what IT admins can and can't access on personal and work devices.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/user-help/enrollment/data-visibility
+platformId: 9250b7b8-0071-e55c-fd61-93ee8d49fd91
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.subservice: end-user
 ms.topic: end-user-help
-description: Microsoft Intune enrollment shares only specific device information with your organization. Review what IT admins can and can't access on personal and work devices.
-ms.date: 2026-10-30T00:00:00.0000000Z
+ms.date: 2026-10-30T00:00:00Z
 ms.reviewer: esmich
-locale: en-us
 document_id: 9342c904-df3b-12c4-7341-c0272e715388
 document_version_independent_id: 9342c904-df3b-12c4-7341-c0272e715388
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/user-help/enrollment/data-visibility.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: user-help/enrollment/data-visibility
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/user-help/enrollment/data-visibility.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: 9250b7b8-0071-e55c-fd61-93ee8d49fd91
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/user-help/enrollment/data-visibility.md
 ---
 
-# What Info Can Your Organization See When You Enroll Your Device? - Microsoft Intune | Microsoft Learn
+# What Info Can Your Organization See When You Enroll Your Device? - Microsoft Intune
 
 **Applies to**:
 

@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: iOS/iPadOS device compliance settings in Microsoft Intune - Microsoft Intune | Microsoft Learn
+description: View the device compliance settings for iOS/iPadOS that you can manage with Microsoft Intune compliance policies.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/device-security/compliance/ref-ios-ipados-settings
+platformId: 4ed99ec9-3e37-acb1-68cd-7a2d6d6edcd2
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: ilwu-microsoft
 ms.author: ilwu
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.collection:
@@ -13,35 +16,27 @@ ms.collection:
 - compliance
 - sub-device-compliance
 ms.subservice: protect
-description: View the device compliance settings for iOS/iPadOS that you can manage with Microsoft Intune compliance policies.
-ms.date: 2025-09-04T00:00:00.0000000Z
+ms.date: 2025-09-04T00:00:00Z
 ms.topic: reference
 ms.reviewer: tycast
-locale: en-us
 document_id: 7c80f768-172e-fe49-6216-0c5d7485094e
 document_version_independent_id: 7c80f768-172e-fe49-6216-0c5d7485094e
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/device-security/compliance/ref-ios-ipados-settings.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: device-security/compliance/ref-ios-ipados-settings
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/device-security/compliance/ref-ios-ipados-settings.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: 4ed99ec9-3e37-acb1-68cd-7a2d6d6edcd2
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/device-security/compliance/ref-ios-ipados-settings.md
 ---
 
-# iOS/iPadOS device compliance settings in Microsoft Intune - Microsoft Intune | Microsoft Learn
+# iOS/iPadOS device compliance settings in Microsoft Intune - Microsoft Intune
 
 This article lists and describes the different compliance settings you can configure on iOS/iPadOS devices in Intune. As part of your mobile device management (MDM) solution, use these settings to require an email, mark rooted (jailbroken) devices as not compliant, set an allowed threat level, set passwords to expire, and more.
 

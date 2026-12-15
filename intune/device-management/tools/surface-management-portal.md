@@ -1,44 +1,38 @@
 ---
-layout: Conceptual
 title: Overview of Microsoft Surface Management Portal - Microsoft Intune | Microsoft Learn
+description: Manage Intune-enrolled Surface devices at scale with Microsoft Surface Management Portal. Learn how to view warranty data, insights, and support activity.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/device-management/tools/surface-management-portal
+platformId: 55847c34-8704-e7ad-2e70-d3f53d8b59b3
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
-ms.collection:
-- M365-identity-device-management
+ms.collection: M365-identity-device-management
 ms.subservice: apps
-description: Learn more about the features and capabilities of Microsoft Surface Management Portal.
-ms.date: 2021-10-28T00:00:00.0000000Z
+ms.date: 2026-12-03T00:00:00Z
 ms.topic: concept-article
-locale: en-us
 document_id: 9512c6d5-622d-cebe-c5d4-e09810b9b830
 document_version_independent_id: 9512c6d5-622d-cebe-c5d4-e09810b9b830
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/device-management/tools/surface-management-portal.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: device-management/tools/surface-management-portal
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/device-management/tools/surface-management-portal.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/062d60c9-ee0f-402e-a046-b4e67c3572d6
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/17d3b3f6-a66e-4c69-9774-14a73c38e669
-platformId: 55847c34-8704-e7ad-2e70-d3f53d8b59b3
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/device-management/tools/surface-management-portal.md
 ---
 
-# Overview of Microsoft Surface Management Portal - Microsoft Intune | Microsoft Learn
+# Overview of Microsoft Surface Management Portal - Microsoft Intune
 
 Microsoft Surface Management Portal is a centralized place in the Microsoft Intune admin center where you can self-serve, manage, and monitor your organization's Intune-managed Surface devices at scale.
 

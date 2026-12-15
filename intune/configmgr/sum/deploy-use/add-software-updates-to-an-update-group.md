@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Add updates to an update group - Configuration Manager | Microsoft Learn
+description: Manually or automatically add software updates to a software update group in your environment.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/sum/deploy-use/add-software-updates-to-an-update-group
+platformId: 0f5975a8-347b-ed52-c2f6-11d77ab2149d
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -15,35 +18,27 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: Manually or automatically add software updates to a software update group in your environment.
-ms.date: 2022-07-12T00:00:00.0000000Z
+ms.date: 2022-07-12T00:00:00Z
 ms.topic: how-to
 ms.subservice: software-updates
 ms.collection: tier3
-locale: en-us
 document_id: 12af12b3-43e4-01b6-f6d6-ac031a064cce
 document_version_independent_id: ad1dae03-40ff-1635-06cd-bed158292045
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/sum/deploy-use/add-software-updates-to-an-update-group.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/sum/deploy-use/add-software-updates-to-an-update-group
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/sum/deploy-use/add-software-updates-to-an-update-group.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4c50f262-d533-4ba4-9d4a-08899ec3a3d1
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a8c83be-f1de-4e90-bde0-bd097999a60c
-platformId: 0f5975a8-347b-ed52-c2f6-11d77ab2149d
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/sum/deploy-use/add-software-updates-to-an-update-group.md
 ---
 
-# Add updates to an update group - Configuration Manager | Microsoft Learn
+# Add updates to an update group - Configuration Manager
 
 *Applies to: Configuration Manager (current branch)*
 

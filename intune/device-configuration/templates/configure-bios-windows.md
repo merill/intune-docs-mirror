@@ -1,44 +1,38 @@
 ---
-layout: Conceptual
 title: Update Windows BIOS using configuration MDM policy - Microsoft Intune | Microsoft Learn
+description: Learn more about the BIOS configuration profile that can manage traditional BIOS settings in Microsoft Intune. You use an OEM tool to create a configuration file with the settings. You deploy an OEM Win32 app to the devices to read the configuration file and BIOS passwords. Then, you create a BIOS configuration policy in Intune to add the configuration file and assign the policy to your devices.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/device-configuration/templates/configure-bios-windows
+platformId: 820b94a5-11f5-0a62-3db2-6679e6e0fe42
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: madakeva
 ms.author: madakeva
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
-ms.collection:
-- M365-identity-device-management
+ms.collection: M365-identity-device-management
 ms.subservice: configuration
-description: Learn more about the BIOS configuration profile that can manage traditional BIOS settings in Microsoft Intune. You use an OEM tool to create a configuration file with the settings. You deploy an OEM Win32 app to the devices to read the configuration file and BIOS passwords. Then, you create a BIOS configuration policy in Intune to add the configuration file and assign the policy to your devices.
-ms.date: 2024-06-06T00:00:00.0000000Z
+ms.date: 2024-06-06T00:00:00Z
 ms.topic: how-to
-locale: en-us
 document_id: d8e43763-4a8b-e3b9-5924-39386d737446
 document_version_independent_id: d8e43763-4a8b-e3b9-5924-39386d737446
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/device-configuration/templates/configure-bios-windows.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: device-configuration/templates/configure-bios-windows
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/device-configuration/templates/configure-bios-windows.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: 820b94a5-11f5-0a62-3db2-6679e6e0fe42
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/device-configuration/templates/configure-bios-windows.md
 ---
 
-# Update Windows BIOS using configuration MDM policy - Microsoft Intune | Microsoft Learn
+# Update Windows BIOS using configuration MDM policy - Microsoft Intune
 
 In Intune, you can use a **BIOS configuration and other settings** device configuration policy to enable or disable BIOS features and settings.
 

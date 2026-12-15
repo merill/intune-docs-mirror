@@ -1,42 +1,37 @@
 ---
-layout: Conceptual
 title: Introduction to the tutorial for deploying and managing devices in a school - Microsoft Intune | Microsoft Learn
+description: Introduction to deployment and management of devices in education environments.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/solutions/education/tutorial-school-deployment/
+platformId: 3114a8a5-4377-8017-e336-3bcc56ac8efb
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: nicolezhao-msftdocs
 ms.author: nicolezhao
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.subservice: education
-description: Introduction to deployment and management of devices in education environments.
-ms.date: 2024-05-02T00:00:00.0000000Z
+ms.date: 2024-05-02T00:00:00Z
 ms.topic: tutorial
-locale: en-us
 document_id: 347077f2-c4a2-f108-11f7-b03aaed965f0
 document_version_independent_id: 347077f2-c4a2-f108-11f7-b03aaed965f0
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/solutions/education/tutorial-school-deployment/index.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: solutions/education/tutorial-school-deployment/index
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/solutions/education/tutorial-school-deployment/index.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: 3114a8a5-4377-8017-e336-3bcc56ac8efb
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/solutions/education/tutorial-school-deployment/index.md
 ---
 
-# Introduction to the tutorial for deploying and managing devices in a school - Microsoft Intune | Microsoft Learn
+# Introduction to the tutorial for deploying and managing devices in a school - Microsoft Intune
 
 This guide introduces the tools and services available from Microsoft to deploy, configure, and manage devices in an education environment.
 

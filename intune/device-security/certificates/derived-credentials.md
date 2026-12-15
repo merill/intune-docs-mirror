@@ -1,48 +1,43 @@
 ---
-layout: Conceptual
 title: Use derived credentials for mobile devices with Microsoft Intune - Microsoft Intune | Microsoft Learn
+description: Use a third-party partners derived credential as an authentication method for Intune.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/device-security/certificates/derived-credentials
+platformId: bda40f09-0d05-5d88-789f-70aea78a5530
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: sdeines-msft
 ms.author: sdeines
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.reviewer: wicale
 ms.subservice: protect
-description: Use a third-party partners derived credential as an authentication method for Intune.
-ms.date: 2026-09-09T00:00:00.0000000Z
+ms.date: 2026-09-09T00:00:00Z
 ms.topic: how-to
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1023
 ms.collection:
 - M365-identity-device-management
 - sub-certificates
-locale: en-us
 document_id: cdc1e25c-a162-92d8-dde4-9a6f91fb9fe1
 document_version_independent_id: cdc1e25c-a162-92d8-dde4-9a6f91fb9fe1
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/device-security/certificates/derived-credentials.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: device-security/certificates/derived-credentials
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/device-security/certificates/derived-credentials.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: bda40f09-0d05-5d88-789f-70aea78a5530
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/device-security/certificates/derived-credentials.md
 ---
 
-# Use derived credentials for mobile devices with Microsoft Intune - Microsoft Intune | Microsoft Learn
+# Use derived credentials for mobile devices with Microsoft Intune - Microsoft Intune
 
 Derived credentials are an implementation of the National Institute of Standards and Technology (NIST) guidelines for Derived Personal Identity Verification (PIV) credentials as part of [Special Publication (SP) 800-157](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-157.pdf)*(Link opens a .pdf file on nvlpubs.nist.gov)*.
 

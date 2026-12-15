@@ -1,47 +1,39 @@
 ---
-layout: Conceptual
 title: Frequently asked questions for Endpoint Privilege Management - Microsoft Intune | Microsoft Learn
+description: A list of frequently asked questions for customers deploying Microsoft Intune Endpoint Privilege Management
 canonicalUrl: https://learn.microsoft.com/en-us/intune/epm/frequently-asked-questions
+platformId: 5a26ec00-c17c-9d2b-77c2-c73594c868b2
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: MikeDano
 ms.author: mikedano
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
-ms.collection:
-- M365-identity-device-management
+ms.collection: M365-identity-device-management
 ms.reviewer: mikedano
 ms.subservice: suite
-description: A list of frequently asked questions for customers deploying Microsoft Intune Endpoint Privilege Management
-ms.date: 2026-01-26T00:00:00.0000000Z
+ms.date: 2026-01-26T00:00:00Z
 ms.topic: how-to
-locale: en-us
 document_id: 62dc328d-1698-4c0c-5c45-15aedad73204
 document_version_independent_id: 62dc328d-1698-4c0c-5c45-15aedad73204
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/epm/frequently-asked-questions.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: epm/frequently-asked-questions
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/epm/frequently-asked-questions.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/49ede7b2-2f56-4945-b7e6-22fec420737b
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/103d59ae-20d6-4a29-babb-43fe986b6c52
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: 5a26ec00-c17c-9d2b-77c2-c73594c868b2
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/epm/frequently-asked-questions.md
 ---
 
-# Frequently asked questions for Endpoint Privilege Management - Microsoft Intune | Microsoft Learn
+# Frequently asked questions for Endpoint Privilege Management - Microsoft Intune
 
 The following sections of this article discuss frequently asked questions for Endpoint Privilege Management (EPM).
 

@@ -1,47 +1,39 @@
 ---
-layout: Conceptual
 title: Intune endpoint security Account protection (Preview) policy settings - Microsoft Intune | Microsoft Learn
+description: Endpoint security Account protection policy settings in Microsoft Intune
 canonicalUrl: https://learn.microsoft.com/en-us/intune/device-configuration/endpoint-security/ref-account-protection-settings
+platformId: c9f2fb28-8ae0-580c-7aff-5c35452aa050
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
-ms.collection:
-- M365-identity-device-management
+ms.collection: M365-identity-device-management
 ms.subservice: configuration
-description: Endpoint security Account protection policy settings in Microsoft Intune
-ms.date: 2024-07-23T00:00:00.0000000Z
+ms.date: 2024-07-23T00:00:00Z
 ms.topic: reference
 ms.reviewer: juidaewo
-locale: en-us
 document_id: c07d3105-a603-a053-e0c5-16a69815aa9d
 document_version_independent_id: c07d3105-a603-a053-e0c5-16a69815aa9d
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/device-configuration/endpoint-security/ref-account-protection-settings.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: device-configuration/endpoint-security/ref-account-protection-settings
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/device-configuration/endpoint-security/ref-account-protection-settings.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/e0ffb20c-01c6-407b-a9bd-29111652a1dc
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://authoring-docs-microsoft.poolparty.biz/devrel/3904bce4-d817-48cf-85fd-b6146fca83b7
-platformId: c9f2fb28-8ae0-580c-7aff-5c35452aa050
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/device-configuration/endpoint-security/ref-account-protection-settings.md
 ---
 
-# Intune endpoint security Account protection (Preview) policy settings - Microsoft Intune | Microsoft Learn
+# Intune endpoint security Account protection (Preview) policy settings - Microsoft Intune
 
 Important
 

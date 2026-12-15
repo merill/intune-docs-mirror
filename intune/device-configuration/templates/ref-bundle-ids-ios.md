@@ -1,44 +1,38 @@
 ---
-layout: Conceptual
 title: iOS/iPadOS bundle IDs for built-in apps in Microsoft Intune - Microsoft Intune | Microsoft Learn
+description: See a list of the bundle IDs for the built-in iOS and iPadOS apps. Use these bundle IDs to explicitly allow apps in device configuration profiles and policies in Microsoft Intune.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/device-configuration/templates/ref-bundle-ids-ios
+platformId: 312c02e1-6da4-4ddb-ee69-9d7918f84b2d
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
-ms.collection:
-- M365-identity-device-management
+ms.collection: M365-identity-device-management
 ms.subservice: configuration
-description: See a list of the bundle IDs for the built-in iOS and iPadOS apps. Use these bundle IDs to explicitly allow apps in device configuration profiles and policies in Microsoft Intune.
-ms.date: 2025-09-22T00:00:00.0000000Z
+ms.date: 2025-09-22T00:00:00Z
 ms.topic: reference
-locale: en-us
 document_id: 06c3f861-0f40-b7d5-bf68-1766344437e9
 document_version_independent_id: 06c3f861-0f40-b7d5-bf68-1766344437e9
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/device-configuration/templates/ref-bundle-ids-ios.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: device-configuration/templates/ref-bundle-ids-ios
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/device-configuration/templates/ref-bundle-ids-ios.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: 312c02e1-6da4-4ddb-ee69-9d7918f84b2d
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/device-configuration/templates/ref-bundle-ids-ios.md
 ---
 
-# iOS/iPadOS bundle IDs for built-in apps in Microsoft Intune - Microsoft Intune | Microsoft Learn
+# iOS/iPadOS bundle IDs for built-in apps in Microsoft Intune - Microsoft Intune
 
 When you configure features on iOS/iPadOS devices, you can also add the built-in apps on these devices. This article lists the bundle IDs of some common built-in iOS/iPadOS apps.
 

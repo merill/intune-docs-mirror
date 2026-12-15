@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Scenarios for using Conditional Access with Microsoft Intune - Microsoft Intune | Microsoft Learn
+description: Learn how Conditional Access is commonly used with Intune compliance policy for devices and apps
 canonicalUrl: https://learn.microsoft.com/en-us/intune/device-security/conditional-access-integration/scenarios
+platformId: d93af7e5-657a-1af2-40ec-cec5259f642c
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: ilwu-microsoft
 ms.author: ilwu
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.collection:
@@ -13,36 +16,26 @@ ms.collection:
 - conditional-access
 - sub-device-compliance
 ms.subservice: protect
-description: Learn how Conditional Access is commonly used with Intune compliance policy for devices and apps
-ms.date: 2025-03-19T00:00:00.0000000Z
+ms.date: 2025-03-19T00:00:00Z
 ms.topic: article
-locale: en-us
 document_id: 5f0e130e-ebd3-d661-f26d-f310a88a97d2
 document_version_independent_id: 5f0e130e-ebd3-d661-f26d-f310a88a97d2
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/device-security/conditional-access-integration/scenarios.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: device-security/conditional-access-integration/scenarios
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/device-security/conditional-access-integration/scenarios.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: d93af7e5-657a-1af2-40ec-cec5259f642c
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/device-security/conditional-access-integration/scenarios.md
 ---
 
-# Scenarios for using Conditional Access with Microsoft Intune - Microsoft Intune | Microsoft Learn
+# Scenarios for using Conditional Access with Microsoft Intune - Microsoft Intune
 
 There are two types of Conditional Access policies you can use with Intune: device-based and app-based. This article covers common scenarios for both types.
 

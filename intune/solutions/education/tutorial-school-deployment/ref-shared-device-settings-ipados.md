@@ -1,26 +1,26 @@
 ---
-layout: Conceptual
 title: Common Education iPads with no user affinity configuration - Microsoft Intune | Microsoft Learn
+description: Learn about common iPads with no user affinity configuration used by Education organizations in Intune.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/solutions/education/tutorial-school-deployment/ref-shared-device-settings-ipados
+platformId: f0392319-ee78-e93a-76c3-13dcd395228b
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: nicolezhao-msftdocs
 ms.author: nicolezhao
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.subservice: education
-description: Learn about common iPads with no user affinity configuration used by Education organizations in Intune.
-ms.date: 2024-10-16T00:00:00.0000000Z
+ms.date: 2024-10-16T00:00:00Z
 ms.topic: tutorial
-ms.collection:
-- graph-interactive
-locale: en-us
+ms.collection: graph-interactive
 document_id: 7348a40a-44e5-4eb9-7bcd-d764c8f5c27d
 document_version_independent_id: 7348a40a-44e5-4eb9-7bcd-d764c8f5c27d
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/solutions/education/tutorial-school-deployment/ref-shared-device-settings-ipados.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 interactive_type: msgraph
 toc_rel: ../../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
@@ -28,18 +28,12 @@ feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: solutions/education/tutorial-school-deployment/ref-shared-device-settings-ipados
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/solutions/education/tutorial-school-deployment/ref-shared-device-settings-ipados.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: f0392319-ee78-e93a-76c3-13dcd395228b
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/solutions/education/tutorial-school-deployment/ref-shared-device-settings-ipados.md
 ---
 
-# Common Education iPads with no user affinity configuration - Microsoft Intune | Microsoft Learn
+# Common Education iPads with no user affinity configuration - Microsoft Intune
 
 iPads used in earlier grades are commonly enrolled with no user affinity to simplify the user experience for younger students and to allow sharing of devices. For more information, please refer to [Enroll devices with Automated Device Enrollment](enroll-ios-ade).
 

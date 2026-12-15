@@ -1,43 +1,38 @@
 ---
-layout: Conceptual
 title: Configure Windows Driver Update Policies - Microsoft Intune | Microsoft Learn
+description: Learn how to create, approve, deploy, and pause Windows driver updates using Intune policies to keep Windows devices current and stable.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/device-updates/windows/configure-driver-update-policy
+platformId: eecdd4ff-7a02-8ad1-d6e7-2f1063aab0aa
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.subservice: protect
-description: Learn how to create, approve, deploy, and pause Windows driver updates using Intune policies to keep Windows devices current and stable.
-ms.date: 2026-01-13T00:00:00.0000000Z
+ms.date: 2026-01-13T00:00:00Z
 ms.topic: how-to
 ms.reviewer: davguy; davidmeb; bryanke
-locale: en-us
 document_id: ce962cca-0a71-89ce-e227-d6bcb05f0e92
 document_version_independent_id: ce962cca-0a71-89ce-e227-d6bcb05f0e92
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/device-updates/windows/configure-driver-update-policy.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: device-updates/windows/configure-driver-update-policy
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/device-updates/windows/configure-driver-update-policy.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: eecdd4ff-7a02-8ad1-d6e7-2f1063aab0aa
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/device-updates/windows/configure-driver-update-policy.md
 ---
 
-# Configure Windows Driver Update Policies - Microsoft Intune | Microsoft Learn
+# Configure Windows Driver Update Policies - Microsoft Intune
 
 Use Microsoft Intune to create and manage Windows driver update policies for your devices. These policies let you view available driver updates for targeted devices, approve or pause individual updates, and send assignments to Windows Update, which installs updates based on your configuration.
 

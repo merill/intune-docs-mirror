@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Managing Surface driver updates - Configuration Manager | Microsoft Learn
+description: Configuration Manager synchronizes Surface driver updates for deployment to Surface devices.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/sum/deploy-use/surface-drivers
+platformId: 8ae78b7d-9cd4-a375-e058-18a40723ffd2
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -15,40 +18,28 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: Configuration Manager synchronizes Surface driver updates for deployment to Surface devices.
-ms.date: 2021-04-15T00:00:00.0000000Z
+ms.date: 2021-04-15T00:00:00Z
 ms.topic: how-to
 ms.subservice: software-updates
 ms.collection: tier3
 ms.custom: sfi-image-nochange
-locale: en-us
 document_id: 38d70528-56d7-8576-3324-78423f9182cb
 document_version_independent_id: 128a68f4-c222-fde0-7c3d-6c01368edf06
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/sum/deploy-use/surface-drivers.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/sum/deploy-use/surface-drivers
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/sum/deploy-use/surface-drivers.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/e0ffb20c-01c6-407b-a9bd-29111652a1dc
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/062d60c9-ee0f-402e-a046-b4e67c3572d6
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4c50f262-d533-4ba4-9d4a-08899ec3a3d1
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/3904bce4-d817-48cf-85fd-b6146fca83b7
-- https://authoring-docs-microsoft.poolparty.biz/devrel/17d3b3f6-a66e-4c69-9774-14a73c38e669
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a8c83be-f1de-4e90-bde0-bd097999a60c
-platformId: 8ae78b7d-9cd4-a375-e058-18a40723ffd2
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/sum/deploy-use/surface-drivers.md
 ---
 
-# Managing Surface driver updates - Configuration Manager | Microsoft Learn
+# Managing Surface driver updates - Configuration Manager
 
 *Applies to: Configuration Manager (current branch)*
 

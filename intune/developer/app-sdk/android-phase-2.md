@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Microsoft Intune App SDK for Android Developer Integration and Testing Guide - MSAL Prerequisite - Microsoft Intune | Microsoft Learn
+description: Understand the MSAL prerequisite to incorporate Intune mobile app management (MAM) into your Android app.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/developer/app-sdk/android-phase-2
+platformId: 5d41aa4d-e886-8b50-4666-2a40de3ebe9c
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.collection:
@@ -13,38 +16,26 @@ ms.collection:
 - Android
 ms.reviewer: jamiesil
 ms.subservice: developer
-description: Understand the MSAL prerequisite to incorporate Intune mobile app management (MAM) into your Android app.
-ms.date: 2025-06-12T00:00:00.0000000Z
+ms.date: 2025-06-12T00:00:00Z
 ms.topic: reference
-locale: en-us
 document_id: 3fb82b54-36ad-85fd-feaa-5c1a8aea637a
 document_version_independent_id: 3fb82b54-36ad-85fd-feaa-5c1a8aea637a
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/developer/app-sdk/android-phase-2.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: developer/app-sdk/android-phase-2
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/developer/app-sdk/android-phase-2.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5f286262-a4cb-47f4-92d3-dc24f172492b
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1e31b9be-b6e9-4221-a20b-d1460dbd5dfa
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90571f66-8410-4272-8117-79ce87fc2dcc
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8d63a4c4-4889-43b4-a98e-8e50dbfdb083
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: 5d41aa4d-e886-8b50-4666-2a40de3ebe9c
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/developer/app-sdk/android-phase-2.md
 ---
 
-# Microsoft Intune App SDK for Android Developer Integration and Testing Guide - MSAL Prerequisite - Microsoft Intune | Microsoft Learn
+# Microsoft Intune App SDK for Android Developer Integration and Testing Guide - MSAL Prerequisite - Microsoft Intune
 
 The Microsoft Intune App SDK for Android lets you incorporate Intune app protection policies (also known as MAM policies) into your native Java/Kotlin Android app. An Intune-managed application is one that is integrated with the Intune App SDK. Intune administrators can easily deploy app protection policies to your Intune-managed app when Intune actively manages the app.
 

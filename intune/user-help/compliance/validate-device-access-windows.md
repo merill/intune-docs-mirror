@@ -1,42 +1,37 @@
 ---
-layout: Conceptual
 title: Check Device Access in Company Portal for Windows - Microsoft Intune | Microsoft Learn
+description: Check device access to find out if your device meets requirements, and is able to access work or school resources.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/user-help/compliance/validate-device-access-windows
+platformId: b5b720b0-5b8c-b875-20f2-2f4df5943e5a
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: madakeva
 ms.author: madakeva
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.subservice: end-user
 ms.topic: end-user-help
-description: Check device access to find out if your device meets requirements, and is able to access work or school resources.
-ms.date: 2026-11-05T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-11-05T00:00:00Z
 document_id: 54d04931-3620-5b0b-e1af-2eff57d46c46
 document_version_independent_id: 54d04931-3620-5b0b-e1af-2eff57d46c46
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/user-help/compliance/validate-device-access-windows.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: user-help/compliance/validate-device-access-windows
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/user-help/compliance/validate-device-access-windows.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: b5b720b0-5b8c-b875-20f2-2f4df5943e5a
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/user-help/compliance/validate-device-access-windows.md
 ---
 
-# Check Device Access in Company Portal for Windows - Microsoft Intune | Microsoft Learn
+# Check Device Access in Company Portal for Windows - Microsoft Intune
 
 Verify that your device has access to work or school resources. The *check access* action in Company Portal evaluates your device's settings and its access status.
 

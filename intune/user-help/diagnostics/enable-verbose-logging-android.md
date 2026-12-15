@@ -1,42 +1,37 @@
 ---
-layout: Conceptual
 title: Turn on verbose logging in Company Portal app - Microsoft Intune | Microsoft Learn
+description: Turn on verbose logging in the Intune Company Portal app for Android to improve troubleshooting on your Android device.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/user-help/diagnostics/enable-verbose-logging-android
+platformId: 976a0b00-c8c6-4356-754f-08d92f5bfe72
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: abigail-stein2
 ms.author: abigailstein
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.subservice: end-user
 ms.topic: end-user-help
-description: Turn on verbose logging in the Intune Company Portal app for Android to improve troubleshooting on your Android device.
-ms.date: 2024-11-08T00:00:00.0000000Z
-locale: en-us
+ms.date: 2024-11-08T00:00:00Z
 document_id: 07d89758-f314-30f7-1e30-ba752d7e45c0
 document_version_independent_id: 07d89758-f314-30f7-1e30-ba752d7e45c0
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/user-help/diagnostics/enable-verbose-logging-android.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: user-help/diagnostics/enable-verbose-logging-android
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/user-help/diagnostics/enable-verbose-logging-android.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: 976a0b00-c8c6-4356-754f-08d92f5bfe72
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/user-help/diagnostics/enable-verbose-logging-android.md
 ---
 
-# Turn on verbose logging in Company Portal app - Microsoft Intune | Microsoft Learn
+# Turn on verbose logging in Company Portal app - Microsoft Intune
 
 Configure your logging settings to let the Intune Company Portal app for Android record app actions. If you ever experience a problem in the app, and then report it, your support team can review these logs for more insight into the problem. *Verbose* logging, which is the highest level of logging, is most helpful for troubleshooting because it provides the most details about what happened in the app.
 

@@ -1,47 +1,37 @@
 ---
-layout: Conceptual
 title: Using Azure Virtual Desktop single-session with Microsoft Intune - Microsoft Intune | Microsoft Learn
+description: Guidelines for using Azure Virtual Desktop single-session with Microsoft Intune.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/solutions/azure-virtual-desktop
+platformId: fb8032aa-e74e-2ea6-0423-5df0402a9dd6
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
-description: Guidelines for using Azure Virtual Desktop single-session with Microsoft Intune.
-ms.date: 2025-10-14T00:00:00.0000000Z
+ms.date: 2025-10-14T00:00:00Z
 ms.topic: article
-ms.collection:
-- M365-identity-device-management
-locale: en-us
+ms.collection: M365-identity-device-management
 document_id: d27110f4-af7e-5e89-1a24-6bd6970097c4
 document_version_independent_id: d27110f4-af7e-5e89-1a24-6bd6970097c4
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/solutions/azure-virtual-desktop.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: solutions/azure-virtual-desktop
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/solutions/azure-virtual-desktop.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/7814ca69-56be-4667-8a46-86327796c328
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f15dfcd0-2664-48ba-bb88-f1f86eadbfd1
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: fb8032aa-e74e-2ea6-0423-5df0402a9dd6
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/solutions/azure-virtual-desktop.md
 ---
 
-# Using Azure Virtual Desktop single-session with Microsoft Intune - Microsoft Intune | Microsoft Learn
+# Using Azure Virtual Desktop single-session with Microsoft Intune - Microsoft Intune
 
 [Azure Virtual Desktop](/en-us/azure/virtual-desktop/) is a desktop and app virtualization service that runs on Microsoft Azure. It lets end users connect securely to a full desktop from any device. With Microsoft Intune, you can secure and manage your Azure Virtual Desktop VMs with policy and apps at scale, after they're enrolled.
 
@@ -104,7 +94,7 @@ The following Windows desktop device remote actions aren't supported/recommended
 
 ### Retirement
 
-Deleting VMs from Azure leaves orphaned device records in Intune. They'll be automatically [cleaned up](../governance/configure-cleanup-rules) according to the cleanup rules configured for the tenant.
+When you delete VMs from Azure, the Microsoft Intune admin center retains orphaned device records. Intune tries to permanently delete device records for devices that have been inactive for 60 days or more. This process is separate from admin-configured device cleanup rules. Device record deletion isn't guaranteed at 60 days and can take longer.
 
 ### Known issues
 

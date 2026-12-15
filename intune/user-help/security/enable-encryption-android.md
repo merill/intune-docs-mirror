@@ -1,47 +1,38 @@
 ---
-layout: Conceptual
 title: Encrypt your Android device - Microsoft Intune | Microsoft Learn
+description: Learn how to turn on Android device encryption when required by Intune.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/user-help/security/enable-encryption-android
+platformId: 16850944-68ae-8069-c5c8-d06c3905d2c8
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.subservice: end-user
 ms.topic: end-user-help
-description: Learn how to turn on Android device encryption when required by Intune.
-ms.date: 2024-11-07T00:00:00.0000000Z
+ms.date: 2024-11-07T00:00:00Z
 ms.reviewer: esmich
-locale: en-us
 document_id: 28a6228c-7573-888d-ed94-ea74116fdb90
 document_version_independent_id: 28a6228c-7573-888d-ed94-ea74116fdb90
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/user-help/security/enable-encryption-android.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: user-help/security/enable-encryption-android
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/user-help/security/enable-encryption-android.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/12ed19f9-ebdf-4c8a-8bcd-7a681836774d
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3a764584-4f97-452b-8f1d-36f19b12f6ae
-platformId: 16850944-68ae-8069-c5c8-d06c3905d2c8
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/user-help/security/enable-encryption-android.md
 ---
 
-# Encrypt your Android device - Microsoft Intune | Microsoft Learn
+# Encrypt your Android device - Microsoft Intune
 
 Device encryption protects your files and folders from unauthorized access if your device is lost or stolen. It makes the data inaccessible and unreadable to people who don't have a passcode.
 

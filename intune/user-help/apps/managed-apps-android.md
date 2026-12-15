@@ -1,44 +1,37 @@
 ---
-layout: Conceptual
 title: Managed Work and School Apps for Android - Microsoft Intune | Microsoft Learn
+description: Get managed work and school apps for Android through Google Play or Company Portal. Learn how app protection policies safeguard your organization's data.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/user-help/apps/managed-apps-android
+platformId: 0398b5dc-a62d-2bd5-25b7-2a3f00c5371f
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: abigail-stein2
 ms.author: abigailstein
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.subservice: end-user
 ms.topic: end-user-help
-description: Get managed work and school apps for Android through Google Play or Company Portal. Learn how app protection policies safeguard your organization's data.
-ms.date: 2026-10-30T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-10-30T00:00:00Z
 document_id: 7de3e51f-1f77-d105-3e67-3c56d2d9927b
 document_version_independent_id: a929eff9-1635-f09d-9f01-2eb4a21a67a5
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/user-help/apps/managed-apps-android.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: user-help/apps/managed-apps-android
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/user-help/apps/managed-apps-android.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: 0398b5dc-a62d-2bd5-25b7-2a3f00c5371f
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/user-help/apps/managed-apps-android.md
 ---
 
-# Managed Work and School Apps for Android - Microsoft Intune | Microsoft Learn
+# Managed Work and School Apps for Android - Microsoft Intune
 
 Note
 

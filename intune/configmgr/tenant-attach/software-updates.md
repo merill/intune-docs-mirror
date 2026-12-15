@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Software updates in the admin center - Configuration Manager | Microsoft Learn
+description: Software updates for Configuration Manager devices from the admin center
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/tenant-attach/software-updates
+platformId: 9932c4f6-3696-73b9-4aa8-27a998faad82
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -15,39 +18,27 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: Software updates for Configuration Manager devices from the admin center
-ms.date: 2022-06-07T00:00:00.0000000Z
+ms.date: 2022-06-07T00:00:00Z
 ms.subservice: core-infra
 ms.topic: how-to
 ms.custom: sfi-image-nochange
-locale: en-us
 document_id: bf151c9c-f262-a9ad-918a-9fee3fbd964b
 document_version_independent_id: bf151c9c-f262-a9ad-918a-9fee3fbd964b
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/tenant-attach/software-updates.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/tenant-attach/software-updates
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/tenant-attach/software-updates.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4c50f262-d533-4ba4-9d4a-08899ec3a3d1
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68e4b2d8-b70c-4019-b49a-d1f8881e2aea
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a8c83be-f1de-4e90-bde0-bd097999a60c
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/67b2ba1a-6f74-4044-a48a-f0f8ad076b8f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: 9932c4f6-3696-73b9-4aa8-27a998faad82
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/tenant-attach/software-updates.md
 ---
 
-# Software updates in the admin center - Configuration Manager | Microsoft Learn
+# Software updates in the admin center - Configuration Manager
 
 *Applies to: Configuration Manager (current branch)*
 

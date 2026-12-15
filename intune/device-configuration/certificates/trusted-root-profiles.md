@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Create Trusted Certificate Profiles in Microsoft Intune - Microsoft Intune | Microsoft Learn
+description: Create and deploy trusted certificate profiles to deploy a trusted root certificate to managed devices in Intune.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/device-configuration/certificates/trusted-root-profiles
+platformId: 4179540d-017e-b8ec-bc08-0f875649cfd4
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: sdeines-msft
 ms.author: sdeines
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.collection:
@@ -14,34 +17,26 @@ ms.collection:
 - sub-certificates
 ms.reviewer: wicale
 ms.subservice: configuration
-description: Create and deploy trusted certificate profiles to deploy a trusted root certificate to managed devices in Intune.
-ms.date: 2026-11-19T00:00:00.0000000Z
+ms.date: 2026-11-19T00:00:00Z
 ms.topic: how-to
-locale: en-us
 document_id: effc5b7c-ae3a-8ee7-518e-ce06b50facaf
 document_version_independent_id: effc5b7c-ae3a-8ee7-518e-ce06b50facaf
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/device-configuration/certificates/trusted-root-profiles.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: device-configuration/certificates/trusted-root-profiles
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/device-configuration/certificates/trusted-root-profiles.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: 4179540d-017e-b8ec-bc08-0f875649cfd4
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/device-configuration/certificates/trusted-root-profiles.md
 ---
 
-# Create Trusted Certificate Profiles in Microsoft Intune - Microsoft Intune | Microsoft Learn
+# Create Trusted Certificate Profiles in Microsoft Intune - Microsoft Intune
 
 When you use Intune to provision devices with certificates to access your corporate resources and network, use a *trusted certificate* profile to deploy the trusted root certificate to those devices. Trusted root certificates establish a trust from the device to your root or intermediate (issuing) CA from which the other certificates are issued.
 

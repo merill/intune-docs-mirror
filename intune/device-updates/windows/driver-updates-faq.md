@@ -1,47 +1,37 @@
 ---
-layout: FAQ
 title: Frequently Asked Questions About Windows Driver Update Policies - Microsoft Intune | Microsoft Learn
+description: This article provides answers to some frequently asked questions about Windows Driver Update Policies.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/device-updates/windows/driver-updates-faq
-summary: >
-  <p>This article addresses frequently asked questions about Windows driver update policies in Microsoft Intune.</p>
+platformId: 6b699da3-5a1e-e978-efa3-54c195a64e02
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: faq
+summary: <p>This article addresses frequently asked questions about Windows driver update policies in Microsoft Intune.</p>
+schema: FAQ
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.subservice: protect
-description: This article provides answers to some frequently asked questions about Windows Driver Update Policies.
-ms.date: 2026-09-02T00:00:00.0000000Z
+ms.date: 2026-09-02T00:00:00Z
 ms.topic: faq
-locale: en-us
 document_id: 1f439e65-38d3-21aa-9e0c-bcddee373244
 document_version_independent_id: 1f439e65-38d3-21aa-9e0c-bcddee373244
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/device-updates/windows/driver-updates-faq.yml
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: faq
 toc_rel: ../../toc.json
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: device-updates/windows/driver-updates-faq
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/device-updates/windows/driver-updates-faq.yml
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4c50f262-d533-4ba4-9d4a-08899ec3a3d1
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a8c83be-f1de-4e90-bde0-bd097999a60c
-platformId: 6b699da3-5a1e-e978-efa3-54c195a64e02
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/device-updates/windows/driver-updates-faq.yml
 ---
 
-# Frequently Asked Questions About Windows Driver Update Policies - Microsoft Intune | Microsoft Learn
+# Frequently Asked Questions About Windows Driver Update Policies - Microsoft Intune
 
 This article addresses frequently asked questions about Windows driver update policies in Microsoft Intune.
 

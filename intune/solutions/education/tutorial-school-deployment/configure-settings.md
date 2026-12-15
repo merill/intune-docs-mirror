@@ -1,43 +1,38 @@
 ---
-layout: Conceptual
 title: Configure and secure devices with Microsoft Intune - Microsoft Intune | Microsoft Learn
+description: Learn how to configure policies with Microsoft Intune in preparation for device deployment.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/solutions/education/tutorial-school-deployment/configure-settings
+platformId: 58599d67-8362-1b6e-8f2e-4392808f7150
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: nicolezhao-msftdocs
 ms.author: nicolezhao
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.subservice: education
-description: Learn how to configure policies with Microsoft Intune in preparation for device deployment.
 zone_pivot_groups: platforms-windows-ios
 ms.topic: tutorial
-ms.date: 2024-05-02T00:00:00.0000000Z
-locale: en-us
+ms.date: 2024-05-02T00:00:00Z
 document_id: 4639e45a-42d2-d4af-d2dc-0007682f5793
 document_version_independent_id: 4639e45a-42d2-d4af-d2dc-0007682f5793
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/solutions/education/tutorial-school-deployment/configure-settings.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: solutions/education/tutorial-school-deployment/configure-settings
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/solutions/education/tutorial-school-deployment/configure-settings.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: 58599d67-8362-1b6e-8f2e-4392808f7150
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/solutions/education/tutorial-school-deployment/configure-settings.md
 ---
 
-# Configure and secure devices with Microsoft Intune - Microsoft Intune | Microsoft Learn
+# Configure and secure devices with Microsoft Intune - Microsoft Intune
 
 With Intune, you can configure settings for devices in the school, to ensure that they comply with specific policies. For example, you may need to secure your devices, ensuring that they are kept up to date. Or you may need to configure all the devices with the same look and feel.
 

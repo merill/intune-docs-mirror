@@ -1,44 +1,37 @@
 ---
-layout: Conceptual
 title: Enroll your Mac with Intune Company Portal - Microsoft Intune | Microsoft Learn
+description: Enroll your personal Mac for work using Intune Company Portal. Learn how to install the app, add the management profile, and meet your organization's requirements.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/user-help/enrollment/enroll-company-portal-macos
+platformId: 7234a8c6-cccf-8b04-2508-1aa31977c3d3
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iye-ms
 ms.author: iye
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.subservice: end-user
 ms.topic: end-user-help
-description: Enroll your personal Mac for work using Intune Company Portal. Learn how to install the app, add the management profile, and meet your organization's requirements.
-ms.date: 2026-10-03T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-10-03T00:00:00Z
 document_id: 6e3dcfc9-6a6f-0b05-b6ff-94c14d578fe6
 document_version_independent_id: 6e3dcfc9-6a6f-0b05-b6ff-94c14d578fe6
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/user-help/enrollment/enroll-company-portal-macos.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: user-help/enrollment/enroll-company-portal-macos
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/user-help/enrollment/enroll-company-portal-macos.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: 7234a8c6-cccf-8b04-2508-1aa31977c3d3
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/user-help/enrollment/enroll-company-portal-macos.md
 ---
 
-# Enroll your Mac with Intune Company Portal - Microsoft Intune | Microsoft Learn
+# Enroll your Mac with Intune Company Portal - Microsoft Intune
 
 Set up secure, remote access to work emails, files, and apps on your personal Mac. This article describes how to install the Company Portal app, enroll your Mac for work, and get troubleshooting help.
 

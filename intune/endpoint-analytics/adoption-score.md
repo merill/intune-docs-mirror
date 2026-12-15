@@ -1,44 +1,37 @@
 ---
-layout: Conceptual
 title: Endpoint Analytics in Microsoft Adoption Score - Microsoft Intune | Microsoft Learn
+description: Learn how Microsoft Adoption Score integrates endpoint analytics to provide insights on device performance, startup performance, application reliability, and work-from-anywhere readiness for your organization.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/endpoint-analytics/adoption-score
+platformId: 3ce7bda1-3b6d-8611-a2fd-0d58a0e391ff
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: dagerrit
 ms.author: dagerrit
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.subservice: endpoint-analytics
-description: Learn how Microsoft Adoption Score integrates endpoint analytics to provide insights on device performance, startup performance, application reliability, and work-from-anywhere readiness for your organization.
-ms.date: 2025-10-09T00:00:00.0000000Z
+ms.date: 2025-10-09T00:00:00Z
 ms.topic: concept-article
-locale: en-us
 document_id: 4c9ae454-2aca-044b-fe5f-8967aa4e3eda
 document_version_independent_id: 4c9ae454-2aca-044b-fe5f-8967aa4e3eda
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/endpoint-analytics/adoption-score.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: endpoint-analytics/adoption-score
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/endpoint-analytics/adoption-score.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: 3ce7bda1-3b6d-8611-a2fd-0d58a0e391ff
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/endpoint-analytics/adoption-score.md
 ---
 
-# Endpoint Analytics in Microsoft Adoption Score - Microsoft Intune | Microsoft Learn
+# Endpoint Analytics in Microsoft Adoption Score - Microsoft Intune
 
 Understanding how devices in your organization contribute to the user's experience is critical to any digital transformation effort. To help you understand this aspect, the Microsoft Adoption Score includes endpoint analytics information. The **Endpoint analytics** page in [Microsoft Adoption Score](/en-us/microsoft-365/admin/productivity/productivity-score) shares organizational level insights with roles outside of Microsoft Intune. The visibility and insights provided in areas like device boot times and application reliability can help your users by highlighting potential issues within your organization. For instance, endpoint analytics can expose a long sign-in process or issues with applications unexpectedly stopping.
 

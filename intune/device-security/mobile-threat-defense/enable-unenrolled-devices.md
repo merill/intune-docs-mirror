@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Enable the Mobile Threat Defense connector for unenrolled devices - Microsoft Intune | Microsoft Learn
+description: Enable the Mobile Threat Defense connector in Microsoft Intune for unenrolled devices.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/device-security/mobile-threat-defense/enable-unenrolled-devices
+platformId: e6b4f6d1-67a8-c37b-4ecf-fb4b42a6b1df
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: ilwu-microsoft
 ms.author: ilwu
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.collection:
@@ -13,38 +16,26 @@ ms.collection:
 - sub-mtd-apps
 ms.reviewer: ilwu
 ms.subservice: protect
-description: Enable the Mobile Threat Defense connector in Microsoft Intune for unenrolled devices.
-ms.date: 2024-08-20T00:00:00.0000000Z
+ms.date: 2024-08-20T00:00:00Z
 ms.topic: how-to
-locale: en-us
 document_id: 0b33177b-995e-b2dd-5399-270beed2c713
 document_version_independent_id: 0b33177b-995e-b2dd-5399-270beed2c713
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/device-security/mobile-threat-defense/enable-unenrolled-devices.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: device-security/mobile-threat-defense/enable-unenrolled-devices
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/device-security/mobile-threat-defense/enable-unenrolled-devices.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: e6b4f6d1-67a8-c37b-4ecf-fb4b42a6b1df
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/device-security/mobile-threat-defense/enable-unenrolled-devices.md
 ---
 
-# Enable the Mobile Threat Defense connector for unenrolled devices - Microsoft Intune | Microsoft Learn
+# Enable the Mobile Threat Defense connector for unenrolled devices - Microsoft Intune
 
 During Mobile Threat Defense (MTD) setup, you've configured a policy for classifying threats in your Mobile Threat Defense partner console and you've created the app protection policy in Intune. If you've already configured the Intune connector in the MTD partner console, you can now enable the MTD connection for MTD partner applications.
 

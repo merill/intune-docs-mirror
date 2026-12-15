@@ -1,45 +1,40 @@
 ---
-layout: Conceptual
 title: About the Microsoft Intune tenant status page - Microsoft Intune | Microsoft Learn
+description: The Intune tenant status page displays details about your tenant and the status of connectors you've configured, and messages intended for tenants and about the Intune service health.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/governance/tenant-status
+platformId: df9ca91e-acab-3d02-c01e-d1975922a3ce
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.collection:
 - M365-identity-device-management
 - help-support
-description: The Intune tenant status page displays details about your tenant and the status of connectors you've configured, and messages intended for tenants and about the Intune service health.
-ms.date: 2025-02-24T00:00:00.0000000Z
+ms.date: 2025-02-24T00:00:00Z
 ms.topic: concept-article
 ms.reviewer: crisk
-locale: en-us
 document_id: 5839b142-4dc3-7b60-e8a6-14247e940144
 document_version_independent_id: 5839b142-4dc3-7b60-e8a6-14247e940144
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/governance/tenant-status.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: governance/tenant-status
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/governance/tenant-status.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: df9ca91e-acab-3d02-c01e-d1975922a3ce
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/governance/tenant-status.md
 ---
 
-# About the Microsoft Intune tenant status page - Microsoft Intune | Microsoft Learn
+# About the Microsoft Intune tenant status page - Microsoft Intune
 
 The Microsoft Intune tenant status page is a centralized hub where you can view important details about your tenant. Details include:
 

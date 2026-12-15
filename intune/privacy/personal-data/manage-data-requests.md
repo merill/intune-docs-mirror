@@ -1,15 +1,17 @@
 ---
-layout: Conceptual
 title: Audit, export or delete personal data collected by Intune - Microsoft Intune | Microsoft Learn
+description: Learn how to audit, export, or delete personal data that is collected by Intune.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/privacy/personal-data/manage-data-requests
+platformId: 2c14897c-0d32-57b5-3a2e-35acf946ac00
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
-description: Learn how to audit, export, or delete personal data that is collected by Intune.
-ms.date: 2025-04-10T00:00:00.0000000Z
+ms.date: 2025-04-10T00:00:00Z
 ms.topic: how-to
 ms.reviewer: kerimh
 ms.collection:
@@ -17,31 +19,24 @@ ms.collection:
 - privacy
 - essentials-privacy
 - sub-data-privacy
-locale: en-us
 document_id: 522d5fab-bdee-ff68-1e69-b3f6180fd0b8
 document_version_independent_id: 522d5fab-bdee-ff68-1e69-b3f6180fd0b8
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/privacy/personal-data/manage-data-requests.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: privacy/personal-data/manage-data-requests
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/privacy/personal-data/manage-data-requests.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: 2c14897c-0d32-57b5-3a2e-35acf946ac00
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/privacy/personal-data/manage-data-requests.md
 ---
 
-# Audit, export or delete personal data collected by Intune - Microsoft Intune | Microsoft Learn
+# Audit, export or delete personal data collected by Intune - Microsoft Intune
 
 Intune admins can use audit logs to track activities surrounding personal data. Admins can also export and delete personal data.
 

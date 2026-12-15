@@ -1,44 +1,38 @@
 ---
-layout: Conceptual
 title: Microsoft Intune servicing information and details - Microsoft Intune | Microsoft Learn
+description: Learn more about the frequency of the Microsoft Intune service updates, the release cadence, and how to check your tenant release version.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/fundamentals/servicing-information
+platformId: e7ba9f43-efc3-35d1-dba2-d705b191c671
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
-ms.collection:
-- M365-identity-device-management
+ms.collection: M365-identity-device-management
 ms.subservice: fundamentals
-description: Learn more about the frequency of the Microsoft Intune service updates, the release cadence, and how to check your tenant release version.
-ms.date: 2025-04-10T00:00:00.0000000Z
+ms.date: 2025-04-10T00:00:00Z
 ms.topic: overview
-locale: en-us
 document_id: 1573f093-f9da-6b1b-5847-c61e0b3d997b
 document_version_independent_id: 1573f093-f9da-6b1b-5847-c61e0b3d997b
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/fundamentals/servicing-information.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: fundamentals/servicing-information
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/fundamentals/servicing-information.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: e7ba9f43-efc3-35d1-dba2-d705b191c671
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/fundamentals/servicing-information.md
 ---
 
-# Microsoft Intune servicing information and details - Microsoft Intune | Microsoft Learn
+# Microsoft Intune servicing information and details - Microsoft Intune
 
 New feature releases for Intune typically have a six to eight week cadence, from planning to release. This cadence is called a sprint. Intune releases use a `YYMM` naming convention. For example, 2502 is the February 2025 release.
 

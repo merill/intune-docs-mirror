@@ -1,47 +1,42 @@
 ---
-layout: Conceptual
 title: Sign and encrypt email using S/MIME - Microsoft Intune | Microsoft Learn
+description: Learn how to use email digital certificates in Microsoft Intune to sign and encrypt emails on devices. These certificates are called S/MIME and are configured using device configuration profiles. Signing and encryption certificates use PKCS, or private certificates, and use a connector to import certificates.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/device-security/certificates/s-mime
+platformId: 9671d4c8-5789-7ada-b22a-815693591edc
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: sdeines-msft
 ms.author: sdeines
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.reviewer: wicale
 ms.subservice: protect
-description: Learn how to use email digital certificates in Microsoft Intune to sign and encrypt emails on devices. These certificates are called S/MIME and are configured using device configuration profiles. Signing and encryption certificates use PKCS, or private certificates, and use a connector to import certificates.
-ms.date: 2021-07-29T00:00:00.0000000Z
+ms.date: 2021-07-29T00:00:00Z
 ms.topic: how-to
 ms.collection:
 - M365-identity-device-management
 - certificates
 - sub-certificates
-locale: en-us
 document_id: bc93fd32-b5b4-3f70-1dff-6ad36877fa7a
 document_version_independent_id: bc93fd32-b5b4-3f70-1dff-6ad36877fa7a
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/device-security/certificates/s-mime.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: device-security/certificates/s-mime
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/device-security/certificates/s-mime.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: 9671d4c8-5789-7ada-b22a-815693591edc
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/device-security/certificates/s-mime.md
 ---
 
-# Sign and encrypt email using S/MIME - Microsoft Intune | Microsoft Learn
+# Sign and encrypt email using S/MIME - Microsoft Intune
 
 Email certificates, also known as S/MIME certificate, provide extra security to your email communications by using encryption and decryption. Microsoft Intune can use S/MIME certificates to sign and encrypt emails to mobile devices running the following platforms:
 

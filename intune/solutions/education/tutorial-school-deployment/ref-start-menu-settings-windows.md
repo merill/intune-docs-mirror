@@ -1,26 +1,26 @@
 ---
-layout: Conceptual
 title: Common Education Start menu configuration - Microsoft Intune | Microsoft Learn
+description: Learn about common Start menu configuration used by Education organizations in Intune.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/solutions/education/tutorial-school-deployment/ref-start-menu-settings-windows
+platformId: 15eb53b4-6da0-5739-94a4-5391deffdd08
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: nicolezhao-msftdocs
 ms.author: nicolezhao
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.subservice: education
-description: Learn about common Start menu configuration used by Education organizations in Intune.
-ms.date: 2024-05-02T00:00:00.0000000Z
+ms.date: 2024-05-02T00:00:00Z
 ms.topic: tutorial
-ms.collection:
-- graph-interactive
-locale: en-us
+ms.collection: graph-interactive
 document_id: 7fbdb5c2-28e3-90f1-ae0a-5edbbcb1cacc
 document_version_independent_id: 7fbdb5c2-28e3-90f1-ae0a-5edbbcb1cacc
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/solutions/education/tutorial-school-deployment/ref-start-menu-settings-windows.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 interactive_type: msgraph
 toc_rel: ../../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
@@ -28,20 +28,12 @@ feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: solutions/education/tutorial-school-deployment/ref-start-menu-settings-windows
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/solutions/education/tutorial-school-deployment/ref-start-menu-settings-windows.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: 15eb53b4-6da0-5739-94a4-5391deffdd08
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/solutions/education/tutorial-school-deployment/ref-start-menu-settings-windows.md
 ---
 
-# Common Education Start menu configuration - Microsoft Intune | Microsoft Learn
+# Common Education Start menu configuration - Microsoft Intune
 
 Microsoft Intune and Intune for Education can configure settings for a customized Start menu for Windows. This article summarizes the configurations that are most commonly used for student and teacher devices.
 

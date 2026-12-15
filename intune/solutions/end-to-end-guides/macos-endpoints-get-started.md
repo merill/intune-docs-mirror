@@ -1,15 +1,17 @@
 ---
-layout: Conceptual
 title: Get started with macOS endpoints - Microsoft Intune | Microsoft Learn
+description: Microsoft Intune guide to set up and configure macOS devices from setup to creating policies and enrolling devices. You secure your corporate and organization-owned endpoints that are enrolled in Intune, and then deploy at scale with Apple Business Manager or Apple School Manager.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/solutions/end-to-end-guides/macos-endpoints-get-started
+platformId: 91d0a5fe-2d27-edb7-4276-24164b1d43b8
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
-description: Microsoft Intune guide to set up and configure macOS devices from setup to creating policies and enrolling devices. You secure your corporate and organization-owned endpoints that are enrolled in Intune, and then deploy at scale with Apple Business Manager or Apple School Manager.
-ms.date: 2026-01-22T00:00:00.0000000Z
+ms.date: 2026-01-22T00:00:00Z
 ms.topic: get-started
 ms.reviewer: rogerso
 ms.collection:
@@ -17,31 +19,24 @@ ms.collection:
 - highpri
 - highseo
 - intune-scenario
-locale: en-us
 document_id: a4278e9e-0a45-1825-e248-809d63cfe1cb
 document_version_independent_id: a4278e9e-0a45-1825-e248-809d63cfe1cb
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/solutions/end-to-end-guides/macos-endpoints-get-started.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: solutions/end-to-end-guides/macos-endpoints-get-started
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/solutions/end-to-end-guides/macos-endpoints-get-started.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: 91d0a5fe-2d27-edb7-4276-24164b1d43b8
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/solutions/end-to-end-guides/macos-endpoints-get-started.md
 ---
 
-# Get started with macOS endpoints - Microsoft Intune | Microsoft Learn
+# Get started with macOS endpoints - Microsoft Intune
 
 Using Microsoft Intune, you can manage and secure macOS endpoints owned by your organization or school. When you or your organization manage the devices, you can deploy the apps your end users need, configure the device features you want, and use policies that help protect your devices & organization from threats.
 

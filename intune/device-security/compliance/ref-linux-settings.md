@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Linux device compliance settings in Microsoft Intune - Microsoft Intune | Microsoft Learn
+description: View the device compliance settings for Linux that you can manage with Microsoft Intune compliance policies.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/device-security/compliance/ref-linux-settings
+platformId: 0f6e96dd-12a6-e979-b928-e49231216bd4
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: arnabbiswas
 ms.author: arnab
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.collection:
@@ -15,34 +18,26 @@ ms.collection:
 - compliance
 - sub-device-compliance
 ms.subservice: protect
-description: View the device compliance settings for Linux that you can manage with Microsoft Intune compliance policies.
-ms.date: 2025-08-15T00:00:00.0000000Z
+ms.date: 2025-08-15T00:00:00Z
 ms.topic: concept-article
-locale: en-us
 document_id: eb6544dc-645d-4b0c-525d-46b2ce9dde2d
 document_version_independent_id: eb6544dc-645d-4b0c-525d-46b2ce9dde2d
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/device-security/compliance/ref-linux-settings.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: device-security/compliance/ref-linux-settings
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/device-security/compliance/ref-linux-settings.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: 0f6e96dd-12a6-e979-b928-e49231216bd4
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/device-security/compliance/ref-linux-settings.md
 ---
 
-# Linux device compliance settings in Microsoft Intune - Microsoft Intune | Microsoft Learn
+# Linux device compliance settings in Microsoft Intune - Microsoft Intune
 
 This article lists and describes the different compliance settings you can configure for Linux devices in Microsoft Intune.
 

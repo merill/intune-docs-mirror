@@ -1,26 +1,26 @@
 ---
-layout: Conceptual
 title: Common Education OneDrive Known Folder Move configuration - Microsoft Intune | Microsoft Learn
+description: Learn about common OneDrive Known Folder Move configuration used by Education organizations in Intune.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/solutions/education/tutorial-school-deployment/ref-onedrive-knownfoldermove-settings-windows
+platformId: 77e6a0d8-7cf5-846f-5c8c-7f5b9c4ce362
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.subservice: education
-description: Learn about common OneDrive Known Folder Move configuration used by Education organizations in Intune.
-ms.date: 2024-05-02T00:00:00.0000000Z
+ms.date: 2024-05-02T00:00:00Z
 ms.topic: tutorial
-ms.collection:
-- graph-interactive
-locale: en-us
+ms.collection: graph-interactive
 document_id: bb9fea7d-cb1e-e800-e34e-05f98c05e1eb
 document_version_independent_id: bb9fea7d-cb1e-e800-e34e-05f98c05e1eb
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/solutions/education/tutorial-school-deployment/ref-onedrive-knownfoldermove-settings-windows.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 interactive_type: msgraph
 toc_rel: ../../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
@@ -28,20 +28,12 @@ feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: solutions/education/tutorial-school-deployment/ref-onedrive-knownfoldermove-settings-windows
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/solutions/education/tutorial-school-deployment/ref-onedrive-knownfoldermove-settings-windows.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/7428317a-e6c2-4461-ad3e-8a8ad3608734
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/e4f59707-f107-48f2-8d75-0afd91868cd7
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: 77e6a0d8-7cf5-846f-5c8c-7f5b9c4ce362
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/solutions/education/tutorial-school-deployment/ref-onedrive-knownfoldermove-settings-windows.md
 ---
 
-# Common Education OneDrive Known Folder Move configuration - Microsoft Intune | Microsoft Learn
+# Common Education OneDrive Known Folder Move configuration - Microsoft Intune
 
 Microsoft Intune and Intune for Education can configure the settings to redirect and move Windows known folders to OneDrive. This article summarizes the configurations that are most commonly used for student and teacher devices to enable OneDrive Known Folder Move to redirect the user's Documents, Desktop, and Pictures folders to OneDrive to prevent data loss.
 

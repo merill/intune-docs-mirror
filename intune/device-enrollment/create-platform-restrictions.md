@@ -1,49 +1,41 @@
 ---
-layout: Conceptual
-title: Create device platform restrictions - Microsoft Intune | Microsoft Learn
+title: Create Device Platform Restrictions - Microsoft Intune | Microsoft Learn
+description: Restrict personally owned devices, and specific device platforms and OS versions from enrolling in Intune.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/device-enrollment/create-platform-restrictions
+platformId: 06bd1c4c-6c11-2cc1-b0ac-df6a2a08c3c6
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
-ms.collection:
-- M365-identity-device-management
+ms.collection: M365-identity-device-management
 ms.subservice: enrollment
-description: Restrict personally owned devices, and specific device platforms and OS versions from enrolling in Intune.
-ms.date: 2026-11-11T00:00:00.0000000Z
+ms.date: 2026-12-04T00:00:00Z
 ms.topic: how-to
 ms.reviewer: maholdaa
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1030
-locale: en-us
 document_id: 5e1fba37-a3e1-181c-66a4-42d811517c3a
 document_version_independent_id: 5e1fba37-a3e1-181c-66a4-42d811517c3a
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/device-enrollment/create-platform-restrictions.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: device-enrollment/create-platform-restrictions
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/device-enrollment/create-platform-restrictions.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: 06bd1c4c-6c11-2cc1-b0ac-df6a2a08c3c6
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/device-enrollment/create-platform-restrictions.md
 ---
 
-# Create device platform restrictions - Microsoft Intune | Microsoft Learn
+# Create Device Platform Restrictions - Microsoft Intune
 
 Create a device platform enrollment restriction policy to restrict devices from enrolling in Intune. Available restrictions include:
 
@@ -52,7 +44,7 @@ Create a device platform enrollment restriction policy to restrict devices from 
 - Manufacturer
 - Ownership (personally owned)
 
-You can create a new device platform restriction policy in the Microsoft Intune admin center or use the default policy that's already available. You can have up to 25 device platform restriction policies.
+You can create a new device platform restriction policy in the Intune admin center or use the default policy that's already available. You can have up to 25 device platform restriction policies.
 
 This article describes the device platform restrictions supported in Microsoft Intune and how to configure them in the admin center.
 
@@ -72,7 +64,7 @@ This article describes the device platform restrictions supported in Microsoft I
 ![](../media/icons/16/rbac.svg)**Roles requirements**
 
 > 
-> To create device platform restrictions, you must be signed in as [**Intune Administrator**](/en-us/entra/identity/role-based-access-control/permissions-reference#intune-administrator), a role built-in to Microsoft Entra ID. This role can create, edit, delete, and reprioritize device platform restrictions.
+> To create device platform restrictions, sign in as [**Intune Administrator**](/en-us/entra/identity/role-based-access-control/permissions-reference#intune-administrator), a role built-in to Microsoft Entra ID. This role can create, edit, delete, and reprioritize device platform restrictions.
 > 
 > All other built-in Intune roles have read-only access to device platform restrictions. You can apply scope tags to a device platform restriction to further limit access. For more information, see [RBAC with Microsoft Intune](../fundamentals/role-based-access-control/overview).
 
@@ -97,9 +89,9 @@ Support and help documentation remain available for some Android 15 and earlier 
 
 Note
 
-Only [Windows Server Insider preview builds](https://www.microsoft.com/en-us/software-download/windowsinsiderpreviewserver) can be enrolled in Microsoft Intune. Server enrollment is not supported in production Intune environments.
+Only [Windows Server Insider preview builds](https://www.microsoft.com/en-us/software-download/windowsinsiderpreviewserver) can enroll in Intune. Server enrollment isn't supported in production Intune environments.
 
-This is prerelease software. Windows Server Insider Preview builds may be substantially modified before they are commercially released. These builds are for testing purposes only, and not for production use. Microsoft is not obligated to provide any support services for this preview software.
+This software is prerelease software. Windows Server Insider Preview builds might be substantially modified before they're commercially released. These builds are for testing purposes only, and not for production use. Microsoft isn't obligated to provide any support services for this preview software.
 
 Servers are blocked from enrollment by default. [Automatic MDM enrollment](windows/enable-automatic-mdm#enable-windows-automatic-enrollment) through [Add Work Account from Windows Server Settings](/en-us/azure/active-directory/user-help/user-help-register-device-on-network) requires both **server devices** and **personally owned devices** to be allowed.
 
@@ -148,7 +140,7 @@ For more information, see [Blocking server devices](restrictions#blocking-server
 
     Note
 
-    If you apply scope tags to a restriction, only Intune users within scope can view and manage the policy. Only people in scope can view and reorder a restriction, or change its priority level. They can also see the relative priority of the restriction, even if they can't see all restrictions.
+    If you apply scope tags to a restriction, only Intune users in scope can view and manage the policy. Only people in scope can view and reorder a restriction, or change its priority level. They can also see the relative priority of the restriction, even if they can't see all restrictions.
 11. Select **Next**.
 12. On the **Assignments** page, select **Add groups** and then use the search box to find and select groups. To assign the restriction to all device users, select **Add all users**. If you don't assign a restriction to at least one group, the restriction won't take effect.
 13. Optionally, after you assign groups, select **Edit filter** to restrict the policy assignment further with filters. Filters are available for macOS, iOS, and Windows policies. For more information, see [Apply assignment filters](create-platform-restrictions#apply-assignment-filters) in this article.
@@ -159,16 +151,16 @@ You can view the new restriction policy and access its properties in the **Enrol
 
 ## Apply assignment filters
 
-You can use assignment filters to include and exclude additional devices from certain group-targeted policies. Enrollment restrictions and ESP policies both support the use of assignment filters.
+Use assignment filters to include or exclude devices from group-targeted policies. Both enrollment restrictions and ESP policies support assignment filters.
 
-For example, you can use a filter to allow personal Windows devices to enroll while blocking devices that run a specific operating system SKU. To achieve this outcome, apply a preconfigured filter to your enrollment restriction assignments. The filter needs to have the `operatingSystemSKU` property in its rules. Example steps:
+For example, use a filter to allow personal Windows devices to enroll but block devices that run a specific operating system SKU. To set up this filter, apply a preconfigured filter to your enrollment restriction assignments. The filter must include the `operatingSystemSKU` property in its rules. Follow these steps:
 
 1. Create a platform enrollment restriction policy for Windows.
 2. In the platform settings, select the option that allows personal devices to enroll.
 3. In the assignments settings, select the groups you want to assign.
-4. Select **Edit filter** and then apply your preconfigured filter that contains the `operatingSystemSKU` property. The applied property blocks devices running Windows 10 Home edition.
+4. Select **Edit filter** and then apply your preconfigured filter that contains the `operatingSystemSKU` property. This property blocks devices running Windows 10 Home edition.
 
-For more information about creating filters, see [Create a filter](../fundamentals/filters/overview).
+For more information, see [Create a filter](../fundamentals/filters/overview).
 
 Note
 
@@ -176,7 +168,7 @@ It takes extra time to process assignment filters during enrollment. The update 
 
 ### Supported filter properties
 
-Enrollment restrictions support fewer filter properties than other group-targeted policies. This is because devices aren't yet enrolled, so Intune doesn't have the device info to support all properties. The limited selection of properties become available when you:
+Enrollment restrictions support fewer filter properties than other group-targeted policies. This limitation exists because devices aren't yet enrolled, so Intune doesn't have the device info to support all properties. You see the limited selection of properties when you:
 
 - Configure a device platform restriction policy for Apple and Windows devices.
 - Configure an enrollment status page (ESP) policy for Windows.
@@ -186,8 +178,8 @@ The following filter properties are always available to use with enrollment poli
 
 **Windows**
 
-- Manufacturer - For Windows 11, version 22H2 and later with [KB5035942 (OS Builds 22621.3374 and 22631.3374)](https://support.microsoft.com/topic/march-26-2024-kb5035942-os-builds-22621-3374-and-22631-3374-preview-3ad9affc-1a91-4fcb-8f98-1fe3be91d8df).
-- Model - For Windows 11, version 22H2 and later with [KB5035942 (OS Builds 22621.3374 and 22631.3374)](https://support.microsoft.com/topic/march-26-2024-kb5035942-os-builds-22621-3374-and-22631-3374-preview-3ad9affc-1a91-4fcb-8f98-1fe3be91d8df).
+- Manufacturer. For Windows 11, version 22H2 and later with [KB5035942 (OS Builds 22621.3374 and 22631.3374)](https://support.microsoft.com/topic/march-26-2024-kb5035942-os-builds-22621-3374-and-22631-3374-preview-3ad9affc-1a91-4fcb-8f98-1fe3be91d8df).
+- Model. For Windows 11, version 22H2 and later with [KB5035942 (OS Builds 22621.3374 and 22631.3374)](https://support.microsoft.com/topic/march-26-2024-kb5035942-os-builds-22621-3374-and-22631-3374-preview-3ad9affc-1a91-4fcb-8f98-1fe3be91d8df).
 - OS version
 - Operating system SKU
 - Ownership
@@ -201,11 +193,11 @@ The following filter properties are always available to use with enrollment poli
 - Ownership
 - Enrollment policy name
 
-For more information about these properties, see [device properties](../fundamentals/filters/ref-device-properties#available-properties). Filters can't be used with Android enrollment restrictions.
+For more information about these properties, see [device properties](../fundamentals/filters/ref-device-properties#available-properties). You can't use filters with Android enrollment restrictions.
 
 ## Edit enrollment restrictions
 
-Edits are applied to new enrollments and don't affect devices that are already enrolled.
+Your edits apply to new enrollments and don't affect devices that are already enrolled.
 
 1. Return to **Devices** &gt; **Enrollment**.
 2. Select **Device platform restrictions** and then select the OS platform the restriction belongs to.

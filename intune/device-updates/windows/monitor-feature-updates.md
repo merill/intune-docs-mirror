@@ -1,45 +1,38 @@
 ---
-layout: Conceptual
 title: Reports for Windows Feature Update Policies - Microsoft Intune | Microsoft Learn
+description: Learn about the reports available for Windows feature update policies in Microsoft Intune.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/device-updates/windows/monitor-feature-updates
+platformId: dec140e5-ab0c-6ce9-7563-e6885a9413c2
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.subservice: protect
-description: Learn about the reports available for Windows feature update policies in Microsoft Intune.
-ms.date: 2026-01-14T00:00:00.0000000Z
+ms.date: 2026-01-14T00:00:00Z
 ms.topic: how-to
 ms.reviewer: zadvor
-locale: en-us
 document_id: 8ccf3496-3642-0cf6-e50c-e8fd1760f218
 document_version_independent_id: 8ccf3496-3642-0cf6-e50c-e8fd1760f218
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/device-updates/windows/monitor-feature-updates.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: device-updates/windows/monitor-feature-updates
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/device-updates/windows/monitor-feature-updates.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: dec140e5-ab0c-6ce9-7563-e6885a9413c2
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/device-updates/windows/monitor-feature-updates.md
 ---
 
-# Reports for Windows Feature Update Policies - Microsoft Intune | Microsoft Learn
+# Reports for Windows Feature Update Policies - Microsoft Intune
 
 Intune offers integrated reports to view detailed Windows update deployment status for devices using feature update policies.
 

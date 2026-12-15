@@ -1,44 +1,38 @@
 ---
-layout: Conceptual
 title: Help Desk Troubleshooting Dashboard - Microsoft Intune | Microsoft Learn
+description: Help desk staff use the troubleshooting pane to solve users' technical problems.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/fundamentals/it-pro-support/help-desk-operators
+platformId: 177ea2d1-02c5-b21b-82b2-86f5c3fa14cc
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
-ms.collection:
-- M365-identity-device-management
+ms.collection: M365-identity-device-management
 ms.subservice: fundamentals
-description: Help desk staff use the troubleshooting pane to solve users' technical problems.
-ms.date: 2024-06-14T00:00:00.0000000Z
+ms.date: 2024-06-14T00:00:00Z
 ms.topic: troubleshooting
-locale: en-us
 document_id: c654c29d-c564-689b-2cbc-420a86546820
 document_version_independent_id: c654c29d-c564-689b-2cbc-420a86546820
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/fundamentals/it-pro-support/help-desk-operators.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: fundamentals/it-pro-support/help-desk-operators
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/fundamentals/it-pro-support/help-desk-operators.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: 177ea2d1-02c5-b21b-82b2-86f5c3fa14cc
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/fundamentals/it-pro-support/help-desk-operators.md
 ---
 
-# Help Desk Troubleshooting Dashboard - Microsoft Intune | Microsoft Learn
+# Help Desk Troubleshooting Dashboard - Microsoft Intune
 
 The troubleshooting pane lets help desk operators and Intune administrators view user information to address user help requests. Organizations that include a help desk can assign the [Help desk operator role](../role-based-access-control/overview#built-in-roles) to a group of Intune users. The help desk operator role can use the **Troubleshooting + support** pane help end users.
 

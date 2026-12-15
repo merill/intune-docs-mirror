@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Install the Microsoft Tunnel VPN for Microsoft Intune - Microsoft Intune | Microsoft Learn
+description: Install and configure Microsoft Tunnel Gateway on a Linux server to support Intune managed cloud-based devices in connecting to your on-premises infrastructure.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/device-security/microsoft-tunnel/install
+platformId: 77ef71a4-21d5-5e30-7a5a-a6b506d38ab6
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: OluchiC
 ms.author: ochukwunyere
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.collection:
@@ -13,37 +16,27 @@ ms.collection:
 - sub-infrastructure
 ms.reviewer: ochukwunyere
 ms.subservice: protect
-description: Install and configure Microsoft Tunnel Gateway on a Linux server to support Intune managed cloud-based devices in connecting to your on-premises infrastructure.
-ms.date: 2026-05-26T00:00:00.0000000Z
+ms.date: 2026-05-26T00:00:00Z
 ms.topic: how-to
 ai-usage: ai-assisted
-locale: en-us
 document_id: 8b19117a-2ad0-4a02-37a6-117a137810de
 document_version_independent_id: 8b19117a-2ad0-4a02-37a6-117a137810de
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/device-security/microsoft-tunnel/install.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: device-security/microsoft-tunnel/install
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/device-security/microsoft-tunnel/install.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-platformId: 77ef71a4-21d5-5e30-7a5a-a6b506d38ab6
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/device-security/microsoft-tunnel/install.md
 ---
 
-# Install the Microsoft Tunnel VPN for Microsoft Intune - Microsoft Intune | Microsoft Learn
+# Install the Microsoft Tunnel VPN for Microsoft Intune - Microsoft Intune
 
 Microsoft Tunnel Gateway installs to a container on a Linux server that runs either on-premises or in the cloud. Depending on your environment and infrastructure, other configurations and software like Azure ExpressRoute might be needed.
 

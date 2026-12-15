@@ -1,44 +1,38 @@
 ---
-layout: Conceptual
 title: Assign a role to an Intune administrator - Microsoft Intune | Microsoft Learn
+description: Learn how to assign a built-in or custom role to a user in Microsoft Intune.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/fundamentals/role-based-access-control/assign-role
+platformId: ece3d6b0-7804-fead-975c-67f2118e3925
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: shmokash
 ms.author: shmokash
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
-ms.collection:
-- M365-identity-device-management
+ms.collection: M365-identity-device-management
 ms.subservice: fundamentals
-description: Learn how to assign a built-in or custom role to a user in Microsoft Intune.
-ms.date: 2026-03-24T00:00:00.0000000Z
+ms.date: 2026-03-24T00:00:00Z
 ms.topic: article
-locale: en-us
 document_id: 758b2c4c-4b39-84ce-9e41-a61c3181c8f3
 document_version_independent_id: 758b2c4c-4b39-84ce-9e41-a61c3181c8f3
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/fundamentals/role-based-access-control/assign-role.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: fundamentals/role-based-access-control/assign-role
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/fundamentals/role-based-access-control/assign-role.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: ece3d6b0-7804-fead-975c-67f2118e3925
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/fundamentals/role-based-access-control/assign-role.md
 ---
 
-# Assign a role to an Intune administrator - Microsoft Intune | Microsoft Learn
+# Assign a role to an Intune administrator - Microsoft Intune
 
 The information in this article can help you assign users Microsoft Intune [built-in](overview#built-in-roles) or [custom](create-custom-role) role-based access control (RBAC) roles to users who administer your Intune subscription. RBAC roles are assigned to groups, and not individual users.
 

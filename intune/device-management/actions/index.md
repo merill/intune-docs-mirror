@@ -1,46 +1,40 @@
 ---
-layout: Conceptual
 title: Device Actions - Wipe, Lock, Locate, and More - Microsoft Intune | Microsoft Learn
+description: Discover how to use Microsoft Intune to remotely manage, wipe, lock, restart, and secure Android, iOS/iPadOS, tvOS, visionOS, macOS, Windows, and ChromeOS devices. Learn about available device actions, prerequisites, and bulk actions for IT admins.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/device-management/actions/
+platformId: 47ff2376-0fa6-dc30-d564-cc5acaeadaf2
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
-ms.collection:
-- M365-identity-device-management
+ms.collection: M365-identity-device-management
 ms.subservice: remote-actions
-description: Discover how to use Microsoft Intune to remotely manage, wipe, lock, restart, and secure Android, iOS/iPadOS, tvOS, visionOS, macOS, Windows, and ChromeOS devices. Learn about available device actions, prerequisites, and bulk actions for IT admins.
-ms.date: 2026-09-16T00:00:00.0000000Z
+ms.date: 2026-12-08T00:00:00Z
 ms.topic: overview
 ai-usage: ai-assisted
-ms.custom: msecd-doc-authoring-1023
-locale: en-us
+ms.custom: msecd-doc-authoring-1032
 document_id: a9668562-099d-a898-9235-7f8fbe3b368e
 document_version_independent_id: a9668562-099d-a898-9235-7f8fbe3b368e
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/device-management/actions/index.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: device-management/actions/index
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/device-management/actions/index.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: 47ff2376-0fa6-dc30-d564-cc5acaeadaf2
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/device-management/actions/index.md
 ---
 
-# Device Actions - Wipe, Lock, Locate, and More - Microsoft Intune | Microsoft Learn
+# Device Actions - Wipe, Lock, Locate, and More - Microsoft Intune
 
 In today's hybrid work environment, IT professionals manage and secure devices across diverse locations and platforms—often without physical access. Microsoft Intune's device actions provide a powerful toolkit to meet this challenge. These actions enable IT pros to respond quickly to incidents, enforce compliance, and maintain productivity, all from the cloud. Whether it's locking a lost device, resetting a password, or triggering a malware scan, device actions help ensure that users stay protected and supported—wherever they are.
 
@@ -245,7 +239,7 @@ Select one of the following tabs to learn more about the available bulk device a
 # [Android](#tab/android)
 | Bulk action | Description |
 | --- | --- |
-| [Activate eSIM](update-cellular-data-plan#activate-esims-on-multiple-android-enterprise-devices) | Activates eSIMs on supported corporate-owned Android Enterprise devices. |
+| [Update cellular data plan](update-cellular-data-plan#activate-esims-on-multiple-android-enterprise-devices) | Activates eSIMs on supported corporate-owned Android Enterprise devices. |
 | [Delete](delete) | Removes a device from Intune management, removes any company data, and retires the device. |
 | [Rename](../inventory-and-status/rename-device#bulk-rename-devices) | Changes the device name in Intune. |
 | [Restart](restart) | Restarts a device. |

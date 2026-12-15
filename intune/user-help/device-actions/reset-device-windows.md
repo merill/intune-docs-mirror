@@ -1,45 +1,38 @@
 ---
-layout: Conceptual
 title: Reset device from Intune Company Portal for Windows - Microsoft Intune | Microsoft Learn
+description: Reset a used, lost, or stolen device in Company Portal for Windows.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/user-help/device-actions/reset-device-windows
+platformId: c7bb9e7a-6459-6cf8-9bc3-d33f37e05c69
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.subservice: end-user
 ms.topic: end-user-help
-description: Reset a used, lost, or stolen device in Company Portal for Windows.
-ms.date: 2024-10-16T00:00:00.0000000Z
+ms.date: 2024-10-16T00:00:00Z
 ms.reviewer: madakeva
-locale: en-us
 document_id: 33c723fe-d989-7e65-d1df-409be5b55f30
 document_version_independent_id: f5648275-a803-14f9-5ac0-cc29358163de
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/user-help/device-actions/reset-device-windows.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: user-help/device-actions/reset-device-windows
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/user-help/device-actions/reset-device-windows.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: c7bb9e7a-6459-6cf8-9bc3-d33f37e05c69
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/user-help/device-actions/reset-device-windows.md
 ---
 
-# Reset device from Intune Company Portal for Windows - Microsoft Intune | Microsoft Learn
+# Reset device from Intune Company Portal for Windows - Microsoft Intune
 
 Use the Company Portal app for Windows to reset a used, lost, or stolen device back to factory settings. After a reset, all apps, settings, and personal data on the device are deleted, and the device no longer appears in Company Portal.
 

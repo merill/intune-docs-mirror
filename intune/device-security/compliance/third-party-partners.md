@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Third-party device compliance partners support in Microsoft Intune - Microsoft Intune | Microsoft Learn
+description: Use a third-party device compliance partner as a source of compliance data for devices you manage with Intune.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/device-security/compliance/third-party-partners
+platformId: 5fa89b20-ef63-5ec2-cdd9-76d1b1afd374
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: ilwu-microsoft
 ms.author: ilwu
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.collection:
@@ -13,35 +16,27 @@ ms.collection:
 - compliance
 - sub-device-compliance
 ms.subservice: protect
-description: Use a third-party device compliance partner as a source of compliance data for devices you manage with Intune.
-ms.date: 2026-06-24T00:00:00.0000000Z
+ms.date: 2026-06-24T00:00:00Z
 ms.topic: overview
 ms.reviewer: ilwu-microsoft
-locale: en-us
 document_id: 7e191009-82be-326f-8436-89399f5f96a0
 document_version_independent_id: 7e191009-82be-326f-8436-89399f5f96a0
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/device-security/compliance/third-party-partners.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: device-security/compliance/third-party-partners
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/device-security/compliance/third-party-partners.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: 5fa89b20-ef63-5ec2-cdd9-76d1b1afd374
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/device-security/compliance/third-party-partners.md
 ---
 
-# Third-party device compliance partners support in Microsoft Intune - Microsoft Intune | Microsoft Learn
+# Third-party device compliance partners support in Microsoft Intune - Microsoft Intune
 
 Microsoft Intune supports integration with several third-party device compliance partners. When you use a third-party device compliance partner, the partner adds the compliance state data it collects to Microsoft Entra ID. You can use device compliance data from the partner alongside the compliance results you collect with Intune. Together, these signals power [Conditional Access policies](overview#integrate-with-conditional-access) that help to protect your organization and data.
 

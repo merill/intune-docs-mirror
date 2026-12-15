@@ -1,40 +1,39 @@
 ---
-layout: Conceptual
 title: Software Update Errors and Descriptions - Microsoft Intune | Microsoft Learn
+description: Reference article with a list of the Software Update agent error code in Microsoft Intune, including the symbolic name and error description.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/device-updates/windows/ref-agent-error-codes
+platformId: effce8e8-37e3-63dc-0234-f1ea6cbfb197
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.subservice: protect
-description: Reference article with a list of the Software Update agent error code in Microsoft Intune, including the symbolic name and error description.
-ms.date: 2026-01-14T00:00:00.0000000Z
+ms.date: 2026-01-14T00:00:00Z
 ms.topic: reference
-ROBOTS: 
+ROBOTS: ''
 ms.reviewer: mghadial
-locale: en-us
 document_id: 5a0dd135-52ae-2700-71b2-ddd55cde6a99
 document_version_independent_id: 5a0dd135-52ae-2700-71b2-ddd55cde6a99
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/device-updates/windows/ref-agent-error-codes.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: device-updates/windows/ref-agent-error-codes
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/device-updates/windows/ref-agent-error-codes.md
-platformId: effce8e8-37e3-63dc-0234-f1ea6cbfb197
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/device-updates/windows/ref-agent-error-codes.md
 ---
 
-# Software Update Errors and Descriptions - Microsoft Intune | Microsoft Learn
+# Software Update Errors and Descriptions - Microsoft Intune
 
 The following table lists the Intune **Update Agent** error codes. If you can't find a specific error code in this table, see [Windows Update error code list](https://support.microsoft.com/help/938205/windows-update-error-code-list).
 

@@ -1,45 +1,39 @@
 ---
-layout: Conceptual
 title: Restrict USB Devices Using Settings Catalog in Microsoft Intune - Microsoft Intune | Microsoft Learn
+description: Use the settings catalog in Microsoft Intune to restrict USB devices, including thumb drives, flash drives, USB cameras, and more. Use other settings to allow specific USB devices on Windows 10/11 devices.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/device-configuration/settings-catalog/restrict-usb
+platformId: b9fd8481-e6a9-6a51-ab0d-9d25572d7e79
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
-ms.collection:
-- M365-identity-device-management
+ms.collection: M365-identity-device-management
 ms.subservice: configuration
-description: Use the settings catalog in Microsoft Intune to restrict USB devices, including thumb drives, flash drives, USB cameras, and more. Use other settings to allow specific USB devices on Windows 10/11 devices.
-ms.date: 2026-04-30T00:00:00.0000000Z
+ms.date: 2026-04-30T00:00:00Z
 ms.topic: how-to
 ms.reviewer: mayurjadhav, kufang
-locale: en-us
 document_id: 7e291b73-da5d-5232-6a22-239a99c3be31
 document_version_independent_id: 7e291b73-da5d-5232-6a22-239a99c3be31
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/device-configuration/settings-catalog/restrict-usb.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: device-configuration/settings-catalog/restrict-usb
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/device-configuration/settings-catalog/restrict-usb.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: b9fd8481-e6a9-6a51-ab0d-9d25572d7e79
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/device-configuration/settings-catalog/restrict-usb.md
 ---
 
-# Restrict USB Devices Using Settings Catalog in Microsoft Intune - Microsoft Intune | Microsoft Learn
+# Restrict USB Devices Using Settings Catalog in Microsoft Intune - Microsoft Intune
 
 Many organizations want to block specific types of USB devices, such as USB flash drives or cameras. You might also want to allow specific USB devices, such as a keyboard or mouse.
 

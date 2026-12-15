@@ -1,45 +1,39 @@
 ---
-layout: Conceptual
 title: Set up enrollment notifications in Intune - Microsoft Intune | Microsoft Learn
+description: Set up enrollment notifications in Intune for employees or students.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/device-enrollment/setup-notifications
+platformId: ac40408b-303e-2e42-a8f9-990da0c03a07
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
-ms.collection:
-- M365-identity-device-management
+ms.collection: M365-identity-device-management
 ms.subservice: enrollment
-description: Set up enrollment notifications in Intune for employees or students.
-ms.date: 2024-06-18T00:00:00.0000000Z
+ms.date: 2024-06-18T00:00:00Z
 ms.topic: how-to
 ms.reviewer: maholdaa
-locale: en-us
 document_id: 39937035-2217-ddae-38b7-a2da85cb2f78
 document_version_independent_id: 39937035-2217-ddae-38b7-a2da85cb2f78
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/device-enrollment/setup-notifications.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: device-enrollment/setup-notifications
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/device-enrollment/setup-notifications.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: ac40408b-303e-2e42-a8f9-990da0c03a07
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/device-enrollment/setup-notifications.md
 ---
 
-# Set up enrollment notifications in Intune - Microsoft Intune | Microsoft Learn
+# Set up enrollment notifications in Intune - Microsoft Intune
 
 Set up enrollment notifications in Microsoft Intune to notify employees of newly enrolled devices. Enrollment notifications are sent to assigned users via your selected method: email or push notification. Within a notification, you can:
 

@@ -1,46 +1,38 @@
 ---
-layout: Conceptual
 title: Upgrade Windows editions or switch S mode using Intune policy - Microsoft Intune | Microsoft Learn
+description: Use Microsoft Intune to upgrade Windows 10/11 client devices to a different edition, or switch S mode. Administrators can use a device configuration profile to upgrade Windows client Professional to Windows client Enterprise, and switch out of S mode. See the supported upgrade paths for Windows 10/11 Pro, N Edition, Education, Cloud, Enterprise, Core, and Holographic.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/device-configuration/templates/configure-edition-upgrade-windows
+platformId: aede8a35-4b50-9612-9c1c-96363b381e7d
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: MayurJadhav1802
 ms.author: mayurjadhav
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
-ms.collection:
-- M365-identity-device-management
+ms.collection: M365-identity-device-management
 ms.subservice: configuration
-description: Use Microsoft Intune to upgrade Windows 10/11 client devices to a different edition, or switch S mode. Administrators can use a device configuration profile to upgrade Windows client Professional to Windows client Enterprise, and switch out of S mode. See the supported upgrade paths for Windows 10/11 Pro, N Edition, Education, Cloud, Enterprise, Core, and Holographic.
-ms.date: 2024-04-22T00:00:00.0000000Z
+ms.date: 2024-04-22T00:00:00Z
 ms.topic: how-to
-locale: en-us
 document_id: 061c0c4e-2618-a4d6-8fd0-69e652e54050
 document_version_independent_id: 061c0c4e-2618-a4d6-8fd0-69e652e54050
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/device-configuration/templates/configure-edition-upgrade-windows.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: device-configuration/templates/configure-edition-upgrade-windows
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/device-configuration/templates/configure-edition-upgrade-windows.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: aede8a35-4b50-9612-9c1c-96363b381e7d
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/device-configuration/templates/configure-edition-upgrade-windows.md
 ---
 
-# Upgrade Windows editions or switch S mode using Intune policy - Microsoft Intune | Microsoft Learn
+# Upgrade Windows editions or switch S mode using Intune policy - Microsoft Intune
 
 You can create a Microsoft Intune policy that upgrades Windows editions, or switches out of S mode.
 

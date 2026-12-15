@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Create device compliance policies in Microsoft Intune - Microsoft Intune | Microsoft Learn
+description: Create device compliance policies for Microsoft Intune.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/device-security/compliance/create-policy
+platformId: 3371be62-9c33-73e7-b626-b4672c491a90
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: ilwu-microsoft
 ms.author: ilwu
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.collection:
@@ -13,38 +16,28 @@ ms.collection:
 - compliance
 - sub-device-compliance
 ms.subservice: protect
-description: Create device compliance policies for Microsoft Intune.
-ms.date: 2026-07-02T00:00:00.0000000Z
+ms.date: 2026-07-02T00:00:00Z
 ms.topic: how-to
 ms.reviewer: ilwu
 ai-usage: ai-assisted
-locale: en-us
 document_id: 56fd6999-e464-fd02-4112-08df3e031c8c
 document_version_independent_id: 56fd6999-e464-fd02-4112-08df3e031c8c
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/device-security/compliance/create-policy.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: device-security/compliance/create-policy
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/device-security/compliance/create-policy.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: 3371be62-9c33-73e7-b626-b4672c491a90
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/device-security/compliance/create-policy.md
 ---
 
-# Create device compliance policies in Microsoft Intune - Microsoft Intune | Microsoft Learn
+# Create device compliance policies in Microsoft Intune - Microsoft Intune
 
 Device compliance policies are a key feature when using Intune to protect your organization's resources. In Intune, you can create rules and settings that devices must meet to be considered compliant, such as a minimum OS version. If the device isn't compliant, you can block access to data and resources by using [Conditional Access](../conditional-access-integration/overview).
 

@@ -1,50 +1,41 @@
 ---
-layout: Conceptual
 title: Configure Microsoft Intune for increased tenant security - Microsoft Intune | Microsoft Learn
+description: Secure your tenant with Microsoft Intune to support your Zero Trust journey.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/device-security/ref-zero-trust-tenant
+platformId: c196856f-180b-ba44-178a-f8c564921b45
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.subservice: protect
-description: Secure your tenant with Microsoft Intune to support your Zero Trust journey.
 ms.topic: reference
-ms.date: 2025-10-20T00:00:00.0000000Z
+ms.date: 2025-10-20T00:00:00Z
 ms.reviewer: ramical
 ms.collection:
 - tier 1
 - M365-identity-device-management
-locale: en-us
 document_id: 54b03070-dc22-11a5-6a68-9feada1eea08
 document_version_independent_id: 54b03070-dc22-11a5-6a68-9feada1eea08
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/device-security/ref-zero-trust-tenant.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: device-security/ref-zero-trust-tenant
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/device-security/ref-zero-trust-tenant.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: c196856f-180b-ba44-178a-f8c564921b45
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/device-security/ref-zero-trust-tenant.md
 ---
 
-# Configure Microsoft Intune for increased tenant security - Microsoft Intune | Microsoft Learn
+# Configure Microsoft Intune for increased tenant security - Microsoft Intune
 
 Protecting your Intune tenant is essential to enforcing Zero Trust principles and maintaining a secure, well-managed environment. These recommendations align with Microsoft's [Secure Future Initiative](https://www.microsoft.com/trust-center/security/secure-future-initiative?msockid=2bad2df65a416adb0e5838355b3e6b95#SFI-pillars) by limiting blast radius and enforcing least-privilege access through segmented administrative control, secure device onboarding, and policy-driven protections. Together, they help reduce risk, maintain tenant hygiene, and strengthen compliance across platforms.
 

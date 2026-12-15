@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Prerequisites for the Certificate Connector for Microsoft Intune - Microsoft Intune | Microsoft Learn
+description: Review the software and network prerequisites for use of the Certificate Connector for Microsoft Intune.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/fundamentals/certificates/connector/prerequisites
+platformId: ede4fe38-efd6-dfd4-e67a-2ea28012584f
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: sdeines-msft
 ms.author: sdeines
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.collection:
@@ -13,36 +16,26 @@ ms.collection:
 - certificates
 - sub-certificates
 ms.subservice: fundamentals
-description: Review the software and network prerequisites for use of the Certificate Connector for Microsoft Intune.
-ms.date: 2026-11-20T00:00:00.0000000Z
+ms.date: 2026-11-20T00:00:00Z
 ms.topic: checklist
-locale: en-us
 document_id: 6950f06a-ee49-9745-579f-3630f1d54bc7
 document_version_independent_id: 6950f06a-ee49-9745-579f-3630f1d54bc7
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/fundamentals/certificates/connector/prerequisites.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: fundamentals/certificates/connector/prerequisites
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/fundamentals/certificates/connector/prerequisites.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-platformId: ede4fe38-efd6-dfd4-e67a-2ea28012584f
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/fundamentals/certificates/connector/prerequisites.md
 ---
 
-# Prerequisites for the Certificate Connector for Microsoft Intune - Microsoft Intune | Microsoft Learn
+# Prerequisites for the Certificate Connector for Microsoft Intune - Microsoft Intune
 
 Review the prerequisites and infrastructure requirements for the Certificate Connector for Microsoft Intune. Some prerequisites and infrastructure requirements can vary depending on the features you configure a connector instance to support.
 

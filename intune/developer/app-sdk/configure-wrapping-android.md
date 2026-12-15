@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Wrap Android Apps With the Intune App Wrapping Tool - Microsoft Intune | Microsoft Learn
+description: Learn how to wrap your Android apps without changing the code of the app itself. Prepare the apps so you can apply mobile app management policies.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/developer/app-sdk/configure-wrapping-android
+platformId: 4ca8552f-5c56-6335-8d45-d7e167dca467
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.collection:
@@ -13,34 +16,26 @@ ms.collection:
 - Android
 ms.reviewer: jamiesil
 ms.subservice: developer
-description: Learn how to wrap your Android apps without changing the code of the app itself. Prepare the apps so you can apply mobile app management policies.
-ms.date: 2024-11-18T00:00:00.0000000Z
+ms.date: 2024-11-18T00:00:00Z
 ms.topic: reference
-locale: en-us
 document_id: 8e1ad240-42ae-50eb-045f-a845c4a8b440
 document_version_independent_id: 8e1ad240-42ae-50eb-045f-a845c4a8b440
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/developer/app-sdk/configure-wrapping-android.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: developer/app-sdk/configure-wrapping-android
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/developer/app-sdk/configure-wrapping-android.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: 4ca8552f-5c56-6335-8d45-d7e167dca467
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/developer/app-sdk/configure-wrapping-android.md
 ---
 
-# Wrap Android Apps With the Intune App Wrapping Tool - Microsoft Intune | Microsoft Learn
+# Wrap Android Apps With the Intune App Wrapping Tool - Microsoft Intune
 
 Use the Microsoft Intune App Wrapping Tool for Android to change the behavior of your in-house Android apps by restricting features of the app without changing the code of the app itself.
 

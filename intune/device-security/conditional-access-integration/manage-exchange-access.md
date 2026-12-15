@@ -1,49 +1,40 @@
 ---
-layout: Conceptual
 title: Manage access to Exchange without device management - Microsoft Intune | Microsoft Learn
+description: Use Microsoft Intune to give employees access to their Microsoft 365 Exchange Online email without setting up a device management system.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/device-security/conditional-access-integration/manage-exchange-access
+platformId: 56d7399e-198e-8f2e-4ec6-bdeb273ccaa2
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: c-demello
 ms.author: cdemello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.collection:
 - M365-identity-device-management
 - sub-device-compliance
 ms.subservice: protect
-description: Use Microsoft Intune to give employees access to their Microsoft 365 Exchange Online email without setting up a device management system.
-ms.date: 2024-11-07T00:00:00.0000000Z
+ms.date: 2024-11-07T00:00:00Z
 ms.topic: archived
-locale: en-us
 document_id: 258e33b6-8f5c-115a-e2e9-5830f3698aef
 document_version_independent_id: 258e33b6-8f5c-115a-e2e9-5830f3698aef
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/device-security/conditional-access-integration/manage-exchange-access.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: device-security/conditional-access-integration/manage-exchange-access
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/device-security/conditional-access-integration/manage-exchange-access.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cf9b82c5-b6dc-45f3-b005-b1bc5fc03bea
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0c85d34e-bfd2-4466-957c-f0b61e9692df
-platformId: 56d7399e-198e-8f2e-4ec6-bdeb273ccaa2
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/device-security/conditional-access-integration/manage-exchange-access.md
 ---
 
-# Manage access to Exchange without device management - Microsoft Intune | Microsoft Learn
+# Manage access to Exchange without device management - Microsoft Intune
 
 When you use Microsoft Intune, you can still manage employee access to their work email through Microsoft 365 Exchange Online without the overhead of enrolling their devices. This limited access through Exchange Online for unenrolled devices can be accomplished using app-based Conditional Access policies.
 

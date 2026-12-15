@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Updates Publisher - Configuration Manager | Microsoft Learn
+description: Use System Center Updates Publisher to manage custom updates
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/sum/tools/updates-publisher
+platformId: 64a999e8-b5ba-ff5a-4d59-9f2cce95d253
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -15,37 +18,27 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: Use System Center Updates Publisher to manage custom updates
-ms.date: 2023-10-31T00:00:00.0000000Z
+ms.date: 2023-10-31T00:00:00Z
 ms.subservice: software-updates
 ms.topic: article
 ms.collection: tier3
-locale: en-us
 document_id: 2dbcc8d9-1fe6-b715-c4b3-38be0c5e8955
 document_version_independent_id: a4831120-43f6-595e-e108-65667feb7548
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/sum/tools/updates-publisher.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/sum/tools/updates-publisher
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/sum/tools/updates-publisher.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d56bfe0c-ecd5-4d90-854f-35482bbb1314
-- https://authoring-docs-microsoft.poolparty.biz/devrel/aa9d0281-4c35-44bb-8c75-a0920bde2014
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/02e99b71-5808-477b-9387-4c6efa24e46b
-- https://authoring-docs-microsoft.poolparty.biz/devrel/c7449412-70b0-48ea-831f-3b132eafb97e
-platformId: 64a999e8-b5ba-ff5a-4d59-9f2cce95d253
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/sum/tools/updates-publisher.md
 ---
 
-# Updates Publisher - Configuration Manager | Microsoft Learn
+# Updates Publisher - Configuration Manager
 
 *Applies to: System Center Updates Publisher*
 

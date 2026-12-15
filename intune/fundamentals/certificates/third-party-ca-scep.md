@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Use third-party certification authorities (CA) with SCEP in Microsoft Intune - Microsoft Intune | Microsoft Learn
+description: In Microsoft Intune, you can add a vendor or third-party certificate authority (CA) to issue certificates to mobile devices using the SCEP protocol. In this overview, a Microsoft Entra application gives Microsoft Intune permissions to validate certificates. Then, use the application ID, authentication key, and tenant ID of the Microsoft Entra application in the setup of your SCEP server to issue certificates.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/fundamentals/certificates/third-party-ca-scep
+platformId: 439a8ce8-1435-8b88-611d-df6c7a14d320
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: sdeines-msft
 ms.author: sdeines
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.collection:
@@ -13,34 +16,26 @@ ms.collection:
 - certificates
 - sub-certificates
 ms.subservice: fundamentals
-description: In Microsoft Intune, you can add a vendor or third-party certificate authority (CA) to issue certificates to mobile devices using the SCEP protocol. In this overview, a Microsoft Entra application gives Microsoft Intune permissions to validate certificates. Then, use the application ID, authentication key, and tenant ID of the Microsoft Entra application in the setup of your SCEP server to issue certificates.
-ms.date: 2024-10-15T00:00:00.0000000Z
+ms.date: 2024-10-15T00:00:00Z
 ms.topic: how-to
-locale: en-us
 document_id: a59bde4a-9358-fe70-a3cb-bd684d837cf4
 document_version_independent_id: a59bde4a-9358-fe70-a3cb-bd684d837cf4
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/fundamentals/certificates/third-party-ca-scep.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: fundamentals/certificates/third-party-ca-scep
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/fundamentals/certificates/third-party-ca-scep.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: 439a8ce8-1435-8b88-611d-df6c7a14d320
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/fundamentals/certificates/third-party-ca-scep.md
 ---
 
-# Use third-party certification authorities (CA) with SCEP in Microsoft Intune - Microsoft Intune | Microsoft Learn
+# Use third-party certification authorities (CA) with SCEP in Microsoft Intune - Microsoft Intune
 
 Use third-party certification authorities (CA) with Intune. Third-party CAs can provision mobile devices with new or renewed certificates by using the Simple Certificate Enrollment Protocol (SCEP), and can support Windows, iOS/iPadOS, Android, and macOS devices.
 

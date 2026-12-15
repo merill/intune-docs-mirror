@@ -1,46 +1,40 @@
 ---
-layout: Conceptual
 title: 'Device Action: Remove Apps and Configurations - Microsoft Intune | Microsoft Learn'
+description: Learn how apps and configurations can be removed temporarily, then restored automatically or manually using the Remove apps and configurations device action with Intune.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/device-management/actions/remove-apps-config
+platformId: a7495284-f82c-3003-08c8-4955fb2677e9
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
-ms.collection:
-- M365-identity-device-management
+ms.collection: M365-identity-device-management
 ms.subservice: remote-actions
 zone_pivot_group_filename: device-management/actions/zone-pivot-groups.json
-description: Learn how apps and configurations can be removed temporarily, then restored automatically or manually using the Remove apps and configurations device action with Intune.
-ms.date: 2025-10-27T00:00:00.0000000Z
+ms.date: 2025-10-27T00:00:00Z
 ms.topic: how-to
 zone_pivot_groups: 22f7442d-9384-49c8-abff-aaa058b30589
-locale: en-us
 document_id: c3897896-38ef-5a7f-4265-5021088afc6e
 document_version_independent_id: c3897896-38ef-5a7f-4265-5021088afc6e
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/device-management/actions/remove-apps-config.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: device-management/actions/remove-apps-config
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/device-management/actions/remove-apps-config.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: a7495284-f82c-3003-08c8-4955fb2677e9
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/device-management/actions/remove-apps-config.md
 ---
 
-# Device Action: Remove Apps and Configurations - Microsoft Intune | Microsoft Learn
+# Device Action: Remove Apps and Configurations - Microsoft Intune
 
 Use the *remove apps and configurations* action in Intune to uninstall apps and remove configuration profiles from a device. This action is useful for troubleshooting or temporarily removing settings that might be causing issues.
 

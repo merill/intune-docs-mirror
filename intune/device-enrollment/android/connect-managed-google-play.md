@@ -1,46 +1,40 @@
 ---
-layout: Conceptual
 title: Connect Intune account to managed Google Play account - Microsoft Intune | Microsoft Learn
+description: Learn how to connect your Intune account to your Managed Google Play account.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/device-enrollment/android/connect-managed-google-play
+platformId: 2321825b-479a-a132-b490-8172b6e81a34
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: abigail-stein2
 ms.author: abigailstein
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
-ms.collection:
-- M365-identity-device-management
+ms.collection: M365-identity-device-management
 ms.subservice: enrollment
-description: Learn how to connect your Intune account to your Managed Google Play account.
-ms.date: 2026-11-12T00:00:00.0000000Z
+ms.date: 2026-11-12T00:00:00Z
 ms.topic: how-to
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1032
-locale: en-us
 document_id: 24fdd33e-4a66-6fb8-10ea-26fbeb94a00b
 document_version_independent_id: 24fdd33e-4a66-6fb8-10ea-26fbeb94a00b
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/device-enrollment/android/connect-managed-google-play.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: device-enrollment/android/connect-managed-google-play
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/device-enrollment/android/connect-managed-google-play.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: 2321825b-479a-a132-b490-8172b6e81a34
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/device-enrollment/android/connect-managed-google-play.md
 ---
 
-# Connect Intune account to managed Google Play account - Microsoft Intune | Microsoft Learn
+# Connect Intune account to managed Google Play account - Microsoft Intune
 
 To manage Intune-enrolled devices with any of the supported Android Enterprise management options, you must connect your Microsoft Intune tenant to your managed Google Play account. Available management options include:
 

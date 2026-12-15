@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Set up Trend Micro MTD integration with Intune - Microsoft Intune | Microsoft Learn
+description: How to set up Trend Micro Mobile Security with Microsoft Intune to control mobile device access to your corporate resources
 canonicalUrl: https://learn.microsoft.com/en-us/intune/device-security/mobile-threat-defense/setup-trend-micro
+platformId: 0e8e13f1-3834-f575-e186-acc7b94b199e
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: ilwu-microsoft
 ms.author: ilwu
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.collection:
@@ -13,34 +16,26 @@ ms.collection:
 - sub-mtd-apps
 ms.reviewer: ilwu
 ms.subservice: protect
-description: How to set up Trend Micro Mobile Security with Microsoft Intune to control mobile device access to your corporate resources
-ms.date: 2024-08-27T00:00:00.0000000Z
+ms.date: 2024-08-27T00:00:00Z
 ms.topic: how-to
-locale: en-us
 document_id: 327c06ac-c926-f2a6-1896-030910f6fdb2
 document_version_independent_id: 327c06ac-c926-f2a6-1896-030910f6fdb2
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/device-security/mobile-threat-defense/setup-trend-micro.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: device-security/mobile-threat-defense/setup-trend-micro
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/device-security/mobile-threat-defense/setup-trend-micro.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: 0e8e13f1-3834-f575-e186-acc7b94b199e
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/device-security/mobile-threat-defense/setup-trend-micro.md
 ---
 
-# Set up Trend Micro MTD integration with Intune - Microsoft Intune | Microsoft Learn
+# Set up Trend Micro MTD integration with Intune - Microsoft Intune
 
 Connect Trend Micro Mobile Security as a Service to monitor and mitigate device risk levels on Intune-managed devices. Trend Micro Mobile Security as a Service works by reporting device risk levels to Microsoft Intune. Intune then uses that information to enforce the appropriate app configuration and risk assessment policies. For more information about Trend Micro Mobile Security as a Service, see [Getting Started with Mobile Security](https://docs.trendmicro.com/documentation/article/trend-vision-one-getting-started-mobile-security) in the Trend Micro documentation.
 

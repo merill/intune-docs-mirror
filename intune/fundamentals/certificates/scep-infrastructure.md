@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Configure Infrastructure to Support SCEP Certificate Profiles with Microsoft Intune - Microsoft Intune | Microsoft Learn
+description: Configure your on-premises AD domain, create a certification authority, and set up the NDES server to support use of the Certificate Connector.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/fundamentals/certificates/scep-infrastructure
+platformId: 519f27f5-b90f-46d7-75dc-d3b003f82a38
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: sdeines-msft
 ms.author: sdeines
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.collection:
@@ -13,38 +16,26 @@ ms.collection:
 - certificates
 - sub-certificates
 ms.subservice: fundamentals
-description: Configure your on-premises AD domain, create a certification authority, and set up the NDES server to support use of the Certificate Connector.
-ms.date: 2026-11-12T00:00:00.0000000Z
+ms.date: 2026-11-12T00:00:00Z
 ms.topic: how-to
-locale: en-us
 document_id: 5c2fa900-7577-502d-d3ff-ca887bf8716d
 document_version_independent_id: 5c2fa900-7577-502d-d3ff-ca887bf8716d
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/fundamentals/certificates/scep-infrastructure.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: fundamentals/certificates/scep-infrastructure
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/fundamentals/certificates/scep-infrastructure.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/37da4cc9-0cfc-42a9-ba5e-805706b01ef8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3661fb96-d414-4a4e-b7ad-9370637790dd
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-platformId: 519f27f5-b90f-46d7-75dc-d3b003f82a38
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/fundamentals/certificates/scep-infrastructure.md
 ---
 
-# Configure Infrastructure to Support SCEP Certificate Profiles with Microsoft Intune - Microsoft Intune | Microsoft Learn
+# Configure Infrastructure to Support SCEP Certificate Profiles with Microsoft Intune - Microsoft Intune
 
 Important
 

@@ -1,42 +1,37 @@
 ---
-layout: Conceptual
 title: Get Mac recovery key from Intune Company Portal website - Microsoft Intune | Microsoft Learn
+description: Get the recovery key for your work or school device on the Company portal website.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/user-help/security/collect-recovery-key-company-portal-website
+platformId: 47df84e2-ccdf-a64d-2296-94ab290081cd
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: beflamm
 ms.author: beflamm
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.subservice: end-user
 ms.topic: end-user-help
-description: Get the recovery key for your work or school device on the Company portal website.
-ms.date: 2024-11-08T00:00:00.0000000Z
-locale: en-us
+ms.date: 2024-11-08T00:00:00Z
 document_id: 82cb864f-0b32-babd-e619-14368ebb6ef2
 document_version_independent_id: 82cb864f-0b32-babd-e619-14368ebb6ef2
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/user-help/security/collect-recovery-key-company-portal-website.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: user-help/security/collect-recovery-key-company-portal-website
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/user-help/security/collect-recovery-key-company-portal-website.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: 47df84e2-ccdf-a64d-2296-94ab290081cd
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/user-help/security/collect-recovery-key-company-portal-website.md
 ---
 
-# Get Mac recovery key from Intune Company Portal website - Microsoft Intune | Microsoft Learn
+# Get Mac recovery key from Intune Company Portal website - Microsoft Intune
 
 Get the recovery key for your locked Mac. If you forget the password on the Mac you use for work or school and are locked out, you can sign in to the Company Portal on another device to retrieve your key.
 

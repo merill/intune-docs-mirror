@@ -1,48 +1,43 @@
 ---
-layout: Conceptual
 title: Default configuration of Intune's Windows security baselines - Microsoft Intune | Microsoft Learn
+description: Review the default settings in each Microsoft Intune Windows security baseline version and compare recommended configurations for managed devices.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/device-security/security-baselines/ref-windows-mdm-settings
+platformId: cd02e36f-c1f2-fc8c-0c04-35ba3524f5eb
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.collection:
 - M365-identity-device-management
 - sub-secure-endpoints
 ms.subservice: protect
-description: Review the default settings in each Microsoft Intune Windows security baseline version and compare recommended configurations for managed devices.
-ms.date: 2026-09-30T00:00:00.0000000Z
+ms.date: 2026-09-30T00:00:00Z
 ms.topic: reference
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1030
 zone_pivot_groups: windows-mdm-versions
-locale: en-us
 document_id: f1e7e40a-164f-9d9a-9eb8-4a9d20296136
 document_version_independent_id: f1e7e40a-164f-9d9a-9eb8-4a9d20296136
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/device-security/security-baselines/ref-windows-mdm-settings.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: device-security/security-baselines/ref-windows-mdm-settings
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/device-security/security-baselines/ref-windows-mdm-settings.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: cd02e36f-c1f2-fc8c-0c04-35ba3524f5eb
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/device-security/security-baselines/ref-windows-mdm-settings.md
 ---
 
-# Default configuration of Intune's Windows security baselines - Microsoft Intune | Microsoft Learn
+# Default configuration of Intune's Windows security baselines - Microsoft Intune
 
 This article is a reference for the settings that are available in the Windows Mobile Device Management (MDM) security baseline for Microsoft Intune.
 

@@ -1,49 +1,39 @@
 ---
-layout: Conceptual
 title: Manage attack surface reduction settings with Microsoft Intune - Microsoft Intune | Microsoft Learn
+description: Configure and deploy policies for devices you manage with endpoint security attack surface reduction policy settings in Microsoft Intune.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/device-configuration/endpoint-security/attack-surface-reduction
+platformId: 071a8548-2117-1e8a-e68d-604096cc7a12
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
-ms.collection:
-- M365-identity-device-management
+ms.collection: M365-identity-device-management
 ms.subservice: configuration
-description: Configure and deploy policies for devices you manage with endpoint security attack surface reduction policy settings in Microsoft Intune.
-ms.date: 2026-03-06T00:00:00.0000000Z
+ms.date: 2026-03-06T00:00:00Z
 ms.topic: article
 ms.reviewer: laarrizz
-locale: en-us
 document_id: 3631eabe-3de0-efda-317e-b054f28e0a38
 document_version_independent_id: 3631eabe-3de0-efda-317e-b054f28e0a38
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/device-configuration/endpoint-security/attack-surface-reduction.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: device-configuration/endpoint-security/attack-surface-reduction
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/device-configuration/endpoint-security/attack-surface-reduction.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/062d60c9-ee0f-402e-a046-b4e67c3572d6
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/17d3b3f6-a66e-4c69-9774-14a73c38e669
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: 071a8548-2117-1e8a-e68d-604096cc7a12
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/device-configuration/endpoint-security/attack-surface-reduction.md
 ---
 
-# Manage attack surface reduction settings with Microsoft Intune - Microsoft Intune | Microsoft Learn
+# Manage attack surface reduction settings with Microsoft Intune - Microsoft Intune
 
 When Defender antivirus is in use on your Windows devices, you can use Microsoft Intune endpoint security policies for *attack surface reduction* to manage those settings on your devices.
 

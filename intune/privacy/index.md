@@ -1,15 +1,17 @@
 ---
-layout: Conceptual
 title: Privacy and personal data in Intune - Microsoft Intune | Microsoft Learn
+description: Learn what personal data is collected and processed in Intune.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/privacy/
+platformId: 9be02726-6444-e0a4-8119-b338239f6fbd
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
-description: Learn what personal data is collected and processed in Intune.
-ms.date: 2025-04-07T00:00:00.0000000Z
+ms.date: 2025-04-07T00:00:00Z
 ms.topic: overview
 ms.reviewer: intuneprivacy
 ms.collection:
@@ -17,31 +19,24 @@ ms.collection:
 - privacy
 - essentials-privacy
 - sub-data-privacy
-locale: en-us
 document_id: 0e9c5e78-e377-e074-b4a6-b4354e7a45fe
 document_version_independent_id: 0e9c5e78-e377-e074-b4a6-b4354e7a45fe
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/privacy/index.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: privacy/index
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/privacy/index.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: 9be02726-6444-e0a4-8119-b338239f6fbd
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/privacy/index.md
 ---
 
-# Privacy and personal data in Intune - Microsoft Intune | Microsoft Learn
+# Privacy and personal data in Intune - Microsoft Intune
 
 Microsoft Intune operates as a data processor on behalf of the customer as necessary to provide customers with the requested service as set forth in the [Microsoft Online Services Terms (OST)](https://go.microsoft.com/fwlink/p/?LinkId=2098215). Personal data is provided directly through Customer Administrator use of Intune through the Azure portal or Microsoft Intune admin center, or from customer devices when enrolled for management. Personal data is also collected at third-party services per the customer's instructions such as [setting up Apple Volume Purchasing Program](data-sharing/#data-sharing). Customers can receive, transmit, and store data on devices managed by Intune. Personal data is processed and stored within the audited compliance boundary of the Intune service under the technical security measures assured through [Microsoft Online Services Terms (OST)](https://go.microsoft.com/fwlink/p/?LinkId=2098215).
 

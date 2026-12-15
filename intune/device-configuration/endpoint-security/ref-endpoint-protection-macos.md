@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Configure endpoint protection on macOS devices with Microsoft Intune - Microsoft Intune | Microsoft Learn
+description: Use Intune to configure macOS devices use the built-in firewall to allow or block specific apps or to use stealth mode, to use Gatekeeper to determine where apps install, and to use FileVault disk encryption.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/device-configuration/endpoint-security/ref-endpoint-protection-macos
+platformId: 9413c989-030e-109d-2a23-aff214c48ad4
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.collection:
@@ -13,39 +16,27 @@ ms.collection:
 - endpoint-protection
 - sub-secure-endpoints
 ms.subservice: configuration
-description: Use Intune to configure macOS devices use the built-in firewall to allow or block specific apps or to use stealth mode, to use Gatekeeper to determine where apps install, and to use FileVault disk encryption.
-ms.date: 2024-10-25T00:00:00.0000000Z
+ms.date: 2024-10-25T00:00:00Z
 ms.topic: reference
 ms.reviewer: mattcall
-locale: en-us
 document_id: 6ab64b73-6197-54fb-4d29-bad082f7da46
 document_version_independent_id: 6ab64b73-6197-54fb-4d29-bad082f7da46
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/device-configuration/endpoint-security/ref-endpoint-protection-macos.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: device-configuration/endpoint-security/ref-endpoint-protection-macos
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/device-configuration/endpoint-security/ref-endpoint-protection-macos.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/837687b0-8846-4eb2-adb6-2b853e8c70c4
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a3037e20-8a2d-41a9-b8fb-6371107a9f1d
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8c797fa2-4419-46e7-a4e3-4c97d0a1f2a0
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/87b08e6e-7379-41da-a73a-9b625a249c69
-platformId: 9413c989-030e-109d-2a23-aff214c48ad4
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/device-configuration/endpoint-security/ref-endpoint-protection-macos.md
 ---
 
-# Configure endpoint protection on macOS devices with Microsoft Intune - Microsoft Intune | Microsoft Learn
+# Configure endpoint protection on macOS devices with Microsoft Intune - Microsoft Intune
 
 Important
 

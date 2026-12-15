@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Configure Microsoft Defender for Endpoint with Intune and onboard devices - Microsoft Intune | Microsoft Learn
+description: Connect Microsoft Defender for Endpoint to Intune, onboard devices by platform, and configure compliance and Conditional Access policies that use device risk levels to control access to corporate resources.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/device-security/microsoft-defender/configure-integration
+platformId: 9fe4f6c2-e80c-d97c-1833-ac9b3734dd75
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.collection:
@@ -13,39 +16,27 @@ ms.collection:
 - sub-secure-endpoints
 ms.reviewer: laarrizz
 ms.subservice: protect
-description: Connect Microsoft Defender for Endpoint to Intune, onboard devices by platform, and configure compliance and Conditional Access policies that use device risk levels to control access to corporate resources.
-ms.date: 2026-05-26T00:00:00.0000000Z
+ms.date: 2026-05-26T00:00:00Z
 ms.topic: how-to
 ai.usage: ai-assisted
-locale: en-us
 document_id: e1039679-f537-dea6-04a3-3927eb84d158
 document_version_independent_id: e1039679-f537-dea6-04a3-3927eb84d158
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/device-security/microsoft-defender/configure-integration.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: device-security/microsoft-defender/configure-integration
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/device-security/microsoft-defender/configure-integration.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: 9fe4f6c2-e80c-d97c-1833-ac9b3734dd75
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/device-security/microsoft-defender/configure-integration.md
 ---
 
-# Configure Microsoft Defender for Endpoint with Intune and onboard devices - Microsoft Intune | Microsoft Learn
+# Configure Microsoft Defender for Endpoint with Intune and onboard devices - Microsoft Intune
 
 This article provides step-by-step instructions to connect Microsoft Defender for Endpoint to Microsoft Intune, onboard devices to Defender for Endpoint by platform, and configure compliance and Conditional Access policies that use device risk levels to control access to corporate resources.
 

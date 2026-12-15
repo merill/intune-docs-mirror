@@ -1,46 +1,37 @@
 ---
-layout: Conceptual
 title: Set up Microsoft Entra ID - Microsoft Intune | Microsoft Learn
+description: Prepare Microsoft Entra ID for your education environment. Learn how to provision users, apply group-based licensing, and customize school branding for Autopilot.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/solutions/education/tutorial-school-deployment/setup-entra-id
+platformId: e4fc0bba-88f9-15f2-5cbc-3bc876c2a500
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: nicolezhao-msftdocs
 ms.author: nicolezhao
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.subservice: education
-description: Prepare Microsoft Entra ID for your education environment. Learn how to provision users, apply group-based licensing, and customize school branding for Autopilot.
-ms.date: 2026-11-19T00:00:00.0000000Z
+ms.date: 2026-11-19T00:00:00Z
 ms.topic: tutorial
-locale: en-us
 document_id: af47a3a2-cf29-0565-bf2e-762c7518403c
 document_version_independent_id: af47a3a2-cf29-0565-bf2e-762c7518403c
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/solutions/education/tutorial-school-deployment/setup-entra-id.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: solutions/education/tutorial-school-deployment/setup-entra-id
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/solutions/education/tutorial-school-deployment/setup-entra-id.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-platformId: e4fc0bba-88f9-15f2-5cbc-3bc876c2a500
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/solutions/education/tutorial-school-deployment/setup-entra-id.md
 ---
 
-# Set up Microsoft Entra ID - Microsoft Intune | Microsoft Learn
+# Set up Microsoft Entra ID - Microsoft Intune
 
 The Microsoft platform for education simplifies the management of Windows devices with Intune and Microsoft 365 Education. The first step is to configure the identity infrastructure to manage user access and permissions for your school.
 

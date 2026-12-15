@@ -1,44 +1,38 @@
 ---
-layout: Conceptual
 title: Create device limit restrictions - Microsoft Intune | Microsoft Learn
+description: Restrict the number of devices allowed to enroll in Microsoft Intune.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/device-enrollment/create-device-limit-restrictions
+platformId: 41d5c44a-3b09-a83b-476d-1c1c12cd12c1
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
-ms.collection:
-- M365-identity-device-management
+ms.collection: M365-identity-device-management
 ms.subservice: enrollment
-description: Restrict the number of devices allowed to enroll in Microsoft Intune.
-ms.date: 2025-05-15T00:00:00.0000000Z
+ms.date: 2025-05-15T00:00:00Z
 ms.topic: how-to
-locale: en-us
 document_id: 716b3981-92db-3764-db08-93ab3f2d5ea4
 document_version_independent_id: 716b3981-92db-3764-db08-93ab3f2d5ea4
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/device-enrollment/create-device-limit-restrictions.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: device-enrollment/create-device-limit-restrictions
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/device-enrollment/create-device-limit-restrictions.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: 41d5c44a-3b09-a83b-476d-1c1c12cd12c1
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/device-enrollment/create-device-limit-restrictions.md
 ---
 
-# Create device limit restrictions - Microsoft Intune | Microsoft Learn
+# Create device limit restrictions - Microsoft Intune
 
 Create a device limit enrollment restriction policy to limit the number of devices a user can enroll in Microsoft Intune. Device limit restrictions work on devices that meet the following criteria:
 

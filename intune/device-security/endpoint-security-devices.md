@@ -1,50 +1,41 @@
 ---
-layout: Conceptual
 title: Manage devices with endpoint security in Microsoft Intune - Microsoft Intune | Microsoft Learn
+description: Learn how Security Administrators can use the Endpoint Security node to view devices and manage them in Microsoft Intune.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/device-security/endpoint-security-devices
+platformId: bac315df-8eab-6bf6-4103-fa17bb9db571
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.subservice: protect
-description: Learn how Security Administrators can use the Endpoint Security node to view devices and manage them in Microsoft Intune.
-ms.date: 2026-08-10T00:00:00.0000000Z
+ms.date: 2026-08-10T00:00:00Z
 ms.topic: article
 ms.collection:
 - M365-identity-device-management
 - sub-secure-endpoints
 ms.reviewer: mattcall
-locale: en-us
 document_id: 723b40be-25ec-4449-87d8-c4097da568ab
 document_version_independent_id: 723b40be-25ec-4449-87d8-c4097da568ab
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/device-security/endpoint-security-devices.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: device-security/endpoint-security-devices
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/device-security/endpoint-security-devices.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4c50f262-d533-4ba4-9d4a-08899ec3a3d1
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68e4b2d8-b70c-4019-b49a-d1f8881e2aea
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a8c83be-f1de-4e90-bde0-bd097999a60c
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/67b2ba1a-6f74-4044-a48a-f0f8ad076b8f
-platformId: bac315df-8eab-6bf6-4103-fa17bb9db571
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/device-security/endpoint-security-devices.md
 ---
 
-# Manage devices with endpoint security in Microsoft Intune - Microsoft Intune | Microsoft Learn
+# Manage devices with endpoint security in Microsoft Intune - Microsoft Intune
 
 As a security administrator, use the *All devices* view in the Microsoft Intune admin center to review and manage your devices. The view displays a list of all your devices from your Microsoft Entra ID, including devices managed by:
 

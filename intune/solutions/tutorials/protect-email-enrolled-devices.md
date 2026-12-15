@@ -1,49 +1,40 @@
 ---
-layout: Conceptual
 title: Tutorial - Protect Exchange Online email on managed iOS devices - Microsoft Intune | Microsoft Learn
+description: Secure Exchange Online email on iOS devices by using Microsoft Intune compliance policies and Microsoft Entra Conditional Access to require managed devices and the Outlook app.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/solutions/tutorials/protect-email-enrolled-devices
+platformId: 86185aaa-a0d1-188d-504d-2b07446fc3ec
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: sdeines-msft
 ms.author: sdeines
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
-description: Secure Exchange Online email on iOS devices by using Microsoft Intune compliance policies and Microsoft Entra Conditional Access to require managed devices and the Outlook app.
-ms.date: 2026-04-20T00:00:00.0000000Z
+ms.date: 2026-04-20T00:00:00Z
 ms.topic: tutorial
 ai-usage: ai-assisted
 ms.collection:
 - M365-identity-device-management
 - sub-device-compliance
-locale: en-us
 document_id: 477f106c-8335-b683-4557-afb26e274a81
 document_version_independent_id: 477f106c-8335-b683-4557-afb26e274a81
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/solutions/tutorials/protect-email-enrolled-devices.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: solutions/tutorials/protect-email-enrolled-devices
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/solutions/tutorials/protect-email-enrolled-devices.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cf9b82c5-b6dc-45f3-b005-b1bc5fc03bea
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0c85d34e-bfd2-4466-957c-f0b61e9692df
-platformId: 86185aaa-a0d1-188d-504d-2b07446fc3ec
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/solutions/tutorials/protect-email-enrolled-devices.md
 ---
 
-# Tutorial - Protect Exchange Online email on managed iOS devices - Microsoft Intune | Microsoft Learn
+# Tutorial - Protect Exchange Online email on managed iOS devices - Microsoft Intune
 
 This tutorial shows you how to use Microsoft Intune device compliance policies with Microsoft Entra Conditional Access to allow iOS devices to access Exchange Online only when they're managed by Intune and use the Outlook app.
 

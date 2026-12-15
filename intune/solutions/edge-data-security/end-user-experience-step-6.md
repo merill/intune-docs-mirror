@@ -1,47 +1,39 @@
 ---
-layout: Conceptual
 title: Step 6. Understand Microsoft Edge for Business End User Experience for Windows - Microsoft Intune | Microsoft Learn
+description: Step 6. Understand Microsoft Edge for Business end user experience Windows.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/solutions/edge-data-security/end-user-experience-step-6
+platformId: b9ca603d-f23a-1f39-94b8-ca507d7f62b4
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: CharlotteChristenson-MSFT
 ms.author: cchristenson
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
-ms.collection:
-- FocusArea_Apps_AppManagement
+ms.collection: FocusArea_Apps_AppManagement
 ms.subservice: apps
-description: Step 6. Understand Microsoft Edge for Business end user experience Windows.
-ms.date: 2026-01-23T00:00:00.0000000Z
+ms.date: 2026-01-23T00:00:00Z
 ms.topic: how-to
-ms.custom: 
-locale: en-us
+ms.custom: ''
 document_id: 566711ed-9217-936c-609d-0269cf675518
 document_version_independent_id: 566711ed-9217-936c-609d-0269cf675518
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/solutions/edge-data-security/end-user-experience-step-6.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: solutions/edge-data-security/end-user-experience-step-6
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/solutions/edge-data-security/end-user-experience-step-6.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5287f575-02f0-405f-92b7-800456526b0c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/06e86142-34c2-4b94-ab9c-9477c21f7152
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: b9ca603d-f23a-1f39-94b8-ca507d7f62b4
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/solutions/edge-data-security/end-user-experience-step-6.md
 ---
 
-# Step 6. Understand Microsoft Edge for Business End User Experience for Windows - Microsoft Intune | Microsoft Learn
+# Step 6. Understand Microsoft Edge for Business End User Experience for Windows - Microsoft Intune
 
 Now that you configured your Microsoft Entra Conditional Access policy, app protection policies, app configuration policies, and settings catalog, you can launch **Microsoft Edge for Business** using a managed or unmanaged device.
 

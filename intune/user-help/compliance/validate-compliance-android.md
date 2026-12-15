@@ -1,44 +1,37 @@
 ---
-layout: Conceptual
 title: Check Compliance on Your Android Device - Microsoft Intune | Microsoft Learn
+description: During a check-in, Company Portal confirms that the settings on your device meet your organization's policy requirements.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/user-help/compliance/validate-compliance-android
+platformId: c991d8bc-8e49-187e-1df5-a1a29c0f628c
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: ilwu-microsoft
 ms.author: ilwu
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.subservice: end-user
 ms.topic: end-user-help
-description: During a check-in, Company Portal confirms that the settings on your device meet your organization's policy requirements.
-ms.date: 2026-11-04T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-11-04T00:00:00Z
 document_id: 5718fc97-5298-171a-5008-e48db81af2bc
 document_version_independent_id: 5718fc97-5298-171a-5008-e48db81af2bc
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/user-help/compliance/validate-compliance-android.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: user-help/compliance/validate-compliance-android
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/user-help/compliance/validate-compliance-android.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: c991d8bc-8e49-187e-1df5-a1a29c0f628c
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/user-help/compliance/validate-compliance-android.md
 ---
 
-# Check Compliance on Your Android Device - Microsoft Intune | Microsoft Learn
+# Check Compliance on Your Android Device - Microsoft Intune
 
 *Applies to Intune Company Portal app for Android*
 

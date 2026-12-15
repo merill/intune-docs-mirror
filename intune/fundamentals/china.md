@@ -1,50 +1,43 @@
 ---
-layout: Conceptual
 title: Intune operated by 21Vianet in China - Microsoft Intune | Microsoft Learn
+description: Review supported, unavailable, and planned features in Microsoft Intune operated by 21Vianet to plan device and app management in China.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/fundamentals/china
+platformId: e76b33b6-561b-a3ef-a324-61ff06a3c49c
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.collection:
 - M365-identity-device-management
 - government
 ms.subservice: fundamentals
-description: Review supported, unavailable, and planned features in Microsoft Intune operated by 21Vianet to plan device and app management in China.
-ms.date: 2026-11-24T00:00:00.0000000Z
+ms.date: 2026-11-24T00:00:00Z
 ms.topic: concept-article
 ms.reviewer: amsaeedi, acabello
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1032
-locale: en-us
 document_id: c216c7a8-bcdd-7429-441b-d57c4b423eb3
 document_version_independent_id: c216c7a8-bcdd-7429-441b-d57c4b423eb3
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/fundamentals/china.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: fundamentals/china
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/fundamentals/china.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: e76b33b6-561b-a3ef-a324-61ff06a3c49c
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/fundamentals/china.md
 ---
 
-# Intune operated by 21Vianet in China - Microsoft Intune | Microsoft Learn
+# Intune operated by 21Vianet in China - Microsoft Intune
 
 Intune operated by 21Vianet is designed to meet the needs for secure, reliable, and scalable cloud services in China. Intune as a service is built on top of Microsoft Azure. Microsoft Azure operated by 21Vianet is a physically separated instance of cloud services located in China. It's independently operated and transacted by 21Vianet. This service is powered by technology that Microsoft has licensed to 21Vianet.
 

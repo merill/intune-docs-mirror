@@ -1,46 +1,38 @@
 ---
-layout: Conceptual
 title: Create a Wi-Fi Profile for Devices in Microsoft Intune - Microsoft Intune | Microsoft Learn
+description: See the steps to create a Wi-Fi device configuration profile in Microsoft Intune. Create profiles and use these profiles.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/device-configuration/templates/configure-wifi
+platformId: e88970a9-94c5-7e25-92bb-16a0464139bb
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: sdeines-msft
 ms.author: sdeines
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
-ms.collection:
-- M365-identity-device-management
+ms.collection: M365-identity-device-management
 ms.subservice: configuration
-description: See the steps to create a Wi-Fi device configuration profile in Microsoft Intune. Create profiles and use these profiles.
-ms.date: 2026-11-19T00:00:00.0000000Z
+ms.date: 2026-11-19T00:00:00Z
 ms.topic: how-to
-locale: en-us
 document_id: 61fbaf9a-2e42-75dd-f47e-b02d8de82e8e
 document_version_independent_id: 61fbaf9a-2e42-75dd-f47e-b02d8de82e8e
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/device-configuration/templates/configure-wifi.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: device-configuration/templates/configure-wifi
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/device-configuration/templates/configure-wifi.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: e88970a9-94c5-7e25-92bb-16a0464139bb
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/device-configuration/templates/configure-wifi.md
 ---
 
-# Create a Wi-Fi Profile for Devices in Microsoft Intune - Microsoft Intune | Microsoft Learn
+# Create a Wi-Fi Profile for Devices in Microsoft Intune - Microsoft Intune
 
 Important
 

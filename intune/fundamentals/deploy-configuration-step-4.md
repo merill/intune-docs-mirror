@@ -1,46 +1,38 @@
 ---
-layout: Conceptual
 title: Configure security, email, VPN, and Wi-Fi device configuration profiles - Microsoft Intune | Microsoft Learn
+description: Step 4 to deploy device configuration profiles as part of the minimum set of policies for your devices using Microsoft Intune. The starting point is to enable the firewall, install AV, scan for malware, install software updates, create a strong PIN policy, and create email, VPN, and Wi-Fi device configuration profiles.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/fundamentals/deploy-configuration-step-4
+platformId: db754982-3eb0-8975-425f-0c526fcbf115
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
-ms.collection:
-- M365-identity-device-management
+ms.collection: M365-identity-device-management
 ms.subservice: fundamentals
-description: Step 4 to deploy device configuration profiles as part of the minimum set of policies for your devices using Microsoft Intune. The starting point is to enable the firewall, install AV, scan for malware, install software updates, create a strong PIN policy, and create email, VPN, and Wi-Fi device configuration profiles.
-ms.date: 2026-03-18T00:00:00.0000000Z
+ms.date: 2026-03-18T00:00:00Z
 ms.topic: how-to
-locale: en-us
 document_id: d82bbc13-c9af-cb0c-8ee3-64033da26c9e
 document_version_independent_id: d82bbc13-c9af-cb0c-8ee3-64033da26c9e
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/fundamentals/deploy-configuration-step-4.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: fundamentals/deploy-configuration-step-4
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/fundamentals/deploy-configuration-step-4.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: db754982-3eb0-8975-425f-0c526fcbf115
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/fundamentals/deploy-configuration-step-4.md
 ---
 
-# Configure security, email, VPN, and Wi-Fi device configuration profiles - Microsoft Intune | Microsoft Learn
+# Configure security, email, VPN, and Wi-Fi device configuration profiles - Microsoft Intune
 
 So far, you set up your Intune subscription, created app protection policies, and created device compliance policies.
 

@@ -1,46 +1,41 @@
 ---
-layout: Conceptual
 title: Questions with policies and profiles in Microsoft Intune - Microsoft Intune | Microsoft Learn
+description: Common questions, answers, and scenarios with device policies and profiles in Microsoft Intune. Learn more about profile changes not applying to users or devices, how long it takes for new policies to deploy, which settings apply when there are conflicts, what happens when you delete or remove a profile, and more.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/device-configuration/troubleshoot-device-profiles
+platformId: b321ad24-d7a7-342a-029f-a72ea4ae953c
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: MayurJadhav1802
 ms.author: mayurjadhav
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.collection:
 - M365-identity-device-management
 - msec-ai-copilot
 ms.subservice: configuration
-description: Common questions, answers, and scenarios with device policies and profiles in Microsoft Intune. Learn more about profile changes not applying to users or devices, how long it takes for new policies to deploy, which settings apply when there are conflicts, what happens when you delete or remove a profile, and more.
-ms.date: 2026-05-19T00:00:00.0000000Z
+ms.date: 2026-05-19T00:00:00Z
 ms.update-cycle: 180-days
 ms.topic: troubleshooting
-locale: en-us
 document_id: d87cf273-c29b-1b78-e406-7e5007e8d2ca
 document_version_independent_id: d87cf273-c29b-1b78-e406-7e5007e8d2ca
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/device-configuration/troubleshoot-device-profiles.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: device-configuration/troubleshoot-device-profiles
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/device-configuration/troubleshoot-device-profiles.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: b321ad24-d7a7-342a-029f-a72ea4ae953c
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/device-configuration/troubleshoot-device-profiles.md
 ---
 
-# Questions with policies and profiles in Microsoft Intune - Microsoft Intune | Microsoft Learn
+# Questions with policies and profiles in Microsoft Intune - Microsoft Intune
 
 Important
 

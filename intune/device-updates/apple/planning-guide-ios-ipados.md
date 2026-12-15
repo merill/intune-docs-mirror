@@ -1,42 +1,37 @@
 ---
-layout: Conceptual
 title: Admin checklist for iOS/iPadOS software updates in Microsoft Intune - Microsoft Intune | Microsoft Learn
+description: Guidance and advice for administrators that create and manage software updated for iOS/iPadOS devices using Microsoft Intune. See sample policy for different industry scenarios, including shared devices, kiosk, manufacturing, and information worker.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/device-updates/apple/planning-guide-ios-ipados
+platformId: 3c51daad-4ad7-d7d2-5233-1737911ad0b7
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: beflamm
 ms.author: beflamm
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.subservice: protect
-description: Guidance and advice for administrators that create and manage software updated for iOS/iPadOS devices using Microsoft Intune. See sample policy for different industry scenarios, including shared devices, kiosk, manufacturing, and information worker.
-ms.date: 2025-07-24T00:00:00.0000000Z
+ms.date: 2025-07-24T00:00:00Z
 ms.topic: how-to
-locale: en-us
 document_id: 65322627-4596-2aa9-74a2-afd2376795b9
 document_version_independent_id: 65322627-4596-2aa9-74a2-afd2376795b9
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/device-updates/apple/planning-guide-ios-ipados.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: device-updates/apple/planning-guide-ios-ipados
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/device-updates/apple/planning-guide-ios-ipados.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: 3c51daad-4ad7-d7d2-5233-1737911ad0b7
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/device-updates/apple/planning-guide-ios-ipados.md
 ---
 
-# Admin checklist for iOS/iPadOS software updates in Microsoft Intune - Microsoft Intune | Microsoft Learn
+# Admin checklist for iOS/iPadOS software updates in Microsoft Intune - Microsoft Intune
 
 Keeping your mobile devices current with software updates is critical. You need to reduce the risk of security events and have minimal disruption to your organization and your users. On iOS/iPadOS supervised devices, Intune has built-in policies that can manage software updates.
 

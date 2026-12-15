@@ -1,50 +1,41 @@
 ---
-layout: Conceptual
 title: Security Copilot in Intune features overview - Microsoft Intune | Microsoft Learn
+description: Microsoft Security Copilot in Intune is an AI platform. It can help you create policies, get information about existing policies, and show more details on specific settings, including their impacts on users and devices. You can also use Copilot to troubleshoot device issues and query devices.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/copilot/
+platformId: a16822a3-ebc6-360b-e20f-d65af1a47b60
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: MikeDano
 ms.author: mikedano
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.update-cycle: 180-days
-description: Microsoft Security Copilot in Intune is an AI platform. It can help you create policies, get information about existing policies, and show more details on specific settings, including their impacts on users and devices. You can also use Copilot to troubleshoot device issues and query devices.
-ms.date: 2026-11-16T00:00:00.0000000Z
+ms.date: 2026-11-16T00:00:00Z
 ms.topic: get-started
 ms.collection:
 - M365-identity-device-management
 - security-copilot
 - msec-ai-copilot
-locale: en-us
 document_id: 357fe41b-e281-6e88-164c-dc75b2c042c2
 document_version_independent_id: 357fe41b-e281-6e88-164c-dc75b2c042c2
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/copilot/index.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: copilot/index
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/copilot/index.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/46e3c7c4-fe77-4a6e-b40a-44c569819fa5
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/03921bea-3752-4ddc-98c2-5aa70db91565
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/d0c6fab8-2d7d-4bb0-bf40-589e08d7c132
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/09911d3e-3eb9-4c8d-ab86-ce80d8d36bbd
-platformId: a16822a3-ebc6-360b-e20f-d65af1a47b60
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/copilot/index.md
 ---
 
-# Security Copilot in Intune features overview - Microsoft Intune | Microsoft Learn
+# Security Copilot in Intune features overview - Microsoft Intune
 
 [Microsoft Security Copilot](/en-us/copilot/security/microsoft-security-copilot) is a generative-AI security analysis tool. It can help you and your organization get information quickly and make decisions that affect security and risk.
 

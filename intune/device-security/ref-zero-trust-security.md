@@ -1,46 +1,41 @@
 ---
-layout: Conceptual
 title: Configure Microsoft Intune for increased security - Microsoft Intune | Microsoft Learn
+description: Learn how to improve your security posture with Microsoft Intune.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/device-security/ref-zero-trust-security
+platformId: 8700eb7d-6aa4-9202-cf5c-cf844304e7c3
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.subservice: protect
-description: Learn how to improve your security posture with Microsoft Intune.
 ms.topic: reference
-ms.date: 2026-04-28T00:00:00.0000000Z
+ms.date: 2026-04-28T00:00:00Z
 ms.reviewer: ramical
 ms.collection:
 - tier 1
 - M365-identity-device-management
-locale: en-us
 document_id: 9ff80f8d-2a3a-4bd8-7841-91c7ad52d909
 document_version_independent_id: 9ff80f8d-2a3a-4bd8-7841-91c7ad52d909
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/device-security/ref-zero-trust-security.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: device-security/ref-zero-trust-security
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/device-security/ref-zero-trust-security.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: 8700eb7d-6aa4-9202-cf5c-cf844304e7c3
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/device-security/ref-zero-trust-security.md
 ---
 
-# Configure Microsoft Intune for increased security - Microsoft Intune | Microsoft Learn
+# Configure Microsoft Intune for increased security - Microsoft Intune
 
 The security recommendations in this document are designed to help you improve your organization's security posture by using Microsoft Intune. These recommendations are influenced by accepted industry standards like those developed by NIST, the configuration baselines we use internally at Microsoft, and our experiences with customers. The recommendations in this article for Intune are focused on devices, but guided by the following Microsoft [Secure Future Initiative](https://www.microsoft.com/trust-center/security/secure-future-initiative?msockid=2bad2df65a416adb0e5838355b3e6b95#SFI-pillars) pillars:
 

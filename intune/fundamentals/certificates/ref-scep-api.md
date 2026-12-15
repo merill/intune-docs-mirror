@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: APIs to onboard third party certificate authorities - Microsoft Intune | Microsoft Learn
+description: Add or integrate the SCEP GitHub solution for third party certificate authorities (CA) to issue SCEP certificates to devices in Microsoft Intune. This solution includes Java and C# APIs that validate, send success and failure notifications to Intune, and use SSL socket factory when communicating with Intune. Also view an overview of the steps to test your SCEP CA configuration.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/fundamentals/certificates/ref-scep-api
+platformId: 8f5abd2d-73cd-e9b8-f09e-aba4d9f2e0a5
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: sdeines-msft
 ms.author: sdeines
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.collection:
@@ -13,34 +16,26 @@ ms.collection:
 - certificates
 - sub-certificates
 ms.subservice: fundamentals
-description: Add or integrate the SCEP GitHub solution for third party certificate authorities (CA) to issue SCEP certificates to devices in Microsoft Intune. This solution includes Java and C# APIs that validate, send success and failure notifications to Intune, and use SSL socket factory when communicating with Intune. Also view an overview of the steps to test your SCEP CA configuration.
-ms.date: 2025-07-03T00:00:00.0000000Z
+ms.date: 2025-07-03T00:00:00Z
 ms.topic: reference
-locale: en-us
 document_id: f0f528d8-0625-e688-f32a-d1bdf0ce6676
 document_version_independent_id: f0f528d8-0625-e688-f32a-d1bdf0ce6676
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/fundamentals/certificates/ref-scep-api.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: fundamentals/certificates/ref-scep-api
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/fundamentals/certificates/ref-scep-api.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: 8f5abd2d-73cd-e9b8-f09e-aba4d9f2e0a5
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/fundamentals/certificates/ref-scep-api.md
 ---
 
-# APIs to onboard third party certificate authorities - Microsoft Intune | Microsoft Learn
+# APIs to onboard third party certificate authorities - Microsoft Intune
 
 In Microsoft Intune, you can add third-party certificate authorities (CA), and have these CAs issue and validate certificates using the Simple Certificate Enrollment Protocol (SCEP). [Add third-party certification authority](third-party-ca-scep) provides an overview of this feature, and describes the Administrator tasks in Intune.
 

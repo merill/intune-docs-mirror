@@ -1,47 +1,39 @@
 ---
-layout: Conceptual
 title: Set up automated device enrollment (ADE) for tvOS - Microsoft Intune | Microsoft Learn
+description: Learn how to enroll corporate-owned Apple TV devices into Microsoft Intune with Apple Automated Device Enrollment (ADE).
 canonicalUrl: https://learn.microsoft.com/en-us/intune/device-enrollment/apple/setup-automated-tv-os
+platformId: 61906e8e-088e-2d3a-3f0c-783111e723ee
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: beflamm
 ms.author: beflamm
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
-ms.collection:
-- M365-identity-device-management
+ms.collection: M365-identity-device-management
 ms.subservice: enrollment
-description: Learn how to enroll corporate-owned Apple TV devices into Microsoft Intune with Apple Automated Device Enrollment (ADE).
-ms.date: 2026-04-29T00:00:00.0000000Z
+ms.date: 2026-04-29T00:00:00Z
 ms.topic: how-to
 ai-usage: ai-assisted
-locale: en-us
 document_id: b1f73b13-c042-e057-ce13-161f05b9d18d
 document_version_independent_id: b1f73b13-c042-e057-ce13-161f05b9d18d
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/device-enrollment/apple/setup-automated-tv-os.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: device-enrollment/apple/setup-automated-tv-os
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/device-enrollment/apple/setup-automated-tv-os.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/837687b0-8846-4eb2-adb6-2b853e8c70c4
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8c797fa2-4419-46e7-a4e3-4c97d0a1f2a0
-platformId: 61906e8e-088e-2d3a-3f0c-783111e723ee
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/device-enrollment/apple/setup-automated-tv-os.md
 ---
 
-# Set up automated device enrollment (ADE) for tvOS - Microsoft Intune | Microsoft Learn
+# Set up automated device enrollment (ADE) for tvOS - Microsoft Intune
 
 *Applies to tvOS*
 

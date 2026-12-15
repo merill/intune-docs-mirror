@@ -1,46 +1,40 @@
 ---
-layout: Conceptual
 title: Step 5. Create Settings Catalog policies for Microsoft Edge for Business - Microsoft Intune | Microsoft Learn
+description: Step 5. Create Settings Catalog policies for Microsoft Edge for Business on Windows and macOS.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/solutions/edge-data-security/settings-catalog-step-5
+platformId: a9b57c99-7305-9c38-285d-65113b03e0ab
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: CharlotteChristenson-MSFT
 ms.author: cchristenson
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
-ms.collection:
-- FocusArea_Apps_AppManagement
+ms.collection: FocusArea_Apps_AppManagement
 ms.subservice: apps
-description: Step 5. Create Settings Catalog policies for Microsoft Edge for Business on Windows and macOS.
-ms.date: 2026-01-23T00:00:00.0000000Z
+ms.date: 2026-01-23T00:00:00Z
 ms.topic: how-to
-ms.custom: 
+ms.custom: ''
 zone_pivot_groups: platforms-windows-macos
-locale: en-us
 document_id: 84286e6c-f132-f23b-c404-5e8b8f3c05a5
 document_version_independent_id: 84286e6c-f132-f23b-c404-5e8b8f3c05a5
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/solutions/edge-data-security/settings-catalog-step-5.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: solutions/edge-data-security/settings-catalog-step-5
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/solutions/edge-data-security/settings-catalog-step-5.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5287f575-02f0-405f-92b7-800456526b0c
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/06e86142-34c2-4b94-ab9c-9477c21f7152
-platformId: a9b57c99-7305-9c38-285d-65113b03e0ab
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/solutions/edge-data-security/settings-catalog-step-5.md
 ---
 
-# Step 5. Create Settings Catalog policies for Microsoft Edge for Business - Microsoft Intune | Microsoft Learn
+# Step 5. Create Settings Catalog policies for Microsoft Edge for Business - Microsoft Intune
 
 Settings Catalog policies provide deep device-level control for Microsoft Edge browser configuration on enrolled Windows and macOS devices. These policies complement app protection policies by providing comprehensive browser hardening and enterprise customization.
 

@@ -1,46 +1,38 @@
 ---
-layout: Conceptual
 title: Migration guide to Microsoft Intune - Microsoft Intune | Microsoft Learn
+description: Deployment guide to set up, onboard, or move to Intune. These steps include moving from partner MDM providers, using co-management, moving from on-premises group policy, and moving from Office 365 device management.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/fundamentals/setup-migration
+platformId: 73c116e4-53ac-d1e3-5f21-5796421caa8d
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
-ms.collection:
-- M365-identity-device-management
+ms.collection: M365-identity-device-management
 ms.subservice: fundamentals
-description: Deployment guide to set up, onboard, or move to Intune. These steps include moving from partner MDM providers, using co-management, moving from on-premises group policy, and moving from Office 365 device management.
-ms.date: 2025-12-15T00:00:00.0000000Z
+ms.date: 2025-12-15T00:00:00Z
 ms.topic: upgrade-and-migration-article
-locale: en-us
 document_id: 1743f9e9-34a2-450f-9d8a-8b057127ba95
 document_version_independent_id: 5c96a0dc-0091-ab11-00d0-35c95d82cd57
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/fundamentals/setup-migration.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: fundamentals/setup-migration
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/fundamentals/setup-migration.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4c50f262-d533-4ba4-9d4a-08899ec3a3d1
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a8c83be-f1de-4e90-bde0-bd097999a60c
-platformId: 73c116e4-53ac-d1e3-5f21-5796421caa8d
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/fundamentals/setup-migration.md
 ---
 
-# Migration guide to Microsoft Intune - Microsoft Intune | Microsoft Learn
+# Migration guide to Microsoft Intune - Microsoft Intune
 
 After you [planned for the move to Microsoft Intune](planning-guide), the next step it to choose the migration approach that's right for your organization. These decisions depend on your current mobile device management (MDM) environment, business goals, and technical requirements.
 

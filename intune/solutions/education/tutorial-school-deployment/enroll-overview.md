@@ -1,43 +1,38 @@
 ---
-layout: Conceptual
 title: Device enrollment overview - Microsoft Intune | Microsoft Learn
+description: Learn about the different options to enroll Windows devices in Microsoft Intune.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/solutions/education/tutorial-school-deployment/enroll-overview
+platformId: a4378bb1-4ead-0005-81a1-03852a687747
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: nicolezhao-msftdocs
 ms.author: nicolezhao
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.subservice: education
-description: Learn about the different options to enroll Windows devices in Microsoft Intune.
-ms.date: 2024-05-02T00:00:00.0000000Z
+ms.date: 2024-05-02T00:00:00Z
 ms.topic: tutorial
 zone_pivot_groups: platforms-windows-ios
-locale: en-us
 document_id: 82ec25d0-1998-bebb-6e8a-b2c50a700817
 document_version_independent_id: 82ec25d0-1998-bebb-6e8a-b2c50a700817
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/solutions/education/tutorial-school-deployment/enroll-overview.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: solutions/education/tutorial-school-deployment/enroll-overview
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/solutions/education/tutorial-school-deployment/enroll-overview.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: a4378bb1-4ead-0005-81a1-03852a687747
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/solutions/education/tutorial-school-deployment/enroll-overview.md
 ---
 
-# Device enrollment overview - Microsoft Intune | Microsoft Learn
+# Device enrollment overview - Microsoft Intune
 
 ![The device lifecycle for Intune-managed devices - enrollment](media/shared/enroll.png)
 

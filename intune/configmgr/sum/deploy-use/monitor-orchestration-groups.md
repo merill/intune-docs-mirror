@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Monitor orchestration groups - Configuration Manager | Microsoft Learn
+description: Monitor and reset orchestration groups.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/sum/deploy-use/monitor-orchestration-groups
+platformId: fc9ef2d9-9ddc-9e0c-63c4-deb049cb73fe
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -15,37 +18,27 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: Monitor and reset orchestration groups.
-ms.date: 2022-07-11T00:00:00.0000000Z
+ms.date: 2022-07-11T00:00:00Z
 ms.subservice: software-updates
 ms.topic: article
 ms.collection: tier3
-locale: en-us
 document_id: 6571742f-1ec8-ae37-efc0-a3350e678c5a
 document_version_independent_id: 6571742f-1ec8-ae37-efc0-a3350e678c5a
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/sum/deploy-use/monitor-orchestration-groups.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/sum/deploy-use/monitor-orchestration-groups
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/sum/deploy-use/monitor-orchestration-groups.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4c50f262-d533-4ba4-9d4a-08899ec3a3d1
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a8c83be-f1de-4e90-bde0-bd097999a60c
-platformId: fc9ef2d9-9ddc-9e0c-63c4-deb049cb73fe
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/sum/deploy-use/monitor-orchestration-groups.md
 ---
 
-# Monitor orchestration groups - Configuration Manager | Microsoft Learn
+# Monitor orchestration groups - Configuration Manager
 
 *Applies to: Configuration Manager (current branch)*
 

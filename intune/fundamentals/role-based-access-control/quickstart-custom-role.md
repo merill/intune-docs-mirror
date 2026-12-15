@@ -1,45 +1,39 @@
 ---
-layout: Conceptual
 title: Create and assign a custom role in Intune - Microsoft Intune | Microsoft Learn
+description: Learn how to create and assign a custom Intune RBAC role with specific permissions for security operations. Follow this guide to implement least privilege access.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/fundamentals/role-based-access-control/quickstart-custom-role
+platformId: 22e61d4f-2268-bd35-de5a-cd03cc120eb5
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: shmokash
 ms.author: shmokash
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
-ms.collection:
-- M365-identity-device-management
+ms.collection: M365-identity-device-management
 ms.subservice: fundamentals
-description: Learn how to create and assign a custom Intune RBAC role with specific permissions for security operations. Follow this guide to implement least privilege access.
 services: microsoft-intune
 ms.topic: how-to
-ms.date: 2026-01-20T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-01-20T00:00:00Z
 document_id: 36fb103f-3954-2e7a-e6ca-c70b2c817911
 document_version_independent_id: 36fb103f-3954-2e7a-e6ca-c70b2c817911
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/fundamentals/role-based-access-control/quickstart-custom-role.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: fundamentals/role-based-access-control/quickstart-custom-role
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/fundamentals/role-based-access-control/quickstart-custom-role.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: 22e61d4f-2268-bd35-de5a-cd03cc120eb5
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/fundamentals/role-based-access-control/quickstart-custom-role.md
 ---
 
-# Create and assign a custom role in Intune - Microsoft Intune | Microsoft Learn
+# Create and assign a custom role in Intune - Microsoft Intune
 
 This article guides you through creating a custom Intune RBAC role with specific permissions for a security operations department and assigning the role to a group of operators. Custom roles help you implement least privilege access, ensuring admins can only manage the users and devices they're empowered to handle.
 

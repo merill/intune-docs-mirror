@@ -1,43 +1,37 @@
 ---
-layout: Conceptual
 title: Audit changes and events in Microsoft Intune - Microsoft Intune | Microsoft Learn
+description: Learn how to review audit logs that record Microsoft Intune activities.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/governance/monitor-audit-logs
+platformId: 62935837-4f6f-786a-d019-1f2f73cd118e
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
-ms.collection:
-- M365-identity-device-management
-description: Learn how to review audit logs that record Microsoft Intune activities.
-ms.date: 2025-03-17T00:00:00.0000000Z
+ms.collection: M365-identity-device-management
+ms.date: 2025-03-17T00:00:00Z
 ms.topic: how-to
-locale: en-us
 document_id: c2459e20-cf7f-a333-0782-4fd07a5a367f
 document_version_independent_id: c2459e20-cf7f-a333-0782-4fd07a5a367f
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/governance/monitor-audit-logs.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: governance/monitor-audit-logs
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/governance/monitor-audit-logs.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: 62935837-4f6f-786a-d019-1f2f73cd118e
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/governance/monitor-audit-logs.md
 ---
 
-# Audit changes and events in Microsoft Intune - Microsoft Intune | Microsoft Learn
+# Audit changes and events in Microsoft Intune - Microsoft Intune
 
 In Microsoft Intune, there are audit logs that include a record of activities that generate a change. For example, the create, update (edit), delete, assign, and remote actions all create audit events.
 

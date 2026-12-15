@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Issue DigiCert PKCS certificates with Microsoft Intune - Microsoft Intune | Microsoft Learn
+description: Install and configure the Certificate Connector for Microsoft Intune to issue PKCS certificates from DigiCert PKI Platform to Intune-managed devices.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/fundamentals/certificates/digicert-pkcs
+platformId: 5e3153a8-3d60-4ee7-5f5b-5494d55076c6
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.collection:
@@ -13,36 +16,26 @@ ms.collection:
 - certificates
 - sub-certificates
 ms.subservice: fundamentals
-description: Install and configure the Certificate Connector for Microsoft Intune to issue PKCS certificates from DigiCert PKI Platform to Intune-managed devices.
-ms.date: 2024-10-09T00:00:00.0000000Z
+ms.date: 2024-10-09T00:00:00Z
 ms.topic: how-to
-locale: en-us
 document_id: 33c25eba-384e-3d21-9b3e-cd42b2d60e1f
 document_version_independent_id: 33c25eba-384e-3d21-9b3e-cd42b2d60e1f
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/fundamentals/certificates/digicert-pkcs.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: fundamentals/certificates/digicert-pkcs
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/fundamentals/certificates/digicert-pkcs.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/a101c485-5d78-47d4-acb8-5cecd163b5b8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43a4fac3-c2aa-4267-87e4-add0300397fa
-platformId: 5e3153a8-3d60-4ee7-5f5b-5494d55076c6
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/fundamentals/certificates/digicert-pkcs.md
 ---
 
-# Issue DigiCert PKCS certificates with Microsoft Intune - Microsoft Intune | Microsoft Learn
+# Issue DigiCert PKCS certificates with Microsoft Intune - Microsoft Intune
 
 You can use the *Certificate Connector for Microsoft Intune* to issue Public Key Cryptography Standards (PKCS) certificates from DigiCert PKI Platform to Intune-managed devices. The certificate connector works with either a DigiCert certification authority (CA) only, or with both a DigiCert CA and a Microsoft CA.
 

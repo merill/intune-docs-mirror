@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Manage Microsoft 365 Apps updates - Configuration Manager | Microsoft Learn
+description: Configuration Manager synchronizes Microsoft 365 Apps client updates from the WSUS catalog to the site server to make updates available to deploy to clients.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/sum/deploy-use/manage-office-365-proplus-updates
+platformId: 058fc1af-f02a-648c-bb7c-e1c0e5497445
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -15,37 +18,27 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: Configuration Manager synchronizes Microsoft 365 Apps client updates from the WSUS catalog to the site server to make updates available to deploy to clients.
-ms.date: 2022-05-09T00:00:00.0000000Z
+ms.date: 2022-05-09T00:00:00Z
 ms.topic: how-to
 ms.subservice: software-updates
 ms.collection: tier3
-locale: en-us
 document_id: f6522d91-b65f-6415-3ffd-1634a3ce8589
 document_version_independent_id: 450506df-ca8f-726f-cc19-44a28a932808
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/sum/deploy-use/manage-office-365-proplus-updates.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/sum/deploy-use/manage-office-365-proplus-updates
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/sum/deploy-use/manage-office-365-proplus-updates.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e2c9f30c-00ec-44c0-846c-b20dbfb3283f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4c50f262-d533-4ba4-9d4a-08899ec3a3d1
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/702271fe-87d7-4493-828b-2d6fde3de8ab
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a8c83be-f1de-4e90-bde0-bd097999a60c
-platformId: 058fc1af-f02a-648c-bb7c-e1c0e5497445
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/sum/deploy-use/manage-office-365-proplus-updates.md
 ---
 
-# Manage Microsoft 365 Apps updates - Configuration Manager | Microsoft Learn
+# Manage Microsoft 365 Apps updates - Configuration Manager
 
 *Applies to: Configuration Manager (current branch)*
 

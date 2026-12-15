@@ -1,45 +1,39 @@
 ---
-layout: Conceptual
 title: Review the type of data that Microsoft Intune Endpoint Privilege Management collects - Microsoft Intune | Microsoft Learn
+description: View details about the type of data Endpoint Privilege Management can collect and store when used with Microsoft Intune.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/epm/ref-data-collection
+platformId: 5fbd4eef-e3aa-0935-5fbd-ef5d67e188c8
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: MikeDano
 ms.author: mikedano
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
-ms.collection:
-- M365-identity-device-management
+ms.collection: M365-identity-device-management
 ms.reviewer: mikedano
 ms.subservice: suite
-description: View details about the type of data Endpoint Privilege Management can collect and store when used with Microsoft Intune.
-ms.date: 2025-09-10T00:00:00.0000000Z
+ms.date: 2025-09-10T00:00:00Z
 ms.topic: reference
-locale: en-us
 document_id: 85407bf0-0eca-70d6-1cc8-d41a54918038
 document_version_independent_id: 85407bf0-0eca-70d6-1cc8-d41a54918038
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/epm/ref-data-collection.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: epm/ref-data-collection
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/epm/ref-data-collection.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: 5fbd4eef-e3aa-0935-5fbd-ef5d67e188c8
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/epm/ref-data-collection.md
 ---
 
-# Review the type of data that Microsoft Intune Endpoint Privilege Management collects - Microsoft Intune | Microsoft Learn
+# Review the type of data that Microsoft Intune Endpoint Privilege Management collects - Microsoft Intune
 
 This article provides information about the data that EPM can collect from devices.
 

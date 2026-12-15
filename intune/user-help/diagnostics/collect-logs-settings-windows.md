@@ -1,44 +1,37 @@
 ---
-layout: Conceptual
 title: Share management logs with support person - Microsoft Intune | Microsoft Learn
+description: Export Windows management log diagnostics to share with your support person for troubleshooting an enrolled device.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/user-help/diagnostics/collect-logs-settings-windows
+platformId: b83e4707-78de-8e61-7288-46a036f31dd1
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.subservice: end-user
 ms.topic: end-user-help
-description: Export Windows management log diagnostics to share with your support person for troubleshooting an enrolled device.
-ms.date: 2025-02-20T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-02-20T00:00:00Z
 document_id: a1d5f842-ed01-7d19-8f2d-cb8628844aaf
 document_version_independent_id: a1d5f842-ed01-7d19-8f2d-cb8628844aaf
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/user-help/diagnostics/collect-logs-settings-windows.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: user-help/diagnostics/collect-logs-settings-windows
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/user-help/diagnostics/collect-logs-settings-windows.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: b83e4707-78de-8e61-7288-46a036f31dd1
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/user-help/diagnostics/collect-logs-settings-windows.md
 ---
 
-# Share management logs with support person - Microsoft Intune | Microsoft Learn
+# Share management logs with support person - Microsoft Intune
 
 **Applies to**
 

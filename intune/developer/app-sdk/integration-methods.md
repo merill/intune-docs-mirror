@@ -1,45 +1,39 @@
 ---
-layout: Conceptual
 title: Prepare Apps for Mobile Application Management With Microsoft Intune - Microsoft Intune | Microsoft Learn
+description: The information in this article helps you decide when you should use the App wrapping tool and the App SDK to enable your custom line-of-business apps to use the mobile app management policies.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/developer/app-sdk/integration-methods
+platformId: 533144f5-e968-ab1f-233e-63a4ddfbf8fc
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
-ms.collection:
-- M365-identity-device-management
+ms.collection: M365-identity-device-management
 ms.reviewer: jamiesil
 ms.subservice: developer
-description: The information in this article helps you decide when you should use the App wrapping tool and the App SDK to enable your custom line-of-business apps to use the mobile app management policies.
-ms.date: 2025-12-03T00:00:00.0000000Z
+ms.date: 2025-12-03T00:00:00Z
 ms.topic: reference
-locale: en-us
 document_id: 03c5a0ba-dde0-b889-2a29-41b862c7fc53
 document_version_independent_id: 03c5a0ba-dde0-b889-2a29-41b862c7fc53
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/developer/app-sdk/integration-methods.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: developer/app-sdk/integration-methods
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/developer/app-sdk/integration-methods.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: 533144f5-e968-ab1f-233e-63a4ddfbf8fc
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/developer/app-sdk/integration-methods.md
 ---
 
-# Prepare Apps for Mobile Application Management With Microsoft Intune - Microsoft Intune | Microsoft Learn
+# Prepare Apps for Mobile Application Management With Microsoft Intune - Microsoft Intune
 
 You can enable your apps to use app protection policies by using either the Intune App Wrapping Tool or the Intune App SDK. Use this information to learn about these two methods and when to use them.
 

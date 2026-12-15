@@ -1,43 +1,38 @@
 ---
-layout: Conceptual
 title: Your Android device seems to be encrypted - Microsoft Intune | Microsoft Learn
+description: Fix Android encryption status issues in Company Portal and Microsoft Intune. Set a startup PIN, encrypt the entire device, and get back to work.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/user-help/security/troubleshoot-encryption-status-android
+platformId: 28f32308-6384-828f-4d2a-cb07c3c243c0
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.subservice: end-user
 ms.topic: end-user-help
-description: Fix Android encryption status issues in Company Portal and Microsoft Intune. Set a startup PIN, encrypt the entire device, and get back to work.
-ms.date: 2026-11-18T00:00:00.0000000Z
+ms.date: 2026-11-18T00:00:00Z
 ms.reviewer: rishitasarin
-locale: en-us
 document_id: 17d61894-429b-8f01-e78a-5954c05298ac
 document_version_independent_id: 17d61894-429b-8f01-e78a-5954c05298ac
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/user-help/security/troubleshoot-encryption-status-android.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: user-help/security/troubleshoot-encryption-status-android
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/user-help/security/troubleshoot-encryption-status-android.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: 28f32308-6384-828f-4d2a-cb07c3c243c0
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/user-help/security/troubleshoot-encryption-status-android.md
 ---
 
-# Your Android device seems to be encrypted - Microsoft Intune | Microsoft Learn
+# Your Android device seems to be encrypted - Microsoft Intune
 
 If Company Portal or the Microsoft Intune app say that your Android device isn't encrypted, but you're sure that it is, try the steps in this article.
 

@@ -1,47 +1,39 @@
 ---
-layout: Conceptual
 title: Operating systems and browsers supported by Microsoft Intune - Microsoft Intune | Microsoft Learn
+description: Lists supported device platforms and browsers for Intune device management
 canonicalUrl: https://learn.microsoft.com/en-us/intune/fundamentals/ref-supported-platforms
+platformId: 16b20ac0-d3ca-7ccf-bf09-df5d60b805e0
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
-ms.collection:
-- M365-identity-device-management
+ms.collection: M365-identity-device-management
 ms.subservice: fundamentals
-description: Lists supported device platforms and browsers for Intune device management
-ms.date: 2025-10-14T00:00:00.0000000Z
+ms.date: 2025-10-14T00:00:00Z
 ms.topic: reference
 ms.reviewer: priyar
-locale: en-us
 document_id: b2cf3f67-82ac-9839-ffe9-c1a3bb0634f1
 document_version_independent_id: b2cf3f67-82ac-9839-ffe9-c1a3bb0634f1
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/fundamentals/ref-supported-platforms.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: fundamentals/ref-supported-platforms
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/fundamentals/ref-supported-platforms.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/19ec6774-09b8-473e-a17e-b17b518bbad7
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ade36b61-c646-4bd8-87ee-f3a843461962
-platformId: 16b20ac0-d3ca-7ccf-bf09-df5d60b805e0
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/fundamentals/ref-supported-platforms.md
 ---
 
-# Operating systems and browsers supported by Microsoft Intune - Microsoft Intune | Microsoft Learn
+# Operating systems and browsers supported by Microsoft Intune - Microsoft Intune
 
 Before setting up Microsoft Intune, review the supported operating systems and browsers.
 

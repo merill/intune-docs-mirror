@@ -1,45 +1,37 @@
 ---
-layout: Conceptual
-title: View ChromeOS device information - Microsoft Intune | Microsoft Learn
+title: View ChromeOS Device Information - Microsoft Intune | Microsoft Learn
+description: View ChromeOS devices and details synced with the Chrome Enterprise connector in the Microsoft Intune admin center.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/device-management/inventory-and-status/chrome-enterprise-details
+platformId: 084a973d-4797-0930-0aa1-49d220ca7652
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: ilwu-microsoft
 ms.author: ilwu
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
-ms.collection:
-- M365-identity-device-management
-description: View ChromeOS devices and details synced with the Chrome Enterprise connector in the Microsoft Intune admin center.
-ms.date: 2023-11-06T00:00:00.0000000Z
+ms.collection: M365-identity-device-management
+ms.date: 2026-12-03T00:00:00Z
 ms.topic: how-to
-locale: en-us
 document_id: 526c3dc5-a9f1-837c-cc9d-7c23553585ae
 document_version_independent_id: 526c3dc5-a9f1-837c-cc9d-7c23553585ae
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/device-management/inventory-and-status/chrome-enterprise-details.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: device-management/inventory-and-status/chrome-enterprise-details
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/device-management/inventory-and-status/chrome-enterprise-details.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68e4b2d8-b70c-4019-b49a-d1f8881e2aea
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/67b2ba1a-6f74-4044-a48a-f0f8ad076b8f
-platformId: 084a973d-4797-0930-0aa1-49d220ca7652
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/device-management/inventory-and-status/chrome-enterprise-details.md
 ---
 
-# View ChromeOS device information - Microsoft Intune | Microsoft Learn
+# View ChromeOS Device Information - Microsoft Intune
 
 View details about your Chrome Enterprise connector and ChromeOS devices in the Microsoft Intune admin center. Information becomes available after:
 
@@ -53,7 +45,7 @@ You can view synced devices in the **Devices** &gt; **All devices** list and thr
 
 To view ChromeOS devices and device details, you must be assigned a role with *read* permission for *Chrome Enterprise*.
 
-Devices must be enrolled before you can see them in the admin center. Enrollment for ChromeOS devices is done in the Google Admin center. You can create the connection before or after you enroll devices. For more information, see [Enroll ChromeOS devices in Google Admin console](https://support.google.com/chrome/a/answer/1360534) (opens Chrome Enterprise and Education Help).
+Devices must be enrolled before you can see them in the admin center. Enrollment for ChromeOS devices is done in the Google Admin center. You can create the connection before or after you enroll devices. For more information, see [Enroll ChromeOS devices in Google Admin console](https://support.google.com/chrome/a/answer/1360534).
 
 ## View ChromeOS devices
 
@@ -95,13 +87,15 @@ You can create dynamic device groups based on a [Google Admin organizational uni
 
     1. For **Membership type**, select **Dynamic Device**.
     2. Select **Add a dynamic query**.
-    3. For **Property**, select **enrollmentProfileName**. Select the **Operator**, depending on how you want the rule to work. For **Value**, enter the name of a Google Admin organizational unit.
+    3. For **Property**, select **enrollmentProfileName**.
+    4. Select the **Operator**, depending on how you want the rule to work.
+    5. For **Value**, enter the name of a Google Admin organizational unit.
 2. Create a scope tag for an Intune RBAC role. The scope tag determines the level of access for the Intune role. When you get to **Assignments**, include the dynamic device group you previously created. For more information, see [Use role-based access (RBAC) and scope tags for distributed IT](../../fundamentals/role-based-access-control/scope-tags#to-create-a-scope-tag).
 
     After you save the scope tag, it applies to every device that's part of the dynamic device group. The organizational unit's information syncs with the *enrollmentProfileName* device object property in Microsoft Entra ID, using the full path format shown in System info.
 
     For example: `/OU Level1/OU Level2`.
 
-    The maximum length of the string is 255 characters. Intune truncates the first part of the string if it exceeds the max number of characters.
+    The maximum length of the string is 255 characters. Intune truncates the first part of the string if it exceeds the maximum number of characters.
 
     For example: `/OU Level1/OU Level2/.../OU Level18` becomes `evel1/OU Level2/.../OU Level18`.

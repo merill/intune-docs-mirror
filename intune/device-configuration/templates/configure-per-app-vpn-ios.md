@@ -1,45 +1,39 @@
 ---
-layout: Conceptual
 title: Set up per-app VPN for iOS/iPadOS devices in Microsoft Intune - Microsoft Intune | Microsoft Learn
+description: See the prerequisites, create a group for the virtual private network (VPN) users, add a SCEP certificate profile, configure a per-app VPN profile, and assign some apps to the VPN profile in Microsoft Intune on iOS/iPadOS devices. Also lists the steps to verify the VPN connection on the device.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/device-configuration/templates/configure-per-app-vpn-ios
+platformId: a3b04126-a947-fd77-aa06-2fe5595f56e4
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
-ms.collection:
-- M365-identity-device-management
+ms.collection: M365-identity-device-management
 ms.subservice: configuration
-description: See the prerequisites, create a group for the virtual private network (VPN) users, add a SCEP certificate profile, configure a per-app VPN profile, and assign some apps to the VPN profile in Microsoft Intune on iOS/iPadOS devices. Also lists the steps to verify the VPN connection on the device.
-ms.date: 2025-02-20T00:00:00.0000000Z
+ms.date: 2025-02-20T00:00:00Z
 ms.topic: how-to
 ms.reviewer: abalwan
-locale: en-us
 document_id: 6d6c7f9a-da12-8405-d2d9-9a38103ef56a
 document_version_independent_id: 6d6c7f9a-da12-8405-d2d9-9a38103ef56a
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/device-configuration/templates/configure-per-app-vpn-ios.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: device-configuration/templates/configure-per-app-vpn-ios
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/device-configuration/templates/configure-per-app-vpn-ios.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: a3b04126-a947-fd77-aa06-2fe5595f56e4
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/device-configuration/templates/configure-per-app-vpn-ios.md
 ---
 
-# Set up per-app VPN for iOS/iPadOS devices in Microsoft Intune - Microsoft Intune | Microsoft Learn
+# Set up per-app VPN for iOS/iPadOS devices in Microsoft Intune - Microsoft Intune
 
 In Microsoft Intune, you can create and use Virtual Private Networks (VPNs) assigned to an app. This feature is called **per-app VPN**. You choose the managed apps that can use your VPN on devices managed by Intune. When you use per-app VPNs, end users automatically connect through the VPN, and get access to organizational resources, like documents.
 

@@ -1,43 +1,38 @@
 ---
-layout: Conceptual
 title: Move to new device management setup - Microsoft Intune | Microsoft Learn
+description: Move your work device to the new device management setup.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/user-help/enrollment/migrate-device-management-android
+platformId: cbdfc790-21f6-ada3-29c2-cf432965335c
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.subservice: end-user
 ms.topic: end-user-help
-description: Move your work device to the new device management setup.
-ms.date: 2025-01-27T00:00:00.0000000Z
+ms.date: 2025-01-27T00:00:00Z
 ms.reviewer: esmich
-locale: en-us
 document_id: 57eabe16-0369-e86f-6c76-4dd8a9049c14
 document_version_independent_id: 57eabe16-0369-e86f-6c76-4dd8a9049c14
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/user-help/enrollment/migrate-device-management-android.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: user-help/enrollment/migrate-device-management-android
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/user-help/enrollment/migrate-device-management-android.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: cbdfc790-21f6-ada3-29c2-cf432965335c
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/user-help/enrollment/migrate-device-management-android.md
 ---
 
-# Move to new device management setup - Microsoft Intune | Microsoft Learn
+# Move to new device management setup - Microsoft Intune
 
 If your organization requires you to move to a new device management setup, you'll need to follow the onscreen steps to add an Android work profile. A work profile separates the work data on your device from the personal data. Your school or workplace can manage the work profile, which consists of only school or work-related files and data. They can't see or manage the personal data on your device.
 

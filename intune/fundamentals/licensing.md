@@ -1,43 +1,38 @@
 ---
-layout: Conceptual
 title: Microsoft Intune Licensing Plans and Options - Microsoft Intune | Microsoft Learn
+description: Microsoft Intune licensing options, plans, and the capabilities included with each Intune plan and Microsoft 365 license tier.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/fundamentals/licensing
+platformId: 2d9666c3-647c-7f12-f904-787714776bc5
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.collection: M365-identity-device-management
 ms.subservice: fundamentals
-description: Microsoft Intune licensing options, plans, and the capabilities included with each Intune plan and Microsoft 365 license tier.
-ms.date: 2026-05-13T00:00:00.0000000Z
+ms.date: 2026-05-13T00:00:00Z
 ms.topic: overview
-locale: en-us
 document_id: 35e4d27e-e2c0-75c1-1d85-fc84a2fd7968
 document_version_independent_id: 35e4d27e-e2c0-75c1-1d85-fc84a2fd7968
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/fundamentals/licensing.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: fundamentals/licensing
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/fundamentals/licensing.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: 2d9666c3-647c-7f12-f904-787714776bc5
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/fundamentals/licensing.md
 ---
 
-# Microsoft Intune Licensing Plans and Options - Microsoft Intune | Microsoft Learn
+# Microsoft Intune Licensing Plans and Options - Microsoft Intune
 
 Microsoft Intune is licensed through three plans and is included in several Microsoft 365 bundles. This article describes the plans, license requirements for users and administrators, and how to confirm your licenses.
 

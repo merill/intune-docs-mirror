@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Set up device-based Conditional Access policies with Intune - Microsoft Intune | Microsoft Learn
+description: Configure a device-based Conditional Access policy that uses device compliance status from Intune device compliance policies.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/device-security/conditional-access-integration/device-based-policies
+platformId: dda6fa1a-abc4-dbdb-5d75-202d6f14ec51
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: ilwu-microsoft
 ms.author: ilwu
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.collection:
@@ -13,38 +16,26 @@ ms.collection:
 - conditional-access
 - sub-device-compliance
 ms.subservice: protect
-description: Configure a device-based Conditional Access policy that uses device compliance status from Intune device compliance policies.
-ms.date: 2023-09-18T00:00:00.0000000Z
+ms.date: 2023-09-18T00:00:00Z
 ms.topic: how-to
-locale: en-us
 document_id: c87b001a-6774-d3c1-0834-f5e05c990441
 document_version_independent_id: c87b001a-6774-d3c1-0834-f5e05c990441
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/device-security/conditional-access-integration/device-based-policies.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: device-security/conditional-access-integration/device-based-policies
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/device-security/conditional-access-integration/device-based-policies.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: dda6fa1a-abc4-dbdb-5d75-202d6f14ec51
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/device-security/conditional-access-integration/device-based-policies.md
 ---
 
-# Set up device-based Conditional Access policies with Intune - Microsoft Intune | Microsoft Learn
+# Set up device-based Conditional Access policies with Intune - Microsoft Intune
 
 Microsoft Intune device compliance policies can evaluate the status of managed devices to ensure they meet your requirements before you grant them access to your organization's apps and services. The status results from your device compliance policies can be used by Microsoft Entra Conditional Access policies to enforce security and compliance standards. This combination is referred to as device-based Conditional Access.
 

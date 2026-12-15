@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Device compliance policies in Microsoft Intune - Microsoft Intune | Microsoft Learn
+description: Overview of Microsoft Intune device compliance, including tenant-wide compliance policy settings and device compliance policies.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/device-security/compliance/overview
+platformId: 2cb9858d-879d-7c3d-d151-391adc750ccd
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: ilwu-microsoft
 ms.author: ilwu
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.collection:
@@ -13,38 +16,28 @@ ms.collection:
 - compliance
 - sub-device-compliance
 ms.subservice: protect
-description: Overview of Microsoft Intune device compliance, including tenant-wide compliance policy settings and device compliance policies.
-ms.date: 2026-07-02T00:00:00.0000000Z
+ms.date: 2026-07-02T00:00:00Z
 ms.topic: concept-article
 ms.reviewer: ilwu
 ai-usage: ai-assisted
-locale: en-us
 document_id: a1a25388-1434-ecb8-a0de-249b1442433c
 document_version_independent_id: a1a25388-1434-ecb8-a0de-249b1442433c
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/device-security/compliance/overview.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: device-security/compliance/overview
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/device-security/compliance/overview.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: 2cb9858d-879d-7c3d-d151-391adc750ccd
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/device-security/compliance/overview.md
 ---
 
-# Device compliance policies in Microsoft Intune - Microsoft Intune | Microsoft Learn
+# Device compliance policies in Microsoft Intune - Microsoft Intune
 
 Microsoft Intune compliance policies are sets of rules and conditions that you use to evaluate the configuration of your managed devices. These policies help you secure organizational data and resources from devices that don't meet those configuration requirements. Managed devices must satisfy the conditions you set in your policies to be considered compliant by Intune.
 

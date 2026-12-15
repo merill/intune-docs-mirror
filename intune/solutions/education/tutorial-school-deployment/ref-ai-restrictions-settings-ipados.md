@@ -1,26 +1,26 @@
 ---
-layout: Conceptual
 title: Common Education iPads Apple Intelligence configuration - Microsoft Intune | Microsoft Learn
+description: Learn about common iPads Apple Intelligence configuration used by Education organizations in Intune.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/solutions/education/tutorial-school-deployment/ref-ai-restrictions-settings-ipados
+platformId: b3ea22a4-8d80-af76-7814-7dae2b1617af
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: nicolezhao-msftdocs
 ms.author: nicolezhao
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.subservice: education
-description: Learn about common iPads Apple Intelligence configuration used by Education organizations in Intune.
-ms.date: 2024-10-16T00:00:00.0000000Z
+ms.date: 2024-10-16T00:00:00Z
 ms.topic: tutorial
-ms.collection:
-- graph-interactive
-locale: en-us
+ms.collection: graph-interactive
 document_id: fb076b4b-5593-34b6-a7be-837b6d1e0944
 document_version_independent_id: fb076b4b-5593-34b6-a7be-837b6d1e0944
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/solutions/education/tutorial-school-deployment/ref-ai-restrictions-settings-ipados.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 interactive_type: msgraph
 toc_rel: ../../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
@@ -28,18 +28,12 @@ feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: solutions/education/tutorial-school-deployment/ref-ai-restrictions-settings-ipados
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/solutions/education/tutorial-school-deployment/ref-ai-restrictions-settings-ipados.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: b3ea22a4-8d80-af76-7814-7dae2b1617af
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/solutions/education/tutorial-school-deployment/ref-ai-restrictions-settings-ipados.md
 ---
 
-# Common Education iPads Apple Intelligence configuration - Microsoft Intune | Microsoft Learn
+# Common Education iPads Apple Intelligence configuration - Microsoft Intune
 
 This article summarizes restrictions for Apple Intelligence introduced in iPadOS 18.
 

@@ -1,46 +1,38 @@
 ---
-layout: Conceptual
 title: Device staging overview - Microsoft Intune | Microsoft Learn
+description: An overview of device staging, Android Enterprise token types, and token management in Microsoft Intune.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/device-enrollment/android/device-staging
+platformId: 7290e360-03c4-efee-ff50-e017a1e740f3
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: beflamm
 ms.author: beflamm
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
-ms.collection:
-- M365-identity-device-management
+ms.collection: M365-identity-device-management
 ms.subservice: enrollment
-description: An overview of device staging, Android Enterprise token types, and token management in Microsoft Intune.
-ms.date: 2025-06-04T00:00:00.0000000Z
+ms.date: 2025-06-04T00:00:00Z
 ms.topic: how-to
-locale: en-us
 document_id: 542a69b9-d79b-973f-1ef9-4d71a9a858a5
 document_version_independent_id: 542a69b9-d79b-973f-1ef9-4d71a9a858a5
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/device-enrollment/android/device-staging.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: device-enrollment/android/device-staging
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/device-enrollment/android/device-staging.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68e4b2d8-b70c-4019-b49a-d1f8881e2aea
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/67b2ba1a-6f74-4044-a48a-f0f8ad076b8f
-platformId: 7290e360-03c4-efee-ff50-e017a1e740f3
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/device-enrollment/android/device-staging.md
 ---
 
-# Device staging overview - Microsoft Intune | Microsoft Learn
+# Device staging overview - Microsoft Intune
 
 **Applies to Android**
 

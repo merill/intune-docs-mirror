@@ -1,45 +1,39 @@
 ---
-layout: Conceptual
 title: Use Zebra Mobility Extensions on Android devices in Microsoft Intune - Microsoft Intune | Microsoft Learn
+description: Use Microsoft Intune to manage and use Zebra devices running Android with Zebra Mobility Extensions (MX). See all the steps, including install the Company Portal app, sideload the app, assign device administrator role, create a StageNow profile, and more.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/device-configuration/templates/configure-zebra-mx-android
+platformId: 41f3e469-86ea-ff5e-d8b9-0853266bad10
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
-ms.collection:
-- M365-identity-device-management
+ms.collection: M365-identity-device-management
 ms.subservice: configuration
-description: Use Microsoft Intune to manage and use Zebra devices running Android with Zebra Mobility Extensions (MX). See all the steps, including install the Company Portal app, sideload the app, assign device administrator role, create a StageNow profile, and more.
-ms.date: 2024-06-27T00:00:00.0000000Z
+ms.date: 2024-06-27T00:00:00Z
 ms.topic: how-to
 ms.reviewer: jieyan
-locale: en-us
 document_id: cc0a87f2-8643-fcc9-92a6-28f7d813212b
 document_version_independent_id: cc0a87f2-8643-fcc9-92a6-28f7d813212b
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/device-configuration/templates/configure-zebra-mx-android.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: device-configuration/templates/configure-zebra-mx-android
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/device-configuration/templates/configure-zebra-mx-android.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: 41f3e469-86ea-ff5e-d8b9-0853266bad10
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/device-configuration/templates/configure-zebra-mx-android.md
 ---
 
-# Use Zebra Mobility Extensions on Android devices in Microsoft Intune - Microsoft Intune | Microsoft Learn
+# Use Zebra Mobility Extensions on Android devices in Microsoft Intune - Microsoft Intune
 
 Important
 

@@ -1,46 +1,41 @@
 ---
-layout: Conceptual
 title: Optional diagnostic data that is collected by Intune client apps - Microsoft Intune | Microsoft Learn
+description: Learn about the optional diagnostic data that Intune Client apps collect.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/privacy/data-handling/optional-diagnostic-data
+platformId: 661e9059-0ff6-9421-446c-b9807574d9b4
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
-description: Learn about the optional diagnostic data that Intune Client apps collect.
-ms.date: 2022-04-08T00:00:00.0000000Z
+ms.date: 2022-04-08T00:00:00Z
 ms.topic: reference
 ms.reviewer: angerobe
 ms.collection:
 - M365-identity-device-management
 - privacy
 - sub-data-privacy
-locale: en-us
 document_id: f929fe10-2915-71ec-2992-605ffa060076
 document_version_independent_id: f929fe10-2915-71ec-2992-605ffa060076
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/privacy/data-handling/optional-diagnostic-data.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: privacy/data-handling/optional-diagnostic-data
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/privacy/data-handling/optional-diagnostic-data.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: 661e9059-0ff6-9421-446c-b9807574d9b4
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/privacy/data-handling/optional-diagnostic-data.md
 ---
 
-# Optional diagnostic data that is collected by Intune client apps - Microsoft Intune | Microsoft Learn
+# Optional diagnostic data that is collected by Intune client apps - Microsoft Intune
 
 Intune collects various optional data to detect, diagnose, and fix problems from users through various Intune client apps. These optional diagnostic data we collect help to proactively detect problems in your organization so they can be addressed before they become an issue. Intune client apps include:
 

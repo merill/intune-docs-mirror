@@ -1,46 +1,38 @@
 ---
-layout: Conceptual
 title: Back up and restore iOS/iPadOS - Microsoft Intune | Microsoft Learn
+description: Learn about backup and restore scenarios for iOS/iPadOS devices.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/device-enrollment/apple/backup-restore-ios
+platformId: ad3ce591-db7d-d487-b30b-8876540032ac
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: beflamm
 ms.author: beflamm
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
-ms.collection:
-- M365-identity-device-management
+ms.collection: M365-identity-device-management
 ms.subservice: enrollment
-description: Learn about backup and restore scenarios for iOS/iPadOS devices.
-ms.date: 2024-08-28T00:00:00.0000000Z
+ms.date: 2024-08-28T00:00:00Z
 ms.topic: how-to
-locale: en-us
 document_id: 22bcae86-463e-1c3b-4a63-22fc6d429ea9
 document_version_independent_id: 22bcae86-463e-1c3b-4a63-22fc6d429ea9
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/device-enrollment/apple/backup-restore-ios.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: device-enrollment/apple/backup-restore-ios
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/device-enrollment/apple/backup-restore-ios.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/aebdc4a3-c54b-4eea-94e3-663d5e166f57
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1baec8e6-ab38-4b56-bb59-f6282d94f311
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: ad3ce591-db7d-d487-b30b-8876540032ac
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/device-enrollment/apple/backup-restore-ios.md
 ---
 
-# Back up and restore iOS/iPadOS - Microsoft Intune | Microsoft Learn
+# Back up and restore iOS/iPadOS - Microsoft Intune
 
 *Applies to iOS/iPadOS*
 

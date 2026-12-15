@@ -1,47 +1,42 @@
 ---
-layout: Conceptual
 title: Settings list for the Windows 365 for Agents security baseline in Intune - Microsoft Intune | Microsoft Learn
+description: View the settings and default values in the Microsoft Intune Windows 365 for Agents security baseline for Cloud PCs that run agentic workloads.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/device-security/security-baselines/ref-windows-365-agents-settings
+platformId: 588b19e0-bc5f-4207-2327-eb9b3926374a
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.collection:
 - M365-identity-device-management
 - sub-secure-endpoints
 ms.subservice: protect
-description: View the settings and default values in the Microsoft Intune Windows 365 for Agents security baseline for Cloud PCs that run agentic workloads.
-ms.date: 2026-08-13T00:00:00.0000000Z
+ms.date: 2026-08-13T00:00:00Z
 ms.topic: reference
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1023
-locale: en-us
 document_id: 970a1cdb-acfd-66af-7138-6599a2b2e500
 document_version_independent_id: 970a1cdb-acfd-66af-7138-6599a2b2e500
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/device-security/security-baselines/ref-windows-365-agents-settings.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: device-security/security-baselines/ref-windows-365-agents-settings
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/device-security/security-baselines/ref-windows-365-agents-settings.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: 588b19e0-bc5f-4207-2327-eb9b3926374a
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/device-security/security-baselines/ref-windows-365-agents-settings.md
 ---
 
-# Settings list for the Windows 365 for Agents security baseline in Intune - Microsoft Intune | Microsoft Learn
+# Settings list for the Windows 365 for Agents security baseline in Intune - Microsoft Intune
 
 This article lists the settings and default values in the Windows 365 for Agents security baseline for Microsoft Intune. IT administrators can use this reference to review Windows 11, Microsoft Edge, and Microsoft Defender for Endpoint configurations. These configurations apply to Cloud PCs that run agentic workloads. Review the settings before you deploy or customize the baseline.
 

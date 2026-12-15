@@ -1,44 +1,37 @@
 ---
-layout: Conceptual
 title: Check device status in Microsoft Intune app for Linux - Microsoft Intune | Microsoft Learn
+description: Verify work access and resolve compliance issues in the Intune app for Linux.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/user-help/compliance/validate-status-linux
+platformId: ece02765-9c6b-5ead-a580-22f1b431037c
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: arnabbiswas
 ms.author: arnab
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.subservice: end-user
 ms.topic: end-user-help
-description: Verify work access and resolve compliance issues in the Intune app for Linux.
-ms.date: 2024-10-08T00:00:00.0000000Z
-locale: en-us
+ms.date: 2024-10-08T00:00:00Z
 document_id: 3078137f-e578-3bc6-ea6f-2f1d9c119e45
 document_version_independent_id: 3078137f-e578-3bc6-ea6f-2f1d9c119e45
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/user-help/compliance/validate-status-linux.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: user-help/compliance/validate-status-linux
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/user-help/compliance/validate-status-linux.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: ece02765-9c6b-5ead-a580-22f1b431037c
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/user-help/compliance/validate-status-linux.md
 ---
 
-# Check device status in Microsoft Intune app for Linux - Microsoft Intune | Microsoft Learn
+# Check device status in Microsoft Intune app for Linux - Microsoft Intune
 
 You can use the Microsoft Intune app for Linux to resolve access and compliance issues for enrolled devices. This article describes how to:
 

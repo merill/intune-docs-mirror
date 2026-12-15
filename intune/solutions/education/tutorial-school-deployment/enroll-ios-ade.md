@@ -1,42 +1,37 @@
 ---
-layout: Conceptual
 title: Education device enrollment with Automated Device Enrollment and Intune - Microsoft Intune | Microsoft Learn
+description: Learn how to automatically enroll devices through Apple School Manager with Automated Device Enrollment during Setup Assistant on iOS/iPadOS devices.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/solutions/education/tutorial-school-deployment/enroll-ios-ade
+platformId: 81db3523-8e45-ffc9-7cbc-9a86c6ac87be
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: beflamm
 ms.author: beflamm
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.subservice: education
-description: Learn how to automatically enroll devices through Apple School Manager with Automated Device Enrollment during Setup Assistant on iOS/iPadOS devices.
-ms.date: 2024-05-02T00:00:00.0000000Z
+ms.date: 2024-05-02T00:00:00Z
 ms.topic: tutorial
-locale: en-us
 document_id: ae2f57e7-842c-ed87-790e-3cb03d3f10d1
 document_version_independent_id: ae2f57e7-842c-ed87-790e-3cb03d3f10d1
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/solutions/education/tutorial-school-deployment/enroll-ios-ade.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: solutions/education/tutorial-school-deployment/enroll-ios-ade
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/solutions/education/tutorial-school-deployment/enroll-ios-ade.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: 81db3523-8e45-ffc9-7cbc-9a86c6ac87be
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/solutions/education/tutorial-school-deployment/enroll-ios-ade.md
 ---
 
-# Education device enrollment with Automated Device Enrollment and Intune - Microsoft Intune | Microsoft Learn
+# Education device enrollment with Automated Device Enrollment and Intune - Microsoft Intune
 
 Automated Device Enrollment through Apple School Manager is designed to simplify all parts of iOS devices lifecycle, from initial deployment through end of life. Using cloud-based services, Automated Device Enrollment can reduce the overall costs for deploying, managing, and retiring devices.
 

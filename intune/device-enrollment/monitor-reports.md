@@ -1,48 +1,38 @@
 ---
-layout: Conceptual
 title: View enrollment reports - Microsoft Intune | Microsoft Learn
+description: Monitor and troubleshoot issues with enrollment restrictions and enrollment status page assignments.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/device-enrollment/monitor-reports
+platformId: fa896756-fd48-73f1-22fe-8e127acc559f
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: AnyaNovicheva1
 ms.author: annovich
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
-ms.collection:
-- M365-identity-device-management
+ms.collection: M365-identity-device-management
 ms.subservice: enrollment
-description: Monitor and troubleshoot issues with enrollment restrictions and enrollment status page assignments.
-ms.date: 2025-10-20T00:00:00.0000000Z
+ms.date: 2025-10-20T00:00:00Z
 ms.topic: how-to
-locale: en-us
 document_id: dbcaa17f-f70e-92f2-78f1-9697e4fe6d0e
 document_version_independent_id: dbcaa17f-f70e-92f2-78f1-9697e4fe6d0e
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/device-enrollment/monitor-reports.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: device-enrollment/monitor-reports
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/device-enrollment/monitor-reports.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68e4b2d8-b70c-4019-b49a-d1f8881e2aea
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/67b2ba1a-6f74-4044-a48a-f0f8ad076b8f
-platformId: fa896756-fd48-73f1-22fe-8e127acc559f
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/device-enrollment/monitor-reports.md
 ---
 
-# View enrollment reports - Microsoft Intune | Microsoft Learn
+# View enrollment reports - Microsoft Intune
 
 Use the following reports in the Microsoft Intune admin center to monitor and troubleshoot issues with enrollment restrictions and enrollment status page assignments:
 

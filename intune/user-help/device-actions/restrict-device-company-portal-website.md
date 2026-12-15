@@ -1,42 +1,37 @@
 ---
-layout: Conceptual
 title: Lock your device from the Company Portal - Microsoft Intune | Microsoft Learn
+description: Remotely lock a lost or stolen device from the Company Portal website.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/user-help/device-actions/restrict-device-company-portal-website
+platformId: f77f026a-0160-f80a-dbaa-f02f48e43bf7
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: rishitasarin-ms
 ms.author: rishitasarin
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.subservice: end-user
 ms.topic: end-user-help
-description: Remotely lock a lost or stolen device from the Company Portal website.
-ms.date: 2024-11-08T00:00:00.0000000Z
-locale: en-us
+ms.date: 2024-11-08T00:00:00Z
 document_id: d46d1635-9e69-a20b-66f0-eab6b5fe3c90
 document_version_independent_id: d46d1635-9e69-a20b-66f0-eab6b5fe3c90
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/user-help/device-actions/restrict-device-company-portal-website.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: user-help/device-actions/restrict-device-company-portal-website
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/user-help/device-actions/restrict-device-company-portal-website.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: f77f026a-0160-f80a-dbaa-f02f48e43bf7
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/user-help/device-actions/restrict-device-company-portal-website.md
 ---
 
-# Lock your device from the Company Portal - Microsoft Intune | Microsoft Learn
+# Lock your device from the Company Portal - Microsoft Intune
 
 **Applies to**
 

@@ -1,50 +1,41 @@
 ---
-layout: Conceptual
 title: End-to-end guide to get started with Windows Server Insider preview - Microsoft Intune | Microsoft Learn
+description: Plan a nonproduction Windows Server management pilot with Microsoft Intune, including enrollment, configuration, compliance, apps, updates, and verification.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/solutions/end-to-end-guides/windows-server-endpoints-get-started
+platformId: a35d655c-d046-9e86-5250-390e79a9e526
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: arnabbiswas
 ms.author: arnab
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
-description: Plan a nonproduction Windows Server management pilot with Microsoft Intune, including enrollment, configuration, compliance, apps, updates, and verification.
-ms.date: 2026-11-16T00:00:00.0000000Z
+ms.date: 2026-11-16T00:00:00Z
 ms.topic: how-to
 ms.collection:
 - M365-identity-device-management
 - intune-scenario
 ms.custom: msecd-doc-authoring-scenarios, msecd-doc-authoring-1032
 ai-usage: ai-generated
-locale: en-us
 document_id: 1e261785-73cf-21d3-c31f-59aeabea4225
 document_version_independent_id: 1e261785-73cf-21d3-c31f-59aeabea4225
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/solutions/end-to-end-guides/windows-server-endpoints-get-started.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: solutions/end-to-end-guides/windows-server-endpoints-get-started
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/solutions/end-to-end-guides/windows-server-endpoints-get-started.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: a35d655c-d046-9e86-5250-390e79a9e526
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/solutions/end-to-end-guides/windows-server-endpoints-get-started.md
 ---
 
-# End-to-end guide to get started with Windows Server Insider preview - Microsoft Intune | Microsoft Learn
+# End-to-end guide to get started with Windows Server Insider preview - Microsoft Intune
 
 Important
 

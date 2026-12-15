@@ -1,45 +1,39 @@
 ---
-layout: Conceptual
 title: Data Warehouse User Entity Timeline - Microsoft Intune | Microsoft Learn
+description: Learn how the Microsoft Intune Data Warehouse represents Users in a timeline.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/developer/data-warehouse/ref-user-timeline
+platformId: 7d0e4840-ac94-945c-430e-1276a7910964
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
-ms.collection:
-- M365-identity-device-management
+ms.collection: M365-identity-device-management
 ms.reviewer: jamiesil
 ms.subservice: developer
-description: Learn how the Microsoft Intune Data Warehouse represents Users in a timeline.
-ms.date: 2024-10-30T00:00:00.0000000Z
+ms.date: 2024-10-30T00:00:00Z
 ms.topic: reference
-locale: en-us
 document_id: 9e220dff-1735-c3ee-d44d-f5af3c746995
 document_version_independent_id: 9e220dff-1735-c3ee-d44d-f5af3c746995
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/developer/data-warehouse/ref-user-timeline.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: developer/data-warehouse/ref-user-timeline
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/developer/data-warehouse/ref-user-timeline.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: 7d0e4840-ac94-945c-430e-1276a7910964
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/developer/data-warehouse/ref-user-timeline.md
 ---
 
-# Data Warehouse User Entity Timeline - Microsoft Intune | Microsoft Learn
+# Data Warehouse User Entity Timeline - Microsoft Intune
 
 You can use the month of data snapshots stored in the Intune Data Warehouse to answer questions about time-based trends. For example, you can look at the number of users being added over a month. You might also ask about the number of users who have been removed from the system.
 

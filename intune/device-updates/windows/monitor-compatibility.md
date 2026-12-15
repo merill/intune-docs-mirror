@@ -1,43 +1,38 @@
 ---
-layout: Conceptual
 title: Use Compatibility Reports for Windows Updates in Intune - Microsoft Intune | Microsoft Learn
+description: Use compatibility reports for Windows devices in Intune to identify app and driver risks before deploying feature updates or update rings.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/device-updates/windows/monitor-compatibility
+platformId: eebf1fba-68c6-84ff-2929-6ace8901a9a4
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.subservice: protect
-description: Use compatibility reports for Windows devices in Intune to identify app and driver risks before deploying feature updates or update rings.
-ms.date: 2026-01-14T00:00:00.0000000Z
+ms.date: 2026-01-14T00:00:00Z
 ms.topic: how-to
 ms.reviewer: zadvor
-locale: en-us
 document_id: 718b6c8c-b9cb-4860-fd12-6c223bc1f030
 document_version_independent_id: 718b6c8c-b9cb-4860-fd12-6c223bc1f030
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/device-updates/windows/monitor-compatibility.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: device-updates/windows/monitor-compatibility
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/device-updates/windows/monitor-compatibility.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: eebf1fba-68c6-84ff-2929-6ace8901a9a4
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/device-updates/windows/monitor-compatibility.md
 ---
 
-# Use Compatibility Reports for Windows Updates in Intune - Microsoft Intune | Microsoft Learn
+# Use Compatibility Reports for Windows Updates in Intune - Microsoft Intune
 
 With Intune, you can use compatibility reports for Windows devices to identify app and driver risks before deploying updates. These integrated reports help you understand compatibility issues that might affect your devices during or after an update:
 

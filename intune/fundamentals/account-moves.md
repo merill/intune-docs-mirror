@@ -1,27 +1,27 @@
 ---
-layout: Conceptual
 title: Microsoft Intune Account Moves Overview - Microsoft Intune | Microsoft Learn
+description: Learn what an Intune account move is, why moves happen, and how the process affects your tenant before, during, and after the maintenance window.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/fundamentals/account-moves
+platformId: d4011e9c-bce5-877a-a468-13f3493df70f
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
-ms.collection:
-- M365-identity-device-management
+ms.collection: M365-identity-device-management
 ms.subservice: fundamentals
-description: Learn what an Intune account move is, why moves happen, and how the process affects your tenant before, during, and after the maintenance window.
 ms.topic: concept-article
 ms.custom: msecd-doc-authoring-1012
-ms.date: 2026-05-21T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-05-21T00:00:00Z
 document_id: 116e0ce1-f76b-1ea1-9320-dd752857d8cb
 document_version_independent_id: 116e0ce1-f76b-1ea1-9320-dd752857d8cb
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/fundamentals/account-moves.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
@@ -29,14 +29,12 @@ feedback_help_link_type: ''
 feedback_help_link_url: ''
 ROBOTS: NOINDEX, NOFOLLOW
 asset_id: fundamentals/account-moves
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/fundamentals/account-moves.md
-platformId: d4011e9c-bce5-877a-a468-13f3493df70f
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/fundamentals/account-moves.md
 ---
 
-# Microsoft Intune Account Moves Overview - Microsoft Intune | Microsoft Learn
+# Microsoft Intune Account Moves Overview - Microsoft Intune
 
 An Intune account move is a managed migration that relocates your tenant's Intune customer data at rest from one geographic datacenter region to another. The move preserves your Intune policies, profiles, device enrollments, app management state, and service configuration.
 
@@ -138,6 +136,7 @@ Some reporting data can take more time to repopulate in the destination region. 
 | All devices list and troubleshooting data | It can take up to 72 hours after downtime ends for enrolled devices to appear in the All devices list. Troubleshooting data can also take up to 72 hours to fully repopulate. |
 | Windows Autopilot for hybrid Microsoft Entra joined devices | After the maintenance window is complete, reinstall the Intune Connector for Active Directory if you use Windows Autopilot enrollment for hybrid Microsoft Entra joined devices. |
 | Windows feature updates | If a Windows feature update deployment runs during the migration window, incoming reporting and monitoring data can be lost during that time. Avoid active Windows feature update deployments during an account move. |
+| Microsoft Cloud PKI | Your CA's private key is locked inside secure hardware in the geography the certificate was created, and it's built so nobody, not even Microsoft, can take it out. To change geography, customers need to set up a new CA there and reissue certificates. Already issued certificates will remain in the original geography and continue to work. |
 
 ## Impact summary
 

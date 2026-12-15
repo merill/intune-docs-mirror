@@ -1,45 +1,40 @@
 ---
-layout: Conceptual
 title: Sign up or Sign in to Microsoft Intune - Microsoft Intune | Microsoft Learn
+description: Learn how to sign up for a Microsoft Intune subscription or sign in to start with your subscription.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/fundamentals/account-sign-up
+platformId: 9bc23b5a-7fd1-a6d7-0d6c-1f555293297a
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.collection:
 - M365-identity-device-management
 - get-started
 ms.subservice: fundamentals
-description: Learn how to sign up for a Microsoft Intune subscription or sign in to start with your subscription.
-ms.date: 2026-11-04T00:00:00.0000000Z
+ms.date: 2026-11-04T00:00:00Z
 ms.topic: article
-locale: en-us
 document_id: b87ba0bc-33d8-bdd9-6cb4-69681b15f7c5
 document_version_independent_id: b87ba0bc-33d8-bdd9-6cb4-69681b15f7c5
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/fundamentals/account-sign-up.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: fundamentals/account-sign-up
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/fundamentals/account-sign-up.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: 9bc23b5a-7fd1-a6d7-0d6c-1f555293297a
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/fundamentals/account-sign-up.md
 ---
 
-# Sign up or Sign in to Microsoft Intune - Microsoft Intune | Microsoft Learn
+# Sign up or Sign in to Microsoft Intune - Microsoft Intune
 
 This article helps system administrators sign up for an Intune account. Before you sign up for Intune, check if your organization already uses [Microsoft Entra ID](/en-us/entra/fundamentals/what-is-entra). Microsoft Entra supports work or school accounts that you use with Intune and other Microsoft online services and subscriptions, like Microsoft Azure and Microsoft 365.
 

@@ -1,46 +1,41 @@
 ---
-layout: Conceptual
 title: Settings list for the Windows 365 Cloud PC security baseline in Intune - Microsoft Intune | Microsoft Learn
+description: View a list of the settings in the Microsoft Intune security baseline for Windows 365 Cloud PC. This list includes the default values for settings as found in the default configuration of the baseline.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/device-security/security-baselines/ref-windows-365-settings
+platformId: bd7a0fba-9db3-7faf-8a96-898f5cb36d64
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.collection:
 - M365-identity-device-management
 - sub-secure-endpoints
 ms.subservice: protect
-description: View a list of the settings in the Microsoft Intune security baseline for Windows 365 Cloud PC. This list includes the default values for settings as found in the default configuration of the baseline.
-ms.date: 2024-09-10T00:00:00.0000000Z
+ms.date: 2024-09-10T00:00:00Z
 ms.topic: reference
 zone_pivot_groups: windows-365-versions
-locale: en-us
 document_id: 0b9238c0-21a7-0efb-2009-5c1d7767bcf3
 document_version_independent_id: 0b9238c0-21a7-0efb-2009-5c1d7767bcf3
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/device-security/security-baselines/ref-windows-365-settings.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: device-security/security-baselines/ref-windows-365-settings
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/device-security/security-baselines/ref-windows-365-settings.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: bd7a0fba-9db3-7faf-8a96-898f5cb36d64
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/device-security/security-baselines/ref-windows-365-settings.md
 ---
 
-# Settings list for the Windows 365 Cloud PC security baseline in Intune - Microsoft Intune | Microsoft Learn
+# Settings list for the Windows 365 Cloud PC security baseline in Intune - Microsoft Intune
 
 This article is a reference for the settings that are available in the Windows 365 Cloud PC security baseline for Microsoft Intune.
 

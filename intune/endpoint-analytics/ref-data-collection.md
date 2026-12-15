@@ -1,46 +1,37 @@
 ---
-layout: Conceptual
 title: Endpoint Analytics Data Collection - Microsoft Intune | Microsoft Learn
+description: Understand endpoint analytics data collection in Microsoft Intune, including data flow, privacy, and how to stop gathering device data.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/endpoint-analytics/ref-data-collection
+platformId: ef165ee6-f01e-1531-8673-b0be168b15ae
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: dagerrit
 ms.author: dagerrit
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.subservice: endpoint-analytics
-description: Understand endpoint analytics data collection in Microsoft Intune, including data flow, privacy, and how to stop gathering device data.
-ms.date: 2025-10-09T00:00:00.0000000Z
+ms.date: 2025-10-09T00:00:00Z
 ms.topic: reference
-locale: en-us
 document_id: 9826d26f-2783-2e7d-c49b-ad3407b9305d
 document_version_independent_id: 9826d26f-2783-2e7d-c49b-ad3407b9305d
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/endpoint-analytics/ref-data-collection.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: endpoint-analytics/ref-data-collection
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/endpoint-analytics/ref-data-collection.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1ae5c491-970a-4062-8301-6336e69f9026
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4c50f262-d533-4ba4-9d4a-08899ec3a3d1
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f2c3e52e-3667-4e8a-bf11-20b9eaccdc8c
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a8c83be-f1de-4e90-bde0-bd097999a60c
-platformId: ef165ee6-f01e-1531-8673-b0be168b15ae
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/endpoint-analytics/ref-data-collection.md
 ---
 
-# Endpoint Analytics Data Collection - Microsoft Intune | Microsoft Learn
+# Endpoint Analytics Data Collection - Microsoft Intune
 
 This article explains the data flow, data collection, and how to stop gathering data for endpoint analytics. For more information about data handling policies, see Intune's [Data storage and processing](../privacy/data-handling/data-storage-processing) and the [Microsoft Trust Center](https://www.microsoft.com/trust-center/privacy/data-location).
 

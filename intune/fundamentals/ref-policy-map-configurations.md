@@ -1,46 +1,38 @@
 ---
-layout: Conceptual
 title: Configurations policy mapping from Basic Mobility and Security to Intune - Microsoft Intune | Microsoft Learn
+description: A detailed list of the policy map between Basic Mobility and Security configurations and Intune.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/fundamentals/ref-policy-map-configurations
+platformId: 17a37a4b-ef65-ca4a-4207-efa1753bf968
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
-ms.collection:
-- M365-identity-device-management
+ms.collection: M365-identity-device-management
 ms.subservice: fundamentals
-description: A detailed list of the policy map between Basic Mobility and Security configurations and Intune.
-ms.date: 2025-12-03T00:00:00.0000000Z
+ms.date: 2025-12-03T00:00:00Z
 ms.topic: article
-locale: en-us
 document_id: f9c72a53-45d3-52ef-1d4e-e6d5f3f36344
 document_version_independent_id: f9c72a53-45d3-52ef-1d4e-e6d5f3f36344
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/fundamentals/ref-policy-map-configurations.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: fundamentals/ref-policy-map-configurations
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/fundamentals/ref-policy-map-configurations.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: 17a37a4b-ef65-ca4a-4207-efa1753bf968
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/fundamentals/ref-policy-map-configurations.md
 ---
 
-# Configurations policy mapping from Basic Mobility and Security to Intune - Microsoft Intune | Microsoft Learn
+# Configurations policy mapping from Basic Mobility and Security to Intune - Microsoft Intune
 
 You can move from Basic Mobility and Security to Microsoft Intune.
 

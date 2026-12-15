@@ -1,44 +1,38 @@
 ---
-layout: Conceptual
 title: Custom per-app VPN profile for Android DA in Microsoft Intune - Microsoft Intune | Microsoft Learn
+description: Use a custom profile for per-app VPN profiles on Android device administrator with the Pulse Secure or Citrix VPN connection types in Microsoft Intune.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/device-configuration/templates/configure-per-app-vpn-android
+platformId: 6b33412e-8462-343b-f301-4c13278c1ad3
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: sdeines-msft
 ms.author: sdeines
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
-ms.collection:
-- M365-identity-device-management
+ms.collection: M365-identity-device-management
 ms.subservice: configuration
-description: Use a custom profile for per-app VPN profiles on Android device administrator with the Pulse Secure or Citrix VPN connection types in Microsoft Intune.
-ms.date: 2026-05-06T00:00:00.0000000Z
+ms.date: 2026-05-06T00:00:00Z
 ms.topic: how-to
-locale: en-us
 document_id: a0307ccc-af9f-cb4d-2bd4-a6bc94091c0e
 document_version_independent_id: a0307ccc-af9f-cb4d-2bd4-a6bc94091c0e
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/device-configuration/templates/configure-per-app-vpn-android.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: device-configuration/templates/configure-per-app-vpn-android
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/device-configuration/templates/configure-per-app-vpn-android.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: 6b33412e-8462-343b-f301-4c13278c1ad3
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/device-configuration/templates/configure-per-app-vpn-android.md
 ---
 
-# Custom per-app VPN profile for Android DA in Microsoft Intune - Microsoft Intune | Microsoft Learn
+# Custom per-app VPN profile for Android DA in Microsoft Intune - Microsoft Intune
 
 Important
 

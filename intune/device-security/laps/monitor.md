@@ -1,50 +1,41 @@
 ---
-layout: Conceptual
 title: View reports for Windows LAPS policies in Microsoft Intune - Microsoft Intune | Microsoft Learn
+description: Use the Microsoft Intune admin center to view reports and details for Windows Local Administrator Policy Solution (LAPS)  policies.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/device-security/laps/monitor
+platformId: 20c940ab-876d-36ab-b1c1-e507c685784a
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.collection:
 - M365-identity-device-management
 - sub-secure-endpoints
 ms.subservice: protect
-description: Use the Microsoft Intune admin center to view reports and details for Windows Local Administrator Policy Solution (LAPS)  policies.
-ms.date: 2024-07-31T00:00:00.0000000Z
+ms.date: 2024-07-31T00:00:00Z
 ms.topic: how-to
 ms.reviewer: laarrizz
-locale: en-us
 document_id: 09d715e0-969a-9b5d-81ff-bbebd5e4023f
 document_version_independent_id: 09d715e0-969a-9b5d-81ff-bbebd5e4023f
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/device-security/laps/monitor.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: device-security/laps/monitor
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/device-security/laps/monitor.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68e4b2d8-b70c-4019-b49a-d1f8881e2aea
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/67b2ba1a-6f74-4044-a48a-f0f8ad076b8f
-platformId: 20c940ab-876d-36ab-b1c1-e507c685784a
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/device-security/laps/monitor.md
 ---
 
-# View reports for Windows LAPS policies in Microsoft Intune - Microsoft Intune | Microsoft Learn
+# View reports for Windows LAPS policies in Microsoft Intune - Microsoft Intune
 
 After devices are assigned Microsoft Intune [policy for Windows LAPS](deploy-policy), you can view policy details from within the Microsoft Intune admin center. Reports for LAPS include details about devices and users that are assigned LAPS policies, the status of the policy settings like success, errors, or conflicts, and which devices are pending the submission of device status for assigned policy.
 

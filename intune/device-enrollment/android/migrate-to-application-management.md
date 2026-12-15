@@ -1,48 +1,41 @@
 ---
-layout: Conceptual
 title: Move from Android device administrator to mobile application management - Microsoft Intune | Microsoft Learn
+description: Use Microsoft Intune to set up mobile application management, an alternative option to Android device administrator that focuses on app protection and doesn't require device enrollment.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/device-enrollment/android/migrate-to-application-management
+platformId: 82e2ecfe-bb3f-7953-850a-b663a5d52c7f
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.collection:
 - M365-identity-device-management
 - intune-scenario
 ms.subservice: enrollment
-description: Use Microsoft Intune to set up mobile application management, an alternative option to Android device administrator that focuses on app protection and doesn't require device enrollment.
-ms.date: 2024-06-27T00:00:00.0000000Z
+ms.date: 2024-06-27T00:00:00Z
 ms.topic: how-to
 ms.reviewer: esalter
-locale: en-us
 document_id: 2c594f95-82e2-cec5-e710-265339861aed
 document_version_independent_id: 2c594f95-82e2-cec5-e710-265339861aed
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/device-enrollment/android/migrate-to-application-management.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: device-enrollment/android/migrate-to-application-management
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/device-enrollment/android/migrate-to-application-management.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: 82e2ecfe-bb3f-7953-850a-b663a5d52c7f
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/device-enrollment/android/migrate-to-application-management.md
 ---
 
-# Move from Android device administrator to mobile application management - Microsoft Intune | Microsoft Learn
+# Move from Android device administrator to mobile application management - Microsoft Intune
 
 **Applies to Android**
 

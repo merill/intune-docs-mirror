@@ -1,45 +1,39 @@
 ---
-layout: Conceptual
 title: Set the Mobile Device Management Authority - Microsoft Intune | Microsoft Learn
+description: Learn about how to set the mobile device management authority in Microsoft Intune and some key considerations.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/fundamentals/setup-mdm-authority
+platformId: 1e8613f6-2e28-8bfa-df4e-a7daa517ccd6
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
-ms.collection:
-- M365-identity-device-management
+ms.collection: M365-identity-device-management
 ms.subservice: fundamentals
-description: Learn about how to set the mobile device management authority in Microsoft Intune and some key considerations.
-ms.date: 2026-11-12T00:00:00.0000000Z
+ms.date: 2026-11-12T00:00:00Z
 ms.topic: how-to
 ms.reviewer: dagerrit
-locale: en-us
 document_id: 405afc17-fcf6-d817-1156-65fb59ae39d0
 document_version_independent_id: 405afc17-fcf6-d817-1156-65fb59ae39d0
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/fundamentals/setup-mdm-authority.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: fundamentals/setup-mdm-authority
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/fundamentals/setup-mdm-authority.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: 1e8613f6-2e28-8bfa-df4e-a7daa517ccd6
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/fundamentals/setup-mdm-authority.md
 ---
 
-# Set the Mobile Device Management Authority - Microsoft Intune | Microsoft Learn
+# Set the Mobile Device Management Authority - Microsoft Intune
 
 The mobile device management (MDM) authority setting determines how you manage your devices. As an IT admin, you must set an MDM authority before users can enroll devices for management. You should also be assigned an Intune license to set the MDM Authority.
 

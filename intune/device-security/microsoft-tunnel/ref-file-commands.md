@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: File and command reference for Microsoft Tunnel Gateway, a VPN solution for Microsoft Intune - Microsoft Intune | Microsoft Learn
+description: Find file and command-line references for tools you use to install or manage the Microsoft Tunnel Gateway, a VPN server that runs on Linux.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/device-security/microsoft-tunnel/ref-file-commands
+platformId: 84f9612d-f83d-6c70-4e34-0cc369f27677
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: CharlotteChristenson-MSFT
 ms.author: CharlotteChristenson-MSFT
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.collection:
@@ -13,36 +16,28 @@ ms.collection:
 - sub-infrastructure
 ms.reviewer: ochukwunyere
 ms.subservice: protect
-description: Find file and command-line references for tools you use to install or manage the Microsoft Tunnel Gateway, a VPN server that runs on Linux.
-ms.date: 2026-11-16T00:00:00.0000000Z
+ms.date: 2026-11-16T00:00:00Z
 ms.topic: reference
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1032
-locale: en-us
 document_id: 93ff03fc-3ea4-c349-1a6a-cf936cb3f282
 document_version_independent_id: 93ff03fc-3ea4-c349-1a6a-cf936cb3f282
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/device-security/microsoft-tunnel/ref-file-commands.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: device-security/microsoft-tunnel/ref-file-commands
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/device-security/microsoft-tunnel/ref-file-commands.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: 84f9612d-f83d-6c70-4e34-0cc369f27677
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/device-security/microsoft-tunnel/ref-file-commands.md
 ---
 
-# File and command reference for Microsoft Tunnel Gateway, a VPN solution for Microsoft Intune - Microsoft Intune | Microsoft Learn
+# File and command reference for Microsoft Tunnel Gateway, a VPN solution for Microsoft Intune - Microsoft Intune
 
 The information in this reference for Microsoft Tunnel Gateway is provided to support installation and maintenance of the tunnel installation in your environment.
 

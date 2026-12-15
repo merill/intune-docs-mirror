@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: View the Android device administrator compliance settings for Microsoft Intune compliance policies - Microsoft Intune | Microsoft Learn
+description: View the device compliance settings that are available for Android device administrator devices in Microsoft Intune.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/device-security/compliance/ref-android-administrator-settings
+platformId: 1ccbf9a9-d8cc-e3d4-61d5-66905aa8c3ed
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: ilwu-microsoft
 ms.author: ilwu
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.collection:
@@ -13,37 +16,27 @@ ms.collection:
 - compliance
 - sub-device-compliance
 ms.subservice: protect
-description: View the device compliance settings that are available for Android device administrator devices in Microsoft Intune.
-ms.date: 2025-09-04T00:00:00.0000000Z
+ms.date: 2025-09-04T00:00:00Z
 ms.topic: article
 ms.reviewer: tycast
-locale: en-us
 document_id: f615fd26-015e-4fbc-7617-75f9615b9b47
 document_version_independent_id: f615fd26-015e-4fbc-7617-75f9615b9b47
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/device-security/compliance/ref-android-administrator-settings.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: device-security/compliance/ref-android-administrator-settings
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/device-security/compliance/ref-android-administrator-settings.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: 1ccbf9a9-d8cc-e3d4-61d5-66905aa8c3ed
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/device-security/compliance/ref-android-administrator-settings.md
 ---
 
-# View the Android device administrator compliance settings for Microsoft Intune compliance policies - Microsoft Intune | Microsoft Learn
+# View the Android device administrator compliance settings for Microsoft Intune compliance policies - Microsoft Intune
 
 This article lists the compliance settings you can configure on Android device administrator devices in Intune. As part of your mobile device management (MDM) solution, use these settings to mark rooted devices as noncompliant, set an allowed threat level, enable Google Play Protect, and more.
 

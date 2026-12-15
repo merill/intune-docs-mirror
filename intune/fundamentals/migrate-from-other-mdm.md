@@ -1,45 +1,39 @@
 ---
-layout: Conceptual
 title: Move from Basic Mobility and Security to Intune-Migration Guide - Microsoft Intune | Microsoft Learn
+description: Follow this migration guide to move your mobile device management from Microsoft 365 Basic Mobility and Security to Intune. Includes policy mapping and license assignment steps.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/fundamentals/migrate-from-other-mdm
+platformId: 9f3af095-1f96-0c0b-eafb-4f8b70cfd008
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
-ms.collection:
-- M365-identity-device-management
+ms.collection: M365-identity-device-management
 ms.subservice: fundamentals
-description: Follow this migration guide to move your mobile device management from Microsoft 365 Basic Mobility and Security to Intune. Includes policy mapping and license assignment steps.
-ms.date: 2026-01-22T00:00:00.0000000Z
+ms.date: 2026-01-22T00:00:00Z
 ms.topic: how-to
 ms.reviewer: jamiesil, dagerrit
-locale: en-us
 document_id: e073df24-d14f-3f93-d71c-aacb529138bf
 document_version_independent_id: e073df24-d14f-3f93-d71c-aacb529138bf
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/fundamentals/migrate-from-other-mdm.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: fundamentals/migrate-from-other-mdm
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/fundamentals/migrate-from-other-mdm.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: 9f3af095-1f96-0c0b-eafb-4f8b70cfd008
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/fundamentals/migrate-from-other-mdm.md
 ---
 
-# Move from Basic Mobility and Security to Intune-Migration Guide - Microsoft Intune | Microsoft Learn
+# Move from Basic Mobility and Security to Intune-Migration Guide - Microsoft Intune
 
 **Basic Mobility and Security** is a basic set of policies included with Microsoft 365 that helps protect devices that access Microsoft 365 apps, like Outlook.
 

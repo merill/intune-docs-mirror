@@ -1,46 +1,41 @@
 ---
-layout: Conceptual
 title: Tutorial - Walkthrough the Microsoft Intune Admin Center - Microsoft Intune | Microsoft Learn
+description: In this tutorial, you tour Microsoft Intune in the Microsoft Intune admin center to better understand how to accomplish tasks.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/fundamentals/tutorial-admin-center-walkthrough
+platformId: 37be2327-341d-3c1b-204c-5e6b46dd2f34
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.collection:
 - M365-identity-device-management
 - essentials-manage
 ms.subservice: fundamentals
-description: In this tutorial, you tour Microsoft Intune in the Microsoft Intune admin center to better understand how to accomplish tasks.
-ms.date: 2026-11-12T00:00:00.0000000Z
+ms.date: 2026-11-12T00:00:00Z
 ms.topic: tutorial
 ms.reviewer: tycast
-locale: en-us
 document_id: 97df83b1-a634-9abb-1d9f-3c6b20dc341f
 document_version_independent_id: 97df83b1-a634-9abb-1d9f-3c6b20dc341f
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/fundamentals/tutorial-admin-center-walkthrough.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: fundamentals/tutorial-admin-center-walkthrough
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/fundamentals/tutorial-admin-center-walkthrough.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: 37be2327-341d-3c1b-204c-5e6b46dd2f34
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/fundamentals/tutorial-admin-center-walkthrough.md
 ---
 
-# Tutorial - Walkthrough the Microsoft Intune Admin Center - Microsoft Intune | Microsoft Learn
+# Tutorial - Walkthrough the Microsoft Intune Admin Center - Microsoft Intune
 
 Microsoft Intune provides the cloud infrastructure, the cloud-based mobile device management (MDM), cloud-based mobile application management (MAM), and cloud-based PC management for your organization. Intune helps you ensure that your company's devices, apps, and data meet your company's security requirements.
 

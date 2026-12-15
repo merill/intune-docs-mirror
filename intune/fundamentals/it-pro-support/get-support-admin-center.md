@@ -1,50 +1,41 @@
 ---
-layout: Conceptual
 title: Get Support in the Microsoft Intune Admin Center - Microsoft Intune | Microsoft Learn
+description: Get online and telephone support for Microsoft Intune and other device management cloud services from within the Microsoft Intune admin center.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/fundamentals/it-pro-support/get-support-admin-center
+platformId: c8f1ebe4-42bd-fd9e-3274-0913c9b93923
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.collection:
 - M365-identity-device-management
 - help-support
 ms.subservice: fundamentals
-description: Get online and telephone support for Microsoft Intune and other device management cloud services from within the Microsoft Intune admin center.
-ms.date: 2026-11-12T00:00:00.0000000Z
+ms.date: 2026-11-12T00:00:00Z
 ms.topic: how-to
 ms.reviewer: hipethe
-locale: en-us
 document_id: ef5e8dca-8031-5640-bfdd-8be5b1b255e7
 document_version_independent_id: ef5e8dca-8031-5640-bfdd-8be5b1b255e7
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/fundamentals/it-pro-support/get-support-admin-center.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: fundamentals/it-pro-support/get-support-admin-center
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/fundamentals/it-pro-support/get-support-admin-center.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68e4b2d8-b70c-4019-b49a-d1f8881e2aea
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/67b2ba1a-6f74-4044-a48a-f0f8ad076b8f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: c8f1ebe4-42bd-fd9e-3274-0913c9b93923
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/fundamentals/it-pro-support/get-support-admin-center.md
 ---
 
-# Get Support in the Microsoft Intune Admin Center - Microsoft Intune | Microsoft Learn
+# Get Support in the Microsoft Intune Admin Center - Microsoft Intune
 
 Microsoft provides global technical, presales, billing, and subscription support for device management cloud-based services. These cloud-based services include Intune, Configuration Manager, Windows 365, and Microsoft Managed Desktop. You can access support for all of these options from **Help and support** in the Microsoft Intune admin center. In this article, you learn how to get to Help and support and review your different support options from within the admin center.
 

@@ -1,44 +1,37 @@
 ---
-layout: Conceptual
 title: Admin guide and checklist for macOS software updates - Microsoft Intune | Microsoft Learn
+description: Guidance and advice for administrators that create and manage software updates for macOS devices using Microsoft Intune. Use this article to help manage software updates on your organization-owned devices, including how to create policies, manage updates, and review update status.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/device-updates/apple/planning-guide-macos
+platformId: 04e9e84a-8e9c-42d7-c181-85aff996091e
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iye-ms
 ms.author: iye
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.subservice: protect
-description: Guidance and advice for administrators that create and manage software updates for macOS devices using Microsoft Intune. Use this article to help manage software updates on your organization-owned devices, including how to create policies, manage updates, and review update status.
-ms.date: 2025-07-23T00:00:00.0000000Z
+ms.date: 2025-07-23T00:00:00Z
 ms.topic: how-to
-locale: en-us
 document_id: 9c25218d-07ea-5009-7d7b-e15a0a14f59d
 document_version_independent_id: 9c25218d-07ea-5009-7d7b-e15a0a14f59d
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/device-updates/apple/planning-guide-macos.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: device-updates/apple/planning-guide-macos
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/device-updates/apple/planning-guide-macos.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/a3955c7b-f5ee-420d-aff5-d7119738f38b
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b31948f4-2f38-404b-ac93-c3c8c5b3ae33
-platformId: 04e9e84a-8e9c-42d7-c181-85aff996091e
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/device-updates/apple/planning-guide-macos.md
 ---
 
-# Admin guide and checklist for macOS software updates - Microsoft Intune | Microsoft Learn
+# Admin guide and checklist for macOS software updates - Microsoft Intune
 
 Keeping your devices current with updates is critical. Admins must do what they can to reduce risk of security events, and reduce this risk with minimal disruption to the business & users.
 

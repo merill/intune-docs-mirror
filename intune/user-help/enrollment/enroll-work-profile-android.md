@@ -1,44 +1,37 @@
 ---
-layout: Conceptual
 title: Enroll Device and Create Android Work Profile - Microsoft Intune | Microsoft Learn
+description: Create an Android work profile with Intune Company Portal and enroll your personal device. Follow this guide to access work apps and resources.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/user-help/enrollment/enroll-work-profile-android
+platformId: d264474f-d0e8-df54-7903-a43a355008bd
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.subservice: end-user
 ms.topic: end-user-help
-description: Create an Android work profile with Intune Company Portal and enroll your personal device. Follow this guide to access work apps and resources.
-ms.date: 2026-11-03T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-11-03T00:00:00Z
 document_id: f5ddb916-d680-d5c0-078d-9f0f0b2048b5
 document_version_independent_id: f5ddb916-d680-d5c0-078d-9f0f0b2048b5
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/user-help/enrollment/enroll-work-profile-android.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: user-help/enrollment/enroll-work-profile-android
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/user-help/enrollment/enroll-work-profile-android.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: d264474f-d0e8-df54-7903-a43a355008bd
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/user-help/enrollment/enroll-work-profile-android.md
 ---
 
-# Enroll Device and Create Android Work Profile - Microsoft Intune | Microsoft Learn
+# Enroll Device and Create Android Work Profile - Microsoft Intune
 
 Enroll your personal Android device to get access to work emails, apps, Wi-Fi, and other resources. During enrollment, you:
 

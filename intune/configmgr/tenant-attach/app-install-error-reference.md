@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Application installation error codes reference - Configuration Manager | Microsoft Learn
+description: Reference Application installation errors for tenant attach
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/tenant-attach/app-install-error-reference
+platformId: 3261cc8a-3084-0591-2ec8-586dcbe6cecb
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -15,37 +18,27 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: Reference Application installation errors for tenant attach
-ms.date: 2022-07-11T00:00:00.0000000Z
+ms.date: 2022-07-11T00:00:00Z
 ms.topic: reference
 ms.subservice: core-infra
 ms.collection: tier3
-locale: en-us
 document_id: 4f3a11bc-373d-596e-bbdd-d3b0343b8d18
 document_version_independent_id: 285520fc-7320-bd14-1bb6-fda380d2f31c
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/tenant-attach/app-install-error-reference.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/tenant-attach/app-install-error-reference
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/tenant-attach/app-install-error-reference.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4c50f262-d533-4ba4-9d4a-08899ec3a3d1
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a8c83be-f1de-4e90-bde0-bd097999a60c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: 3261cc8a-3084-0591-2ec8-586dcbe6cecb
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/tenant-attach/app-install-error-reference.md
 ---
 
-# Application installation error codes reference - Configuration Manager | Microsoft Learn
+# Application installation error codes reference - Configuration Manager
 
 Applications can be installed on clients by creating deployments from the Configuration Manager console or by [targeting applications to tenant attached devices](applications) from the [Microsoft Intune admin center](https://go.microsoft.com/fwlink/?linkid=2109431). Use the information in this article to assist with troubleshooting application installation errors. 
 

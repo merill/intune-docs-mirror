@@ -1,45 +1,38 @@
 ---
-layout: Conceptual
 title: Use the Microsoft Tunnel client app for Android - Microsoft Intune | Microsoft Learn
+description: Learn how to connect over VPN using Microsoft Tunnel for Android.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/user-help/vpn/microsoft-tunnel-android
+platformId: 889380cc-a8c0-8172-c632-bf4a5550cb60
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: OluchiC
 ms.author: ochukwunyere
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.subservice: end-user
 ms.topic: end-user-help
-description: Learn how to connect over VPN using Microsoft Tunnel for Android.
-ms.date: 2026-05-26T00:00:00.0000000Z
+ms.date: 2026-05-26T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: 274a2caf-a923-8c60-725e-6c79353b23a6
 document_version_independent_id: 274a2caf-a923-8c60-725e-6c79353b23a6
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/user-help/vpn/microsoft-tunnel-android.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: user-help/vpn/microsoft-tunnel-android
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/user-help/vpn/microsoft-tunnel-android.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: 889380cc-a8c0-8172-c632-bf4a5550cb60
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/user-help/vpn/microsoft-tunnel-android.md
 ---
 
-# Use the Microsoft Tunnel client app for Android - Microsoft Intune | Microsoft Learn
+# Use the Microsoft Tunnel client app for Android - Microsoft Intune
 
 Microsoft Tunnel uses Microsoft Defender for Endpoint as The Microsoft Tunnel client app on Android.
 

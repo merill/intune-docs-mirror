@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Install Updates Publisher - Configuration Manager | Microsoft Learn
+description: Install System Center Updates Publisher in your environment
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/sum/tools/install-updates-publisher
+platformId: 30bea517-c287-b3d8-a191-6a0943f9d0cf
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -15,35 +18,27 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: Install System Center Updates Publisher in your environment
-ms.date: 2021-10-20T00:00:00.0000000Z
+ms.date: 2021-10-20T00:00:00Z
 ms.subservice: software-updates
 ms.topic: install-set-up-deploy
 ms.collection: tier3
-locale: en-us
 document_id: 3dee329b-0e2f-5e5d-877c-ad093987be90
 document_version_independent_id: 53b40201-cc55-137c-3ad7-3d524176ba29
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/sum/tools/install-updates-publisher.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/sum/tools/install-updates-publisher
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/sum/tools/install-updates-publisher.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d56bfe0c-ecd5-4d90-854f-35482bbb1314
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/02e99b71-5808-477b-9387-4c6efa24e46b
-platformId: 30bea517-c287-b3d8-a191-6a0943f9d0cf
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/sum/tools/install-updates-publisher.md
 ---
 
-# Install Updates Publisher - Configuration Manager | Microsoft Learn
+# Install Updates Publisher - Configuration Manager
 
 *Applies to: System Center Updates Publisher*
 

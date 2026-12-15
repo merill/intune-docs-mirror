@@ -1,48 +1,38 @@
 ---
-layout: Conceptual
 title: Enable MDM automatic enrollment for Windows - Microsoft Intune | Microsoft Learn
+description: Enable Intune automatic enrollment for Windows devices joining or registering with your Microsoft Entra ID.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/device-enrollment/windows/enable-automatic-mdm
+platformId: fc9026e2-c0a4-0151-de0b-1e3aadc5b0f1
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: maholdaa
 ms.author: maholdaa
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
-ms.collection:
-- M365-identity-device-management
+ms.collection: M365-identity-device-management
 ms.subservice: enrollment
-description: Enable Intune automatic enrollment for Windows devices joining or registering with your Microsoft Entra ID.
-ms.date: 2026-03-06T00:00:00.0000000Z
+ms.date: 2026-03-06T00:00:00Z
 ms.topic: how-to
-locale: en-us
 document_id: 2b67a8a1-4468-b2f4-f7c9-20665d3fc0db
 document_version_independent_id: 2b67a8a1-4468-b2f4-f7c9-20665d3fc0db
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/device-enrollment/windows/enable-automatic-mdm.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: device-enrollment/windows/enable-automatic-mdm
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/device-enrollment/windows/enable-automatic-mdm.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-platformId: fc9026e2-c0a4-0151-de0b-1e3aadc5b0f1
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/device-enrollment/windows/enable-automatic-mdm.md
 ---
 
-# Enable MDM automatic enrollment for Windows - Microsoft Intune | Microsoft Learn
+# Enable MDM automatic enrollment for Windows - Microsoft Intune
 
 Simplify device enrollment by enabling *automatic enrollment* in Microsoft Intune. This enrollment method enables devices to enroll automatically when they join or register in Microsoft Entra ID. Enrollment in Intune occurs when:
 

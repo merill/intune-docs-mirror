@@ -1,44 +1,37 @@
 ---
-layout: Conceptual
 title: Company Portal Device Setting Requirements for Android - Microsoft Intune | Microsoft Learn
+description: Learn how to resolve Intune Company Portal device setting issues on Android, from screen lock and OS updates to rooted device alerts, and regain work access.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/user-help/compliance/update-settings-android
+platformId: 0ae2417b-3417-a11f-6223-fafebaaf4415
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: abigail-stein2
 ms.author: abigailstein
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.subservice: end-user
 ms.topic: end-user-help
-description: Learn how to resolve Intune Company Portal device setting issues on Android, from screen lock and OS updates to rooted device alerts, and regain work access.
-ms.date: 2026-11-03T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-11-03T00:00:00Z
 document_id: 8ba021b3-0310-d330-e892-6233a86f96e1
 document_version_independent_id: 8ba021b3-0310-d330-e892-6233a86f96e1
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/user-help/compliance/update-settings-android.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: user-help/compliance/update-settings-android
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/user-help/compliance/update-settings-android.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: 0ae2417b-3417-a11f-6223-fafebaaf4415
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/user-help/compliance/update-settings-android.md
 ---
 
-# Company Portal Device Setting Requirements for Android - Microsoft Intune | Microsoft Learn
+# Company Portal Device Setting Requirements for Android - Microsoft Intune
 
 This article describes the Android device setting requirements that Intune Company Portal can enforce on behalf of your workplace or school. Your organization determines these requirements. They help keep your device secure while you use it for work or school purposes. You only need to update settings flagged by Company Portal.
 

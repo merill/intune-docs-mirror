@@ -1,47 +1,40 @@
 ---
-layout: Conceptual
 title: Integrate Samsung Knox E-FOTA with Microsoft Intune - Microsoft Intune | Microsoft Learn
+description: Learn how to integrate Samsung Knox E-FOTA with Microsoft Intune to register Samsung devices, configure firmware updates, and monitor campaigns.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/device-updates/android/setup-samsung-knox
+platformId: b1e5c6a8-7105-c673-c3de-9ad5fbd8d8c3
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: CharlotteChristenson-MSFT
 ms.author: cchristenson
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.subservice: protect
-description: Learn how to integrate Samsung Knox E-FOTA with Microsoft Intune to register Samsung devices, configure firmware updates, and monitor campaigns.
-ms.date: 2026-10-16T00:00:00.0000000Z
+ms.date: 2026-10-16T00:00:00Z
 ms.topic: how-to
 ms.reviewer: grwilso
 ai-usage: ai-generated
 ms.custom: msecd-doc-authoring-1030
-locale: en-us
 document_id: 8222de5b-1057-587a-c8fe-9f1ca9542297
 document_version_independent_id: 8222de5b-1057-587a-c8fe-9f1ca9542297
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/device-updates/android/setup-samsung-knox.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: device-updates/android/setup-samsung-knox
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/device-updates/android/setup-samsung-knox.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68e4b2d8-b70c-4019-b49a-d1f8881e2aea
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/67b2ba1a-6f74-4044-a48a-f0f8ad076b8f
-platformId: b1e5c6a8-7105-c673-c3de-9ad5fbd8d8c3
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/device-updates/android/setup-samsung-knox.md
 ---
 
-# Integrate Samsung Knox E-FOTA with Microsoft Intune - Microsoft Intune | Microsoft Learn
+# Integrate Samsung Knox E-FOTA with Microsoft Intune - Microsoft Intune
 
 Samsung Knox E-FOTA (Firmware Over-the-Air) lets IT administrators remotely deploy firmware updates to corporate-owned Samsung devices. Administrators can select firmware versions and schedule downloads and installations to reduce device downtime. After registration, firmware deployments don't require user interaction.
 

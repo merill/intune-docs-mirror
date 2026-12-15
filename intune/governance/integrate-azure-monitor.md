@@ -1,48 +1,38 @@
 ---
-layout: Conceptual
 title: Route logs to Azure Monitor using Microsoft Intune - Microsoft Intune | Microsoft Learn
+description: Use Diagnostics Settings to send audit logs and operational logs in Microsoft Intune to Azure Storage account, Event Hubs, or Log Analytics. Choose how long you want to keep the data, and see some estimated costs for different size tenants.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/governance/integrate-azure-monitor
+platformId: 93edf10a-e969-7d2b-25f2-6978cc9ab790
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
-ms.collection:
-- M365-identity-device-management
-description: Use Diagnostics Settings to send audit logs and operational logs in Microsoft Intune to Azure Storage account, Event Hubs, or Log Analytics. Choose how long you want to keep the data, and see some estimated costs for different size tenants.
-ms.date: 2026-05-28T00:00:00.0000000Z
+ms.collection: M365-identity-device-management
+ms.date: 2026-05-28T00:00:00Z
 ms.topic: how-to
 ms.reviewer: chnatar, daviales
-locale: en-us
 document_id: bce3ce09-ac0e-2a85-8173-9d78a399e385
 document_version_independent_id: bce3ce09-ac0e-2a85-8173-9d78a399e385
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/governance/integrate-azure-monitor.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: governance/integrate-azure-monitor
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/governance/integrate-azure-monitor.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f0234678-3067-4edc-abf7-8142d54bb7d2
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b0f4f6b9-28ed-4892-be4e-517310289c68
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
-platformId: 93edf10a-e969-7d2b-25f2-6978cc9ab790
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/governance/integrate-azure-monitor.md
 ---
 
-# Route logs to Azure Monitor using Microsoft Intune - Microsoft Intune | Microsoft Learn
+# Route logs to Azure Monitor using Microsoft Intune - Microsoft Intune
 
 Microsoft Intune includes built-in logs that provide information about your environment:
 

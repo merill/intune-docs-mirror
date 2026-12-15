@@ -1,44 +1,37 @@
 ---
-layout: Conceptual
 title: Work From Anywhere Report in Endpoint Analytics - Microsoft Intune | Microsoft Learn
+description: Discover how the Work from Anywhere report in Microsoft Intune endpoint analytics provides insights into remote productivity, device readiness, and user experience.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/endpoint-analytics/work-from-anywhere
+platformId: 9189acfe-8f4c-22e8-a194-2f214093e581
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: dagerrit
 ms.author: dagerrit
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.subservice: endpoint-analytics
-description: Discover how the Work from Anywhere report in Microsoft Intune endpoint analytics provides insights into remote productivity, device readiness, and user experience.
-ms.date: 2025-10-09T00:00:00.0000000Z
+ms.date: 2025-10-09T00:00:00Z
 ms.topic: concept-article
-locale: en-us
 document_id: f96a9e91-3fe5-5ac5-802b-24fde788f988
 document_version_independent_id: f96a9e91-3fe5-5ac5-802b-24fde788f988
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/endpoint-analytics/work-from-anywhere.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: endpoint-analytics/work-from-anywhere
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/endpoint-analytics/work-from-anywhere.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: 9189acfe-8f4c-22e8-a194-2f214093e581
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/endpoint-analytics/work-from-anywhere.md
 ---
 
-# Work From Anywhere Report in Endpoint Analytics - Microsoft Intune | Microsoft Learn
+# Work From Anywhere Report in Endpoint Analytics - Microsoft Intune
 
 The work from anywhere report shows how ready your organization is for productive remote work. Use this report to review your scores, compare them to the selected baseline, and explore insights and recommendations to improve performance.
 

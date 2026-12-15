@@ -1,48 +1,38 @@
 ---
-layout: Conceptual
 title: Deployment guide for Linux device management - Microsoft Intune | Microsoft Learn
+description: Use our platform deployment guide to set up Linux device management in Microsoft Intune.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/fundamentals/platform-guide-linux
+platformId: 1597143b-3a9c-a749-4a5b-a87a2ad048b4
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: arnabbiswas
 ms.author: arnab
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
-ms.collection:
-- M365-identity-device-management
+ms.collection: M365-identity-device-management
 ms.subservice: fundamentals
-description: Use our platform deployment guide to set up Linux device management in Microsoft Intune.
-ms.date: 2024-11-04T00:00:00.0000000Z
+ms.date: 2024-11-04T00:00:00Z
 ms.topic: install-set-up-deploy
-locale: en-us
 document_id: 648dc729-75ea-5bf1-863e-13e68682042b
 document_version_independent_id: 648dc729-75ea-5bf1-863e-13e68682042b
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/fundamentals/platform-guide-linux.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: fundamentals/platform-guide-linux
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/fundamentals/platform-guide-linux.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/a3955c7b-f5ee-420d-aff5-d7119738f38b
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b31948f4-2f38-404b-ac93-c3c8c5b3ae33
-platformId: 1597143b-3a9c-a749-4a5b-a87a2ad048b4
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/fundamentals/platform-guide-linux.md
 ---
 
-# Deployment guide for Linux device management - Microsoft Intune | Microsoft Learn
+# Deployment guide for Linux device management - Microsoft Intune
 
 This guide describes everything you need to do to protect and manage Linux apps and endpoints using Microsoft Intune, including how to:
 

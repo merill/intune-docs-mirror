@@ -1,47 +1,38 @@
 ---
-layout: Conceptual
 title: Migrate to a new iPhone for work - Microsoft Intune | Microsoft Learn
+description: Learn how to transfer your work access from an old iPhone to a new iPhone.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/user-help/enrollment/migrate-work-account-ios
+platformId: 3cb2aadf-babd-c4d5-5519-ee891fca0664
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.subservice: end-user
 ms.topic: end-user-help
-description: Learn how to transfer your work access from an old iPhone to a new iPhone.
-ms.date: 2023-10-06T00:00:00.0000000Z
+ms.date: 2023-10-06T00:00:00Z
 ms.reviewer: rishitasarin
-locale: en-us
 document_id: 22477817-a66e-802b-6c28-d99d736bd3b4
 document_version_independent_id: 22477817-a66e-802b-6c28-d99d736bd3b4
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/user-help/enrollment/migrate-work-account-ios.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: user-help/enrollment/migrate-work-account-ios
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/user-help/enrollment/migrate-work-account-ios.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/aebdc4a3-c54b-4eea-94e3-663d5e166f57
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5686b492-7c45-4088-8291-ecc0458747d3
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1baec8e6-ab38-4b56-bb59-f6282d94f311
-- https://authoring-docs-microsoft.poolparty.biz/devrel/838f4f15-80c1-4d49-b873-501fe4ed2d28
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: 3cb2aadf-babd-c4d5-5519-ee891fca0664
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/user-help/enrollment/migrate-work-account-ios.md
 ---
 
-# Migrate to a new iPhone for work - Microsoft Intune | Microsoft Learn
+# Migrate to a new iPhone for work - Microsoft Intune
 
 Transfer work account credentials, apps, and settings from the old iPhone you used for work, to your new one. This article describes how to:
 

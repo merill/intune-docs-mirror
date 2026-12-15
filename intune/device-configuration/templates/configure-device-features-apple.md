@@ -1,45 +1,39 @@
 ---
-layout: Conceptual
 title: Create iOS/iPadOS or macOS device profile with Microsoft Intune - Microsoft Intune | Microsoft Learn
+description: Add or create an iOS, iPadOS, or macOS device profile. Configure settings for AirPrint, layout of the home screen, app notifications, shared device, single sign-on, and web content filter settings in Microsoft Intune.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/device-configuration/templates/configure-device-features-apple
+platformId: a30fc94b-4135-24a3-a045-5b9e07a4def8
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
-ms.collection:
-- M365-identity-device-management
+ms.collection: M365-identity-device-management
 ms.subservice: configuration
-description: Add or create an iOS, iPadOS, or macOS device profile. Configure settings for AirPrint, layout of the home screen, app notifications, shared device, single sign-on, and web content filter settings in Microsoft Intune.
-ms.date: 2026-02-10T00:00:00.0000000Z
+ms.date: 2026-02-10T00:00:00Z
 ms.topic: how-to
 ms.reviewer: beflamm, arnab
-locale: en-us
 document_id: 40a3baf9-ab42-dc35-95e1-df39a4470e93
 document_version_independent_id: 40a3baf9-ab42-dc35-95e1-df39a4470e93
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/device-configuration/templates/configure-device-features-apple.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: device-configuration/templates/configure-device-features-apple
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/device-configuration/templates/configure-device-features-apple.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: a30fc94b-4135-24a3-a045-5b9e07a4def8
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/device-configuration/templates/configure-device-features-apple.md
 ---
 
-# Create iOS/iPadOS or macOS device profile with Microsoft Intune - Microsoft Intune | Microsoft Learn
+# Create iOS/iPadOS or macOS device profile with Microsoft Intune - Microsoft Intune
 
 Intune includes many features and settings that help administrators control iOS, iPadOS, and macOS devices. For example, administrators can:
 

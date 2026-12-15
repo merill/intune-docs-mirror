@@ -1,49 +1,39 @@
 ---
-layout: Conceptual
 title: How to Use Microsoft Entra ID to Access Intune APIs in Microsoft Graph - Microsoft Intune | Microsoft Learn
+description: Describes steps needed for apps to use Microsoft Entra ID to access the Intune APIs in Microsoft Graph.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/developer/configure-graph-api-access
+platformId: b5d40ced-e7ff-c60d-854c-0a6c5535066e
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.subservice: developer
-description: Describes steps needed for apps to use Microsoft Entra ID to access the Intune APIs in Microsoft Graph.
-ms.date: 2025-07-31T00:00:00.0000000Z
+ms.date: 2025-07-31T00:00:00Z
 ms.topic: reference
 ms.reviewer: jamiesil
-ms.collection:
-- M365-identity-device-management
-locale: en-us
+ms.collection: M365-identity-device-management
 document_id: b6b56079-01be-cfe6-bad2-092cadd90ca8
 document_version_independent_id: b6b56079-01be-cfe6-bad2-092cadd90ca8
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/developer/configure-graph-api-access.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: developer/configure-graph-api-access
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/developer/configure-graph-api-access.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5fc61396-d075-4560-aece-fdbda73d243f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://authoring-docs-microsoft.poolparty.biz/devrel/ad9437c1-8cda-4537-ad69-b4b263652e13
-platformId: b5d40ced-e7ff-c60d-854c-0a6c5535066e
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/developer/configure-graph-api-access.md
 ---
 
-# How to Use Microsoft Entra ID to Access Intune APIs in Microsoft Graph - Microsoft Intune | Microsoft Learn
+# How to Use Microsoft Entra ID to Access Intune APIs in Microsoft Graph - Microsoft Intune
 
 The [Microsoft Graph API](https://developer.microsoft.com/graph/) now supports Microsoft Intune with specific APIs and permission roles. The Microsoft Graph API uses Microsoft Entra ID for authentication and access control. Access to the Intune APIs in Microsoft Graph requires:
 

@@ -1,45 +1,40 @@
 ---
-layout: Conceptual
 title: Control AI features on Android Enterprise devices - Microsoft Intune | Microsoft Learn
+description: Using Microsoft Intune, you can manage and restrict AI usage on Android devices enrolled in Intune. This guide provides lists the steps in Intune to block AI apps, websites, screen-driven experiences, on-device AI services, and OEM-specific AI features. You can manage Microsoft Copilot, Google Gemini, Samsung Galaxy AI, claude.ai, ChatGPT, and more.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/solutions/ai/manage-ai-android
+platformId: bc72fa4d-edb4-0332-36a9-5abe51391925
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
-description: Using Microsoft Intune, you can manage and restrict AI usage on Android devices enrolled in Intune. This guide provides lists the steps in Intune to block AI apps, websites, screen-driven experiences, on-device AI services, and OEM-specific AI features. You can manage Microsoft Copilot, Google Gemini, Samsung Galaxy AI, claude.ai, ChatGPT, and more.
-ms.date: 2025-11-11T00:00:00.0000000Z
+ms.date: 2025-11-11T00:00:00Z
 ms.topic: how-to
 ms.reviewer: cchristenson
 ms.collection:
 - M365-identity-device-management
 - intune-scenario
-locale: en-us
 document_id: 41d3665f-c873-294a-5294-386b42dde6a0
 document_version_independent_id: 41d3665f-c873-294a-5294-386b42dde6a0
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/solutions/ai/manage-ai-android.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: solutions/ai/manage-ai-android
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/solutions/ai/manage-ai-android.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: bc72fa4d-edb4-0332-36a9-5abe51391925
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/solutions/ai/manage-ai-android.md
 ---
 
-# Control AI features on Android Enterprise devices - Microsoft Intune | Microsoft Learn
+# Control AI features on Android Enterprise devices - Microsoft Intune
 
 In Microsoft Intune, you can manage and restrict generative AI usage on Android devices enrolled in Intune. You can block (or allow) AI apps, websites, screen-driven experiences, on-device AI services, and OEM-specific AI features.
 

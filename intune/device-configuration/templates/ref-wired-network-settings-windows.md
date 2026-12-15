@@ -1,47 +1,39 @@
 ---
-layout: Conceptual
 title: Configure wired network settings for Windows devices in Microsoft Intune - Microsoft Intune | Microsoft Learn
+description: Create or add a wired network device configuration profile for Windows 10/11 devices. See the different settings, add certificates, choose an EAP type, and select an authentication method in Microsoft Intune.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/device-configuration/templates/ref-wired-network-settings-windows
+platformId: 8771307b-5d31-b82b-4061-fd7396bbe633
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
-ms.collection:
-- M365-identity-device-management
+ms.collection: M365-identity-device-management
 ms.subservice: configuration
-description: Create or add a wired network device configuration profile for Windows 10/11 devices. See the different settings, add certificates, choose an EAP type, and select an authentication method in Microsoft Intune.
-ms.date: 2024-06-25T00:00:00.0000000Z
+ms.date: 2024-06-25T00:00:00Z
 ms.topic: reference
 ms.reviewer: abalwan
-locale: en-us
 document_id: 17c59279-bca3-b780-4c89-734e7591a06c
 document_version_independent_id: 17c59279-bca3-b780-4c89-734e7591a06c
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/device-configuration/templates/ref-wired-network-settings-windows.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: device-configuration/templates/ref-wired-network-settings-windows
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/device-configuration/templates/ref-wired-network-settings-windows.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: 8771307b-5d31-b82b-4061-fd7396bbe633
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/device-configuration/templates/ref-wired-network-settings-windows.md
 ---
 
-# Configure wired network settings for Windows devices in Microsoft Intune - Microsoft Intune | Microsoft Learn
+# Configure wired network settings for Windows devices in Microsoft Intune - Microsoft Intune
 
 You can create a profile with specific wired network settings, and then deploy this profile to your Windows devices. For example, you can authenticate to your network, add a Simple Certificate Enrollment Protocol (SCEP) certificate, and more.
 

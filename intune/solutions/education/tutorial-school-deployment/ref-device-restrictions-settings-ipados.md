@@ -1,26 +1,26 @@
 ---
-layout: Conceptual
 title: Common Education iPads restrictions configuration - Microsoft Intune | Microsoft Learn
+description: Learn about common iPads restrictions configuration used by Education organizations in Intune.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/solutions/education/tutorial-school-deployment/ref-device-restrictions-settings-ipados
+platformId: 9e70b0dd-db56-ba37-15bf-3c94ded8edaa
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: nicolezhao-msftdocs
 ms.author: nicolezhao
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.subservice: education
-description: Learn about common iPads restrictions configuration used by Education organizations in Intune.
-ms.date: 2024-10-16T00:00:00.0000000Z
+ms.date: 2024-10-16T00:00:00Z
 ms.topic: tutorial
-ms.collection:
-- graph-interactive
-locale: en-us
+ms.collection: graph-interactive
 document_id: 02aa768a-135d-fc57-a82a-a1843dd83980
 document_version_independent_id: 02aa768a-135d-fc57-a82a-a1843dd83980
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/solutions/education/tutorial-school-deployment/ref-device-restrictions-settings-ipados.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 interactive_type: msgraph
 toc_rel: ../../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
@@ -28,18 +28,12 @@ feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: solutions/education/tutorial-school-deployment/ref-device-restrictions-settings-ipados
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/solutions/education/tutorial-school-deployment/ref-device-restrictions-settings-ipados.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: 9e70b0dd-db56-ba37-15bf-3c94ded8edaa
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/solutions/education/tutorial-school-deployment/ref-device-restrictions-settings-ipados.md
 ---
 
-# Common Education iPads restrictions configuration - Microsoft Intune | Microsoft Learn
+# Common Education iPads restrictions configuration - Microsoft Intune
 
 This article summarizes the configurations that are most commonly used for student and teacher iPads in educational organizations.
 

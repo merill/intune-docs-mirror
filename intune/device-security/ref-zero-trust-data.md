@@ -1,48 +1,41 @@
 ---
-layout: Conceptual
 title: Configure Microsoft Intune for increased data security - Microsoft Intune | Microsoft Learn
+description: Secure data on devices with Microsoft Intune to support your Zero Trust journey.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/device-security/ref-zero-trust-data
+platformId: 0f0822ec-83d7-9693-3de2-e60498e187ed
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.subservice: protect
-description: Secure data on devices with Microsoft Intune to support your Zero Trust journey.
 ms.topic: reference
-ms.date: 2025-10-20T00:00:00.0000000Z
+ms.date: 2025-10-20T00:00:00Z
 ms.reviewer: ramical
 ms.collection:
 - tier 1
 - M365-identity-device-management
-locale: en-us
 document_id: 1c19a5ea-489f-8afc-72dc-6422bac5a9bb
 document_version_independent_id: 1c19a5ea-489f-8afc-72dc-6422bac5a9bb
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/device-security/ref-zero-trust-data.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: device-security/ref-zero-trust-data
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/device-security/ref-zero-trust-data.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: 0f0822ec-83d7-9693-3de2-e60498e187ed
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/device-security/ref-zero-trust-data.md
 ---
 
-# Configure Microsoft Intune for increased data security - Microsoft Intune | Microsoft Learn
+# Configure Microsoft Intune for increased data security - Microsoft Intune
 
 Protecting sensitive data across mobile apps and networks is a key part of a Zero Trust strategy. The following Intune recommendations reflect Microsoft’s [Secure Future Initiative](https://www.microsoft.com/trust-center/security/secure-future-initiative?msockid=2bad2df65a416adb0e5838355b3e6b95#SFI-pillars) by enforcing secure access, safeguarding information, and reducing risk across platforms. These checks help keep business data safe by applying app protections, ensuring device compliance, and securing connections to corporate networks.
 

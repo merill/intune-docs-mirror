@@ -1,43 +1,38 @@
 ---
-layout: Conceptual
 title: Configure Applications with Microsoft Intune - Microsoft Intune | Microsoft Learn
+description: In this tutorial, learn how to configure applications with Microsoft Intune in preparation for device deployment.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/solutions/education/tutorial-school-deployment/configure-apps
+platformId: f4086185-92a4-5a45-9d9f-6aee31925c31
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: nicolezhao-msftdocs
 ms.author: nicolezhao
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.subservice: education
-description: In this tutorial, learn how to configure applications with Microsoft Intune in preparation for device deployment.
 zone_pivot_groups: platforms-windows-ios
 ms.topic: tutorial
-ms.date: 2026-11-19T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-11-19T00:00:00Z
 document_id: a1877142-a30c-d75b-0274-dd3dce3018f9
 document_version_independent_id: a1877142-a30c-d75b-0274-dd3dce3018f9
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/solutions/education/tutorial-school-deployment/configure-apps.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: solutions/education/tutorial-school-deployment/configure-apps
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/solutions/education/tutorial-school-deployment/configure-apps.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: f4086185-92a4-5a45-9d9f-6aee31925c31
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/solutions/education/tutorial-school-deployment/configure-apps.md
 ---
 
-# Configure Applications with Microsoft Intune - Microsoft Intune | Microsoft Learn
+# Configure Applications with Microsoft Intune - Microsoft Intune
 
 By using Intune, school IT administrators can access a wide range of applications that help students unlock their learning potential. This section covers tools and resources for adding apps to Intune.
 

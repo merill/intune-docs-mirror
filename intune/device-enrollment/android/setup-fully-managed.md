@@ -1,46 +1,40 @@
 ---
-layout: Conceptual
 title: Set up enrollment for Android Enterprise fully managed devices - Microsoft Intune | Microsoft Learn
+description: Set up enrollment in Intune for devices using the Android Enterprise fully managed device management solution.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/device-enrollment/android/setup-fully-managed
+platformId: dd001593-f02a-f6ee-cea7-7f9d6a0bf78c
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: AnyaNovicheva1
 ms.author: annovich
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
-ms.collection:
-- M365-identity-device-management
+ms.collection: M365-identity-device-management
 ms.subservice: enrollment
-description: Set up enrollment in Intune for devices using the Android Enterprise fully managed device management solution.
-ms.date: 2026-11-12T00:00:00.0000000Z
+ms.date: 2026-11-12T00:00:00Z
 ms.topic: how-to
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1032
-locale: en-us
 document_id: 9843a9f2-99f9-cefd-0901-93330a4f25f1
 document_version_independent_id: 9843a9f2-99f9-cefd-0901-93330a4f25f1
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/device-enrollment/android/setup-fully-managed.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: device-enrollment/android/setup-fully-managed
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/device-enrollment/android/setup-fully-managed.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: dd001593-f02a-f6ee-cea7-7f9d6a0bf78c
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/device-enrollment/android/setup-fully-managed.md
 ---
 
-# Set up enrollment for Android Enterprise fully managed devices - Microsoft Intune | Microsoft Learn
+# Set up enrollment for Android Enterprise fully managed devices - Microsoft Intune
 
 Set up the *Android Enterprise fully managed device* solution in Microsoft Intune to enroll and manage corporate-owned devices. A fully managed device is associated with a single user and is intended for work, not personal use. As an Intune admin, you can manage the whole device and enforce policy controls that aren't available with Android Enterprise work profile, such as:
 

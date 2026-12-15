@@ -1,48 +1,41 @@
 ---
-layout: Conceptual
 title: Copilot in Intune shows device information and helps troubleshoot - Microsoft Intune | Microsoft Learn
+description: Microsoft Security Copilot in Intune can help you get information about your devices, compare devices, and get error information. Use this information to help you manage and troubleshoot device issues.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/copilot/troubleshoot-devices
+platformId: 5d4a0064-1050-49cc-6ee6-7c91c631ac0e
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.update-cycle: 180-days
-description: Microsoft Security Copilot in Intune can help you get information about your devices, compare devices, and get error information. Use this information to help you manage and troubleshoot device issues.
-ms.date: 2026-05-26T00:00:00.0000000Z
+ms.date: 2026-05-26T00:00:00Z
 ms.topic: how-to
 ms.reviewer: ankurgoyal, zadvor, rashok
 ms.collection:
 - M365-identity-device-management
 - msec-ai-copilot
-locale: en-us
 document_id: 60037251-9d5b-c931-b025-f216e4b0d59c
 document_version_independent_id: 60037251-9d5b-c931-b025-f216e4b0d59c
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/copilot/troubleshoot-devices.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: copilot/troubleshoot-devices
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/copilot/troubleshoot-devices.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/46e3c7c4-fe77-4a6e-b40a-44c569819fa5
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/d0c6fab8-2d7d-4bb0-bf40-589e08d7c132
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: 5d4a0064-1050-49cc-6ee6-7c91c631ac0e
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/copilot/troubleshoot-devices.md
 ---
 
-# Copilot in Intune shows device information and helps troubleshoot - Microsoft Intune | Microsoft Learn
+# Copilot in Intune shows device information and helps troubleshoot - Microsoft Intune
 
 Microsoft Security Copilot is a generative-AI security analysis tool that can help your organization get information quickly. Copilot is [built into Microsoft Intune](./). It can help IT admins manage and troubleshoot devices.
 

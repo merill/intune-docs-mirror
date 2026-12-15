@@ -1,42 +1,33 @@
 ---
-layout: Landing
 title: Monitor and troubleshoot - Microsoft Intune | Microsoft Learn
+description: Monitor, analyze, and troubleshoot Microsoft Intune deployments with Endpoint Analytics, Advanced Analytics, Remote Help, and reports.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/monitor-troubleshoot
+platformId: 3c9ab8b1-f8ed-46a8-89e9-e124265e8e6f
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: landing
 summary: Monitor device health and compliance, query device data with Advanced Analytics, and get support when issues arise.
+schema: Landing
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
-description: Monitor, analyze, and troubleshoot Microsoft Intune deployments with Endpoint Analytics, Advanced Analytics, Remote Help, and reports.
 ms.topic: landing-page
-ms.date: 2026-04-27T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-04-27T00:00:00Z
 document_id: ef705bbc-ad31-43f6-b232-bfb6e371b291
 document_version_independent_id: ef705bbc-ad31-43f6-b232-bfb6e371b291
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/monitor-troubleshoot.yml
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: landing
 toc_rel: toc.json
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: monitor-troubleshoot
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/monitor-troubleshoot.yml
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/a3955c7b-f5ee-420d-aff5-d7119738f38b
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b31948f4-2f38-404b-ac93-c3c8c5b3ae33
-platformId: 3c9ab8b1-f8ed-46a8-89e9-e124265e8e6f
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/monitor-troubleshoot.yml
 ---
 
 # Monitor and troubleshoot

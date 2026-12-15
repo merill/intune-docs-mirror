@@ -1,44 +1,38 @@
 ---
-layout: Conceptual
 title: Configure a custom domain name - Microsoft Intune | Microsoft Learn
+description: Add a custom domain name for your Microsoft Intune subscription
 canonicalUrl: https://learn.microsoft.com/en-us/intune/fundamentals/configure-custom-domain
+platformId: b64d93b9-a225-7a23-db92-347e56317c6b
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
-ms.collection:
-- M365-identity-device-management
+ms.collection: M365-identity-device-management
 ms.subservice: fundamentals
-description: Add a custom domain name for your Microsoft Intune subscription
-ms.date: 2025-05-21T00:00:00.0000000Z
+ms.date: 2025-05-21T00:00:00Z
 ms.topic: article
-locale: en-us
 document_id: 8ec1e536-3333-f71f-40e0-d9f413d7fffb
 document_version_independent_id: 8ec1e536-3333-f71f-40e0-d9f413d7fffb
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/fundamentals/configure-custom-domain.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: fundamentals/configure-custom-domain
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/fundamentals/configure-custom-domain.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: b64d93b9-a225-7a23-db92-347e56317c6b
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/fundamentals/configure-custom-domain.md
 ---
 
-# Configure a custom domain name - Microsoft Intune | Microsoft Learn
+# Configure a custom domain name - Microsoft Intune
 
 This article tells administrators how you can create a DNS CNAME to simplify and customize your sign in experience using Microsoft Intune.
 

@@ -1,11 +1,14 @@
 ---
-layout: Conceptual
 title: Non-compliance codes - Configuration Manager | Microsoft Learn
+description: A technical reference for the possible codes from a Configuration Manager client that's not compliant with BitLocker policy
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/protect/tech-ref/bitlocker/non-compliance-codes
+platformId: f03b216d-7fab-cb69-ec4d-cbe0a5420823
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: aanavath
 ms.author: aanavath
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: configuration-manager
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/4669adfc-ee1b-ec11-b6e7-0022481f8472
@@ -15,37 +18,27 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-description: A technical reference for the possible codes from a Configuration Manager client that's not compliant with BitLocker policy
-ms.date: 2019-11-29T00:00:00.0000000Z
+ms.date: 2019-11-29T00:00:00Z
 ms.subservice: protect
 ms.topic: reference
 ms.collection: tier3
-locale: en-us
 document_id: 7fb48285-698b-3930-f279-61624cd06cba
 document_version_independent_id: 8fdac2bd-9b1b-fad3-4657-6892b0e836c3
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/protect/tech-ref/bitlocker/non-compliance-codes.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configmgr/protect/tech-ref/bitlocker/non-compliance-codes
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/configmgr/protect/tech-ref/bitlocker/non-compliance-codes.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4c50f262-d533-4ba4-9d4a-08899ec3a3d1
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a8c83be-f1de-4e90-bde0-bd097999a60c
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: f03b216d-7fab-cb69-ec4d-cbe0a5420823
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/protect/tech-ref/bitlocker/non-compliance-codes.md
 ---
 
-# Non-compliance codes - Configuration Manager | Microsoft Learn
+# Non-compliance codes - Configuration Manager
 
 *Applies to: Configuration Manager (current branch)*
 

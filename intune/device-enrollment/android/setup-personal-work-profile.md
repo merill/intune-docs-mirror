@@ -1,45 +1,39 @@
 ---
-layout: Conceptual
 title: Enroll personal devices in Intune with Android Enterprise work profile management - Microsoft Intune | Microsoft Learn
+description: Set up Intune for personal devices and bring-your-own-device scenarios using Android Enterprise work profile management.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/device-enrollment/android/setup-personal-work-profile
+platformId: 0213dfbb-4a7e-44de-f999-94e08365a123
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
-ms.collection:
-- M365-identity-device-management
+ms.collection: M365-identity-device-management
 ms.subservice: enrollment
-description: Set up Intune for personal devices and bring-your-own-device scenarios using Android Enterprise work profile management.
-ms.date: 2026-06-18T00:00:00.0000000Z
+ms.date: 2026-06-18T00:00:00Z
 ms.topic: how-to
 ms.reviewer: grwilso
-locale: en-us
 document_id: 816a3659-6de8-8cba-8ccf-39d4813ced0e
 document_version_independent_id: 816a3659-6de8-8cba-8ccf-39d4813ced0e
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/device-enrollment/android/setup-personal-work-profile.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: device-enrollment/android/setup-personal-work-profile
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/device-enrollment/android/setup-personal-work-profile.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: 0213dfbb-4a7e-44de-f999-94e08365a123
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/device-enrollment/android/setup-personal-work-profile.md
 ---
 
-# Enroll personal devices in Intune with Android Enterprise work profile management - Microsoft Intune | Microsoft Learn
+# Enroll personal devices in Intune with Android Enterprise work profile management - Microsoft Intune
 
 Set up enrollment for bring-your-own-device (BYOD) and personal device scenarios using the *Android Enterprise personally owned work profile* management solution. During enrollment, a work profile is created on the device to house work apps and work data. You can use Microsoft Intune policies to manage the work profile and its contents. Personal apps and data stay separate in another part of the device and remain unaffected by Intune.
 

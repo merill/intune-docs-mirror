@@ -1,46 +1,38 @@
 ---
-layout: Conceptual
 title: Policy Sets - Microsoft Intune | Microsoft Learn
+description: Use policy sets to group collections of management objects in Microsoft Intune.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/fundamentals/policy-sets
+platformId: e0108355-577b-4269-f52c-a98aeeff1407
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
-ms.collection:
-- M365-identity-device-management
+ms.collection: M365-identity-device-management
 ms.subservice: fundamentals
-description: Use policy sets to group collections of management objects in Microsoft Intune.
-ms.date: 2024-04-10T00:00:00.0000000Z
+ms.date: 2024-04-10T00:00:00Z
 ms.topic: article
-locale: en-us
 document_id: 2f6a9513-12ac-8fa6-571d-2f2db92660bc
 document_version_independent_id: 2f6a9513-12ac-8fa6-571d-2f2db92660bc
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/fundamentals/policy-sets.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: fundamentals/policy-sets
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/fundamentals/policy-sets.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/80beb97b-18aa-44f8-9420-8f2a4cd448eb
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8c09e0ef-0fde-4b6d-bf1b-b517e4db7f80
-platformId: e0108355-577b-4269-f52c-a98aeeff1407
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/fundamentals/policy-sets.md
 ---
 
-# Policy Sets - Microsoft Intune | Microsoft Learn
+# Policy Sets - Microsoft Intune
 
 Policy sets allow you to create a bundle of references to already existing management entities that need to be identified, targeted, and monitored as a single conceptual unit. A policy set is an assignable collection of apps, policies, and other management objects you've created. Creating a policy set enables you to select many different objects at once, and assign them from a single place. As your organization changes, you can revisit a policy set to add or remove its objects and assignments. You can use a policy set to associate and assign existing objects, such as apps, policies, and VPNs in a single package.
 
@@ -99,6 +91,7 @@ Policy sets support Windows, Android, macOS, and iOS/iPadOS settings, and can be
 Policy sets, new to 1910, have the following known issues.
 
 - When creating a policy set, if a scoped admin tries to create a policy set without any scope tags selected, upon reaching the **Review + Create** page, validation will fail and an error will be displayed on the status bar. The admin must switch to a different page in the process, then return to the **Review + Create** page. This will enable the **Create** option.
+- Policy sets don't support Multi Admin Approval (MAA). Creating or updating a policy set that includes an app or policy protected by an MAA access policy is blocked, and an error is displayed. If you use MAA, move apps and policies managed through policy sets to supported assignments outside policy sets.
 - The following app types are currently supported by policy sets:
 
     - iOS/iPadOS store app

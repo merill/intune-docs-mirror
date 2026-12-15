@@ -1,49 +1,42 @@
 ---
-layout: Conceptual
 title: Windows Hello for Business settings in Microsoft Intune - Microsoft Intune | Microsoft Learn
+description: View details for Windows Hello for Business settings you configure in an Intune identity protection profile for device groups in Intune.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/device-security/identity-protection/ref-settings
+platformId: f44dbe1f-44e1-ad3b-82d8-2abbaa5884d9
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: maholdaa
 ms.author: maholdaa
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.subservice: protect
-description: View details for Windows Hello for Business settings you configure in an Intune identity protection profile for device groups in Intune.
-ms.date: 2024-07-09T00:00:00.0000000Z
+ms.date: 2024-07-09T00:00:00Z
 ms.topic: reference
 ms.collection:
 - M365-identity-device-management
 - identity-protection
 - sub-secure-endpoints
 ms.reviewer: mattcall
-locale: en-us
 document_id: 7ce3baad-3d9f-fab4-cfbf-25d0cb2b663a
 document_version_independent_id: 7ce3baad-3d9f-fab4-cfbf-25d0cb2b663a
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/device-security/identity-protection/ref-settings.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: device-security/identity-protection/ref-settings
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/device-security/identity-protection/ref-settings.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/798bd9d1-9cc5-4fc7-b0e5-8699d1f6ce2a
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/b5dc5f65-34a8-4bfc-9917-97d1e20c88b2
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: f44dbe1f-44e1-ad3b-82d8-2abbaa5884d9
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/device-security/identity-protection/ref-settings.md
 ---
 
-# Windows Hello for Business settings in Microsoft Intune - Microsoft Intune | Microsoft Learn
+# Windows Hello for Business settings in Microsoft Intune - Microsoft Intune
 
 Important
 

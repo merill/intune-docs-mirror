@@ -1,44 +1,37 @@
 ---
-layout: Conceptual
 title: Manage Intune Company Portal preferences for macOS - Microsoft Intune | Microsoft Learn
+description: Choose your preferences for single sign-on and in-app data collection in Company Portal for macOS.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/user-help/company-portal/manage-preferences-macos
+platformId: 18d2886f-d621-02a1-ee72-6758517aed08
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: rishitasarin-ms
 ms.author: rishitasarin
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.subservice: end-user
 ms.topic: end-user-help
-description: Choose your preferences for single sign-on and in-app data collection in Company Portal for macOS.
-ms.date: 2024-10-08T00:00:00.0000000Z
-locale: en-us
+ms.date: 2024-10-08T00:00:00Z
 document_id: a49566cd-4503-e1a3-1c82-597eee39f942
 document_version_independent_id: a49566cd-4503-e1a3-1c82-597eee39f942
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/user-help/company-portal/manage-preferences-macos.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: user-help/company-portal/manage-preferences-macos
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/user-help/company-portal/manage-preferences-macos.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: 18d2886f-d621-02a1-ee72-6758517aed08
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/user-help/company-portal/manage-preferences-macos.md
 ---
 
-# Manage Intune Company Portal preferences for macOS - Microsoft Intune | Microsoft Learn
+# Manage Intune Company Portal preferences for macOS - Microsoft Intune
 
 Select your preferences for single sign-on and in-app data collection in Company Portal. To access your preferences:
 

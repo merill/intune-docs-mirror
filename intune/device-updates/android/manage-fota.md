@@ -1,45 +1,40 @@
 ---
-layout: Conceptual
 title: Manage Android FOTA updates with Microsoft Intune - Microsoft Intune | Microsoft Learn
+description: Use Microsoft Intune to manage firmware updates on Android devices. A FOTA update can include software and security patches, feature updates, and other changes to the device's firmware.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/device-updates/android/manage-fota
+platformId: 60998eee-0049-6106-f9e0-dd6f9a22ead9
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: CharlotteChristenson-MSFT
 ms.author: cchristenson
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.subservice: suite
-description: Use Microsoft Intune to manage firmware updates on Android devices. A FOTA update can include software and security patches, feature updates, and other changes to the device's firmware.
-ms.date: 2026-10-02T00:00:00.0000000Z
+ms.date: 2026-10-02T00:00:00Z
 ms.topic: how-to
 ms.reviewer: jieyan
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1017
-locale: en-us
 document_id: 0ef975ef-9a1d-3680-3380-54c389301360
 document_version_independent_id: 0ef975ef-9a1d-3680-3380-54c389301360
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/device-updates/android/manage-fota.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: device-updates/android/manage-fota
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/device-updates/android/manage-fota.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: 60998eee-0049-6106-f9e0-dd6f9a22ead9
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/device-updates/android/manage-fota.md
 ---
 
-# Manage Android FOTA updates with Microsoft Intune - Microsoft Intune | Microsoft Learn
+# Manage Android FOTA updates with Microsoft Intune - Microsoft Intune
 
 Firmware Over-the-Air (FOTA) updates let you remotely update device firmware over a wireless connection. A FOTA update can include software and security patches, feature updates, and other changes to the device's firmware. This method is more efficient, convenient, and more secure than manual updates and can be performed on a scheduled or on-demand basis.
 

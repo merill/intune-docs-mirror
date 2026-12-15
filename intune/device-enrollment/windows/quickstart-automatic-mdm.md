@@ -1,47 +1,39 @@
 ---
-layout: Conceptual
 title: Set up automatic enrollment in Intune - Microsoft Intune | Microsoft Learn
+description: Enable Intune automatic enrollment of Windows devices that join or register with your Microsoft Entra ID.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/device-enrollment/windows/quickstart-automatic-mdm
+platformId: 6b5c11e0-6cf1-1710-e6c4-eaeedd14e459
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
-ms.collection:
-- M365-identity-device-management
+ms.collection: M365-identity-device-management
 ms.subservice: enrollment
-description: Enable Intune automatic enrollment of Windows devices that join or register with your Microsoft Entra ID.
 services: microsoft-intune
 ms.topic: how-to
-ms.date: 2026-01-27T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-01-27T00:00:00Z
 document_id: 0510b1ae-dbc5-242e-575c-15085a232f5d
 document_version_independent_id: 0510b1ae-dbc5-242e-575c-15085a232f5d
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/device-enrollment/windows/quickstart-automatic-mdm.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: device-enrollment/windows/quickstart-automatic-mdm
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/device-enrollment/windows/quickstart-automatic-mdm.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: 6b5c11e0-6cf1-1710-e6c4-eaeedd14e459
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/device-enrollment/windows/quickstart-automatic-mdm.md
 ---
 
-# Set up automatic enrollment in Intune - Microsoft Intune | Microsoft Learn
+# Set up automatic enrollment in Intune - Microsoft Intune
 
 In this article, you set up Microsoft Intune to automatically enroll Windows corporate-owned devices, and user-owned devices for bring-your-own-device (BYOD) deployments. You can scope automatic enrollment to some Microsoft Entra users, all users, or no users.
 

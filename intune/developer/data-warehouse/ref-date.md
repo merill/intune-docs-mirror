@@ -1,45 +1,39 @@
 ---
-layout: Conceptual
 title: Date - Intune Data Warehouse - Microsoft Intune | Microsoft Learn
+description: Reference topic for the Date category of entity collections in the Intune Data Warehouse API.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/developer/data-warehouse/ref-date
+platformId: 27801d3d-9ef7-8bd2-fecf-1868bce253a8
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
-ms.collection:
-- M365-identity-device-management
+ms.collection: M365-identity-device-management
 ms.reviewer: jamiesil
 ms.subservice: developer
-description: Reference topic for the Date category of entity collections in the Intune Data Warehouse API.
-ms.date: 2024-10-30T00:00:00.0000000Z
+ms.date: 2024-10-30T00:00:00Z
 ms.topic: reference
-locale: en-us
 document_id: 396f946b-acf7-47ba-bfc6-2ef9f0240675
 document_version_independent_id: 396f946b-acf7-47ba-bfc6-2ef9f0240675
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/developer/data-warehouse/ref-date.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: developer/data-warehouse/ref-date
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/developer/data-warehouse/ref-date.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: 27801d3d-9ef7-8bd2-fecf-1868bce253a8
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/developer/data-warehouse/ref-date.md
 ---
 
-# Date - Intune Data Warehouse - Microsoft Intune | Microsoft Learn
+# Date - Intune Data Warehouse - Microsoft Intune
 
 The **dates** category contains the **date** entity used to define date references in the data model.
 

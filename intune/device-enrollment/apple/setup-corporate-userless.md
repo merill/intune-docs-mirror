@@ -1,46 +1,38 @@
 ---
-layout: Conceptual
 title: Set up Apple device management in Intune for corporate-owned userless devices - Microsoft Intune | Microsoft Learn
+description: Set up Intune for corporate-owned userless iOS/iPadOS devices.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/device-enrollment/apple/setup-corporate-userless
+platformId: 0218fcf7-213f-47bf-15bf-64f2059c94f9
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: beflamm
 ms.author: beflamm
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
-ms.collection:
-- M365-identity-device-management
+ms.collection: M365-identity-device-management
 ms.subservice: enrollment
-description: Set up Intune for corporate-owned userless iOS/iPadOS devices.
-ms.date: 2025-02-17T00:00:00.0000000Z
+ms.date: 2025-02-17T00:00:00Z
 ms.topic: how-to
-locale: en-us
 document_id: ddfb74e8-9305-c192-5d8b-0e319512f68e
 document_version_independent_id: ddfb74e8-9305-c192-5d8b-0e319512f68e
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/device-enrollment/apple/setup-corporate-userless.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: device-enrollment/apple/setup-corporate-userless
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/device-enrollment/apple/setup-corporate-userless.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68cb9039-df60-49b0-8ef8-89ad96497f63
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://authoring-docs-microsoft.poolparty.biz/devrel/725b6df3-93e8-472d-834e-e7e0d2953d35
-platformId: 0218fcf7-213f-47bf-15bf-64f2059c94f9
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/device-enrollment/apple/setup-corporate-userless.md
 ---
 
-# Set up Apple device management in Intune for corporate-owned userless devices - Microsoft Intune | Microsoft Learn
+# Set up Apple device management in Intune for corporate-owned userless devices - Microsoft Intune
 
 Intune supports the enrollment of iOS/iPadOS devices using [Apple Configurator](https://itunes.apple.com/app/apple-configurator-2/id1037126344) running on a Mac computer. This procedure differs from what's shown in [the Apple Configurator enrollment process](setup-configurator-ios) because it only enrolls devices without user affinity. Enrolling with Apple Configurator requires that you USB-connect each iOS/iPadOS device to a Mac computer to set up corporate enrollment.
 

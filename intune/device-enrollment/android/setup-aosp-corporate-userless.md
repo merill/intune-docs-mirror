@@ -1,45 +1,39 @@
 ---
-layout: Conceptual
 title: Set up Android (AOSP) device management in Intune for corporate-owned userless devices - Microsoft Intune | Microsoft Learn
+description: Set up Intune for corporate-owned userless devices built on the Android Open Source Project (AOSP) platform.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/device-enrollment/android/setup-aosp-corporate-userless
+platformId: f16ef08d-61c5-f1d5-a38f-c6c834f9e281
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: iceorbital
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
-ms.collection:
-- M365-identity-device-management
+ms.collection: M365-identity-device-management
 ms.subservice: enrollment
-description: Set up Intune for corporate-owned userless devices built on the Android Open Source Project (AOSP) platform.
-ms.date: 2025-05-15T00:00:00.0000000Z
+ms.date: 2025-05-15T00:00:00Z
 ms.topic: how-to
 ms.reviewer: jieyan
-locale: en-us
 document_id: 3f3841b8-a2d0-d0ca-bd70-170783bcb826
 document_version_independent_id: 3f3841b8-a2d0-d0ca-bd70-170783bcb826
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/device-enrollment/android/setup-aosp-corporate-userless.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: device-enrollment/android/setup-aosp-corporate-userless
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/device-enrollment/android/setup-aosp-corporate-userless.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: f16ef08d-61c5-f1d5-a38f-c6c834f9e281
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/device-enrollment/android/setup-aosp-corporate-userless.md
 ---
 
-# Set up Android (AOSP) device management in Intune for corporate-owned userless devices - Microsoft Intune | Microsoft Learn
+# Set up Android (AOSP) device management in Intune for corporate-owned userless devices - Microsoft Intune
 
 Set up enrollment in Microsoft Intune for corporate-owned, userless devices built on the Android Open Source Project (AOSP) platform. Intune offers an *Android (AOSP)* device management solution for corporate-owned Android devices that are:
 

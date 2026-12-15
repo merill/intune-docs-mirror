@@ -1,46 +1,41 @@
 ---
-layout: Conceptual
 title: Send Email Notifications to Noncompliant Devices - Microsoft Intune | Microsoft Learn
+description: Learn how to create notification templates and send email alerts to users with noncompliant devices in Microsoft Intune. Configure actions for noncompliance.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/device-security/compliance/quickstart-noncompliance-notification
+platformId: fc85be3f-98e5-8853-b75d-3f1653e0c4e6
+locale: en-us
+uhfHeaderId: MSDocsHeader-Intune
+page_type: conceptual
 author: ilwu-microsoft
 ms.author: ilwu
 breadcrumb_path: /intune/breadcrumb/toc.json
-uhfHeaderId: MSDocsHeader-Intune
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.collection:
 - M365-identity-device-management
 - sub-device-compliance
 ms.subservice: protect
-description: Learn how to create notification templates and send email alerts to users with noncompliant devices in Microsoft Intune. Configure actions for noncompliance.
-ms.date: 2026-01-20T00:00:00.0000000Z
+ms.date: 2026-01-20T00:00:00Z
 ms.topic: how-to
 ms.reviewer: tycast
-locale: en-us
 document_id: 4ac95a2e-20d4-a933-947f-3b087d5fd467
 document_version_independent_id: 4ac95a2e-20d4-a933-947f-3b087d5fd467
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/device-security/compliance/quickstart-noncompliance-notification.md
 site_name: Docs
 depot_name: MSDN.memdocs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: device-security/compliance/quickstart-noncompliance-notification
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: intune/device-security/compliance/quickstart-noncompliance-notification.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: fc85be3f-98e5-8853-b75d-3f1653e0c4e6
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/device-security/compliance/quickstart-noncompliance-notification.md
 ---
 
-# Send Email Notifications to Noncompliant Devices - Microsoft Intune | Microsoft Learn
+# Send Email Notifications to Noncompliant Devices - Microsoft Intune
 
 Learn how to send email notifications to noncompliant devices using Microsoft Intune. This article walks you through creating notification templates and configuring actions that alert users when their devices fail to meet compliance requirements.
 
