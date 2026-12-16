@@ -46,6 +46,8 @@ Compliance reports help you understand when devices fail to meet your [complianc
 - The compliance status for an individual policy
 - Drill down into individual devices to view specific settings and policies that affect the device
 
+These reporting experiences apply to standard device compliance policies and to Windows [software compliance policies](software-compliance-policy-windows) (public preview).
+
 This article applies to:
 
 - Android device administrator

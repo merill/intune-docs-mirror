@@ -17,9 +17,11 @@ breadcrumb_path: /autopilot/breadcrumb/toc.json
 feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/ef1d6d38-fd1b-ec11-b6e7-0022481f8472
 feedback_system: Standard
 permissioned-type: public
-ms.date: 2026-10-23T00:00:00Z
+ms.date: 2026-12-14T00:00:00Z
 ms.collection: M365-modern-desktop
 ms.topic: faq
+ai-usage: ai-assisted
+ms.custom: msecd-doc-authoring-1033
 document_id: b8f2b988-a367-f387-b7f1-f6897cf6cacd
 document_version_independent_id: b8f2b988-a367-f387-b7f1-f6897cf6cacd
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/autopilot/device-preparation/troubleshooting-faq.yml
@@ -45,6 +47,8 @@ This article provides troubleshooting for common Windows Autopilot device prepar
 ## Company Portal doesn't open after the initial sign-in.
 
 Check that the effective device preparation policy enables [the desktop onboarding experience in Company Portal](desktop-onboarding). Verify the app's version, **System** installation context, **Required** device-group assignment, and selection in the policy's **Apps** section. For more information, see [Requirements](desktop-onboarding#requirements).
+
+If Windows Autopilot device preparation fails during the out-of-box experience (OOBE), the desktop onboarding experience in Company Portal doesn't launch.
 
 ## Company Portal doesn't open automatically after a restart.
 

@@ -43,10 +43,11 @@ Microsoft Intune compliance policies are sets of rules and conditions that you u
 
 If you integrate the compliance results from your policies with Microsoft Entra Conditional Access, you can benefit from an extra layer of security. Conditional Access enforces Microsoft Entra access controls based on a device's current compliance status, helping ensure only compliant devices can access corporate resources.
 
-Intune compliance policies are divided into two areas:
+Intune compliance policies are divided into three areas:
 
 - Compliance policy settings are tenant-wide configurations that act like a built-in compliance policy that every device receives. Compliance policy settings establish how compliance policy works in your Intune environment, including how to treat devices that aren't assigned an explicit device compliance policy.
 - Device compliance policies are discrete sets of platform-specific rules and settings you deploy to groups of users or devices. Devices evaluate the rules in the policy to report a device compliance status. A noncompliant status can result in one or more actions for noncompliance. Microsoft Entra Conditional Access policies can also use that status to block access to organizational resources from that device.
+- Software compliance policies are Windows-specific compliance policies that mark devices noncompliant when Intune detects restricted software in inventory. They use the same compliance and reporting framework as device compliance policies, but they evaluate software inventory instead of built-in device settings.
 
 ## Compliance policy settings
 
@@ -97,7 +98,7 @@ The following topics link to dedicated articles for different aspects of device 
     - **Sending email alerts** to users and groups with details about the noncompliant device. You might configure the policy to send an email immediately upon being marked as noncompliant, and then again, periodically, until the device becomes compliant.
     - **Remotely lock devices** that are noncompliant for some time.
     - **Retire devices** after they're noncompliant for some time. This action marks a qualifying device as ready to be retired. An admin can then view a list of devices marked for retirement and must take an explicit action to retire one or more devices. Retiring a device removes the device from Intune management and removes all company data from the device. For more information about this action, see [Available actions for noncompliance](configure-noncompliance-actions#available-actions-for-noncompliance).
-- [**Create a compliance policy**](create-policy) - With the information in the linked article, you can review prerequisites, work through the options to configure rules, specify actions for noncompliance, and assign the policy to groups. This article also includes information about policy refresh times.
+- [**Create a device compliance policy**](create-policy) - With the information in the linked article, you can review prerequisites, work through the options to configure rules, specify actions for noncompliance, and assign the policy to groups. This article also includes information about policy refresh times.
 
     View the device compliance settings for the different device platforms:
 
@@ -123,17 +124,41 @@ The following topics link to dedicated articles for different aspects of device 
     - macOS
     - Windows
 
+## Software compliance policies
+
+Important
+
+This feature is in public preview.
+
+Software compliance policies are a Windows-specific set of rules and settings regarding software presence on a device that you deploy to groups of users or devices. Devices evaluate the rules in the policy to report a device compliance status. A noncompliant status can result in one or more actions for noncompliance. Microsoft Entra Conditional Access policies can also use that status to block access to organizational resources from that device.
+
+Use software compliance policies to:
+
+- Define the rules and settings regarding software presence that users and managed devices must meet to be compliant. Examples of rules include restricting an app or AI agent from being present on a managed device.
+- Support [actions for noncompliance](configure-noncompliance-actions) that apply to devices that don't meet the policy's compliance rules. Examples of actions for noncompliance include marking the device as noncompliant, being remotely locked, and sending a device user email about the device status so they can fix it.
+
+When using software compliance policies:
+
+- You can deploy policies to users in user groups or devices in device groups. When you deploy a compliance policy to a user, Intune checks all the user's Windows devices for software compliance. Using device groups in this scenario helps with compliance reporting.
+- If you use Microsoft Entra Conditional Access, your Conditional Access policies can use the software compliance results to block access to resources from noncompliant devices.
+- Intune supports [client-driven compliance evaluation](create-policy#client-driven-compliance-evaluation-preview) for software compliance policies. With this capability, supported devices can proactively request compliance re-evaluation when local state changes are detected.
+
+Use the following related articles when you work with Windows software compliance and related Windows compliance scenarios:
+
+- [**Create a software compliance policy for Windows devices**](software-compliance-policy-windows)
+- [**Use custom compliance settings**](custom-settings)
+
 ## Monitor compliance status
 
-Intune includes a device compliance dashboard that you use to monitor the compliance status of devices, and to drill into policies and devices for more information. To learn more about this dashboard, see [Monitor device compliance](monitor-policy).
+Intune includes a device compliance dashboard that you use to monitor the compliance status of devices, and to drill into policies and devices for more information. These monitoring experiences apply to standard device compliance policies and Windows software compliance policies. To learn more about this dashboard, see [Monitor device compliance](monitor-policy).
 
 ## Integrate with Conditional Access
 
-When you use Conditional Access, you can configure your Conditional Access policies to use the results of your device compliance policies to determine which devices can access your organizational resources. This access control is in addition to and separate from the actions for noncompliance that you include in your device compliance policies.
+When you use Conditional Access, you can configure your Conditional Access policies to use the results of your compliance policies to determine which devices can access your organizational resources. This access control is in addition to and separate from the actions for noncompliance that you include in your compliance policies.
 
 When a device enrolls in Intune, it registers in Microsoft Entra ID. The compliance status for devices is reported to Microsoft Entra ID. If your Conditional Access policies have Access controls set to *Require device to be marked as compliant*, Conditional Access uses that compliance status to determine whether to grant or block access to email and other organization resources.
 
-If you use device compliance status with Conditional Access policies, review how your tenant configures the *Mark devices with no compliance policy assigned as* option, which you manage under Compliance policy settings.
+If you use compliance status with Conditional Access policies, review how your tenant configures the *Mark devices with no compliance policy assigned as* option, which you manage under Compliance policy settings.
 
 For more information about using Conditional Access with your device compliance policies, see [Device-based Conditional Access](../conditional-access-integration/scenarios#device-based-conditional-access).
 

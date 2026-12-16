@@ -79,6 +79,8 @@ The **Home**, **Dashboard**, and **Apps Overview** panes provide updated tiles t
 
 This set of reports focuses on compliance settings in your policies. You can get a list of all the devices that are noncompliant, review device compliance trends, and see the device names and their individual noncompliant settings.
 
+For Windows, these reports can include results from standard device compliance policies and Windows [software compliance policies](../../device-security/compliance/software-compliance-policy-windows) (public preview).
+
 Tip
 
 You can view a list of all device monitoring reports in [Microsoft Intune admin center](https://go.microsoft.com/fwlink/?linkid=2109431) by selecting **Devices** &gt; **Monitor**. The **Monitor** pane provides reports related to configuration, compliance, enrollment, and software updates. Additionally, there are other reports that you can view, such as **Device actions**.
@@ -206,6 +208,8 @@ Note
 This report is also known as the **Per policy device compliance status** report.
 
 This report displays a list of compliance policies with a count of devices that are compliant or not compliant to each policy. After the report has been generated, The top-level details you'll see include:
+
+For Windows, this report can include both standard device compliance policies and software compliance policies.
 
 - Policy name
 - Policy platform

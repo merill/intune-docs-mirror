@@ -43,9 +43,13 @@ Device compliance policies are a key feature when using Intune to protect your o
 
 You can also take actions for noncompliance, such as sending a notification email to the user. For an overview of what compliance policies do, and how they're used, see [get started with device compliance](overview).
 
+Important
+
+This article covers standard device compliance policies. For Windows software compliance policies, see [Software compliance policies for Windows devices](software-compliance-policy-windows).
+
 This article:
 
-- Lists the prerequisites and steps to create a compliance policy.
+- Lists the prerequisites and steps to create a device compliance policy.
 - Shows you how to assign the policy to your user and device groups.
 - Describes other features, including scope tags to "filter" your policies, and steps you can take on devices that aren't compliant.
 - Lists the check-in refresh cycle times when devices receive policy updates.
@@ -128,8 +132,8 @@ For more information about using custom compliance settings, including supported
     - [iOS/iPadOS](ref-ios-ipados-settings)
     - [Linux](ref-linux-settings)
     - [macOS](ref-macos-settings)
-    - [Windows 8.1 and later](ref-windows-8-1-settings)
     - [Windows](ref-windows-settings)
+    - [Windows 8.1 and later](ref-windows-8-1-settings)
 7. Optionally, add custom settings for supported platforms.
 
     Tip
