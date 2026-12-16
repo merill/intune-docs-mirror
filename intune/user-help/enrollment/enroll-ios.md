@@ -13,7 +13,7 @@ feedback_system: Standard
 ms.service: microsoft-intune
 ms.subservice: end-user
 ms.topic: end-user-help
-ms.date: 2026-10-03T00:00:00Z
+ms.date: 2026-12-15T00:00:00Z
 document_id: 99a6423f-d6c8-0300-4155-0c42198d558c
 document_version_independent_id: 99a6423f-d6c8-0300-4155-0c42198d558c
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/user-help/enrollment/enroll-ios.md
@@ -61,6 +61,10 @@ Initiate enrollment in the Settings app by signing in with your work or school a
 - Stable Wi-Fi connection
 
 If this method is unavailable on your device, enroll your device with the Company Portal app or by using web enrollment.
+
+Important
+
+In iOS/iPadOS 27.2, you might see a **Remove Existing App** screen for Microsoft Authenticator during enrollment. Select **Skip**, not **Remove App**, to keep your existing Authenticator app and account information. Removing the app can delete the account information you use to sign in. If you already removed the app and need help signing in, contact your organization's support person.
 
 1. Open the Settings app on your device.
 2. Go to **General** &gt; **VPN & Device Management**.

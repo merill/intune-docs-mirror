@@ -13,7 +13,7 @@ feedback_system: Standard
 ms.service: microsoft-intune
 ms.collection: M365-identity-device-management
 ms.subservice: enrollment
-ms.date: 2026-10-27T00:00:00Z
+ms.date: 2026-12-15T00:00:00Z
 ms.topic: how-to
 document_id: 1f8b72f3-eaa9-89fb-d7af-4abc41da0e21
 document_version_independent_id: 1f8b72f3-eaa9-89fb-d7af-4abc41da0e21
@@ -163,6 +163,10 @@ Create an enrollment profile for devices enrolling by using account driven user 
 To initiate device enrollment on a personal device, the device owner must go to the **Settings** app and sign in with their work or school account. If they attempt to sign in to an app with their work or school account, the app alerts them to the enrollment requirement and tells them how to proceed.
 
 This section describes the enrollment steps for device users. We recommend using this information in your organization's device onboarding documentation or for troubleshooting and support.
+
+Important
+
+In iOS/iPadOS 27.2, Apple introduced a **Remove Existing App** screen that can appear during account driven user enrollment when Microsoft Authenticator is already installed. Tell users to select **Skip**, not **Remove App**, to keep their existing Authenticator app and account information. Removing the app can delete stored accounts and multifactor authentication (MFA) information and disrupt sign-in. Include this guidance in your onboarding documentation and notify your help desk.
 
 1. Open the **Settings** app on your device.
 2. Select **General**.
