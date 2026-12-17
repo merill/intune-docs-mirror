@@ -12,7 +12,7 @@ breadcrumb_path: /intune/breadcrumb/toc.json
 feedback_system: Standard
 ms.service: microsoft-intune
 ms.subservice: protect
-ms.date: 2026-03-31T00:00:00Z
+ms.date: 2026-12-16T00:00:00Z
 ms.reviewer: mobattul
 ms.topic: how-to
 document_id: ff8fca75-6908-c455-a359-7ae2448a0bf7
@@ -160,6 +160,10 @@ A more recent update is deployed when the following conditions are met:
     When a scan identifies a newer update, Windows Update attempts to stop installation of the original update, cancels the restart, and then starts the download and installation of the more recent update.
 
 While expedite update policies will override an update deferral for the update version that's specified in the policy, they don't override deferrals that are in place for any other update version.
+
+Tip
+
+Before you expedite, check for paused quality updates. Devices with an active pause don't get expedited updates until the pause ends or is removed.
 
 ### Example of installing an expedited update
 

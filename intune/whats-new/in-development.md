@@ -11,7 +11,7 @@ ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
 feedback_system: Standard
 ms.service: microsoft-intune
-ms.date: 2026-11-30T00:00:00Z
+ms.date: 2026-12-16T00:00:00Z
 ms.topic: whats-new
 ai-usage: ai-assisted
 ms.custom: msecd-doc-authoring-1030
@@ -57,14 +57,6 @@ You can use RSS to be notified when this article is updated. For more informatio
 We're fixing how scope tags work with Endpoint Privilege Management (EPM) reports. With this change, EPM reports will respect the report viewer's assigned scope and display the details for only the users and devices that the report user is scoped to view.
 
 ## Device configuration
-
-### View eSIM profiles and deployment status for Windows devices
-
-Microsoft Intune will add Windows eSIM profile information and deployment status to the Properties Catalog. This visibility will make it easier to identify devices that require follow-up and validate profile deployment across your managed Windows estate.
-
-Applies to:
-
-- Windows
 
 ### Support for the KEYENCE OEMConfig app on Android Enterprise
 
