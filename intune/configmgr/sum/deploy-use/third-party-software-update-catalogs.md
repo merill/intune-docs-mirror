@@ -22,6 +22,8 @@ ms.date: 2024-04-18T00:00:00Z
 ms.subservice: software-updates
 ms.topic: reference
 ms.collection: tier3
+ai-usage: ai-assisted
+ms.custom: msecd-doc-authoring-1032
 document_id: 675af475-6082-11d4-8540-daf0c6f1636e
 document_version_independent_id: 6b484365-3805-5c3f-cafb-7163066f1219
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/sum/deploy-use/third-party-software-update-catalogs.md
@@ -51,6 +53,7 @@ To make it easier to find custom catalogs, we're providing a list of links as a 
 | Custom catalog provider | URL |
 | --- | --- |
 | Adobe | Multiple catalogs are available from Adobe. https://www.adobe.com/devnet-docs/acrobatetk/tools/DesktopDeployment/sccm.html |
+| ASUS | https://dlcdnccls.asus.com/data/ASUSCatalog/ASUSCatalog.cab |
 | Centero Software Manager | https://docs.software-manager.com/docs/csm-for-sccm |
 | Dell | *Partner catalog* available in the **Third-Party Software Update Catalogs** node https://www.dell.com/support/article/sln311138/https://downloads.dell.com/Catalog/DellSDPCatalogPC.cabhttps://downloads.dell.com/Catalog/DellSDPCatalog.cab |
 | Fujitsu | https://support.ts.fujitsu.com/GFSMS/globalflash/FJSVUMCatalogForSCCM.cab |
