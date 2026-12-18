@@ -1,6 +1,6 @@
 ---
-title: Remove device from Company Portal website - Microsoft Intune | Microsoft Learn
-description: Sign in to the Intune Company Portal website to unregister a personal device from work or school.
+title: Remove Device from Company Portal Website - Microsoft Intune | Microsoft Learn
+description: Unenroll your personal device using the Intune Company Portal website. Learn how to remove Android, iOS, macOS, or Windows devices from work or school management.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/user-help/device-actions/remove-device-company-portal-website
 platformId: 4f4f381b-a8cb-595f-0598-343dd51642b1
 locale: en-us
@@ -13,7 +13,7 @@ feedback_system: Standard
 ms.service: microsoft-intune
 ms.subservice: end-user
 ms.topic: end-user-help
-ms.date: 2024-11-08T00:00:00Z
+ms.date: 2026-12-09T00:00:00Z
 document_id: 7898ed59-c0a3-44b0-95b9-0ac85f66c60f
 document_version_independent_id: 7898ed59-c0a3-44b0-95b9-0ac85f66c60f
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/user-help/device-actions/remove-device-company-portal-website.md
@@ -31,7 +31,7 @@ source_path: intune/user-help/device-actions/remove-device-company-portal-websit
 github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/user-help/device-actions/remove-device-company-portal-website.md
 ---
 
-# Remove device from Company Portal website - Microsoft Intune
+# Remove Device from Company Portal Website - Microsoft Intune
 
 **Applies to**:
 
@@ -40,7 +40,7 @@ github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/m
 - macOS
 - Windows
 
-Use the Company Portal website to remotely unenroll and unregister a personal device from work or school. Once you remove a device, your organization no longer manages the device and it is removed from the Company Portal app and website. You might lose access to protected work data, such as files, apps, and email, on the device after you unenroll.
+Use the Company Portal website to remotely unenroll and unregister a personal device from work or school. After you remove a device, your organization no longer manages the device and it is removed from the Company Portal app and website. You might lose access to protected work data, such as files, apps, and email, on the device after you unenroll.
 
 1. Sign in to the [Company Portal website](https://portal.manage.microsoft.com) with your work or school account. You can sign in on any device.
 2. Go to **Devices** and select the device you want to remove.

@@ -1,12 +1,12 @@
 ---
-title: Use ADMX templates on Windows devices in Microsoft Intune - Microsoft Intune | Microsoft Learn
-description: Use the settings catalog to configure administrative templates (ADMX) in Microsoft Intune on Windows 10/11 client devices. You can configure some Control Panel features, Start menu and task bar notifications, event log service, prevent IIS installation, and more.
+title: Use ADMX Templates on Windows Devices in Microsoft Intune - Microsoft Intune | Microsoft Learn
+description: Use the settings catalog to configure administrative templates (ADMX) in Microsoft Intune on Windows client devices.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/device-configuration/settings-catalog/configure-admx-templates-windows
 platformId: df8e394a-4fa5-5f67-3a56-628d3379b6dd
 locale: en-us
 uhfHeaderId: MSDocsHeader-Intune
 page_type: conceptual
-author: iceorbital
+author: TimShererWithAquent
 ms.author: acabello
 breadcrumb_path: /intune/breadcrumb/toc.json
 feedback_system: Standard
@@ -15,8 +15,7 @@ ms.collection:
 - M365-identity-device-management
 - msec-ai-copilot
 ms.subservice: configuration
-ms.date: 2025-09-25T00:00:00Z
-ms.update-cycle: 180-days
+ms.date: 2026-12-10T00:00:00Z
 ms.topic: how-to
 ms.reviewer: mikedano
 document_id: 37a226d8-0ecc-1140-3f76-f88ccf39e9c5
@@ -36,9 +35,9 @@ source_path: intune/device-configuration/settings-catalog/configure-admx-templat
 github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/device-configuration/settings-catalog/configure-admx-templates-windows.md
 ---
 
-# Use ADMX templates on Windows devices in Microsoft Intune - Microsoft Intune
+# Use ADMX Templates on Windows Devices in Microsoft Intune - Microsoft Intune
 
-The [Intune settings catalog](./) includes **Administrative Templates** that you can use to help manage Windows client devices. These settings are built in to Intune (no downloading), and don't require any customizations, including using OMA-URI.
+The [Intune settings catalog](./) includes **Administrative Templates** that you can use to help manage Windows client devices. Intune includes these settings. You don't need to download them, and they don't require any customizations, including using OMA-URI.
 
 This feature applies to:
 
@@ -46,14 +45,14 @@ This feature applies to:
 
 You can import custom and non-Microsoft ADMX and ADML files. For more information, see [Import custom or partner ADMX files](import-custom-admx-templates).
 
-This article describes the steps to use the administrative templates in the settings catalog. When the settings catalog policy is created, you can assign or deploy this profile to Windows client devices in your organization.
+This article describes the steps to use the administrative templates in the settings catalog. When you create the settings catalog policy, you can assign or deploy this profile to Windows client devices in your organization.
 
 ## Before you begin
 
 - Some settings aren't included in all Windows editions. For the best experience, we recommend using the Windows Enterprise edition.
-- The Windows settings use the [Windows policy CSPs](/en-us/windows/client-management/mdm/policy-configuration-service-provider#policies-supported-by-group-policy-and-admx-backed-policies). The CSPs work on different editions of Windows, such as Home, Professional, Enterprise, and so on. To see if a CSP works on a specific edition, go to [Windows policy CSPs](/en-us/windows/client-management/mdm/policy-configuration-service-provider#policies-supported-by-group-policy-and-admx-backed-policies).
-- The Windows settings in Intune correlate to the on-premises group policy path you see in Local Group Policy Editor (`gpedit`).
-- Starting with the December 2412 release, the **Templates** &gt; **Administrative Templates** profile type in the Intune admin center is deprecated and read-only. For more information on this change, see [Windows device configuration policies migrating to unified settings platform in Intune](https://techcommunity.microsoft.com/t5/intune-customer-success/support-tip-windows-device-configuration-policies-migrating-to/ba-p/4189665).
+- The Windows settings use the [Windows policy CSPs](/en-us/windows/client-management/mdm/policy-configuration-service-provider#policies-supported-by-group-policy-and-admx-backed-policies). The CSPs work on different editions of Windows, such as Home, Professional, and Enterprise. To see if a CSP works on a specific edition, see [Windows policy CSPs](/en-us/windows/client-management/mdm/policy-configuration-service-provider#policies-supported-by-group-policy-and-admx-backed-policies).
+- The Windows settings in Intune correlate to the on-premises Group Policy path you see in Local Group Policy Editor (`gpedit`).
+- Starting with the December 2412 release, the **Templates** &gt; **Administrative Templates** profile type in the Intune admin center is deprecated and read-only. For more information, see [Windows device configuration policies migrating to unified settings platform in Intune](https://techcommunity.microsoft.com/t5/intune-customer-success/support-tip-windows-device-configuration-policies-migrating-to/ba-p/4189665).
 
     If you use custom ADMX templates, you can still [import administrative templates](import-custom-admx-templates).
 
@@ -76,12 +75,12 @@ This article describes the steps to use the administrative templates in the sett
     [![Screenshot that shows how to expand administrative templates in a settings catalog policy in Microsoft Intune.](media/configure-admx-templates-windows/settings-catalog-administrative-templates.png)](media/configure-admx-templates-windows/settings-catalog-administrative-templates.png#lightbox)
 8. When you select a setting, you can see `(User)` in the setting name. `(User)` means that the settings apply to users when they sign in. Settings that don't have `(User)` in the setting name apply to devices.
 
-    [![See the settings that apply to users and that apply to devices in the settings catalog in Microsoft Intune and Intune admin center](media/configure-admx-templates-windows/settings-catalog-administrative-templates-user.png)](media/configure-admx-templates-windows/settings-catalog-administrative-templates-user.png#lightbox)
+    [![Screenshot that shows the settings that apply to users and that apply to devices in the settings catalog in Microsoft Intune and Intune admin center.](media/configure-admx-templates-windows/settings-catalog-administrative-templates-user.png)](media/configure-admx-templates-windows/settings-catalog-administrative-templates-user.png#lightbox)
 9. Select a setting you want to configure. For example, expand **Control Panel** &gt; **Personalization** &gt; select **Enable screen saver (User)**. Close the settings picker.
 
     When you select the setting, it's added to the policy, and ready for you to configure:
 
-    [![See a sample setting in the settings catalog in Microsoft Intune and Intune admin center that you can configure](media/configure-admx-templates-windows/settings-catalog-administrative-templates-sample-setting.png)](media/configure-admx-templates-windows/settings-catalog-administrative-templates-sample-setting.png#lightbox)
+    [![Screenshot shows a sample setting in the settings catalog in Microsoft Intune and Intune admin center that you can configure.](media/configure-admx-templates-windows/settings-catalog-administrative-templates-sample-setting.png)](media/configure-admx-templates-windows/settings-catalog-administrative-templates-sample-setting.png#lightbox)
 10. Select **Next**.
 11. In **Scope tags** (optional), assign a tag to filter the profile to specific IT groups, such as `US-NC IT Team` or `JohnGlenn_ITDepartment`. For more information, see [Use role-based access control (RBAC) and scope tags for distributed IT](../../fundamentals/role-based-access-control/scope-tags).
 
@@ -99,7 +98,7 @@ The next time the device checks for configuration updates, the settings you conf
 
 ## Create a Known Issue Rollback policy
 
-On your enrolled devices, you can use administrative templates to create a Known Issue Rollback (KIR) policy and deploy this policy to your Windows devices. See [Deploy a KIR activation using Microsoft Intune ADMX policy ingestion to managed devices](/en-us/troubleshoot/windows-client/group-policy/use-group-policy-to-deploy-known-issue-rollback#deploy-a-kir-activation-using-microsoft-intune-admx-policy-ingestion-to-the-managed-devices).
+On your enrolled devices, use administrative templates to create a Known Issue Rollback (KIR) policy. Deploy this policy to your Windows devices. See [Deploy a KIR activation using Microsoft Intune ADMX policy ingestion to managed devices](/en-us/troubleshoot/windows-client/group-policy/use-group-policy-to-deploy-known-issue-rollback#deploy-a-kir-activation-using-microsoft-intune-admx-policy-ingestion-to-the-managed-devices).
 
 For more information about KIR, see:
 

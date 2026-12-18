@@ -1,6 +1,6 @@
 ---
-title: Enable eSIM data connections in Microsoft Intune - Microsoft Intune | Microsoft Learn
-description: Add or use eSIM to get internet and data access using different data plans. In Intune, add or import activation codes, and then assign these activation codes using a configuration profile. You can also monitor the eSIM profiles and check the status of the eSIM-enabled devices.
+title: Enable eSIM Data Connections in Microsoft Intune - Microsoft Intune | Microsoft Learn
+description: In Intune, add or import activation codes, and then assign these activation codes using a configuration profile. Check status of eSIM-enabled devices.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/device-configuration/templates/enable-esim
 platformId: fba6badc-0ab4-5014-1541-1d0e72e9d498
 locale: en-us
@@ -14,7 +14,7 @@ ms.service: microsoft-intune
 ms.collection: M365-identity-device-management
 ms.subservice: configuration
 keywords: ''
-ms.date: 2024-06-25T00:00:00Z
+ms.date: 2026-12-10T00:00:00Z
 ms.topic: how-to
 ms.reviewer: nicolezhao, hejimenez
 document_id: 1b9d04ef-38d9-cd9b-b9b9-6ed108af313a
@@ -34,11 +34,11 @@ source_path: intune/device-configuration/templates/enable-esim.md
 github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/device-configuration/templates/enable-esim.md
 ---
 
-# Enable eSIM data connections in Microsoft Intune - Microsoft Intune
+# Enable eSIM Data Connections in Microsoft Intune - Microsoft Intune
 
-eSIM is an embedded SIM chip, and lets you connect to the Internet over a cellular data connection on an eSIM-capable device, such as the [Surface LTE Pro](https://www.microsoft.com/surface/business/surface-pro). With an eSIM, you don't need to get a SIM card from your mobile operator. As a global traveler, you can also switch between mobile operators and data plans to always stay connected.
+eSIM is an embedded SIM chip. It lets you connect to the Internet over a cellular data connection on an eSIM-capable device, such as the [Surface LTE Pro](https://www.microsoft.com/surface/business/surface-pro). With an eSIM, you don't need to get a SIM card from your mobile operator. As a global traveler, you can also switch between mobile operators and data plans to always stay connected.
 
-For example, you have a cellular data plan for work, and another data plan with a different mobile operator for personal use. When traveling, you can get Internet access by finding mobile operators with data plans in that area.
+For example, you might have a cellular data plan for work, and another data plan with a different mobile operator for personal use. When traveling, you can get Internet access by finding mobile operators with data plans in that area.
 
 This feature applies to:
 
@@ -48,42 +48,42 @@ In Intune, you can bulk activate eSIM codes using the following options:
 
 | Option | Platform support | Description |
 | --- | --- | --- |
-| **Import activation codes using a CSV file (this article)** | ![check-icon](../../media/icons/16/check.svg) Windows 11 (**supported, but not recommended**) - [Use an eSIM download server](configure-esim-download-server) instead![check-icon](../../media/icons/16/check.svg) Windows 10 | In an eSIM policy, import one-time-use activation codes. The eSIM hardware uses the activation codes to contact the mobile operator, download the eSIM policy, and configure cellular activation. Requires individual activation codes given to you by the mobile operator. |
+| **Import activation codes by using a CSV file (this article)** | ![check-icon](../../media/icons/16/check.svg) Windows 11 (**supported, but not recommended**) - [Use an eSIM download server](configure-esim-download-server) instead![check-icon](../../media/icons/16/check.svg) Windows 10 | In an eSIM policy, import one-time-use activation codes. The eSIM hardware uses the activation codes to contact the mobile operator, download the eSIM policy, and configure cellular activation. Requires individual activation codes that the mobile operator gives you. |
 | **[eSIM download server](configure-esim-download-server)** | ![check-icon](../../media/icons/16/check.svg) Windows 11 (**recommended**) ![error-icon](../../media/icons/16/error.svg) Windows 10 | In a settings catalog policy, add your mobile operator's download server FQDN. The device contacts the download server, authenticates, and receives eSIM connection info. No individual activation codes needed. |
 
-This article describes how to import the activation codes in bulk, and then deploy these codes to your eSIM-capable devices. This feature is in [public preview](../../fundamentals/public-preview).
+This article describes how to import activation codes in bulk and deploy these codes to your eSIM-capable devices. This feature is in [public preview](../../fundamentals/public-preview).
 
 Note
 
-You can create a custom OMA-URI profile using the [eUICCs CSP](/en-us/windows/client-management/mdm/euiccs-csp). Be sure to deploy one custom profile for each device. The profile must include the device ICCID and matching activation code from the carrier for each device.
+You can create a custom OMA-URI profile by using the [eUICCs CSP](/en-us/windows/client-management/mdm/euiccs-csp). Be sure to deploy one custom profile for each device. The profile must include the device ICCID and matching activation code from the carrier for each device.
 
 ## Prerequisites
 
 To deploy eSIM to your devices using Intune, you need the following prerequisites:
 
-- **Windows** devices that are enrolled and MDM managed by Intune. For information on the enrollment options for Windows devices, go to [Windows enrollment guide for Microsoft Intune](../../device-enrollment/windows/guide).
+- **Windows** devices that are enrolled and MDM managed by Intune. For more information, see [Windows enrollment guide for Microsoft Intune](../../device-enrollment/windows/guide).
 
     Important
 
     On October 14, 2025, [Windows 10 reached end of support](/en-us/lifecycle/announcements/windows-10-end-of-support) and won't receive quality and feature updates. Windows 10 is an **allowed** version in Intune. Devices running this version can still enroll in Intune and use eligible features, but functionality won't be guaranteed and can vary.
-- **eSIM capable devices**, like the Surface LTE. To determine if your Windows device supports eSIM, go to [Use an eSIM to get a cellular data connection on your Windows PC](https://support.microsoft.com/help/4020763/windows-10-use-esim-for-cellular-data). If you're unsure if your devices support eSIM, then you can also contact your device manufacturer.
-- **Activation codes** provided by your mobile operator. These one time-use activation codes are added to Intune, and deployed to your eSIM capable devices. Contact your mobile operator to acquire eSIM activation codes.
+- **eSIM capable devices**, like the Surface LTE. To determine if your Windows device supports eSIM, see [Use an eSIM to get a cellular data connection on your Windows PC](https://support.microsoft.com/help/4020763/windows-10-use-esim-for-cellular-data). If you're unsure if your devices support eSIM, contact your device manufacturer.
+- **Activation codes** provided by your mobile operator. These one-time-use activation codes are added to Intune and deployed to your eSIM capable devices. Contact your mobile operator to acquire eSIM activation codes.
 - Sign in to the [Microsoft Intune admin center](https://go.microsoft.com/fwlink/?linkid=2109431) with an account that has the **[Policy and Profile Manager](../../fundamentals/role-based-access-control/ref-built-in-roles#policy-and-profile-manager)** built-in role. For more information on the built-in roles, go to [Role-based access control for Microsoft Intune](../../fundamentals/role-based-access-control/overview).
 
 ## Deploy eSIM to devices - overview
 
-To deploy eSIM to devices, an Administrator completes the following tasks:
+To deploy eSIM to devices, an administrator completes the following tasks:
 
-1. Import activation codes provided by your mobile operator
-2. Create a Microsoft Entra device group that includes your eSIM capable devices
-3. Assign the Microsoft Entra group to your imported subscription pool
-4. Monitor the deployment
+1. Import activation codes provided by your mobile operator.
+2. Create a Microsoft Entra device group that includes your eSIM capable devices.
+3. Assign the Microsoft Entra group to your imported subscription pool.
+4. Monitor the deployment.
 
 This article guides you through these steps.
 
 ## Step 1 - Add cellular activation codes
 
-Cellular activation codes are provided by your mobile operator in a comma-separated file (csv). When you have this file, add it to Intune using the following steps:
+Your mobile operator provides cellular activation codes in a comma-separated values (CSV) file. When you get this file, add it to Intune by using the following steps:
 
 1. Sign in to the [Microsoft Intune admin center](https://go.microsoft.com/fwlink/?linkid=2109431).
 2. Select **Devices** &gt; **Manage devices** &gt; **eSIM cellular profiles** &gt; **Add**.
@@ -92,35 +92,35 @@ Cellular activation codes are provided by your mobile operator in a comma-separa
 
 ### CSV file requirements
 
-When working with the `csv` file with the activation codes, be sure you or your mobile operator follows the requirements:
+When you work with the CSV file that has the activation codes, ensure you or your mobile operator follows these requirements:
 
 - The file must be in `csv` format (`filename.csv`).
-- The file structure must adhere to a strict format. Otherwise, the import fails. Intune checks the file on import, and fails if errors are found.
-- Activation codes are used only once. It's not recommended to import activation codes that you previously imported, as it can cause problems when you deploy to the same or different device.
-- Each file should be specific to a single mobile operator, and all activation codes specific to the same billing plan. Intune randomly distributes the activation codes to targeted devices. There isn't any guarantee which device gets a specific activation code.
-- A maximum of 1,000 activation codes can be imported in one `csv` file.
+- The file structure must follow a strict format. Otherwise, the import fails. Intune checks the file on import, and fails if it finds errors.
+- Activation codes are single-use. Don't import activation codes that you previously imported, because it can cause problems when you deploy to the same or different device.
+- Each file should be specific to a single mobile operator and all activation codes should be specific to the same billing plan. Intune randomly distributes the activation codes to targeted devices. There's no guarantee which device gets a specific activation code.
+- You can import up to 1,000 activation codes in one CSV file.
 
 ### CSV file example
 
 1. The first row and first cell of the `csv` is the URL of the mobile operator eSIM activation service, which is called SM-DP+ (Subscription Manager Data Preparation server). The URL should be a fully qualified domain name (FQDN) without any commas.
 2. The second and all later rows are unique one-time use activation codes that include two values:
 
-    1. First column is the unique ICCID (the identifier of the SIM chip)
-    2. Second column is the Matching ID with only a comma separating them (no comma at the end). See the following example:
+    - First column is the unique ICCID, which is the identifier of the SIM chip
+    - Second column is the Matching ID with only a comma separating them. There's no comma at the end. See the following example:
 
-        ![Mobile operator activation code sample csv file.](media/enable-esim/url-activation-code-examples.png)
-3. The cellular subscription becomes the first part of the SMDP of your mobile operator. For example, in the previous image, the first row includes the `smdp.skynet.mobile` URL of the mobile operator. Intune names the cellular subscription pool name as `smdp`:
+        ![Screenshot shows the Mobile operator activation codes in a sample csv file.](media/enable-esim/url-activation-code-examples.png)
+3. The cellular subscription becomes the first part of the SMDP of your mobile operator. For example, in the preceding image, the first row includes the `smdp.skynet.mobile` URL of the mobile operator. Intune names the cellular subscription pool name as `smdp`:
 
-    ![Cellular subscription pool is named the activation code sample csv file name.](media/enable-esim/subscription-pool-name-csv-file.png)
+    ![Screenshot shows the cellular subscription pool that is named the activation code sample csv file name.](media/enable-esim/subscription-pool-name-csv-file.png)
 
 Important
 
-You can't have two lists with the same provider. If you try to upload two lists with the same provider, you may get a `The request is invalid` error message.
+You can't have two lists with the same provider. If you try to upload two lists with the same provider, you might get a `The request is invalid` error message.
 
-To add more devices with the same provider or carrier, then you must:
+To add more devices with the same provider or carrier, you must:
 
 - Remove the current `.csv`.
-- Upload a new `.csv` that has all the old device/ICCID pairs and has the new devices you want to add.
+- Upload a new `.csv` that has all the old device and ICCID pairs and includes the new devices you want to add.
 
 ## Step 2 - Create a Microsoft Entra device group
 
@@ -128,7 +128,7 @@ Create a device group that includes the eSIM capable devices. [Add groups](../..
 
 Note
 
-- Only devices are targeted, users aren't targeted.
+- Only devices are targeted. Users aren't targeted.
 - We recommend creating a static Microsoft Entra device group that includes your eSIM devices. Using a group confirms you target only eSIM devices.
 
 ## Step 3 - Assign eSIM activation codes to devices
@@ -140,7 +140,7 @@ Assign the profile to the Microsoft Entra group that includes your eSIM devices.
 3. In the list of profiles, select the eSIM cellular subscription pool you want to assign, and then select **Assignments**.
 4. Choose to **Include** groups or **Exclude** groups, and then select the groups.
 
-    ![Include the device group to assign the profile in Microsoft Intune.](media/enable-esim/include-exclude-groups.png)
+    ![Screenshot shows the option to include the device group to assign the profile in Microsoft Intune.](media/enable-esim/include-exclude-groups.png)
 5. When you select your groups, you're choosing a Microsoft Entra group. To select multiple groups, use the **Ctrl** key, and select the groups.
 6. When done, **Save** your changes.
 
@@ -153,46 +153,45 @@ eSIM activation codes are used once. After Intune installs an activation code on
 After you assign the profile, you can monitor the deployment status of a subscription pool.
 
 1. Sign in to the [Microsoft Intune admin center](https://go.microsoft.com/fwlink/?linkid=2109431).
-2. Select **Devices** &gt; **Manage devices** &gt; **eSIM cellular profiles**. All of your existing eSIM cellular subscription pools are listed.
+2. Select **Devices** &gt; **Manage devices** &gt; **eSIM cellular profiles**. You see all of your existing eSIM cellular subscription pools.
 3. Select a subscription, and review the **Deployment Status**.
 
 ### Check the profile status
 
 After you create your device profile, Intune provides graphical charts. These charts display the status of a profile, such as it being successfully assigned to devices, or if the profile shows a conflict.
 
-1. Select **Devices** &gt; **Manage devices** &gt; **eSIM cellular profiles** &gt; Select an existing subscription.
+1. Select **Devices** &gt; **Manage devices** &gt; **eSIM cellular profiles**, and then select an existing subscription.
 2. In the **Overview** tab, the top graphical chart shows the number of devices assigned to the specific eSIM cellular subscription pool deployment.
 
     It also shows the number of devices for other platforms that are assigned the same device profile.
 
     Intune shows the delivery and installation status for the activation code targeted to devices.
 
-    - **Device not synced**: The targeted device hasn't synced with the Intune service since the eSIM deployment policy was created. The device must check in with Intune to receive any policy.
-    - **Activation pending**: A transient state when Intune is actively installing the activation code on the device
-    - **Active**: Activation code installation successful
-    - **Activation fail**: Activation code installation failed; Go to Best practices & troubleshooting (in this article).
+    - **Device not synced**: The targeted device didn't sync with the Intune service since the eSIM deployment policy was created. The device must check in with Intune to receive any policy.
+    - **Activation pending**: A transient state when Intune is actively installing the activation code on the device.
+    - **Active**: Activation code installation successful.
+    - **Activation fail**: Activation code installation failed. See Best practices & troubleshooting.
 
 #### View the detailed device status
 
-In **Device Status**, you can monitor and view a detailed list of devices you can view.
+In **Device Status**, you can monitor and view a detailed list of devices.
 
-1. Select **Devices** &gt; **Manage devices** &gt; **eSIM cellular profiles** &gt; Select an existing subscription.
+1. Select **Devices** &gt; **Manage devices** &gt; **eSIM cellular profiles**, and then select an existing subscription.
 2. Select **Device Status**. Intune shows more details about the device:
 
-    - **Device Name**: Name of the device that is targeted
-    - **User**: User of the enrolled device
-    - **ICCID**: Unique code provided by the mobile operate within the activation code installed on the device
-    - **Activation Status**: Intune delivery and installation status of the activation code on the device
+    - **Device Name**: Name of the device that is targeted.
+    - **User**: User of the enrolled device.
+    - **ICCID**: Unique code provided by the mobile operator within the activation code installed on the device.
+    - **Activation Status**: Intune delivery and installation status of the activation code on the device.
     - **Cellular status**: State provided by the mobile operator. Follow up with mobile operator to troubleshoot.
-    - **Last Check-In**: Date the device last communicated with Intune
+    - **Last Check-In**: Date the device last communicated with Intune.
 
 ### Monitor eSIM profile details on the actual device
 
 1. On your device, open **Settings** &gt; go to **Network & Internet**.
-2. Select **Cellular** &gt; **Manage eSIM profiles**.
-3. The eSIM profiles are listed:
+2. Select **Cellular** &gt; **Manage eSIM profiles**. The eSIM profiles are listed:
 
-    ![View the eSIM profiles in your device settings.](media/enable-esim/device-settings-cellular-profiles.png)
+    ![Screenshot shows the option to view the eSIM profiles in your device settings.](media/enable-esim/device-settings-cellular-profiles.png)
 
 ## Remove the eSIM profile from device
 
@@ -214,13 +213,9 @@ Removing the profile might not stop billing. Contact your mobile operator to che
 
 ## Best practices & troubleshooting
 
-- Be sure your `.csv` file is properly formatted. Confirm the file doesn't include duplicate codes, doesn't include multiple mobile operators, or doesn't include different data plans. Remember, each file must be unique to a mobile operator and cellular data plan.
-- Create a static device Microsoft Entra group that only includes the eSIM devices that are targeted.
+- Ensure your `.csv` file is properly formatted. Confirm the file doesn't include duplicate codes, multiple mobile operators, or different data plans. Each file must be unique to a mobile operator and cellular data plan.
+- Create a static device Entra group that only includes the eSIM devices you want to target.
 - If there's an issue with the deployment status, check the following settings:
 
-    - **File format not proper**: To properly format your file, go to **Step 1 - Add cellular activation codes** (in this article).
-    - **Cellular activation failure, contact mobile operator**: The activation code might not be activated within their network. Or, the profile download and cellular activation failed.
-
-## Resources
-
-[Configure device profiles](../overview)
+    - **File format not proper**: To properly format your file, see Step 1 - Add cellular activation codes.
+    - **Cellular activation failure, contact mobile operator**: The activation code might not be activated in their network. Or, the profile download and cellular activation failed.

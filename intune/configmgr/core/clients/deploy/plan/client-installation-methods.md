@@ -1,6 +1,6 @@
 ---
-title: Client installation methods - Configuration Manager | Microsoft Learn
-description: Learn about the methods of installing the Configuration Manager client.
+title: Client Installation Methods - Configuration Manager | Microsoft Learn
+description: Compare Configuration Manager client installation methods, including client push, group policy, and Intune MDM. Learn which method best fits your organization.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/core/clients/deploy/plan/client-installation-methods
 platformId: c3376665-dbbe-628d-d117-87aedccbbd87
 locale: en-us
@@ -18,10 +18,10 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-ms.date: 2024-10-18T00:00:00Z
 ms.subservice: core-infra
 ms.topic: concept-article
 ms.collection: tier3
+ms.date: 2026-12-10T00:00:00Z
 document_id: c901582c-2b76-bc8e-929b-b173f30e161c
 document_version_independent_id: 28df8998-d9ab-d2de-9491-c39ea33deed5
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/configmgr/core/clients/deploy/plan/client-installation-methods.md
@@ -38,11 +38,11 @@ source_path: intune/configmgr/core/clients/deploy/plan/client-installation-metho
 github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/core/clients/deploy/plan/client-installation-methods.md
 ---
 
-# Client installation methods - Configuration Manager
+# Client Installation Methods - Configuration Manager
 
 *Applies to: Configuration Manager (current branch)*
 
-You can use different methods to install the Configuration Manager client software. Use one method, or a combination of methods. This article describes each method, so you can learn which one works best for your organization.
+You can use different methods to install the Configuration Manager client software. Use one method or a combination of methods. This article describes each method, so you can learn which one works best for your organization.
 
 ## Client push installation
 
@@ -52,14 +52,14 @@ You can use different methods to install the Configuration Manager client softwa
 
 - Can be used to install the client on a single computer, a collection of computers, or to the results from a query.
 - Can be used to automatically install the client on all discovered computers.
-- Automatically uses client installation properties defined on the **Client** tab in the **Client Push Installation Properties** dialog box.
+- Automatically uses client installation properties defined on the **Client** tab in the **Client Push Installation Properties** dialog.
 
 #### Disadvantages
 
 - Can cause high network traffic when pushing to large collections.
-- Can only be used on computers that have been discovered by Configuration Manager.
+- Can only be used on computers that Configuration Manager discovers.
 - Can't be used to install clients in a workgroup.
-- A client push installation account must be specified that has administrative rights to the intended client computer.
+- You must specify a client push installation account that has administrative rights to the intended client computer.
 - Windows Firewall must be configured with exceptions on client computers.
 - You can't cancel client push installation. Configuration Manager tries to install the client on all discovered resources. It retries any failures for up to seven days.
 
@@ -72,36 +72,36 @@ For more information, see [How to install clients with client push](../deploy-cl
 #### Advantages
 
 - Can use your existing software updates infrastructure to manage the client software.
-- If Windows Server Update Services (WSUS) and group policy settings in Active Directory Domain Services are configured correctly, it can automatically install the client software on new computers.
-- Doesn't require computers to be discovered before the client can be installed.
-- Computers can read client installation properties that have been published to Active Directory Domain Services.
+- If you configure Windows Server Update Services (WSUS) and Group Policy settings in Active Directory Domain Services correctly, it can automatically install the client software on new computers.
+- Doesn't require computers to be discovered before you install the client.
+- Computers can read client installation properties that you publish to Active Directory Domain Services.
 - If the client is removed, this method reinstalls it.
-- Doesn't require you to configure and maintain an installation account for the intended client computer.
+- You don't need to configure and maintain an installation account for the intended client computer.
 
 #### Disadvantages
 
 - Requires a functioning software updates infrastructure as a prerequisite.
 - Must use the same server for client installation and software updates. This server must reside in a primary site.
-- To install new clients, you must configure a group policy object in Active Directory Domain Services with the client's active software update point and port.
-- If the Active Directory schema isn't extended for Configuration Manager, you must use group policy settings to provision computers with client installation properties.
+- To install new clients, you must configure a Group Policy object in Active Directory Domain Services with the client's active software update point and port.
+- If you don't extend the Active Directory schema for Configuration Manager, you must use Group Policy settings to provision computers with client installation properties.
 
 For more information, see [How to install clients with software update-based installation](../deploy-clients-to-windows-computers#BKMK_ClientSUP).
 
-## Group policy installation
+## Group Policy installation
 
 **Supported client platform**: Windows
 
 #### Advantages
 
-- Doesn't require computers to be discovered before the client can be installed.
+- Doesn't require computers to be discovered before you install the client.
 - Can be used for new client installations or for upgrades.
-- Computers can read client installation properties that have been published to Active Directory Domain Services.
-- Doesn't require you to configure and maintain an installation account for the intended client computer.
+- Computers can read client installation properties that you publish to Active Directory Domain Services.
+- You don't need to configure and maintain an installation account for the intended client computer.
 
 #### Disadvantages
 
 - If a large number of clients are being installed, it can cause high network traffic.
-- If the Active Directory schema isn't extended for Configuration Manager, you must use group policy settings to add client installation properties to computers in your site.
+- If you don't extend the Active Directory schema for Configuration Manager, you must use Group Policy settings to add client installation properties to computers in your site.
 
 For more information, see [How to install clients with group policy](../deploy-clients-to-windows-computers#BKMK_ClientGP).
 
@@ -111,13 +111,13 @@ For more information, see [How to install clients with group policy](../deploy-c
 
 #### Advantages
 
-- Doesn't require computers to be discovered before the client can be installed.
+- Doesn't require computers to be discovered before you install the client.
 - Supports using command-line properties for CCMSetup.
 
 #### Disadvantages
 
-- If a large number of clients are being installed over a short time period, it can cause high network traffic.
-- If users don't frequently log on to the network, it can take a long time to install on all client computers.
+- If you install a large number of clients in a short time, it can cause high network traffic.
+- If users don't frequently sign in to the network, it can take a long time to install on all client computers.
 
 For more information, see [How to install clients with logon scripts](../deploy-clients-to-windows-computers#BKMK_ClientLogonScript).
 
@@ -127,7 +127,7 @@ For more information, see [How to install clients with logon scripts](../deploy-
 
 #### Advantages
 
-- Doesn't require computers to be discovered before the client can be installed.
+- Doesn't require computers to be discovered before you install the client.
 - Can be useful for testing purposes.
 - Supports using command-line properties for CCMSetup.
 
@@ -135,7 +135,7 @@ For more information, see [How to install clients with logon scripts](../deploy-
 
 - No automation, therefore time consuming.
 
-For more information about how to manually install the client on each of platform, see the following articles:
+For more information about how to manually install the client on each platform, see the following articles:
 
 - [How to deploy clients to Windows computers](../deploy-clients-to-windows-computers#BKMK_Manual)
 - [How to deploy clients to Macs](../deploy-clients-to-macs)
@@ -146,8 +146,8 @@ For more information about how to manually install the client on each of platfor
 
 #### Advantages
 
-- Doesn't require computers to be discovered before the client can be installed.
-- Doesn't require you to configure and maintain an installation account for the intended client computer.
+- Doesn't require computers to be discovered before you install the client.
+- You don't need to configure and maintain an installation account for the intended client computer.
 - Can use modern authentication with Microsoft Entra ID.
 - Can install and assign computers on the internet.
 - Can automate with Windows Autopilot and Microsoft Intune for co-management.
@@ -155,7 +155,7 @@ For more information about how to manually install the client on each of platfor
 #### Disadvantages
 
 - Requires additional technologies outside of Configuration Manager.
-- Requires the device have access to the internet, even if it is not internet-based.
+- Requires the device to have access to the internet, even if it's not internet-based.
 
 For more information, see the following articles:
 

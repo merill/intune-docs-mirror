@@ -1,6 +1,6 @@
 ---
-title: Update Windows BIOS using configuration MDM policy - Microsoft Intune | Microsoft Learn
-description: Learn more about the BIOS configuration profile that can manage traditional BIOS settings in Microsoft Intune. You use an OEM tool to create a configuration file with the settings. You deploy an OEM Win32 app to the devices to read the configuration file and BIOS passwords. Then, you create a BIOS configuration policy in Intune to add the configuration file and assign the policy to your devices.
+title: Update Windows BIOS Using Configuration MDM Policy - Microsoft Intune | Microsoft Learn
+description: Learn more about the BIOS configuration profile that can manage traditional BIOS settings in Microsoft Intune. Create a configuration file with the settings.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/device-configuration/templates/configure-bios-windows
 platformId: 820b94a5-11f5-0a62-3db2-6679e6e0fe42
 locale: en-us
@@ -13,7 +13,7 @@ feedback_system: Standard
 ms.service: microsoft-intune
 ms.collection: M365-identity-device-management
 ms.subservice: configuration
-ms.date: 2024-06-06T00:00:00Z
+ms.date: 2026-12-07T00:00:00Z
 ms.topic: how-to
 document_id: d8e43763-4a8b-e3b9-5924-39386d737446
 document_version_independent_id: d8e43763-4a8b-e3b9-5924-39386d737446
@@ -32,7 +32,7 @@ source_path: intune/device-configuration/templates/configure-bios-windows.md
 github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/device-configuration/templates/configure-bios-windows.md
 ---
 
-# Update Windows BIOS using configuration MDM policy - Microsoft Intune
+# Update Windows BIOS Using Configuration MDM Policy - Microsoft Intune
 
 In Intune, you can use a **BIOS configuration and other settings** device configuration policy to enable or disable BIOS features and settings.
 
@@ -40,7 +40,7 @@ Using an OEM tool, you create a BIOS configuration file that configures the BIOS
 
 The configuration file typically includes settings that secure the device and secure its built-in hardware.
 
-For example, you want to prevent end users from reimaging the device and getting out of Intune management. For this task, you create a BIOS configuration file that disables booting from USB. Then, you add this file to the Intune policy and enable a BIOS password. These steps make sure the configuration isn't overwritten.
+For example, you want to prevent end users from reimaging the device and getting out of Intune management. For this task, you create a BIOS configuration file that disables booting from USB. Add this file to the Intune policy and enable a BIOS password. These steps make sure the configuration isn't overwritten.
 
 This feature applies to:
 
@@ -55,42 +55,42 @@ BIOS configuration changes can impact device functionality and operability, incl
 
 ## Prerequisites
 
-- To configure the Intune policies, at a minimum, sign in to the Intune admin center with the **Policy and Profile manager** role. For information on the built-in roles in Intune, and what they can do, go to:
+- To configure the Intune policies, at a minimum, sign in to the Intune admin center with the **Policy and Profile manager** role. For information on the built-in roles in Intune, and what they can do, see:
 
     - [Role-based access control (RBAC) with Microsoft Intune](../../fundamentals/role-based-access-control/overview)
     - [Built-in role permissions for Microsoft Intune](../../fundamentals/role-based-access-control/ref-built-in-roles)
 - This feature supports organization-owned devices that are MDM enrolled in Intune. Personal devices and devices not enrolled in Intune aren't supported.
-- Make sure the devices don't have an existing BIOS password configured. This feature requires that Intune have the BIOS password. If Intune doesn't have the BIOS password of the device, then it can't update the BIOS configuration.
+- Make sure the devices don't have an existing BIOS password configured. This feature requires that Intune have the BIOS password. If Intune doesn't have the BIOS password of the device, it can't update the BIOS configuration.
 
 ## Step 1 - Create the configuration file and deploy the app
 
 This section focuses on using the OEM tool to create the configuration file, and deploying the OEM Win32 app to the devices.
 
-1. Create the configuration file using an OEM tool. In the file, add and configure the features you want to configure. You can add any configuration settings that the OEM supports.
+1. Create the configuration file using an OEM tool. In the file, add and configure the features you want to configure. You can add any configuration settings that the manufacturer supports.
 
     - For Dell, you can use the [Dell Command](https://www.dell.com/support/kbdoc/000214308/dell-command-endpoint-configure-for-microsoft-intune) (opens Dell's website) tool to create the BIOS configuration file.
-2. When you create the configuration file, there's a coordinating Win32 app provided by the OEM. Deploy the OEM Win32 app to the devices. This app:
+2. When you create the configuration file, there's a coordinating Win32 app provided by the manufacturer. Deploy the OEM Win32 app to the devices. This app:
 
     - Acts as an agent that reads the configuration file you create, and reads the BIOS passwords of the devices.
     - Must be installed on all devices before you assign the Intune BIOS configuration policy.
 
-    For Dell, you can download the [Dell Command](https://www.dell.com/support/kbdoc/000214308/dell-command-endpoint-configure-for-microsoft-intune) (opens Dell's web site) app.
+    For Dell, you can download the [Dell Command](https://www.dell.com/support/kbdoc/000214308/dell-command-endpoint-configure-for-microsoft-intune) app.
 
     To install this app on the devices, you can use Intune:
 
     - Add the app to Intune and make it a required app.
-    - Assign the app to the group or assignment filter you create in the next step (in this article).
+    - Assign the app to the group or assignment filter you create in the next step.
 
-    For information on Win32 apps in Intune, go to [Add, assign, and monitor a Win32 app in Microsoft Intune](../../app-management/deployment/add-win32).
+    For information on Win32 apps in Intune, see [Add, assign, and monitor a Win32 app in Microsoft Intune](../../app-management/deployment/add-win32).
 
 ## Step 2 - Create a group or use an assignment filter
 
 It's recommended to focus this policy on a specific set of devices. Your options:
 
-- **Option 1** - Create a group that includes the devices. When you create the app policy and the BIOS configuration policy, you assign the policies to this group.
-- **Option 2** - Use an assignment filter based on the device manufacturer. When you create the filter, target the OEM devices. When you assign the app and BIOS configuration policies, add this filter.
+- **Option 1**. Create a group that includes the devices. When you create the app policy and the BIOS configuration policy, you assign the policies to this group.
+- **Option 2**. Use an assignment filter based on the device manufacturer. When you create the filter, target the OEM devices. When you assign the app and BIOS configuration policies, add this filter.
 
-For information on these features, go to:
+For information on these approaches, see:
 
 - [Add groups to organize users and devices](../../fundamentals/tenant-administration/add-groups)
 - [Use filters when assigning your apps, policies, and profiles in Microsoft Intune](../../fundamentals/filters/overview)
@@ -108,14 +108,14 @@ This policy is where you add the configuration file you created in Step 1 with t
 4. Select **Create**.
 5. In **Basics**, enter the following properties:
 
-    - **Name**: Enter a descriptive name for the profile. Name your policies so you can easily identify them later. For example, a good profile name is **BIOS config password**.
-    - **Description**: Enter a description for the profile. This setting is optional, but recommended.
+    - **Name**: Enter a descriptive name for the profile. Name your policies so you can easily identify them later. For example, *BIOS config password*.
+    - **Description**: Enter a description for the profile.
 
     Select **Next**.
 6. In **Configuration settings**, configure the following settings:
 
-    - **Hardware**: Select your hardware OEM vendor from a list of supported OEMs. Currently, only Dell is supported.
-    - **Disable per-device BIOS password protection**: This setting manages the password that protects the BIOS configuration on the device. Your options:
+    - **Hardware**: Select your hardware vendor from a list of supported manufacturers. Currently, only Dell is supported.
+    - **Disable per-device BIOS password protection**: This setting manages the password that protects the BIOS configuration on the device:
 
         - **No**: Intune generates a unique device password for each device. To access and update the BIOS configuration on the device, users must enter this password.
         - **Yes**: There isn't a password protecting the BIOS. Any previous passwords are removed. End users can access the BIOS and change the BIOS settings on the device.
@@ -124,10 +124,10 @@ This policy is where you add the configuration file you created in Step 1 with t
         For Dell, upload the Dell Client Configuration Tool Kit file (`.cctk`). The file size limit is 2 MB.
 
     Select **Next**.
-7. In **Assignments**, select the new device group you created. This group receives your profile. For information on assigning profiles, go to [Assign user and device profiles](../assign-device-profile).
+7. In **Assignments**, select the new device group you created. This group receives your profile. For more information, see [Assign user and device profiles](../assign-device-profile).
 
     Select **Next**.
-8. In **Review + create**, review your settings, and select **Create**. When you select **Create**, your changes are saved, and the profile is assigned. The policy is also shown in the profiles list.
+8. In **Review + create**, review your settings, and select **Create**. When you select **Create**, it saves your changes and assigns the profile. The policy is also shown in the profiles list.
 
 The next time each device checks in, the policy applies.
 
@@ -135,10 +135,10 @@ The next time each device checks in, the policy applies.
 
 In the Intune admin center, after you create a policy, you can monitor its status, and see any errors.
 
-1. In the [Intune admin center](https://go.microsoft.com/fwlink/?linkid=2109431), go to **Devices** &gt; **Manage devices** &gt; **Configuration** &gt; **Policies** tab.
+1. In the [Intune admin center](https://go.microsoft.com/fwlink/?linkid=2109431), see **Devices** &gt; **Manage devices** &gt; **Configuration** &gt; **Policies**.
 2. Select the policy you want to monitor. The **Device status** report shows the status of the policy, and shows any error details for troubleshooting.
 
-For more information, go to:
+For more information, see:
 
 - [Monitor device configuration policies in Microsoft Intune](../monitor-device-profile)
 - [Intune reports](../../device-management/reports/overview)
@@ -149,10 +149,10 @@ Intune stores the BIOS passwords for each device. You can get the BIOS passwords
 
 Important
 
-Make sure you back up all passwords outside of Intune. If you don't backup the passwords outside of Intune, then be aware of the following scenarios:
+Make sure you back up all passwords outside of Intune. If you don't backup the passwords outside of Intune, be aware of the following scenarios:
 
-- If a device is removed from Intune management, then admins can still read BIOS passwords using the [Microsoft Graph hardwarePasswordDetails API](/en-us/graph/api/intune-deviceconfig-hardwarepassworddetail-get).
-- If the Intune subscription for your tenant ends, then there's no way to read or retrieve BIOS passwords. In this situation, your only option is to contact your OEM.
+- If a device is removed from Intune management, admins can still read BIOS passwords using the [Microsoft Graph hardwarePasswordDetails API](/en-us/graph/api/intune-deviceconfig-hardwarepassworddetail-get).
+- If the Intune subscription for your tenant ends, there's no way to read or retrieve BIOS passwords. In this situation, your only option is to contact your hardware manufacturer.
 
 ### Option 1 - Read the BIOS password one device at a time
 
@@ -162,13 +162,13 @@ This option gets the BIOS passwords, one device at a time.
 
     1. At a minimum, sign in to the [Intune admin center](https://go.microsoft.com/fwlink/?linkid=2109431) as a member of the **Intune Role Administrator** built-in Intune role.
 
-        For information on the Intune built-in roles, go to:
+        For information on the Intune built-in roles, see:
 
         - [Role-based access control (RBAC) with Microsoft Intune](../../fundamentals/role-based-access-control/overview)
         - [Built-in role permissions for Microsoft Intune](../../fundamentals/role-based-access-control/ref-built-in-roles)
     2. Select **Tenant administration** &gt; **Roles** &gt; **Create a new role**.
     3. **Name** your role and select **Next**.
-    4. In **Permissions**, expand **Managed devices** &gt; Set **Read Bios Password** to **Yes**.
+    4. In **Permissions**, expand **Managed devices**, and then set **Read Bios Password** to **Yes**.
     5. Select **Next** &gt; **Next** &gt; **Create**.
 2. Sign in to your Graph tool with this custom RBAC role, and use the [Microsoft Graph hardwarePasswordDetails API](/en-us/graph/api/intune-deviceconfig-hardwarepassworddetail-get):
 
@@ -183,15 +183,15 @@ This option gets a list of all the BIOS passwords of all devices.
 
     - `https://graph.microsoft.com/beta/deviceManagement/hardwarePasswordDetails`
 
-For information on the built-in roles, go to [Microsoft Entra built-in roles](/en-us/entra/identity/role-based-access-control/permissions-reference).
+For more information, see [Microsoft Entra built-in roles](/en-us/entra/identity/role-based-access-control/permissions-reference).
 
 ## Remove BIOS configuration password
 
-If you're planning to stop managing the BIOS of your devices or remove devices permanently from your tenant, then you must remove the BIOS password.
+If you plan to stop managing the BIOS of your devices or remove devices permanently from your tenant, you must remove the BIOS password.
 
 To remove the BIOS password, in your Intune BIOS configuration policy, set the **Disable per-device BIOS password protection** setting to **Yes**. Then, assign the policy. When the device [checks in with Intune](../troubleshoot-device-profiles#policy-refresh-intervals), the policy applies. On the device, you can also manually sync the device with Intune to apply the policy.
 
-After the policy applies, reboot the device.
+After the policy applies, restart the device.
 
 Unenrolling the device from Intune doesn't remove the BIOS password. If you unenroll the device before you disable the password, then you need to update the password manually on the device.
 
@@ -203,15 +203,15 @@ The following table compares these options.
 
 | **Feature** | **BIOS configuration and other settings** | **DFCI** |
 | --- | --- | --- |
-| **Supported OEMs** | Dell Possibly more in the future | Surface, Acer, Asus, Dynabook, Fujitsu, Panasonic For more information, go to [Microsoft DFCI Scenarios](https://microsoft.github.io/mu/dyn/mu_feature_dfci/DfciPkg/Docs/Scenarios/DfciScenarios/). |
+| **Supported OEMs** | Dell Possibly more in the future | Surface, Acer, Asus, Dynabook, Fujitsu, Panasonic For more information, see [Microsoft DFCI Scenarios](https://microsoft.github.io/mu/dyn/mu_feature_dfci/DfciPkg/Docs/Scenarios/DfciScenarios/). |
 | **Supported configurations** | Any configurations available in your OEM tool | A set of settings to control security features, some hardware features, boot options, ports, and more |
 | **How settings are applied** | Intune delivers the configuration file when the policy is assigned. The OEM agent on the device applies the configuration. | Through UEFI CSP using the DFCI layer, which is isolated from the OS |
-| **Blocks access to BIOS menu** | Yes, via BIOS passwords | Yes, via certificates |
+| **Blocks access to BIOS menu** | Yes, by using BIOS passwords | Yes, by using certificates |
 | **Configuration during Windows Autopilot** | In the Enrollment Status Page (ESP) settings, select the OEM Win32 app. | Intune automatically enrolls the device in DFCI mgmt. |
 | **Reporting** | Reports if the configuration file applied. | Granular report for each setting you configure. |
 | **Intune policy type** | **Devices** &gt; **Manage devices** &gt; **Configuration** &gt; **Templates** &gt; **BIOS configuration and other settings** | **Devices** &gt; **Manage devices** &gt; **Configuration** &gt; **Templates** &gt; **Device Firmware Configuration Interface** |
 
-For information on DFCI, go to:
+For information on DFCI, see:
 
 - [Device Firmware Configuration Interface (DFCI) profiles on Windows devices in Microsoft Intune](configure-dfci-windows)
 - [Microsoft DFCI Scenarios](https://microsoft.github.io/mu/dyn/mu_feature_dfci/DfciPkg/Docs/Scenarios/DfciScenarios/)

@@ -1,6 +1,6 @@
 ---
-title: Product and licensing FAQ - Configuration Manager | Microsoft Learn
-description: Find answers for common product and license questions for Configuration Manager.
+title: Product and Licensing FAQ - Configuration Manager | Microsoft Learn
+description: Find answers for common product and license questions for Configuration Manager, including current branch and the long-term servicing branch (LTSB) versions.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/core/understand/product-and-licensing-faq
 platformId: fe44311e-a92d-2862-6049-8e92409b4824
 locale: en-us
@@ -20,7 +20,7 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-ms.date: 2024-12-16T00:00:00Z
+ms.date: 2026-12-10T00:00:00Z
 ms.subservice: core-infra
 ms.topic: faq
 ms.collection: highpri
@@ -38,7 +38,7 @@ source_path: intune/configmgr/core/understand/product-and-licensing-faq.yml
 github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/core/understand/product-and-licensing-faq.yml
 ---
 
-# Product and licensing FAQ - Configuration Manager
+# Product and Licensing FAQ - Configuration Manager
 
 *Applies to: Configuration Manager (current branch) & System Center Configuration Manager (long-term servicing branch)*
 
@@ -46,11 +46,11 @@ This FAQ addresses common licensing questions about Configuration Manager curren
 
 ## What's current branch?
 
-The current branch is the production-ready build of Configuration Manager that provides an active servicing model. This servicing model is like the experience with Windows. This approach supports customers who are moving at a cloud cadence and wish to innovate more quickly. With the current branch servicing model, you continue to receive new features and functionality. For this reason, only customers with active Software Assurance on Configuration Manager licenses, or with equivalent subscription rights, may install and use the current branch of Configuration Manager.
+The current branch is the production-ready build of Configuration Manager that provides an active servicing model. This servicing model is like the experience with Windows. This approach supports customers who are moving at a cloud cadence and wish to innovate more quickly. With the current branch servicing model, you continue to receive new features and functionality. For this reason, only customers with active Software Assurance on Configuration Manager licenses, or with equivalent subscription rights, can install and use the current branch of Configuration Manager.
 
 ## What's the long-term servicing branch (LTSB)?
 
-The LTSB is a production-ready build of Configuration Manager. It's intended for customers who allow Software Assurance or equivalent subscription rights to expire. When compared to the current branch, the LTSB has [reduced functionality](introduction-to-the-ltsb#features-that-arent-available). Customers who allow Software Assurance or equivalent subscription rights to expire must uninstall the current branch of Configuration Manager. Customers who have perpetual license rights to Configuration Manager may then install and use the LTSB build of the Configuration Manager version that's current at the time of expiration.
+The LTSB is a production-ready build of Configuration Manager. It's intended for customers who allow Software Assurance or equivalent subscription rights to expire. When compared to the current branch, the LTSB has [reduced functionality](introduction-to-the-ltsb#features-that-arent-available). Customers who allow Software Assurance or equivalent subscription rights to expire must uninstall the current branch of Configuration Manager. Customers who have perpetual license rights to Configuration Manager can then install and use the LTSB build of the Configuration Manager version that's current at the time of expiration.
 
 ## What do the acronyms 'SA' and 'L&SA' mean in regard to Configuration Manager?
 

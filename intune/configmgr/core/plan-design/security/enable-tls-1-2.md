@@ -1,6 +1,6 @@
 ---
-title: Enable Transport Layer Security (TLS) 1.2 overview - Configuration Manager | Microsoft Learn
-description: Overview of how to enable TLS 1.2 for Configuration Manager.
+title: Enable Transport Layer Security (TLS) 1.2 Overview - Configuration Manager | Microsoft Learn
+description: Enable TLS 1.2 in Configuration Manager to secure client and server communication. Learn which components to update and how to avoid orphaning older clients.
 canonicalUrl: https://learn.microsoft.com/en-us/intune/configmgr/core/plan-design/security/enable-tls-1-2
 platformId: efda05b2-9b3b-3fee-b079-5a02485438d5
 locale: en-us
@@ -18,7 +18,7 @@ ms.reviewer:
 - payur
 - hugowu
 - qiani
-ms.date: 2024-10-18T00:00:00Z
+ms.date: 2026-12-10T00:00:00Z
 ms.subservice: core-infra
 ms.topic: concept-article
 ms.collection: tier3
@@ -38,7 +38,7 @@ source_path: intune/configmgr/core/plan-design/security/enable-tls-1-2.md
 github_feedback_content_git_url: https://github.com/MicrosoftDocs/memdocs/blob/main/intune/configmgr/core/plan-design/security/enable-tls-1-2.md
 ---
 
-# Enable Transport Layer Security (TLS) 1.2 overview - Configuration Manager
+# Enable Transport Layer Security (TLS) 1.2 Overview - Configuration Manager
 
 *Applies to: Configuration Manager (Current Branch)*
 
@@ -46,15 +46,15 @@ Transport Layer Security (TLS), like Secure Sockets Layer (SSL), is an encryptio
 
 ## Enabling TLS 1.2
 
-Configuration Manager relies on many different components for secure communication. The protocol that's used for a given connection depends on the capabilities of the relevant components on both the client and server side. If any component is out-of-date or not properly configured, the communication might use an older, less secure protocol. To correctly enable Configuration Manager to support TLS 1.2 for all secure communications, you must enable TLS 1.2 for all required components. The required components depend on your environment and the Configuration Manager features that you use.
+Configuration Manager relies on many different components for secure communication. The protocol that you use for a connection depends on the capabilities of the components of both the client and server. If any component is out-of-date or not properly configured, the communication might use an older, less secure protocol. To correctly enable Configuration Manager to support TLS 1.2 for all secure communications, enable TLS 1.2 for all required components. The required components depend on your environment and the Configuration Manager features that you use.
 
 Important
 
-Start this process with the clients, especially previous versions of Windows. Before enabling TLS 1.2 and disabling the older protocols on the Configuration Manager servers, make sure that all clients support TLS 1.2. Otherwise, the clients can't communicate with the servers and can be orphaned.
+Start this process with the clients, especially previous versions of Windows. Before you enable TLS 1.2 and disable the older protocols on the Configuration Manager servers, ensure that all clients support TLS 1.2. Otherwise, the clients can't communicate with the servers and can be orphaned.
 
 ## Tasks for Configuration Manager clients, site servers, and remote site systems
 
-To enable TLS 1.2 for components that Configuration Manager depends on for secure communication, you'll need to do multiple tasks on both the clients and the site servers.
+To enable TLS 1.2 for components that Configuration Manager depends on for secure communication, complete the following tasks on both the clients and the site servers.
 
 ### Enable TLS 1.2 for Configuration Manager clients
 
@@ -95,25 +95,31 @@ TLS 1.2 is more secure than the previous cryptographic protocols such as SSL 2.0
 
 ### Where does Configuration Manager use encryption protocols like TLS 1.2?
 
-There are basically five areas that Configuration Manager uses encryption protocols like TLS 1.2:
+Configuration Manager uses encryption protocols like TLS 1.2 in these five areas:
 
 - Client communications to IIS-based site server roles when the role is configured to use HTTPS. Examples of these roles include distribution points, software update points, and management points.
-- Management point, SMS Executive, and SMS Provider communications with SQL. Configuration Manager always encrypts SQL Server communications.
+- Management point, SMS Executive, and SMS Provider communications with SQL Server. Configuration Manager always encrypts SQL Server communications.
 - Site Server to WSUS communications if WSUS is configured to use HTTPS.
 - The Configuration Manager console to SQL Server Reporting Services (SSRS) if SSRS is configured to use HTTPS.
 - Any connections to internet-based services. Examples include the cloud management gateway (CMG), the service connection point sync, and sync of update metadata from Microsoft Update.
 
 ### What determines which encryption protocol is used?
 
-HTTPS will always negotiate the highest protocol version that is supported by both the client and server in an encrypted conversation. On establishing a connection, the client sends a message to the server with its highest available protocol. If the server supports the same version, it sends a message using that version. This negotiated version is the one that is used for the connection. If the server doesn't support the version presented by the client, the server message will specify the highest version it can use. For more information about the TLS Handshake protocol, see [Establishing a Secure Session by using TLS](/en-us/windows/win32/secauthn/tls-handshake-protocol#establishing-a-secure-session-by-using-tls).
+HTTPS always negotiates the highest protocol version that both the client and server support in an encrypted conversation. When you establish a connection, the client sends a message to the server with its highest available protocol.
+
+If the server supports the same version, it sends a message by using that version. This negotiated version is the one that is used for the connection. If the server doesn't support the version presented by the client, the server message specifies the highest version it can use.
+
+For more information, see [Establishing a Secure Session by using TLS](/en-us/windows/win32/secauthn/tls-handshake-protocol#establishing-a-secure-session-by-using-tls).
 
 ### What determines which protocol version the client and server can use?
 
-Generally, the following items can determine which protocol version is used:
+Generally, the following items determine which protocol version to use:
 
-- The application can dictate which specific protocol versions to negotiate.
-    - Best practice dictates to avoid hard coding specific protocol versions at the application level and to follow the configuration defined at the component and OS protocol level.
+- The application dictates which specific protocol versions to negotiate.
+
+    - Avoid hard coding specific protocol versions at the application level. Follow the configuration defined at the component and operating system protocol level.
     - Configuration Manager follows this best practice.
 - For applications written using the .NET Framework, the default protocol versions depend on the version of the framework they were compiled upon.
-    - .NET versions before 4.6.3 did not include TLS 1.1 and 1.2 in the list of protocols for negotiation, by default.
-- Applications that use WinHTTP for HTTPS communications, like the Configuration Manager client, depend on the OS version, patch level, and configuration for protocol version support.
+
+    - .NET versions before 4.6.3 don't include TLS 1.1 and 1.2 in the list of protocols for negotiation, by default.
+- For applications that use Windows HTTP Services for HTTPS communications, like the Configuration Manager client, the operating system version, patch level, and configuration determine protocol version support.

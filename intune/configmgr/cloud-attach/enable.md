@@ -138,7 +138,7 @@ Use the following steps to cloud attach your environment with custom settings:
 
 During a new onboarding, an administrator can specify a previously created application during onboarding to tenant attach. Don't share or reuse Microsoft Entra applications across multiple hierarchies. If you have multiple hierarchies, create separate Microsoft Entra applications for each.
 
-From the onboarding page in the **Cloud Attach Configuration Wizard** (**Co-management Configuration Wizard** in versions 2103 and earlier), select **Optionally import a separate web app to synchronize Configuration Manager client data to Microsoft Intune Endpoint Manager center**. This option will prompt you to specify the following information for your Microsoft Entra app:
+From the onboarding page in the **Cloud Attach Configuration Wizard** (**Co-management Configuration Wizard** in versions 2103 and earlier), select **Optionally import a separate web app to synchronize Configuration Manager client data to Microsoft Intune Endpoint Manager center**. This option prompts you to specify the following information for your Microsoft Entra app:
 
 - Microsoft Entra tenant name
 - Microsoft Entra tenant ID
@@ -171,7 +171,7 @@ Using a previously created application during onboarding to tenant attach requir
     - Directory.Read.All [Applications permission](/en-us/graph/permissions-reference#application-permissions)
     - Directory.Read.All [Delegated directory permission](/en-us/graph/permissions-reference#directory-permissions)
 - Ensure **Grant admin consent for Tenant** is selected for the Microsoft Entra application. For more information, see [Grant admin consent in App registrations](/en-us/azure/active-directory/manage-apps/grant-admin-consent).
-- The imported application needs to be configured as follows:
+- Configure the imported application as follows:
 
     - Registered for **Accounts in this organizational directory only**. For more information, see [Change who can access your application](/en-us/azure/active-directory/develop/quickstart-modify-supported-accounts#to-change-who-can-access-your-application).
     - Has a valid application ID URI and secret.
