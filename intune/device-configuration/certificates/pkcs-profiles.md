@@ -17,8 +17,10 @@ ms.collection:
 - sub-certificates
 ms.reviewer: wicale
 ms.subservice: configuration
-ms.date: 2026-08-06T00:00:00Z
+ms.date: 2026-12-18T00:00:00Z
 ms.topic: how-to
+ai-usage: ai-assisted
+ms.custom: msecd-doc-authoring-1033
 document_id: 3dda0ec6-0cfa-83b3-7ded-3fc5b8fa77de
 document_version_independent_id: 3dda0ec6-0cfa-83b3-7ded-3fc5b8fa77de
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/device-configuration/certificates/pkcs-profiles.md
@@ -327,6 +329,14 @@ For more information about assigning profiles, see [Assign user and device profi
 2. In **Review + create**, review your settings. When you select **Create**, your changes are saved, and the profile is assigned. The policy is also shown in the profiles list.
 
 ### Subject name format
+
+Important
+
+To prevent a resolved value from adding unintended relative distinguished name (RDN) components to the certificate subject, a value is rejected if it contains `=` together with `+`, `,`, or `;`.
+
+For example, `Alice+OU=Ops`, `Alice,OU=Ops`, and `Alice;OU=Ops` are rejected. Enclosing values in double quotes does not work around this restriction.
+
+This character-combination restriction does not apply to the distinguished-name value supplied by `{{OnPrem_Distinguished_Name}}`. Other subject values remain subject to the restriction, and normal distinguished-name validation still applies.
 
 When you create a PKCS certificate profile for the following platforms, options for the subject name format depend on the Certificate type you select, either **User** or **Device**.
 

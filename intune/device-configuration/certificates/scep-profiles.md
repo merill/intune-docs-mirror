@@ -17,8 +17,10 @@ ms.collection:
 - sub-certificates
 ms.reviewer: wicale
 ms.subservice: configuration
-ms.date: 2026-11-10T00:00:00Z
+ms.date: 2026-12-18T00:00:00Z
 ms.topic: how-to
+ai-usage: ai-assisted
+ms.custom: msecd-doc-authoring-1033
 document_id: 8263ad92-6fb8-7020-800a-10a27d031e99
 document_version_independent_id: 8263ad92-6fb8-7020-800a-10a27d031e99
 original_content_git_url: https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/device-configuration/certificates/scep-profiles.md
@@ -446,6 +448,14 @@ To avoid service disruption, complete the following steps in the Microsoft Intun
 12. In **Review + create**, review your settings. When you select **Create**, your changes are saved, and the profile is assigned. The policy is also shown in the profiles list.
 
 ### Avoid certificate signing requests with escaped special characters
+
+Important
+
+To prevent a resolved value from adding unintended relative distinguished name (RDN) components to the certificate subject, a value is rejected if it contains `=` together with `+`, `,`, or `;`.
+
+For example, `Alice+OU=Ops`, `Alice,OU=Ops`, and `Alice;OU=Ops` are rejected. Enclosing values in double quotes does not work around this restriction.
+
+This character-combination restriction does not apply to the distinguished-name value supplied by `{{OnPrem_Distinguished_Name}}`. Other subject values remain subject to the restriction, and normal distinguished-name validation still applies.
 
 There's a known issue for SCEP and PKCS certificate requests that include a Subject Name (CN) with one or more of the following special characters as an escaped character. Subject names that include one of the special characters as an escaped character result in a CSR with an incorrect subject name. An incorrect subject name results in the Intune SCEP challenge validation failing and no certificate issued.
 
