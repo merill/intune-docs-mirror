@@ -83,16 +83,6 @@ Applies to:
 
 - macOS 15 and later
 
-## Device enrollment
-
-### Just-in-time registration automatically enabled for eligible iOS/iPadOS tenants
-
-Microsoft Intune will automatically enable just-in-time (JIT) registration for eligible iOS/iPadOS tenants with the 2611 release. This change will apply to tenants with Microsoft Authenticator deployed as a required app and an existing device single sign-on (SSO) extension policy that doesn't already include the required JIT registration configuration. Intune will add the required configuration to the existing policy, so no administrator action will be needed. Users will be able to complete device registration from a supported work or school app without an additional Company Portal sign-in.
-
-Applies to:
-
-- iOS/iPadOS
-
 ## Device management
 
 ### Updated minimum supported version for macOS

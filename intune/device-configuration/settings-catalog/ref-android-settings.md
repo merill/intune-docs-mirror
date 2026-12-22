@@ -584,7 +584,7 @@ Note
     - Android Enterprise corporate-owned devices with a work profile (COPE) running Android 10 and earlier
     - Android Enterprise corporate owned fully managed (COBO)
     - Android Enterprise corporate owned dedicated devices (COSU)
-- **Number of days work profile is allowed to be switched off**: Enter the number of days the work profile can stay off. Enter `0` to disable this setting. For any other value, the minimum is `3` days. There's no documented upper limit.
+- **Maximum days to turn off work profile**: Enter the number of days the work profile can stay off. Enter `0` to disable this setting. For any other value, the minimum is `3` days. There's no documented upper limit.
 
     Applies to:
 
