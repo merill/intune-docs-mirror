@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "cursor": "https://learn.microsoft.com/en-us/intune/configmgr/protect/deploy-use/troubleshoot-endpoint-client",
+  "cursor": "https://learn.microsoft.com/en-us/intune/configmgr/develop/core/understand/sqlviews/site-admin-views-configuration-manager",
   "pages": {
     "https://learn.microsoft.com/en-us/autopilot/": {"etag":"\"D2Vppy2ULDAFgzFqI//pIyvVGdI=\"","gitCommitId":"a59e3e150e2244b3571f80584f4bea6f9a582f7c","path":"autopilot/index.md","sourcePath":"autopilot/index.yml","updatedAt":"2026-11-30T18:35:00.0000000Z"},
     "https://learn.microsoft.com/en-us/autopilot/add-devices": {"etag":"\"ej3TXuOoeqJsnYqc3hHs1QcDu64=\"","gitCommitId":"eeea31e57d5bcd9e56e14a45a9a7e5b5d7821b27","path":"autopilot/add-devices.md","sourcePath":"autopilot/add-devices.md","updatedAt":"2026-11-12T23:35:00.0000000Z"},
