@@ -269,13 +269,9 @@ The `MicrosoftTunnelAPI` includes the following methods:
     - `kLoggingSeverityMajor`
     - `kLoggingSeverityCrit`
 
-Warning
-
-Don't use debug keys in deployed apps. The keys can log and show user identifiable information and security data.
-
 ### Logging on iOS/iPadOS LOB apps
 
-Integrating the SDK doesn't automatically enable logging. The developer must add the appropriate code to implement the logging delegate framework and make the appropriate logging calls. The specific implementation varies depending on the SDK and the developer's requirements.
+The Tunnel for MAM SDK exposes a logging callback for customers to collect and process logs. The developer must add the appropriate code to implement the logging delegate framework and make the appropriate logging calls. The specific implementation varies depending on the SDK and the developer's requirements.
 
 The developer should:
 
